@@ -1,8 +1,16 @@
 import { writeFileSync } from 'node:fs';
 
 const FEEDS = [
-  { url: 'https://monetabrief.com/', source: 'monetabrief.com', label: 'Monetabrief' },
-  { url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en', source: 'news.google.com', label: 'Sri Lanka Wire' }
+  {
+    url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
+    source: 'monetabrief.com',
+    label: 'MonetaBrief'
+  },
+  {
+    url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en',
+    source: 'news.google.com',
+    label: 'Sri Lanka Wire'
+  }
 ];
 
 function decodeEntities(str) {
