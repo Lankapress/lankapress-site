@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publish Original News — Lankapress</title>
+  <style>
+    :root {
+      --bg-page: #fffff8;
+      --bg-card: #ffffff;
+      --brand-dark: #003366;
+      --brand-primary: #5577cb;
+      --text-main: #1f2937;
+      --text-muted: #556070;
+      --border-color: #d6dfed;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
+    .top-bar {
+      background: var(--brand-dark);
+      color: #ffffff;
+      padding: 10px 16px;
+      font-size: 13px;
+    }
+
+    .top-bar-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .top-bar a {
+      color: #dbeafe;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .top-bar a:hover {
+      text-decoration: underline;
+      color: #ffffff;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 24px auto 0;
+      padding: 0 16px;
+    }
+
+    .composer-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08);
+      overflow: hidden;
+    }
+
+    .composer-header {
+      background: var(--brand-primary);
+      color: #ffffff;
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .composer-header h1 {
+      font-size: 17px;
+      font-weight: 700;
+    }
+
+    .settings-toggle {
+      background: rgba(255, 255, 255, 0.2);
+      color: #ffffff;
+      border: none;
+      padding: 6px 12px;
+      border-radius: 5px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .settings-toggle:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .github-settings {
+      background: #f4f7fc;
+      border-bottom: 1px solid var(--border-color);
+      padding: 14px 20px;
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .github-settings.hidden {
+      display: none;
+    }
+
+    .gh-field {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .gh-field.full {
+      grid-column: 1 / -1;
+    }
+
+    .gh-field label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text-muted);
+    }
+
+    .gh-field input {
+      padding: 7px 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      font-size: 13px;
+      background: #ffffff;
+    }
+
+    .remember-row {
+      grid-column: 1 / -1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .remember-row label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .email-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 13px 20px;
+      border-bottom: 1px solid #e5ebf5;
+    }
+
+    .email-row label {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--text-muted);
+      min-width: 72px;
+    }
+
+    .email-row input {
+      flex: 1;
+      border: none;
+      outline: none;
+      font-size: 16px;
+      font-weight: 600;
+      font-family: inherit;
+      color: var(--text-main);
+      background: transparent;
+      padding: 4px 0;
+    }
+
+    .body-row {
+      padding: 16px 20px;
+      border-bottom: 1px solid #e5ebf5;
+    }
+
+    .body-row textarea {
+      width: 100%;
+      min-height: 290px;
+      border: none;
+      outline: none;
+      resize: vertical;
+      font-family: inherit;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-main);
+    }
+
+    .attach-area {
+      padding: 16px 20px;
+      background: #f7f9fd;
+      border-bottom: 1px solid #e5ebf5;
+    }
+
+    .attach-controls {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .attach-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--brand-dark);
+      padding: 8px 14px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .attach-btn:hover {
+      background: #eef3fb;
+    }
+
+    .attach-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    #picture-input {
+      display: none;
+    }
+
+    .preview-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 14px;
+    }
+
+    .preview-item {
+      position: relative;
+      width: 112px;
+      height: 112px;
+      border-radius: 6px;
+      overflow: hidden;
+      border: 1px solid var(--border-color);
+      background: #ffffff;
+    }
+
+    .preview-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cover-badge {
+      position: absolute;
+      left: 4px;
+      bottom: 4px;
+      background: rgba(0, 51, 102, 0.85);
+      color: #ffffff;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 4px;
+    }
+
+    .remove-pic {
+      position: absolute;
+      top: 4px;
+      right: 4px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      border: none;
+      background: rgba(0, 0, 0, 0.72);
+      color: #ffffff;
+      font-size: 14px;
+      line-height: 1;
+      cursor: pointer;
+    }
+
+    .composer-footer {
+      padding: 14px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #ffffff;
+    }
+
+    .pin-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--text-main);
+      cursor: pointer;
+    }
+
+    .btn-primary {
+      background: var(--brand-dark);
+      color: #ffffff;
+      border: none;
+      padding: 10px 22px;
+      border-radius: 6px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .btn-primary:hover {
+      background: var(--brand-primary);
+    }
+
+    .btn-primary:disabled {
+      opacity: 0.6;
+      cursor: not-allowed;
+    }
+
+    .status-msg {
+      margin-top: 16px;
+      padding: 12px 16px;
+      border-radius: 6px;
+      font-size: 14px;
+      display: none;
+    }
+
+    .status-msg.info {
+      display: block;
+      background: #eef3fb;
+      border: 1px solid var(--border-color);
+      color: var(--brand-dark);
+    }
+
+    .status-msg.success {
+      display: block;
+      background: #ecfdf5;
+      border: 1px solid #a7f3d0;
+      color: #065f46;
+    }
+
+    .status-msg.error {
+      display: block;
+      background: #fef2f2;
+      border: 1px solid #fecaca;
+      color: #991b1b;
+    }
+
+    @media (max-width: 600px) {
+      .github-settings {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <strong>Lankapress News Desk</strong>
+      <a href="./index.html">&larr; Back to Lankapress Home</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <form class="composer-card" id="composer-form">
+      <div class="composer-header">
+        <h1>New Original News Report</h1>
+        <button type="button" class="settings-toggle" id="settings-toggle">GitHub Setup</button>
+      </div>
+
+      <div class="github-settings" id="github-settings">
+        <div class="gh-field">
+          <label for="gh-owner">GitHub Username</label>
+          <input type="text" id="gh-owner" placeholder="e.g. yourusername" required />
+        </div>
+        <div class="gh-field">
+          <label for="gh-repo">Repository Name</label>
+          <input type="text" id="gh-repo" placeholder="e.g. lankapress" required />
+        </div>
+        <div class="gh-field">
+          <label for="gh-branch">Branch</label>
+          <input type="text" id="gh-branch" value="main" placeholder="main" required />
+        </div>
+        <div class="gh-field full">
+          <label for="gh-token">GitHub Personal Access Token (Contents: Read &amp; Write)</label>
+          <input type="password" id="gh-token" placeholder="github_pat_..." required />
+        </div>
+        <div class="remember-row">
+          <label>
+            <input type="checkbox" id="remember-gh" checked />
+            Remember on this device (saved only in your browser)
+          </label>
+          <span>Settings collapse automatically once saved</span>
+        </div>
+      </div>
+
+      <div class="email-row">
+        <label for="news-header">Header:</label>
+        <input
+          type="text"
+          id="news-header"
+          placeholder="Write news headline here..."
+          required
+        />
+      </div>
+
+      <div class="body-row">
+        <textarea
+          id="news-body"
+          placeholder="Write your original news report here... (Separate paragraphs with a blank line)"
+          required
+        ></textarea>
+      </div>
+
+      <div class="attach-area">
+        <div class="attach-controls">
+          <label class="attach-btn" for="picture-input">&#128206; Attach Pictures</label>
+          <span class="attach-hint">First picture is used as the cover image.</span>
+          <input
+            type="file"
+            id="picture-input"
+            accept="image/jpeg,image/png,image/webp,image/gif"
+            multiple
+          />
+        </div>
+        <div class="preview-grid" id="preview-grid"></div>
+      </div>
+
+      <div class="composer-footer">
+        <label class="pin-label">
+          <input type="checkbox" id="pin-story" />
+          Pin to top of news feed
+        </label>
+
+        <button type="submit" class="btn-primary" id="publish-btn">
+          Publish to Lankapress
+        </button>
+      </div>
+    </form>
+
+    <div class="status-msg" id="status-msg"></div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'lankapress_gh_config_v1';
+
+    const form = document.getElementById('composer-form');
+    const settingsPanel = document.getElementById('github-settings');
+    const settingsToggle = document.getElementById('settings-toggle');
+    const ownerInput = document.getElementById('gh-owner');
+    const repoInput = document.getElementById('gh-repo');
+    const branchInput = document.getElementById('gh-branch');
+    const tokenInput = document.getElementById('gh-token');
+    const rememberInput = document.getElementById('remember-gh');
+
+    const headerInput = document.getElementById('news-header');
+    const bodyInput = document.getElementById('news-body');
+    const pinInput = document.getElementById('pin-story');
+    const pictureInput = document.getElementById('picture-input');
+    const previewGrid = document.getElementById('preview-grid');
+    const publishBtn = document.getElementById('publish-btn');
+    const statusMsg = document.getElementById('status-msg');
+
+    let selectedFiles = [];
+
+    // Load saved GitHub settings if present
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      if (saved && saved.owner && saved.repo && saved.token) {
+        ownerInput.value = saved.owner;
+        repoInput.value = saved.repo;
+        branchInput.value = saved.branch || 'main';
+        tokenInput.value = saved.token;
+        settingsPanel.classList.add('hidden');
+      }
+    } catch {}
+
+    settingsToggle.addEventListener('click', () => {
+      settingsPanel.classList.toggle('hidden');
+    });
+
+    function showStatus(type, html) {
+      statusMsg.className = 'status-msg ' + type;
+      statusMsg.innerHTML = html;
+    }
+
+    function renderPreviews() {
+      previewGrid.innerHTML = '';
+      selectedFiles.forEach((file, index) => {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const item = document.createElement('div');
+          item.className = 'preview-item';
+
+          const img = document.createElement('img');
+          img.src = e.target.result;
+          img.alt = file.name;
+          item.appendChild(img);
+
+          if (index === 0) {
+            const badge = document.createElement('span');
+            badge.className = 'cover-badge';
+            badge.textContent = 'Cover';
+            item.appendChild(badge);
+          }
+
+          const removeBtn = document.createElement('button');
+          removeBtn.type = 'button';
+          removeBtn.className = 'remove-pic';
+          removeBtn.title = 'Remove picture';
+          removeBtn.textContent = '×';
+          removeBtn.addEventListener('click', () => {
+            selectedFiles.splice(index, 1);
+            renderPreviews();
+          });
+          item.appendChild(removeBtn);
+
+          previewGrid.appendChild(item);
+        };
+        reader.readAsDataURL(file);
+      });
+    }
+
+    pictureInput.addEventListener('change', () => {
+      const files = Array.from(pictureInput.files || []);
+      files.forEach((f) => {
+        if (f.type.startsWith('image/')) {
+          selectedFiles.push(f);
+        }
+      });
+      pictureInput.value = '';
+      renderPreviews();
+    });
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunkSize) {
+        bin += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+      }
+      return btoa(bin);
+    }
+
+    function base64ToUtf8(b64) {
+      const clean = b64.replace(/\s/g, '');
+      const bin = atob(clean);
+      const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
+    function readFileAsBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => {
+          const result = String(reader.result || '');
+          const idx = result.indexOf(',');
+          resolve(idx >= 0 ? result.slice(idx + 1) : result);
+        };
+        reader.onerror = () => reject(new Error('Failed to read ' + file.name));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    async function githubRequest(url, token, options = {}) {
+      const res = await fetch(url, {
+        ...options,
+        headers: {
+          'Accept': 'application/vnd.github+json',
+          'Authorization': 'Bearer ' + token,
+          'X-GitHub-Api-Version': '2022-11-28',
+          ...(options.headers || {})
+        }
+      });
+      const data = await res.json().catch(() => ({}));
+      return { res, data };
+    }
+
+    form.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+      const title = headerInput.value.trim();
+      const body = bodyInput.value.trim();
+
+      if (!owner || !repo || !token) {
+        settingsPanel.classList.remove('hidden');
+        showStatus('error', 'Please fill in your GitHub Username, Repository Name, and Token.');
+        return;
+      }
+
+      if (!title || !body) {
+        showStatus('error', 'Please enter both a Header and Body.');
+        return;
+      }
+
+      if (rememberInput.checked) {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
+      } else {
+        localStorage.removeItem(STORAGE_KEY);
+      }
+
+      publishBtn.disabled = true;
+      publishBtn.textContent = 'Publishing...';
+
+      const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
+
+      try {
+        // 1. Upload attached pictures to uploads/
+        const uploadedPaths = [];
+        for (let i = 0; i < selectedFiles.length; i++) {
+          const file = selectedFiles[i];
+          showStatus('info', `Uploading picture ${i + 1} of ${selectedFiles.length}...`);
+
+          const cleanName = file.name.toLowerCase().replace(/[^a-z0-9.\-_]+/g, '-');
+          const uniqueName = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}-${cleanName}`;
+          const filePath = `uploads/${uniqueName}`;
+          const base64Content = await readFileAsBase64(file);
+
+          const { res, data } = await githubRequest(`${baseApi}/${filePath}`, token, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              message: `Upload news image: ${uniqueName}`,
+              content: base64Content,
+              branch
+            })
+          });
+
+          if (!res.ok) {
+            throw new Error(data.message || `Failed to upload ${file.name} (HTTP ${res.status})`);
+          }
+
+          uploadedPaths.push(filePath);
+        }
+
+        // 2. Fetch existing my-news.json (if it exists)
+        showStatus('info', 'Updating my-news.json...');
+        const getRes = await githubRequest(
+          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}`,
+          token
+        );
+
+        let existingList = [];
+        let existingSha = null;
+
+        if (getRes.res.ok && getRes.data && getRes.data.content) {
+          existingSha = getRes.data.sha;
+          const decoded = base64ToUtf8(getRes.data.content);
+          const parsed = JSON.parse(decoded || '[]');
+          if (Array.isArray(parsed)) existingList = parsed;
+        } else if (getRes.res.status !== 404) {
+          throw new Error((getRes.data && getRes.data.message) || 'Could not read my-news.json');
+        }
+
+        // 3. Prepend new article & commit my-news.json
+        const flatBody = body.replace(/\s+/g, ' ').trim();
+        const summary = flatBody.length > 220 ? flatBody.slice(0, 217) + '...' : flatBody;
+
+        const newArticle = {
+          title,
+          summary,
+          fullText: body,
+          date: new Date().toISOString(),
+          image: uploadedPaths[0] || '',
+          images: uploadedPaths,
+          pinned: pinInput.checked,
+          sourceLabel: 'Lankapress Exclusive'
+        };
+
+        const updatedList = [newArticle, ...existingList];
+        const jsonPayload = {
+          message: `Publish news: ${title.slice(0, 60)}`,
+          content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
+          branch
+        };
+        if (existingSha) jsonPayload.sha = existingSha;
+
+        const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(jsonPayload)
+        });
+
+        if (!putRes.res.ok) {
+          throw new Error((putRes.data && putRes.data.message) || 'Failed to save my-news.json');
+        }
+
+        headerInput.value = '';
+        bodyInput.value = '';
+        pinInput.checked = false;
+        selectedFiles = [];
+        renderPreviews();
+        settingsPanel.classList.add('hidden');
+
+        showStatus(
+          'success',
+          'Published to GitHub! GitHub Pages usually updates <strong>www.lankapress.com</strong> within 30–60 seconds. <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>'
+        );
+      } catch (err) {
+        showStatus('error', 'Error: ' + err.message);
+      } finally {
+        publishBtn.disabled = false;
+        publishBtn.textContent = 'Publish to Lankapress';
+      }
+    });
+  </script>
+</body>
+</html>
