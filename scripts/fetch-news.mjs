@@ -1,7 +1,7 @@
 import { writeFileSync } from 'node:fs';
 
 const FEEDS = [
-  { url: 'https://economynext.com/feed/', source: 'economynext.com', label: 'EconomyNext' },
+  { url: 'https://monetabrief.com/', source: 'monetabrief.com', label: 'Monetabrief' },
   { url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en', source: 'news.google.com', label: 'Sri Lanka Wire' }
 ];
 
