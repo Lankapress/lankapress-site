@@ -460,9 +460,13 @@
 
     .modal-image {
       width: 100%;
-      max-height: 340px;
+      max-height: 380px;
       object-fit: cover;
       display: block;
+    }
+
+    .modal-image + .modal-image {
+      margin-top: 8px;
     }
 
     .modal-body {
@@ -680,10 +684,19 @@
         (article.sourceLabel || 'Lankapress Exclusive') +
         (article.date ? ' • ' + formatDate(article.date) : '');
 
-      const imgUrl = safeUrl(article.image);
-      modalMedia.innerHTML = imgUrl
-        ? `<img class="modal-image" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(article.title)}" onerror="this.style.display='none'" />`
-        : '';
+      const allImages = [];
+      if (article.image) allImages.push(article.image);
+      if (Array.isArray(article.images)) {
+        article.images.forEach((src) => {
+          if (src && !allImages.includes(src)) allImages.push(src);
+        });
+      }
+
+      modalMedia.innerHTML = allImages
+        .map((src) => safeUrl(src))
+        .filter(Boolean)
+        .map((imgUrl) => `<img class="modal-image" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(article.title)}" onerror="this.style.display='none'" />`)
+        .join('');
 
       const paragraphs = String(article.fullText || article.summary || '')
         .split(/\n\s*\n/)
@@ -806,6 +819,7 @@
             link: item.link || '',
             date: item.date || '',
             image: item.image || '',
+            images: Array.isArray(item.images) ? item.images : [],
             pinned: Boolean(item.pinned),
             source: 'lankapress.com',
             sourceLabel: item.sourceLabel || 'Lankapress Exclusive'
