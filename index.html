@@ -886,14 +886,25 @@
           fetchAutoNews().catch(() => ({ updatedAt: new Date().toISOString(), articles: [] }))
         ]);
 
-        const combined = [...customArticles, ...(autoData.articles || [])];
-        if (!combined.length) throw new Error('No articles returned');
-
-        combined.sort((a, b) => {
+        const sortByPinAndDate = (a, b) => {
           const pinDiff = (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0);
           if (pinDiff !== 0) return pinDiff;
           return (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
+        };
+
+        customArticles.sort(sortByPinAndDate);
+
+        const seenTitles = new Set();
+        const combined = [...customArticles, ...(autoData.articles || [])].filter((item) => {
+          const key = (item.title || '').trim().toLowerCase().replace(/\s+/g, ' ');
+          if (!key || seenTitles.has(key)) return false;
+          seenTitles.add(key);
+          return true;
         });
+
+        if (!combined.length) throw new Error('No articles returned');
+
+        combined.sort(sortByPinAndDate);
 
         allArticles = combined.map((item, idx) => ({ ...item, _id: 'art-' + idx }));
         updateTicker(allArticles);
