@@ -338,14 +338,30 @@
       text-decoration: underline;
     }
 
-    .news-card-image {
+    /* Lead Story (First / Latest Story) */
+    .news-card.is-lead {
+      grid-column: 1 / -1;
+    }
+
+    .news-card.is-lead .news-card-image {
       width: 100%;
-      height: 180px;
+      height: 320px;
       object-fit: cover;
       background: #e5ecf6;
       display: block;
     }
 
+    .news-card.is-lead .news-card-header {
+      padding: 14px 18px;
+      font-size: 20px;
+    }
+
+    .news-card.is-lead .news-card-body {
+      padding: 16px 18px;
+      font-size: 15px;
+    }
+
+    /* Other Stories (Thumbnail Layout) */
     .news-card-body {
       padding: 14px;
       font-size: 14px;
@@ -369,6 +385,29 @@
     .news-card-body p {
       margin-bottom: 12px;
       color: var(--text-main);
+    }
+
+    .news-card-content-row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .news-card-thumb {
+      width: 92px;
+      height: 92px;
+      object-fit: cover;
+      border-radius: 5px;
+      background: #e5ecf6;
+      border: 1px solid var(--border-color);
+      flex-shrink: 0;
+      display: block;
+    }
+
+    .news-card-content-row p {
+      margin-bottom: 0;
+      flex: 1;
     }
 
     .read-more {
@@ -505,6 +544,16 @@
     @media (max-width: 600px) {
       .news-grid {
         grid-template-columns: 1fr;
+      }
+      .news-card.is-lead .news-card-image {
+        height: 210px;
+      }
+      .news-card.is-lead .news-card-header {
+        font-size: 17px;
+      }
+      .news-card-thumb {
+        width: 78px;
+        height: 78px;
       }
       .header-banner {
         max-height: 60px;
@@ -719,7 +768,7 @@
       if (e.key === 'Escape') closeArticleModal();
     });
 
-    // 4. Render Articles
+    // 4. Render Articles (Lead Story + 2-Column Thumbnail Stories)
     function renderArticles() {
       const query = searchInput.value.trim().toLowerCase();
 
@@ -742,7 +791,8 @@
         return;
       }
 
-      newsGrid.innerHTML = filtered.map((item) => {
+      newsGrid.innerHTML = filtered.map((item, idx) => {
+        const isLead = idx === 0;
         const isLocalArticle = Boolean(item.fullText);
         const isExclusive = item.source === 'lankapress.com';
         const link = safeUrl(item.link) || '#';
@@ -756,13 +806,29 @@
           ? `<button type="button" class="read-more" data-open-id="${escapeHtml(item._id)}">Read full story &rarr;</button>`
           : `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
 
+        if (isLead) {
+          return `
+            <article class="news-card is-lead${isExclusive ? ' is-exclusive' : ''}">
+              ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" onerror="this.style.display='none'" />` : ''}
+              <div class="news-card-header">${titleHtml}</div>
+              <div class="news-card-body">
+                <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
+                <p>${escapeHtml(item.summary)}</p>
+                ${actionHtml}
+              </div>
+            </article>
+          `;
+        }
+
         return `
           <article class="news-card${isExclusive ? ' is-exclusive' : ''}">
-            ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />` : ''}
             <div class="news-card-header">${titleHtml}</div>
             <div class="news-card-body">
               <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
-              <p>${escapeHtml(item.summary)}</p>
+              <div class="news-card-content-row">
+                ${image ? `<img class="news-card-thumb" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />` : ''}
+                <p>${escapeHtml(item.summary)}</p>
+              </div>
               ${actionHtml}
             </div>
           </article>
