@@ -85,16 +85,33 @@
     .masthead {
       background: #ffffff;
       border-bottom: 3px solid var(--brand-primary);
+      padding: 12px 0;
+    }
+
+    .masthead-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
     }
 
     .header-banner-link {
-      display: block;
+      display: inline-block;
     }
 
     .header-banner {
       display: block;
-      width: 100%;
+      width: auto;
+      max-width: 100%;
       height: auto;
+      max-height: 85px;
+    }
+
+    .masthead-tagline {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
     }
 
     .refresh-btn {
@@ -485,6 +502,9 @@
       .news-grid {
         grid-template-columns: 1fr;
       }
+      .header-banner {
+        max-height: 60px;
+      }
     }
   </style>
 </head>
@@ -502,10 +522,11 @@
 
   <!-- Masthead -->
   <header class="masthead">
-    <div class="container">
+    <div class="container masthead-inner">
       <a class="header-banner-link" href="./">
-        <img class="header-banner" src="w.svg" alt="Lankapress — Sri Lanka News &amp; Current Affairs Portal" />
+        <img class="header-banner" src="w.svg" alt="LankaPress — Sri Lanka News &amp; Current Affairs Portal" />
       </a>
+      <div class="masthead-tagline">Sri Lanka News &amp; Current Affairs Portal</div>
     </div>
   </header>
 
