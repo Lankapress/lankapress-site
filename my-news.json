@@ -2,9 +2,9 @@
   {
     "title": "Welcome to the New Lankapress Portal",
     "summary": "Lankapress now combines live Sri Lanka financial and current affairs feeds with original Lankapress reporting.",
-    "fullText": "This is test Lankapress article. You can write multiple paragraphs here.\n\nTo add a new story later, edit my-news.json on GitHub, paste a new block at the top, and click Commit changes.",
+    "fullText": "This is a test Lankapress article. You can write multiple paragraphs here.\n\nTo add a new story later, edit my-news.json on GitHub, paste a new block at the top, and click Commit changes.",
     "date": "2026-12-02T10:00:00Z",
-    "image": "w.jpg",
+    "image": "w.svg",
     "pinned": true
   }
 ]
