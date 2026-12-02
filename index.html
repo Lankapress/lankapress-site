@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lankapress News: Latest Sri Lanka news reports, economy, politics, and current affairs updated automatically." />
-  <meta name="keywords" content="news, lanka news, sri lanka news, breaking news, sri lanka, 24 hour updates, lankapress" />
+  <meta name="description" content="Lankapress News: Original Sri Lanka news reports plus live economic and current affairs updates." />
+  <meta name="keywords" content="news, lanka news, sri lanka news, breaking news, sri lanka, monetabrief, lankapress" />
   <title>Lankapress — Latest Sri Lanka News</title>
 
   <style>
@@ -289,6 +289,10 @@
       box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
     }
 
+    .news-card.is-exclusive {
+      border-color: var(--brand-primary);
+    }
+
     .news-card-header {
       background: var(--brand-primary);
       color: #ffffff;
@@ -298,8 +302,23 @@
       line-height: 1.35;
     }
 
-    .news-card-header a {
+    .news-card.is-exclusive .news-card-header {
+      background: var(--brand-dark);
+    }
+
+    .news-card-header a,
+    .news-card-header button {
       color: #ffffff;
+      background: none;
+      border: none;
+      padding: 0;
+      font: inherit;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    .news-card-header button:hover {
+      text-decoration: underline;
     }
 
     .news-card-image {
@@ -326,6 +345,10 @@
       text-transform: uppercase;
     }
 
+    .news-card.is-exclusive .news-meta {
+      color: var(--accent-red);
+    }
+
     .news-card-body p {
       margin-bottom: 12px;
       color: var(--text-main);
@@ -336,6 +359,16 @@
       font-size: 13px;
       font-weight: 700;
       align-self: flex-start;
+      background: none;
+      border: none;
+      padding: 0;
+      color: var(--link-blue);
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .read-more:hover {
+      text-decoration: underline;
     }
 
     .loading-box {
@@ -346,6 +379,83 @@
       padding: 32px;
       text-align: center;
       color: var(--text-muted);
+    }
+
+    /* Article Reader Modal for Own News */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 20, 45, 0.65);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 100;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      max-width: 720px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: 8px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+
+    .modal-header {
+      background: var(--brand-dark);
+      color: #ffffff;
+      padding: 16px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      position: sticky;
+      top: 0;
+    }
+
+    .modal-header h3 {
+      font-size: 18px;
+      line-height: 1.35;
+    }
+
+    .modal-close {
+      background: rgba(255, 255, 255, 0.18);
+      color: #ffffff;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 4px;
+      font-size: 20px;
+      line-height: 1;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .modal-close:hover {
+      background: rgba(255, 255, 255, 0.3);
+    }
+
+    .modal-image {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      display: block;
+    }
+
+    .modal-body {
+      padding: 20px;
+    }
+
+    .modal-body p {
+      margin-bottom: 14px;
+      font-size: 15px;
+      line-height: 1.7;
     }
 
     /* Footer */
@@ -423,7 +533,8 @@
         <div class="sidebar-title">Sources &amp; Sections</div>
         <ul class="nav-list" id="source-filters">
           <li><button type="button" class="active" data-source="all">All Sri Lanka News</button></li>
-          <li><button type="button" data-source="economynext.com">EconomyNext</button></li>
+          <li><button type="button" data-source="lankapress.com">Lankapress Reports</button></li>
+          <li><button type="button" data-source="monetabrief.com">MonetaBrief</button></li>
           <li><button type="button" data-source="news.google.com">Sri Lanka Wire</button></li>
           <li><a href="https://www.worldheritagesite.org/countries/country101.html" target="_blank" rel="noopener noreferrer">Sri Lanka World Heritage</a></li>
           <li><a href="mailto:editor@lankapress.com">Email the Editor</a></li>
@@ -444,6 +555,21 @@
         <div class="loading-box">Fetching the latest Sri Lanka news headlines...</div>
       </section>
     </main>
+  </div>
+
+  <!-- Article Reader Modal (for your own Lankapress articles) -->
+  <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modal-title"></h3>
+        <button class="modal-close" id="modal-close" type="button" aria-label="Close article">&times;</button>
+      </div>
+      <div id="modal-media"></div>
+      <div class="modal-body">
+        <div class="news-meta" id="modal-meta"></div>
+        <div id="modal-content"></div>
+      </div>
+    </div>
   </div>
 
   <footer class="site-footer">
@@ -478,6 +604,13 @@
     const refreshBtn = document.getElementById('refresh-btn');
     const filterButtons = Array.from(document.querySelectorAll('#source-filters button[data-source]'));
 
+    const articleModal = document.getElementById('article-modal');
+    const modalTitle = document.getElementById('modal-title');
+    const modalMedia = document.getElementById('modal-media');
+    const modalMeta = document.getElementById('modal-meta');
+    const modalContent = document.getElementById('modal-content');
+    const modalClose = document.getElementById('modal-close');
+
     let allArticles = [];
     let activeSource = 'all';
 
@@ -491,8 +624,9 @@
     }
 
     function safeUrl(url) {
+      if (!url) return '';
       try {
-        const parsed = new URL(url);
+        const parsed = new URL(url, window.location.href);
         return parsed.protocol === 'http:' || parsed.protocol === 'https:' ? parsed.href : '';
       } catch {
         return '';
@@ -518,7 +652,40 @@
       });
     }
 
-    // 3. Render Articles
+    // 3. Modal Reader for Original Articles
+    function openArticleModal(article) {
+      modalTitle.textContent = article.title || '';
+      modalMeta.textContent =
+        (article.sourceLabel || 'Lankapress Exclusive') +
+        (article.date ? ' • ' + formatDate(article.date) : '');
+
+      const imgUrl = safeUrl(article.image);
+      modalMedia.innerHTML = imgUrl
+        ? `<img class="modal-image" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(article.title)}" onerror="this.style.display='none'" />`
+        : '';
+
+      const paragraphs = String(article.fullText || article.summary || '')
+        .split(/\n\s*\n/)
+        .map((p) => p.trim())
+        .filter(Boolean);
+
+      modalContent.innerHTML = paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
+      articleModal.classList.add('open');
+    }
+
+    function closeArticleModal() {
+      articleModal.classList.remove('open');
+    }
+
+    modalClose.addEventListener('click', closeArticleModal);
+    articleModal.addEventListener('click', (e) => {
+      if (e.target === articleModal) closeArticleModal();
+    });
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') closeArticleModal();
+    });
+
+    // 4. Render Articles
     function renderArticles() {
       const query = searchInput.value.trim().toLowerCase();
 
@@ -542,38 +709,90 @@
       }
 
       newsGrid.innerHTML = filtered.map((item) => {
+        const isLocalArticle = Boolean(item.fullText);
+        const isExclusive = item.source === 'lankapress.com';
         const link = safeUrl(item.link) || '#';
         const image = safeUrl(item.image);
+
+        const titleHtml = isLocalArticle
+          ? `<button type="button" data-open-id="${escapeHtml(item._id)}">${escapeHtml(item.title)}</button>`
+          : `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
+
+        const actionHtml = isLocalArticle
+          ? `<button type="button" class="read-more" data-open-id="${escapeHtml(item._id)}">Read full story &rarr;</button>`
+          : `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
+
         return `
-          <article class="news-card">
+          <article class="news-card${isExclusive ? ' is-exclusive' : ''}">
             ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />` : ''}
-            <div class="news-card-header">
-              <a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>
-            </div>
+            <div class="news-card-header">${titleHtml}</div>
             <div class="news-card-body">
               <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
               <p>${escapeHtml(item.summary)}</p>
-              <a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>
+              ${actionHtml}
             </div>
           </article>
         `;
       }).join('');
     }
 
+    document.addEventListener('click', (e) => {
+      const trigger = e.target.closest('[data-open-id]');
+      if (!trigger) return;
+      const id = trigger.getAttribute('data-open-id');
+      const found = allArticles.find((a) => a._id === id);
+      if (found) openArticleModal(found);
+    });
+
     function updateTicker(items) {
       if (!items.length) return;
       const top = items.slice(0, 4).map((i) => {
+        if (i.fullText) {
+          return `<a href="#article" data-open-id="${escapeHtml(i._id)}">${escapeHtml(i.title)}</a>`;
+        }
         const link = safeUrl(i.link) || '#';
         return `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a>`;
       }).join(' &nbsp;&bull;&nbsp; ');
       tickerContent.innerHTML = `<span class="breaking-lead">Breaking:</span> ${top}`;
     }
 
-    // 4. Load from local news.json (GitHub Actions) OR live RSS-to-JSON fallback
+    // 5. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
     const RSS_FEEDS = [
-      { url: 'https://economynext.com/feed/', source: 'economynext.com', label: 'EconomyNext' },
-      { url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en', source: 'news.google.com', label: 'Sri Lanka Wire' }
+      {
+        url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
+        source: 'monetabrief.com',
+        label: 'MonetaBrief'
+      },
+      {
+        url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en',
+        source: 'news.google.com',
+        label: 'Sri Lanka Wire'
+      }
     ];
+
+    async function fetchCustomNews() {
+      try {
+        const res = await fetch('./my-news.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) return [];
+        const list = await res.json();
+        if (!Array.isArray(list)) return [];
+        return list
+          .filter((item) => item && item.title)
+          .map((item) => ({
+            title: String(item.title),
+            summary: String(item.summary || ''),
+            fullText: item.fullText ? String(item.fullText) : '',
+            link: item.link || '',
+            date: item.date || '',
+            image: item.image || '',
+            pinned: Boolean(item.pinned),
+            source: 'lankapress.com',
+            sourceLabel: item.sourceLabel || 'Lankapress Exclusive'
+          }));
+      } catch {
+        return [];
+      }
+    }
 
     async function fetchFromLocalJson() {
       const res = await fetch('./news.json?t=' + Date.now(), { cache: 'no-store' });
@@ -616,32 +835,45 @@
       return { updatedAt: new Date().toISOString(), articles: merged };
     }
 
+    async function fetchAutoNews() {
+      try {
+        return await fetchFromLocalJson();
+      } catch {
+        return await fetchFromBrowserRss();
+      }
+    }
+
     async function loadNews() {
       statusBadge.textContent = 'Refreshing...';
       try {
-        let data;
-        try {
-          data = await fetchFromLocalJson();
-        } catch {
-          data = await fetchFromBrowserRss();
-        }
+        const [customArticles, autoData] = await Promise.all([
+          fetchCustomNews(),
+          fetchAutoNews().catch(() => ({ updatedAt: new Date().toISOString(), articles: [] }))
+        ]);
 
-        if (!data.articles.length) throw new Error('No articles returned');
+        const combined = [...customArticles, ...(autoData.articles || [])];
+        if (!combined.length) throw new Error('No articles returned');
 
-        allArticles = data.articles;
+        combined.sort((a, b) => {
+          const pinDiff = (b.pinned ? 1 : 0) - (a.pinned ? 1 : 0);
+          if (pinDiff !== 0) return pinDiff;
+          return (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
+        });
+
+        allArticles = combined.map((item, idx) => ({ ...item, _id: 'art-' + idx }));
         updateTicker(allArticles);
         renderArticles();
-        statusBadge.textContent = 'Updated: ' + formatDate(data.updatedAt);
+        statusBadge.textContent = 'Updated: ' + formatDate(autoData.updatedAt);
       } catch (err) {
         statusBadge.textContent = 'Offline / Feed unavailable';
         newsGrid.innerHTML = `
           <div class="loading-box">
-            Unable to load live feeds right now. Click <strong>Refresh News</strong> above to retry, or deploy with the GitHub Actions updater for reliable server-side updates.
+            Unable to load live feeds right now. Click <strong>Refresh News</strong> above to retry.
           </div>`;
       }
     }
 
-    // 5. Events & Auto-Refresh every 15 minutes while page is open
+    // 6. Events & Auto-Refresh every 15 minutes while page is open
     searchInput.addEventListener('input', renderArticles);
     refreshBtn.addEventListener('click', loadNews);
 
