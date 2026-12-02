@@ -1,0 +1,35 @@
+name: Update Sri Lanka News
+
+on:
+  schedule:
+    - cron: '*/30 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-news
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch latest Sri Lanka news
+        run: node scripts/fetch-news.mjs
+
+      - name: Commit updated news.json
+        run: |
+          git config user.name "Lankapress Bot"
+          git config user.email "bot@lankapress.com"
+          git add news.json
+          git diff --staged --quiet || (git commit -m "Update Sri Lanka news feed" && git push)
