@@ -3,7 +3,19 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 // Change this to 'https://lankapress.github.io/lankapress-site' if you are not on lankapress.com yet
 const SITE_URL = 'https://www.lankapress.com';
 
-function escapeHtml(str) {
+function escapeHtml(str) 
+  function cleanText(str) {
+  return String(str || '')
+    .replace(/&amp;nbsp;|&nbsp;|\u00a0/gi, ' ')
+    .replace(/&rsquo;|&lsquo;/gi, "'")
+    .replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&hellip;/gi, '...')
+    .replace(/[ \t]{2,}/g, ' ')
+    .trim();
+}
+{
   return String(str || '')
     .replace(/&/g, '&amp;')
     .replace(/</g, '&lt;')
