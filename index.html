@@ -323,19 +323,8 @@
       background: var(--brand-dark);
     }
 
-    .news-card-header a,
-    .news-card-header button {
+    .news-card-header a {
       color: #ffffff;
-      background: none;
-      border: none;
-      padding: 0;
-      font: inherit;
-      text-align: left;
-      cursor: pointer;
-    }
-
-    .news-card-header button:hover {
-      text-decoration: underline;
     }
 
     /* Lead Story (First / Latest Story) */
@@ -415,16 +404,6 @@
       font-size: 13px;
       font-weight: 700;
       align-self: flex-start;
-      background: none;
-      border: none;
-      padding: 0;
-      color: var(--link-blue);
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .read-more:hover {
-      text-decoration: underline;
     }
 
     .loading-box {
@@ -435,87 +414,6 @@
       padding: 32px;
       text-align: center;
       color: var(--text-muted);
-    }
-
-    /* Article Reader Modal for Own News */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 20, 45, 0.65);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 16px;
-      z-index: 100;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal-box {
-      background: #ffffff;
-      max-width: 720px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      border-radius: 8px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
-    }
-
-    .modal-header {
-      background: var(--brand-dark);
-      color: #ffffff;
-      padding: 16px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-      position: sticky;
-      top: 0;
-    }
-
-    .modal-header h3 {
-      font-size: 18px;
-      line-height: 1.35;
-    }
-
-    .modal-close {
-      background: rgba(255, 255, 255, 0.18);
-      color: #ffffff;
-      border: none;
-      width: 32px;
-      height: 32px;
-      border-radius: 4px;
-      font-size: 20px;
-      line-height: 1;
-      cursor: pointer;
-      flex-shrink: 0;
-    }
-
-    .modal-close:hover {
-      background: rgba(255, 255, 255, 0.3);
-    }
-
-    .modal-image {
-      width: 100%;
-      max-height: 380px;
-      object-fit: cover;
-      display: block;
-    }
-
-    .modal-image + .modal-image {
-      margin-top: 8px;
-    }
-
-    .modal-body {
-      padding: 20px;
-    }
-
-    .modal-body p {
-      margin-bottom: 14px;
-      font-size: 15px;
-      line-height: 1.7;
     }
 
     /* Footer */
@@ -631,21 +529,6 @@
     </main>
   </div>
 
-  <!-- Article Reader Modal (for your own Lankapress articles) -->
-  <div class="modal-backdrop" id="article-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-box">
-      <div class="modal-header">
-        <h3 id="modal-title"></h3>
-        <button class="modal-close" id="modal-close" type="button" aria-label="Close article">&times;</button>
-      </div>
-      <div id="modal-media"></div>
-      <div class="modal-body">
-        <div class="news-meta" id="modal-meta"></div>
-        <div id="modal-content"></div>
-      </div>
-    </div>
-  </div>
-
   <footer class="site-footer">
     <div class="container">
       <p>&copy; <span id="footer-year"></span> Lankapress.com &bull; <a href="mailto:editor@lankapress.com">editor@lankapress.com</a></p>
@@ -678,13 +561,6 @@
     const refreshBtn = document.getElementById('refresh-btn');
     const filterButtons = Array.from(document.querySelectorAll('#source-filters button[data-source]'));
 
-    const articleModal = document.getElementById('article-modal');
-    const modalTitle = document.getElementById('modal-title');
-    const modalMedia = document.getElementById('modal-media');
-    const modalMeta = document.getElementById('modal-meta');
-    const modalContent = document.getElementById('modal-content');
-    const modalClose = document.getElementById('modal-close');
-
     let allArticles = [];
     let activeSource = 'all';
 
@@ -707,10 +583,18 @@
       }
     }
 
+    function makeSlug(item) {
+      const base = String(item.slug || item.title || 'story')
+        .toLowerCase()
+        .replace(/[^a-z0-9]+/g, '-')
+        .replace(/^-+|-+$/g, '')
+        .slice(0, 80);
+      return base || 'story';
+    }
+
     function stripHtml(html) {
-      const tmp = document.createElement('div');
-      tmp.innerHTML = html || '';
-      return (tmp.textContent || tmp.innerText || '').replace(/\s+/g, ' ').trim();
+      const doc = new DOMParser().parseFromString(html || '', 'text/html');
+      return (doc.body.textContent || '').replace(/\s+/g, ' ').trim();
     }
 
     function formatDate(dateStr) {
@@ -726,49 +610,7 @@
       });
     }
 
-    // 3. Modal Reader for Original Articles
-    function openArticleModal(article) {
-      modalTitle.textContent = article.title || '';
-      modalMeta.textContent =
-        (article.sourceLabel || 'Lankapress Exclusive') +
-        (article.date ? ' • ' + formatDate(article.date) : '');
-
-      const allImages = [];
-      if (article.image) allImages.push(article.image);
-      if (Array.isArray(article.images)) {
-        article.images.forEach((src) => {
-          if (src && !allImages.includes(src)) allImages.push(src);
-        });
-      }
-
-      modalMedia.innerHTML = allImages
-        .map((src) => safeUrl(src))
-        .filter(Boolean)
-        .map((imgUrl) => `<img class="modal-image" src="${escapeHtml(imgUrl)}" alt="${escapeHtml(article.title)}" onerror="this.style.display='none'" />`)
-        .join('');
-
-      const paragraphs = String(article.fullText || article.summary || '')
-        .split(/\n\s*\n/)
-        .map((p) => p.trim())
-        .filter(Boolean);
-
-      modalContent.innerHTML = paragraphs.map((p) => `<p>${escapeHtml(p)}</p>`).join('');
-      articleModal.classList.add('open');
-    }
-
-    function closeArticleModal() {
-      articleModal.classList.remove('open');
-    }
-
-    modalClose.addEventListener('click', closeArticleModal);
-    articleModal.addEventListener('click', (e) => {
-      if (e.target === articleModal) closeArticleModal();
-    });
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeArticleModal();
-    });
-
-    // 4. Render Articles (Lead Story + 2-Column Thumbnail Stories)
+    // 3. Render Articles (Lead Story + 2-Column Thumbnail Stories)
     function renderArticles() {
       const query = searchInput.value.trim().toLowerCase();
 
@@ -793,18 +635,12 @@
 
       newsGrid.innerHTML = filtered.map((item, idx) => {
         const isLead = idx === 0;
-        const isLocalArticle = Boolean(item.fullText);
         const isExclusive = item.source === 'lankapress.com';
         const link = safeUrl(item.link) || '#';
         const image = safeUrl(item.image);
 
-        const titleHtml = isLocalArticle
-          ? `<button type="button" data-open-id="${escapeHtml(item._id)}">${escapeHtml(item.title)}</button>`
-          : `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
-
-        const actionHtml = isLocalArticle
-          ? `<button type="button" class="read-more" data-open-id="${escapeHtml(item._id)}">Read full story &rarr;</button>`
-          : `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
+        const titleHtml = `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
+        const actionHtml = `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
 
         if (isLead) {
           return `
@@ -836,27 +672,16 @@
       }).join('');
     }
 
-    document.addEventListener('click', (e) => {
-      const trigger = e.target.closest('[data-open-id]');
-      if (!trigger) return;
-      const id = trigger.getAttribute('data-open-id');
-      const found = allArticles.find((a) => a._id === id);
-      if (found) openArticleModal(found);
-    });
-
     function updateTicker(items) {
       if (!items.length) return;
       const top = items.slice(0, 4).map((i) => {
-        if (i.fullText) {
-          return `<a href="#article" data-open-id="${escapeHtml(i._id)}">${escapeHtml(i.title)}</a>`;
-        }
         const link = safeUrl(i.link) || '#';
         return `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a>`;
       }).join(' &nbsp;&bull;&nbsp; ');
       tickerContent.innerHTML = `<span class="breaking-lead">Breaking:</span> ${top}`;
     }
 
-    // 5. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
+    // 4. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
     const RSS_FEEDS = [
       {
         url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
@@ -881,8 +706,7 @@
           .map((item) => ({
             title: String(item.title),
             summary: String(item.summary || ''),
-            fullText: item.fullText ? String(item.fullText) : '',
-            link: item.link || '',
+            link: item.link || ('articles/' + makeSlug(item) + '.html'),
             date: item.date || '',
             image: item.image || '',
             images: Array.isArray(item.images) ? item.images : [],
@@ -972,7 +796,7 @@
 
         combined.sort(sortByPinAndDate);
 
-        allArticles = combined.map((item, idx) => ({ ...item, _id: 'art-' + idx }));
+        allArticles = combined;
         updateTicker(allArticles);
         renderArticles();
         statusBadge.textContent = 'Updated: ' + formatDate(autoData.updatedAt);
@@ -985,7 +809,7 @@
       }
     }
 
-    // 6. Events & Auto-Refresh every 15 minutes while page is open
+    // 5. Events & Auto-Refresh every 15 minutes while page is open
     searchInput.addEventListener('input', renderArticles);
     refreshBtn.addEventListener('click', loadNews);
 
