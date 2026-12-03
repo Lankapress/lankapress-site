@@ -3,10 +3,18 @@ import { mkdirSync, readFileSync, writeFileSync, existsSync } from 'node:fs';
 // Change this to 'https://lankapress.github.io/lankapress-site' if you are not on lankapress.com yet
 const SITE_URL = 'https://www.lankapress.com';
 
-function escapeHtml(str) 
-  function cleanText(str) {
+function escapeHtml(str) {
   return String(str || '')
-    .replace(/&amp;nbsp;|&nbsp;|\u00a0/gi, ' ')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
+}
+
+function cleanText(str) {
+  return String(str || '')
+    .replace(/&amp;nbsp;|&nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
     .replace(/&rsquo;|&lsquo;/gi, "'")
     .replace(/&rdquo;|&ldquo;/gi, '"')
     .replace(/&mdash;/gi, '—')
@@ -14,14 +22,6 @@ function escapeHtml(str)
     .replace(/&hellip;/gi, '...')
     .replace(/[ \t]{2,}/g, ' ')
     .trim();
-}
-{
-  return String(str || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
 }
 
 function makeSlug(item) {
@@ -47,23 +47,27 @@ function formatDate(dateStr) {
   }) + ' IST';
 }
 
+function isUnsafeUri(path) {
+  return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
+}
+
 function toRelativeFromArticles(path) {
-  if (!path) return '';
+  if (!path || isUnsafeUri(path)) return '';
   if (/^https?:\/\//i.test(path)) return path;
   return '../' + path.replace(/^\/+/, '');
 }
 
 function toAbsoluteUrl(path) {
-  if (!path) return '';
+  if (!path || isUnsafeUri(path)) return '';
   if (/^https?:\/\//i.test(path)) return path;
   return `${SITE_URL.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
 }
 
 function renderArticleHtml(item, slug) {
   const pageUrl = `${SITE_URL.replace(/\/+$/, '')}/articles/${slug}.html`;
-  const title = item.title || 'Lankapress Report';
-  const summary = item.summary || '';
-  const sourceLabel = item.sourceLabel || 'Lankapress';
+  const title = cleanText(item.title || 'Lankapress Report');
+  const summary = cleanText(item.summary || '');
+  const sourceLabel = cleanText(item.sourceLabel || 'Lankapress');
   const dateText = formatDate(item.date);
 
   const allImages = [];
@@ -74,7 +78,7 @@ function renderArticleHtml(item, slug) {
     }
   }
 
-  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg');
+  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${SITE_URL.replace(/\/+$/, '')}/w.svg`;
   const imagesHtml = allImages
     .map((src) => toRelativeFromArticles(src))
     .filter(Boolean)
@@ -83,7 +87,7 @@ function renderArticleHtml(item, slug) {
 
   const paragraphs = String(item.fullText || item.summary || '')
     .split(/\n+/)
-    .map((p) => p.trim())
+    .map((p) => cleanText(p))
     .filter(Boolean)
     .map((p) => `<p>${escapeHtml(p)}</p>`)
     .join('\n      ');
