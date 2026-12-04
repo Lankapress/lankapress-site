@@ -45,7 +45,7 @@
     }
 
     .container {
-      max-width: 1140px;
+      max-width: 1260px;
       margin: 0 auto;
       padding: 0 16px;
     }
@@ -182,8 +182,8 @@
     /* Main Grid */
     .main-layout {
       display: grid;
-      grid-template-columns: 230px 1fr;
-      gap: 24px;
+      grid-template-columns: 215px 1fr;
+      gap: 22px;
       padding: 24px 0 48px;
       align-items: start;
     }
@@ -257,7 +257,7 @@
       font-size: 14px;
     }
 
-    /* News Section */
+    /* Top Status Bar in Main */
     .news-controls {
       display: flex;
       justify-content: space-between;
@@ -290,7 +290,60 @@
       border-radius: 999px;
     }
 
-    .news-grid {
+    /* Side-by-Side Split Layout: Left = Original, Right = Auto Updates */
+    .split-news-layout {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 20px;
+      align-items: start;
+    }
+
+    .split-news-layout.single-col {
+      grid-template-columns: 1fr;
+    }
+
+    .news-column.is-hidden {
+      display: none;
+    }
+
+    .column-heading {
+      font-size: 15px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--brand-dark);
+      padding: 8px 12px;
+      background: #eef3fb;
+      border: 1px solid var(--border-color);
+      border-left: 4px solid var(--brand-dark);
+      border-radius: 6px;
+      margin-bottom: 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .column-heading.wire-heading {
+      border-left-color: var(--brand-primary);
+    }
+
+    .column-count {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--text-muted);
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+
+    .column-cards {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .split-news-layout.single-col .column-cards {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 18px;
@@ -327,32 +380,36 @@
       color: #ffffff;
     }
 
-    /* Lead Story (First / Latest Story) */
-    .news-card.is-lead {
+    /* Lead Story inside Original Column */
+    .split-news-layout.single-col .news-card.is-lead {
       grid-column: 1 / -1;
     }
 
     .news-card.is-lead .news-card-image {
       width: 100%;
-      height: 320px;
+      height: 240px;
       object-fit: cover;
       background: #e5ecf6;
       display: block;
     }
 
+    .split-news-layout.single-col .news-card.is-lead .news-card-image {
+      height: 320px;
+    }
+
     .news-card.is-lead .news-card-header {
-      padding: 14px 18px;
-      font-size: 20px;
+      padding: 13px 16px;
+      font-size: 18px;
     }
 
     .news-card.is-lead .news-card-body {
-      padding: 16px 18px;
-      font-size: 15px;
+      padding: 14px 16px;
+      font-size: 14.5px;
     }
 
-    /* Other Stories (Thumbnail Layout) */
+    /* Compact Card Body + Thumbnails */
     .news-card-body {
-      padding: 14px;
+      padding: 12px 14px;
       font-size: 14px;
       display: flex;
       flex-direction: column;
@@ -360,10 +417,10 @@
     }
 
     .news-meta {
-      font-size: 12px;
+      font-size: 11.5px;
       font-weight: 700;
       color: var(--brand-light);
-      margin-bottom: 8px;
+      margin-bottom: 6px;
       text-transform: uppercase;
     }
 
@@ -372,7 +429,7 @@
     }
 
     .news-card-body p {
-      margin-bottom: 12px;
+      margin-bottom: 10px;
       color: var(--text-main);
     }
 
@@ -380,12 +437,12 @@
       display: flex;
       gap: 12px;
       align-items: flex-start;
-      margin-bottom: 12px;
+      margin-bottom: 10px;
     }
 
     .news-card-thumb {
-      width: 92px;
-      height: 92px;
+      width: 84px;
+      height: 84px;
       object-fit: cover;
       border-radius: 5px;
       background: #e5ecf6;
@@ -411,9 +468,10 @@
       background: #ffffff;
       border: 1px solid var(--border-color);
       border-radius: 6px;
-      padding: 32px;
+      padding: 24px;
       text-align: center;
       color: var(--text-muted);
+      font-size: 14px;
     }
 
     /* Footer */
@@ -430,28 +488,35 @@
       font-weight: 600;
     }
 
-    @media (max-width: 860px) {
+    @media (max-width: 980px) {
+      .split-news-layout {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 780px) {
       .main-layout {
         grid-template-columns: 1fr;
       }
       .sidebar {
         position: static;
       }
+      .split-news-layout.single-col .column-cards {
+        grid-template-columns: 1fr;
+      }
     }
 
     @media (max-width: 600px) {
-      .news-grid {
-        grid-template-columns: 1fr;
-      }
-      .news-card.is-lead .news-card-image {
-        height: 210px;
+      .news-card.is-lead .news-card-image,
+      .split-news-layout.single-col .news-card.is-lead .news-card-image {
+        height: 200px;
       }
       .news-card.is-lead .news-card-header {
-        font-size: 17px;
+        font-size: 16.5px;
       }
       .news-card-thumb {
-        width: 78px;
-        height: 78px;
+        width: 72px;
+        height: 72px;
       }
       .header-banner {
         max-height: 60px;
@@ -523,9 +588,29 @@
         </div>
       </div>
 
-      <section class="news-grid" id="news-grid">
-        <div class="loading-box">Fetching the latest Sri Lanka news headlines...</div>
-      </section>
+      <div class="split-news-layout" id="split-news-layout">
+        <!-- Left Column: Original Lankapress Articles -->
+        <section class="news-column" id="original-column" aria-label="Lankapress Original Reports">
+          <div class="column-heading">
+            <span>Lankapress Reports</span>
+            <span class="column-count" id="original-count">0</span>
+          </div>
+          <div class="column-cards" id="original-grid">
+            <div class="loading-box">Loading original reports...</div>
+          </div>
+        </section>
+
+        <!-- Right Column: Auto Wire Updates -->
+        <section class="news-column" id="wire-column" aria-label="Auto News Updates">
+          <div class="column-heading wire-heading">
+            <span>Live Wire &amp; Economy</span>
+            <span class="column-count" id="wire-count">0</span>
+          </div>
+          <div class="column-cards" id="wire-grid">
+            <div class="loading-box">Fetching live wire headlines...</div>
+          </div>
+        </section>
+      </div>
     </main>
   </div>
 
@@ -553,19 +638,28 @@
     setInterval(updateClock, 1000);
     document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-    // 2. Helpers
-    const newsGrid = document.getElementById('news-grid');
+    // 2. Elements & Helpers
+    const splitLayout = document.getElementById('split-news-layout');
+    const originalColumn = document.getElementById('original-column');
+    const wireColumn = document.getElementById('wire-column');
+    const originalGrid = document.getElementById('original-grid');
+    const wireGrid = document.getElementById('wire-grid');
+    const originalCount = document.getElementById('original-count');
+    const wireCount = document.getElementById('wire-count');
+
     const statusBadge = document.getElementById('status-badge');
     const tickerContent = document.getElementById('ticker-content');
     const searchInput = document.getElementById('news-search');
     const refreshBtn = document.getElementById('refresh-btn');
     const filterButtons = Array.from(document.querySelectorAll('#source-filters button[data-source]'));
 
-    let allArticles = [];
+    let originalArticles = [];
+    let wireArticles = [];
     let activeSource = 'all';
 
     function escapeHtml(str) {
       return String(str || '')
+        .replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
         .replace(/&/g, '&amp;')
         .replace(/</g, '&lt;')
         .replace(/>/g, '&gt;')
@@ -610,71 +704,91 @@
       });
     }
 
-    // 3. Render Articles (Lead Story + 2-Column Thumbnail Stories)
-    function renderArticles() {
-      const query = searchInput.value.trim().toLowerCase();
+    function buildCardHtml(item, isLead) {
+      const isExclusive = item.source === 'lankapress.com';
+      const link = safeUrl(item.link) || '#';
+      const image = safeUrl(item.image);
 
-      const filtered = allArticles.filter((item) => {
-        const source = (item.source || '').toLowerCase();
-        const title = (item.title || '').toLowerCase();
-        const summary = (item.summary || '').toLowerCase();
+      const titleHtml = `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
+      const actionHtml = `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
 
-        const matchesSource = activeSource === 'all' || source.includes(activeSource);
-        const matchesQuery =
-          !query ||
-          title.includes(query) ||
-          summary.includes(query) ||
-          source.includes(query);
-        return matchesSource && matchesQuery;
-      });
-
-      if (!filtered.length) {
-        newsGrid.innerHTML = '<div class="loading-box">No matching stories found. Try clearing your filter.</div>';
-        return;
-      }
-
-      newsGrid.innerHTML = filtered.map((item, idx) => {
-        const isLead = idx === 0;
-        const isExclusive = item.source === 'lankapress.com';
-        const link = safeUrl(item.link) || '#';
-        const image = safeUrl(item.image);
-
-        const titleHtml = `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
-        const actionHtml = `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
-
-        if (isLead) {
-          return `
-            <article class="news-card is-lead${isExclusive ? ' is-exclusive' : ''}">
-              ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" onerror="this.style.display='none'" />` : ''}
-              <div class="news-card-header">${titleHtml}</div>
-              <div class="news-card-body">
-                <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
-                <p>${escapeHtml(item.summary)}</p>
-                ${actionHtml}
-              </div>
-            </article>
-          `;
-        }
-
+      if (isLead) {
         return `
-          <article class="news-card${isExclusive ? ' is-exclusive' : ''}">
+          <article class="news-card is-lead${isExclusive ? ' is-exclusive' : ''}">
+            ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" onerror="this.style.display='none'" />` : ''}
             <div class="news-card-header">${titleHtml}</div>
             <div class="news-card-body">
               <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
-              <div class="news-card-content-row">
-                ${image ? `<img class="news-card-thumb" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />` : ''}
-                <p>${escapeHtml(item.summary)}</p>
-              </div>
+              <p>${escapeHtml(item.summary)}</p>
               ${actionHtml}
             </div>
           </article>
         `;
-      }).join('');
+      }
+
+      return `
+        <article class="news-card${isExclusive ? ' is-exclusive' : ''}">
+          <div class="news-card-header">${titleHtml}</div>
+          <div class="news-card-body">
+            <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
+            <div class="news-card-content-row">
+              ${image ? `<img class="news-card-thumb" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" loading="lazy" onerror="this.style.display='none'" />` : ''}
+              <p>${escapeHtml(item.summary)}</p>
+            </div>
+            ${actionHtml}
+          </div>
+        </article>
+      `;
+    }
+
+    function matchesSearch(item, query) {
+      if (!query) return true;
+      const title = (item.title || '').toLowerCase();
+      const summary = (item.summary || '').toLowerCase();
+      const source = (item.source || '').toLowerCase();
+      const label = (item.sourceLabel || '').toLowerCase();
+      return (
+        title.includes(query) ||
+        summary.includes(query) ||
+        source.includes(query) ||
+        label.includes(query)
+      );
+    }
+
+    // 3. Render Left (Original) and Right (Auto Wire) Columns
+    function renderArticles() {
+      const query = searchInput.value.trim().toLowerCase();
+
+      const showOriginal = activeSource === 'all' || activeSource === 'lankapress.com';
+      const showWire = activeSource === 'all' || activeSource !== 'lankapress.com';
+
+      originalColumn.classList.toggle('is-hidden', !showOriginal);
+      wireColumn.classList.toggle('is-hidden', !showWire);
+      splitLayout.classList.toggle('single-col', activeSource !== 'all');
+
+      if (showOriginal) {
+        const filteredOriginal = originalArticles.filter((item) => matchesSearch(item, query));
+        originalCount.textContent = filteredOriginal.length;
+        originalGrid.innerHTML = filteredOriginal.length
+          ? filteredOriginal.map((item, idx) => buildCardHtml(item, idx === 0)).join('')
+          : '<div class="loading-box">No matching Lankapress reports found.</div>';
+      }
+
+      if (showWire) {
+        const filteredWire = wireArticles.filter((item) => {
+          const matchesSource = activeSource === 'all' || (item.source || '').toLowerCase().includes(activeSource);
+          return matchesSource && matchesSearch(item, query);
+        });
+        wireCount.textContent = filteredWire.length;
+        wireGrid.innerHTML = filteredWire.length
+          ? filteredWire.map((item, idx) => buildCardHtml(item, activeSource !== 'all' && idx === 0)).join('')
+          : '<div class="loading-box">No matching wire stories found.</div>';
+      }
     }
 
     function updateTicker(items) {
       if (!items.length) return;
-      const top = items.slice(0, 4).map((i) => {
+      const top = items.slice(0, 5).map((i) => {
         const link = safeUrl(i.link) || '#';
         return `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a>`;
       }).join(' &nbsp;&bull;&nbsp; ');
@@ -771,7 +885,7 @@
     async function loadNews() {
       statusBadge.textContent = 'Refreshing...';
       try {
-        const [customArticles, autoData] = await Promise.all([
+        const [customList, autoData] = await Promise.all([
           fetchCustomNews(),
           fetchAutoNews().catch(() => ({ updatedAt: new Date().toISOString(), articles: [] }))
         ]);
@@ -782,30 +896,38 @@
           return (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
         };
 
-        customArticles.sort(sortByPinAndDate);
-
         const seenTitles = new Set();
-        const combined = [...customArticles, ...(autoData.articles || [])].filter((item) => {
-          const key = (item.title || '').trim().toLowerCase().replace(/\s+/g, ' ');
-          if (!key || seenTitles.has(key)) return false;
-          seenTitles.add(key);
-          return true;
-        });
+        const normalizeTitle = (t) => (t || '').trim().toLowerCase().replace(/\s+/g, ' ');
 
-        if (!combined.length) throw new Error('No articles returned');
+        originalArticles = [...customList]
+          .sort(sortByPinAndDate)
+          .filter((item) => {
+            const key = normalizeTitle(item.title);
+            if (!key || seenTitles.has(key)) return false;
+            seenTitles.add(key);
+            return true;
+          });
 
-        combined.sort(sortByPinAndDate);
+        wireArticles = [...(autoData.articles || [])]
+          .sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0))
+          .filter((item) => {
+            const key = normalizeTitle(item.title);
+            if (!key || seenTitles.has(key)) return false;
+            seenTitles.add(key);
+            return true;
+          });
 
-        allArticles = combined;
-        updateTicker(allArticles);
+        if (!originalArticles.length && !wireArticles.length) {
+          throw new Error('No articles returned');
+        }
+
+        updateTicker([...originalArticles, ...wireArticles]);
         renderArticles();
         statusBadge.textContent = 'Updated: ' + formatDate(autoData.updatedAt);
       } catch (err) {
         statusBadge.textContent = 'Offline / Feed unavailable';
-        newsGrid.innerHTML = `
-          <div class="loading-box">
-            Unable to load live feeds right now. Click <strong>Refresh News</strong> above to retry.
-          </div>`;
+        originalGrid.innerHTML = '<div class="loading-box">Unable to load reports right now.</div>';
+        wireGrid.innerHTML = '<div class="loading-box">Unable to load live feeds right now. Click <strong>Refresh News</strong> above to retry.</div>';
       }
     }
 
