@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-04T20:22:42.702Z",
+  "updatedAt": "2026-12-04T21:21:45.428Z",
   "articles": [
     {
-      "title": "Where the jungle meets the sea in Sri Lanka - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOS2NkM1VLRUI3Y3JLQjVRMk1pa0drSUxTV3duUnN0cmFJOVBSdWdtWklNNXJIeTl0OHNsbGtpMzhjMmlSNTlyelMxUEVoSkZGekJGdXkxUzlsUTZMS2JHbWFFYXYxd1oyWS1zQWxCNElaLTJfZk9GLUswR0NLRW5rSzJPX09TQ0tMekExYWQ3V1dyZ2pKN3h2anpoUExRYWhKLXJ6bjlDWk1ua1BCUEplZ1dfT1lULWFpbHFNUXZWNng?oc=5",
-      "summary": "Where the jungle meets the sea in Sri Lanka & & CNN",
-      "date": "Fri, 04 Dec 2026 18:50:26 GMT",
+      "title": "Chasing a glimpse of Sri Lanka’s elusive leopard - CNN",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN3NtamE3azFRMGRESmtfSHZOREFHbzN2TG9seWNYbWpkR0xZMXdsVUpDWkdGa2NHYnFWUGp6amxLNEVUSmNOQTVXQklhRVhHcV8zSFlWS2NqeTNaT1hEQXlyLXlEOUszaGpCZU1yQ1FrZHNfcmtvYVZkVXZZZ2hXR1cySkdlTWh0T21QRTYxSElZRXNVZFNwaw?oc=5",
+      "summary": "Chasing a glimpse of Sri Lanka’s elusive leopard & & CNN",
+      "date": "Fri, 04 Dec 2026 20:03:46 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -182,6 +182,66 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
+      "date": "Fri, 04 Dec 2026 21:14:42 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "date": "Fri, 04 Dec 2026 21:13:36 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Mosquitoes swarm Khartoum as authorities step up control campaigns",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mosquitoes-swarm-khartoum-as-authorities-step-up-control-campaigns?traffic_source=rss",
+      "summary": "War-damaged infrastructure and inadequate sanitation fuel the spread of mosquito-borne diseases in Khartoum.",
+      "date": "Fri, 04 Dec 2026 20:33:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Nidal Hasan execution to proceed after US Supreme Court denies appeal",
+      "link": "https://www.aljazeera.com/news/2026/12/4/nidal-hasan-execution-to-proceed-after-us-supreme-court-denies-appeal?traffic_source=rss",
+      "summary": "Hasan is scheduled to be executed by firing squad after lawyers argued he still had the right to seek a review of case.",
+      "date": "Fri, 04 Dec 2026 20:29:29 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Can Gadi Eisenkot replace Netanyahu as Israel’s leader?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/4/can-gadi-eisenkot-replace-netanyahu-as-israels-leader?traffic_source=rss",
+      "summary": "Intense negotiations to form a coalition government continue.",
+      "date": "Fri, 04 Dec 2026 20:21:51 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Outgoing ECB President Lagarde picked to head World Economic Forum",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/outgoing-ecb-president-lagarde-picked-to-head-world-economic-forum?traffic_source=rss",
+      "summary": "Christine Lagarde is set to accept the offer to chair the WEF and will likely assume her new role in March 2027.",
+      "date": "Fri, 04 Dec 2026 20:19:52 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
@@ -212,43 +272,13 @@
       "category": "international"
     },
     {
-      "title": "Why is Jared Kushner suing over a book about his Middle East dealings?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-jared-kushner-suing-over-a-book-about-his-middle-east-dealings?traffic_source=rss",
-      "summary": "Trump’s son-in-law is suing an author and his publisher over claims that Gulf leaders gave him access to at least $2bn.",
-      "date": "Fri, 04 Dec 2026 19:28:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US judge says Kennedy Center can close in bump for Trump",
-      "link": "https://www.aljazeera.com/news/2026/12/4/us-judge-says-kennedy-center-can-close-in-bump-for-trump?traffic_source=rss",
-      "summary": "Renovation of performing arts venue one of several efforts Trump has made to transform US capital in his likeness.",
-      "date": "Fri, 04 Dec 2026 18:53:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "What is Sarov, and why is it central to Russia’s nuclear weapons programme?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/what-is-sarov-and-why-is-it-central-to-russias-nuclear-weapons-programme?traffic_source=rss",
-      "summary": "Sarov, a closed Russian city, remains shrouded in secrecy following a deadly blast at its nuclear research facility.",
-      "date": "Fri, 04 Dec 2026 18:47:22 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Democrats secure 260 seats in US House – the most in more than 30 years",
-      "link": "https://www.aljazeera.com/news/2026/12/4/democrats-secure-260-seats-in-us-house-the-most-in-more-than-30-years?traffic_source=rss",
-      "summary": "The win in a rural district in Minnesota will help set up a contentious final two years of Trump’s presidency.",
-      "date": "Fri, 04 Dec 2026 18:46:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
+      "title": "She spent millions on her ex-husband and his family - then they brutally killed her",
+      "link": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The murder of Abby Choi is one of the most notorious murder cases to ever shake Hong Kong.",
+      "date": "Fri, 04 Dec 2026 19:02:19 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71c9/live/8e920a30-efe9-11f1-99b6-a35a62fa4264.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
       "category": "international"
     },
     {
@@ -267,36 +297,6 @@
       "summary": "The two governments condemn Moscow's claims of a leaked call between their leaders and the summoning of their ambassadors.",
       "date": "Fri, 04 Dec 2026 18:34:47 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fbb/live/dfdfac00-f000-11f1-8e99-17a57ee02872.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-      "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-      "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-      "date": "Fri, 04 Dec 2026 18:33:59 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "date": "Fri, 04 Dec 2026 18:24:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Five killed in explosion at Russian nuclear centre, officials say",
-      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-      "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-      "date": "Fri, 04 Dec 2026 18:19:52 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7e8a/live/ca0dab10-eff7-11f1-99b6-a35a62fa4264.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
