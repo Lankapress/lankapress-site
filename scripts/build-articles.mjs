@@ -24,6 +24,43 @@ function cleanText(str) {
     .trim();
 }
 
+function formatInline(str) {
+  const safe = escapeHtml(cleanText(str));
+  return safe.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
+
+function formatBodyHtml(text) {
+  const lines = String(text || '').replace(/\r\n/g, '\n').split('\n');
+  const blocks = [];
+  let listItems = [];
+
+  const flushList = () => {
+    if (listItems.length) {
+      blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`);
+      listItems = [];
+    }
+  };
+
+  for (const rawLine of lines) {
+    const line = cleanText(rawLine);
+    if (!line) {
+      flushList();
+      continue;
+    }
+
+    const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
+    if (bulletMatch) {
+      listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
+    } else {
+      flushList();
+      blocks.push(`<p>${formatInline(line)}</p>`);
+    }
+  }
+
+  flushList();
+  return blocks.join('\n      ');
+}
+
 function makeSlug(item) {
   const base = String(item.slug || item.title || 'story')
     .toLowerCase()
@@ -66,7 +103,7 @@ function toAbsoluteUrl(path) {
 function renderArticleHtml(item, slug) {
   const pageUrl = `${SITE_URL.replace(/\/+$/, '')}/articles/${slug}.html`;
   const title = cleanText(item.title || 'Lankapress Report');
-  const summary = cleanText(item.summary || '');
+  const summary = cleanText(item.summary || '').replace(/\*\*(.+?)\*\*/g, '$1');
   const sourceLabel = cleanText(item.sourceLabel || 'Lankapress');
   const dateText = formatDate(item.date);
 
@@ -85,12 +122,7 @@ function renderArticleHtml(item, slug) {
     .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`)
     .join('\n      ');
 
-  const paragraphs = String(item.fullText || item.summary || '')
-    .split(/\n+/)
-    .map((p) => cleanText(p))
-    .filter(Boolean)
-    .map((p) => `<p>${escapeHtml(p)}</p>`)
-    .join('\n      ');
+  const bodyHtml = formatBodyHtml(item.fullText || item.summary || '');
 
   const encodedUrl = encodeURIComponent(pageUrl);
   const encodedTitle = encodeURIComponent(title);
@@ -193,6 +225,18 @@ function renderArticleHtml(item, slug) {
     .article-body p {
       margin-bottom: 16px;
     }
+    .article-body ul {
+      margin: 0 0 16px 20px;
+      padding-left: 16px;
+      list-style-type: disc;
+    }
+    .article-body li {
+      margin-bottom: 8px;
+    }
+    .article-body strong {
+      font-weight: 700;
+      color: #111827;
+    }
     .share-bar {
       margin-top: 24px;
       padding-top: 16px;
@@ -256,7 +300,7 @@ function renderArticleHtml(item, slug) {
       ${imagesHtml}
 
       <div class="article-body">
-        ${paragraphs}
+        ${bodyHtml}
 
         <div class="share-bar">
           <span class="share-label">Share:</span>
