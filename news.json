@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:12:25.172Z",
+  "updatedAt": "2026-12-04T07:12:50.760Z",
   "articles": [
     {
       "title": "Woman accused of attacking Kaduwela Mayor further remanded",
@@ -182,6 +182,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "date": "Fri, 04 Dec 2026 07:12:22 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
       "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
       "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
       "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the arrest of its chief ...",
@@ -277,16 +287,6 @@
       "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
       "date": "Fri, 04 Dec 2026 04:22:31 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
-      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
-      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
-      "date": "Fri, 04 Dec 2026 03:39:36 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
