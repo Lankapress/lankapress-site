@@ -3,9 +3,9 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Lankapress News: Original Sri Lanka news reports plus live economic and current affairs updates." />
-  <meta name="keywords" content="news, lanka news, sri lanka news, breaking news, sri lanka, monetabrief, lankapress" />
-  <title>Lankapress — Latest Sri Lanka News</title>
+  <meta name="description" content="Lankapress News: Original Sri Lanka news reports plus live economic, national, and breaking international news updates." />
+  <meta name="keywords" content="news, lanka news, sri lanka news, breaking news, sri lanka, monetabrief, international news, lankapress" />
+  <title>Lankapress — Latest Sri Lanka &amp; World News</title>
 
   <style>
     :root {
@@ -167,7 +167,7 @@
     .ticker-content {
       display: inline-block;
       padding-left: 100%;
-      animation: ticker-scroll 34s linear infinite;
+      animation: ticker-scroll 38s linear infinite;
       font-size: 14px;
       font-weight: 600;
     }
@@ -297,7 +297,7 @@
       border-radius: 999px;
     }
 
-    /* Side-by-Side Split Layout: Left = Original, Right = Auto Updates */
+    /* Side-by-Side Split Layout: Left = Original, Right = Live Wire */
     .split-news-layout {
       display: grid;
       grid-template-columns: 1.15fr 1fr;
@@ -309,8 +309,13 @@
       grid-template-columns: 1fr;
     }
 
-    .news-column.is-hidden {
+    .news-column.is-hidden,
+    .wire-section.is-hidden {
       display: none;
+    }
+
+    .wire-section + .wire-section {
+      margin-top: 24px;
     }
 
     .column-heading {
@@ -332,6 +337,10 @@
 
     .column-heading.wire-heading {
       border-left-color: var(--brand-primary);
+    }
+
+    .column-heading.world-heading {
+      border-left-color: var(--accent-red);
     }
 
     .column-count {
@@ -383,11 +392,15 @@
       background: var(--brand-dark);
     }
 
+    .news-card.is-world .news-card-header {
+      background: #2c4a70;
+    }
+
     .news-card-header a {
       color: #ffffff;
     }
 
-    /* Lead Story inside Original Column */
+    /* Lead Story */
     .split-news-layout.single-col .news-card.is-lead {
       grid-column: 1 / -1;
     }
@@ -431,7 +444,8 @@
       text-transform: uppercase;
     }
 
-    .news-card.is-exclusive .news-meta {
+    .news-card.is-exclusive .news-meta,
+    .news-card.is-world .news-meta {
       color: var(--accent-red);
     }
 
@@ -560,7 +574,7 @@
     <div class="ticker-label">Latest</div>
     <div class="ticker-track">
       <div class="ticker-content" id="ticker-content">
-        <span class="breaking-lead">Live:</span> Loading latest Sri Lanka headlines...
+        <span class="breaking-lead">Live:</span> Loading latest Sri Lanka &amp; world headlines...
       </div>
     </div>
   </div>
@@ -578,10 +592,11 @@
       <nav class="sidebar-box" aria-label="News Sources">
         <div class="sidebar-title">Sources &amp; Sections</div>
         <ul class="nav-list" id="source-filters">
-          <li><button type="button" class="active" data-source="all">All Sri Lanka News</button></li>
+          <li><button type="button" class="active" data-source="all">All News</button></li>
           <li><button type="button" data-source="lankapress.com">Lankapress Reports</button></li>
+          <li><button type="button" data-source="sri-lanka">Sri Lanka Wire</button></li>
           <li><button type="button" data-source="monetabrief.com">MonetaBrief</button></li>
-          <li><button type="button" data-source="news.google.com">Sri Lanka Wire</button></li>
+          <li><button type="button" data-source="international">World Breaking News</button></li>
           <li><a href="https://www.worldheritagesite.org/countries/country101.html" target="_blank" rel="noopener noreferrer">Sri Lanka World Heritage</a></li>
           <li><a href="mailto:editor@lankapress.com">Email the Editor</a></li>
         </ul>
@@ -590,7 +605,7 @@
 
     <main>
       <div class="news-controls">
-        <h2>Latest Sri Lanka News</h2>
+        <h2>Latest Sri Lanka &amp; World News</h2>
         <div class="news-controls-right">
           <span class="status-badge" id="status-badge">Updating...</span>
           <button class="refresh-btn" id="refresh-btn" type="button">Refresh News</button>
@@ -609,16 +624,28 @@
           </div>
         </section>
 
-        <!-- Right Column: Auto Wire Updates -->
-        <section class="news-column" id="wire-column" aria-label="Auto News Updates">
-          <div class="column-heading wire-heading">
-            <span>Live Wire &amp; Economy</span>
-            <span class="column-count" id="wire-count">0</span>
-          </div>
-          <div class="column-cards" id="wire-grid">
-            <div class="loading-box">Fetching live wire headlines...</div>
-          </div>
-        </section>
+        <!-- Right Column: Sri Lanka Wire + Breaking International -->
+        <div class="news-column" id="wire-column">
+          <section class="wire-section" id="sl-wire-section" aria-label="Sri Lanka Live Wire">
+            <div class="column-heading wire-heading">
+              <span>Sri Lanka Live Wire</span>
+              <span class="column-count" id="sl-wire-count">0</span>
+            </div>
+            <div class="column-cards" id="sl-wire-grid">
+              <div class="loading-box">Fetching Sri Lanka news sources...</div>
+            </div>
+          </section>
+
+          <section class="wire-section" id="world-wire-section" aria-label="Breaking International News">
+            <div class="column-heading world-heading">
+              <span>Breaking International</span>
+              <span class="column-count" id="world-wire-count">0</span>
+            </div>
+            <div class="column-cards" id="world-wire-grid">
+              <div class="loading-box">Fetching world breaking news...</div>
+            </div>
+          </section>
+        </div>
       </div>
     </main>
   </div>
@@ -651,10 +678,16 @@
     const splitLayout = document.getElementById('split-news-layout');
     const originalColumn = document.getElementById('original-column');
     const wireColumn = document.getElementById('wire-column');
+    const slWireSection = document.getElementById('sl-wire-section');
+    const worldWireSection = document.getElementById('world-wire-section');
+
     const originalGrid = document.getElementById('original-grid');
-    const wireGrid = document.getElementById('wire-grid');
+    const slWireGrid = document.getElementById('sl-wire-grid');
+    const worldWireGrid = document.getElementById('world-wire-grid');
+
     const originalCount = document.getElementById('original-count');
-    const wireCount = document.getElementById('wire-count');
+    const slWireCount = document.getElementById('sl-wire-count');
+    const worldWireCount = document.getElementById('world-wire-count');
 
     const statusBadge = document.getElementById('status-badge');
     const tickerContent = document.getElementById('ticker-content');
@@ -715,15 +748,17 @@
 
     function buildCardHtml(item, isLead) {
       const isExclusive = item.source === 'lankapress.com';
+      const isWorld = item.category === 'international';
       const link = safeUrl(item.link) || '#';
       const image = safeUrl(item.image);
 
+      const extraClass = (isExclusive ? ' is-exclusive' : '') + (isWorld ? ' is-world' : '');
       const titleHtml = `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(item.title)}</a>`;
       const actionHtml = `<a class="read-more" href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">Read full story &rarr;</a>`;
 
       if (isLead) {
         return `
-          <article class="news-card is-lead${isExclusive ? ' is-exclusive' : ''}">
+          <article class="news-card is-lead${extraClass}">
             ${image ? `<img class="news-card-image" src="${escapeHtml(image)}" alt="${escapeHtml(item.title)}" onerror="this.style.display='none'" />` : ''}
             <div class="news-card-header">${titleHtml}</div>
             <div class="news-card-body">
@@ -736,7 +771,7 @@
       }
 
       return `
-        <article class="news-card${isExclusive ? ' is-exclusive' : ''}">
+        <article class="news-card${extraClass}">
           <div class="news-card-header">${titleHtml}</div>
           <div class="news-card-body">
             <div class="news-meta">${escapeHtml(item.sourceLabel)}${item.date ? ' &bull; ' + escapeHtml(formatDate(item.date)) : ''}</div>
@@ -764,15 +799,18 @@
       );
     }
 
-    // 3. Render Left (Original) and Right (Auto Wire) Columns
+    // 3. Render Left (Original) and Right (Sri Lanka Wire + Breaking International)
     function renderArticles() {
       const query = searchInput.value.trim().toLowerCase();
 
       const showOriginal = activeSource === 'all' || activeSource === 'lankapress.com';
-      const showWire = activeSource === 'all' || activeSource !== 'lankapress.com';
+      const showSlWire = activeSource === 'all' || activeSource === 'sri-lanka' || activeSource === 'monetabrief.com';
+      const showWorld = activeSource === 'all' || activeSource === 'international';
 
       originalColumn.classList.toggle('is-hidden', !showOriginal);
-      wireColumn.classList.toggle('is-hidden', !showWire);
+      wireColumn.classList.toggle('is-hidden', !showSlWire && !showWorld);
+      slWireSection.classList.toggle('is-hidden', !showSlWire);
+      worldWireSection.classList.toggle('is-hidden', !showWorld);
       splitLayout.classList.toggle('single-col', activeSource !== 'all');
 
       if (showOriginal) {
@@ -783,21 +821,37 @@
           : '<div class="loading-box">No matching Lankapress reports found.</div>';
       }
 
-      if (showWire) {
-        const filteredWire = wireArticles.filter((item) => {
-          const matchesSource = activeSource === 'all' || (item.source || '').toLowerCase().includes(activeSource);
-          return matchesSource && matchesSearch(item, query);
+      if (showSlWire) {
+        const filteredSl = wireArticles.filter((item) => {
+          const isSl = (item.category || 'sri-lanka') === 'sri-lanka';
+          if (!isSl) return false;
+          if (activeSource === 'monetabrief.com' && !(item.source || '').includes('monetabrief.com')) {
+            return false;
+          }
+          return matchesSearch(item, query);
         });
-        wireCount.textContent = filteredWire.length;
-        wireGrid.innerHTML = filteredWire.length
-          ? filteredWire.map((item, idx) => buildCardHtml(item, activeSource !== 'all' && idx === 0)).join('')
-          : '<div class="loading-box">No matching wire stories found.</div>';
+        const shownSl = activeSource === 'all' ? filteredSl.slice(0, 8) : filteredSl;
+        slWireCount.textContent = shownSl.length;
+        slWireGrid.innerHTML = shownSl.length
+          ? shownSl.map((item, idx) => buildCardHtml(item, activeSource !== 'all' && idx === 0)).join('')
+          : '<div class="loading-box">No matching Sri Lanka wire stories found.</div>';
+      }
+
+      if (showWorld) {
+        const filteredWorld = wireArticles.filter(
+          (item) => item.category === 'international' && matchesSearch(item, query)
+        );
+        const shownWorld = activeSource === 'all' ? filteredWorld.slice(0, 6) : filteredWorld;
+        worldWireCount.textContent = shownWorld.length;
+        worldWireGrid.innerHTML = shownWorld.length
+          ? shownWorld.map((item, idx) => buildCardHtml(item, activeSource !== 'all' && idx === 0)).join('')
+          : '<div class="loading-box">No matching international stories found.</div>';
       }
     }
 
     function updateTicker(items) {
       if (!items.length) return;
-      const top = items.slice(0, 5).map((i) => {
+      const top = items.slice(0, 6).map((i) => {
         const link = safeUrl(i.link) || '#';
         return `<a href="${escapeHtml(link)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.title)}</a>`;
       }).join(' &nbsp;&bull;&nbsp; ');
@@ -807,14 +861,34 @@
     // 4. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
     const RSS_FEEDS = [
       {
-        url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
-        source: 'monetabrief.com',
-        label: 'MonetaBrief'
+        url: 'https://economynext.com/feed/',
+        source: 'economynext.com',
+        label: 'EconomyNext',
+        category: 'sri-lanka'
       },
       {
-        url: 'https://news.google.com/rss/search?q=Sri+Lanka&hl=en-US&gl=US&ceid=US:en',
-        source: 'news.google.com',
-        label: 'Sri Lanka Wire'
+        url: 'https://www.newswire.lk/category/news/feed/',
+        source: 'newswire.lk',
+        label: 'Newswire',
+        category: 'sri-lanka'
+      },
+      {
+        url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
+        source: 'monetabrief.com',
+        label: 'MonetaBrief',
+        category: 'sri-lanka'
+      },
+      {
+        url: 'https://feeds.bbci.co.uk/news/world/rss.xml',
+        source: 'bbc.com',
+        label: 'BBC World',
+        category: 'international'
+      },
+      {
+        url: 'https://www.aljazeera.com/xml/rss/all.xml',
+        source: 'aljazeera.com',
+        label: 'Al Jazeera',
+        category: 'international'
       }
     ];
 
@@ -835,7 +909,8 @@
             images: Array.isArray(item.images) ? item.images : [],
             pinned: Boolean(item.pinned),
             source: 'lankapress.com',
-            sourceLabel: item.sourceLabel || 'Lankapress Exclusive'
+            sourceLabel: item.sourceLabel || 'Lankapress Exclusive',
+            category: 'original'
           }));
       } catch {
         return [];
@@ -859,16 +934,17 @@
           const data = await res.json();
           if (data.status !== 'ok' || !Array.isArray(data.items)) throw new Error('Bad RSS response');
 
-          return data.items.slice(0, 8).map((item) => {
+          return data.items.slice(0, 6).map((item) => {
             const cleanDesc = stripHtml(item.description || item.content || '');
             return {
               title: stripHtml(item.title),
               link: item.link,
-              summary: cleanDesc.length > 220 ? cleanDesc.slice(0, 217) + '...' : cleanDesc,
+              summary: cleanDesc.length > 210 ? cleanDesc.slice(0, 207) + '...' : cleanDesc,
               date: item.pubDate,
               image: item.thumbnail || (item.enclosure && item.enclosure.link) || '',
               source: feed.source,
-              sourceLabel: feed.label
+              sourceLabel: feed.label,
+              category: feed.category
             };
           });
         })
@@ -930,13 +1006,17 @@
           throw new Error('No articles returned');
         }
 
-        updateTicker([...originalArticles, ...wireArticles]);
+        const topSl = wireArticles.filter((a) => (a.category || 'sri-lanka') === 'sri-lanka').slice(0, 2);
+        const topWorld = wireArticles.filter((a) => a.category === 'international').slice(0, 2);
+        updateTicker([...originalArticles.slice(0, 2), ...topSl, ...topWorld]);
+
         renderArticles();
         statusBadge.textContent = 'Updated: ' + formatDate(autoData.updatedAt);
       } catch (err) {
         statusBadge.textContent = 'Offline / Feed unavailable';
         originalGrid.innerHTML = '<div class="loading-box">Unable to load reports right now.</div>';
-        wireGrid.innerHTML = '<div class="loading-box">Unable to load live feeds right now. Click <strong>Refresh News</strong> above to retry.</div>';
+        slWireGrid.innerHTML = '<div class="loading-box">Unable to load Sri Lanka feeds right now. Click <strong>Refresh News</strong> above to retry.</div>';
+        worldWireGrid.innerHTML = '<div class="loading-box">Unable to load world feeds right now.</div>';
       }
     }
 
