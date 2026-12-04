@@ -184,6 +184,52 @@
       padding: 4px 0;
     }
 
+    /* Formatting Toolbar */
+    .editor-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding: 8px 20px;
+      background: #f4f7fc;
+      border-bottom: 1px solid #e5ebf5;
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .tool-btn {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      color: var(--brand-dark);
+      padding: 5px 11px;
+      border-radius: 5px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      font-family: inherit;
+    }
+
+    .tool-btn:hover {
+      background: #e8effb;
+    }
+
+    .tool-btn.active {
+      background: var(--brand-dark);
+      color: #ffffff;
+      border-color: var(--brand-dark);
+    }
+
+    .toolbar-hint {
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
     .body-row {
       padding: 16px 20px;
       border-bottom: 1px solid #e5ebf5;
@@ -199,6 +245,37 @@
       font-size: 15px;
       line-height: 1.65;
       color: var(--text-main);
+    }
+
+    .body-preview {
+      display: none;
+      min-height: 290px;
+      font-size: 15px;
+      line-height: 1.65;
+      color: var(--text-main);
+    }
+
+    .body-preview.open {
+      display: block;
+    }
+
+    .body-preview p {
+      margin-bottom: 14px;
+    }
+
+    .body-preview ul {
+      margin: 0 0 14px 20px;
+      padding-left: 16px;
+      list-style-type: disc;
+    }
+
+    .body-preview li {
+      margin-bottom: 6px;
+    }
+
+    .body-preview strong {
+      font-weight: 700;
+      color: #111827;
     }
 
     .attach-area {
@@ -420,12 +497,22 @@
         />
       </div>
 
+      <div class="editor-toolbar">
+        <div class="toolbar-group">
+          <button type="button" class="tool-btn" id="btn-bold" title="Bold (Ctrl+B)"><strong>B</strong> Bold</button>
+          <button type="button" class="tool-btn" id="btn-bullet" title="Add Bullet Point">&bull; Bullet List</button>
+          <span class="toolbar-hint">Tip: Select text &amp; click Bold, or click Bullet List</span>
+        </div>
+        <button type="button" class="tool-btn" id="btn-preview">Preview</button>
+      </div>
+
       <div class="body-row">
         <textarea
           id="news-body"
           placeholder="Write your original news report here... (Separate paragraphs with a blank line)"
           required
         ></textarea>
+        <div class="body-preview" id="body-preview"></div>
       </div>
 
       <div class="attach-area">
@@ -471,6 +558,10 @@
 
     const headerInput = document.getElementById('news-header');
     const bodyInput = document.getElementById('news-body');
+    const bodyPreview = document.getElementById('body-preview');
+    const btnBold = document.getElementById('btn-bold');
+    const btnBullet = document.getElementById('btn-bullet');
+    const btnPreview = document.getElementById('btn-preview');
     const pinInput = document.getElementById('pin-story');
     const pictureInput = document.getElementById('picture-input');
     const previewGrid = document.getElementById('preview-grid');
@@ -478,6 +569,7 @@
     const statusMsg = document.getElementById('status-msg');
 
     let selectedFiles = [];
+    let isPreviewOpen = false;
 
     // Load saved GitHub settings if present
     try {
@@ -499,6 +591,178 @@
       statusMsg.className = 'status-msg ' + type;
       statusMsg.innerHTML = html;
     }
+
+    function escapeHtml(str) {
+      return String(str || '')
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function cleanInputText(str) {
+      return String(str || '')
+        .replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
+        .replace(/\r\n/g, '\n');
+    }
+
+    function formatBodyPreviewHtml(text) {
+      const lines = cleanInputText(text).split('\n');
+      const blocks = [];
+      let listItems = [];
+
+      const formatInline = (s) =>
+        escapeHtml(s.trim()).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+
+      const flushList = () => {
+        if (listItems.length) {
+          blocks.push(`<ul>${listItems.join('')}</ul>`);
+          listItems = [];
+        }
+      };
+
+      for (const rawLine of lines) {
+        const line = rawLine.replace(/[ \t]{2,}/g, ' ').trim();
+        if (!line) {
+          flushList();
+          continue;
+        }
+        const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
+        if (bulletMatch) {
+          listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
+        } else {
+          flushList();
+          blocks.push(`<p>${formatInline(line)}</p>`);
+        }
+      }
+      flushList();
+      return blocks.join('') || '<p style="color:#556070;">Nothing to preview yet.</p>';
+    }
+
+    function ensureWriteMode() {
+      if (isPreviewOpen) {
+        isPreviewOpen = false;
+        bodyPreview.classList.remove('open');
+        bodyInput.style.display = 'block';
+        btnPreview.classList.remove('active');
+        btnPreview.textContent = 'Preview';
+      }
+    }
+
+    function toggleBold() {
+      ensureWriteMode();
+      const val = bodyInput.value;
+      const start = bodyInput.selectionStart;
+      const end = bodyInput.selectionEnd;
+
+      if (start === end) {
+        const placeholder = '**bold text**';
+        bodyInput.value = val.slice(0, start) + placeholder + val.slice(end);
+        bodyInput.focus();
+        bodyInput.setSelectionRange(start + 2, start + 11);
+        return;
+      }
+
+      const selected = val.slice(start, end);
+      if (selected.startsWith('**') && selected.endsWith('**') && selected.length > 4) {
+        const inner = selected.slice(2, -2);
+        bodyInput.value = val.slice(0, start) + inner + val.slice(end);
+        bodyInput.focus();
+        bodyInput.setSelectionRange(start, start + inner.length);
+      } else if (val.slice(start - 2, start) === '**' && val.slice(end, end + 2) === '**') {
+        bodyInput.value = val.slice(0, start - 2) + selected + val.slice(end + 2);
+        bodyInput.focus();
+        bodyInput.setSelectionRange(start - 2, end - 2);
+      } else {
+        const wrapped = '**' + selected + '**';
+        bodyInput.value = val.slice(0, start) + wrapped + val.slice(end);
+        bodyInput.focus();
+        bodyInput.setSelectionRange(start + 2, end + 2);
+      }
+    }
+
+    function toggleBullets() {
+      ensureWriteMode();
+      const val = bodyInput.value;
+      const start = bodyInput.selectionStart;
+      const end = bodyInput.selectionEnd;
+
+      const lineStart = val.lastIndexOf('\n', start - 1) + 1;
+      let lineEnd = val.indexOf('\n', end);
+      if (lineEnd === -1) lineEnd = val.length;
+
+      const block = val.slice(lineStart, lineEnd);
+      const lines = block.split('\n');
+
+      if (lines.length === 1 && !lines[0].trim()) {
+        const updated = '- ';
+        bodyInput.value = val.slice(0, lineStart) + updated + val.slice(lineEnd);
+        bodyInput.focus();
+        bodyInput.setSelectionRange(lineStart + 2, lineStart + 2);
+        return;
+      }
+
+      const nonEmpty = lines.filter((l) => l.trim().length > 0);
+      const allBulleted = nonEmpty.length > 0 && nonEmpty.every((l) => /^\s*[-*•]\s+/.test(l));
+
+      const transformed = lines.map((l) => {
+        if (!l.trim()) return l;
+        return allBulleted
+          ? l.replace(/^\s*[-*•]\s+/, '')
+          : (/^\s*[-*•]\s+/.test(l) ? l : '- ' + l.trimStart());
+      }).join('\n');
+
+      bodyInput.value = val.slice(0, lineStart) + transformed + val.slice(lineEnd);
+      bodyInput.focus();
+      bodyInput.setSelectionRange(lineStart, lineStart + transformed.length);
+    }
+
+    btnBold.addEventListener('click', toggleBold);
+    btnBullet.addEventListener('click', toggleBullets);
+
+    btnPreview.addEventListener('click', () => {
+      isPreviewOpen = !isPreviewOpen;
+      if (isPreviewOpen) {
+        bodyPreview.innerHTML = formatBodyPreviewHtml(bodyInput.value);
+        bodyInput.style.display = 'none';
+        bodyPreview.classList.add('open');
+        btnPreview.classList.add('active');
+        btnPreview.textContent = 'Edit';
+      } else {
+        ensureWriteMode();
+        bodyInput.focus();
+      }
+    });
+
+    bodyInput.addEventListener('keydown', (e) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'b') {
+        e.preventDefault();
+        toggleBold();
+        return;
+      }
+
+      if (e.key === 'Enter' && !e.shiftKey && !e.ctrlKey && !e.metaKey) {
+        const start = bodyInput.selectionStart;
+        const end = bodyInput.selectionEnd;
+        if (start !== end) return;
+
+        const val = bodyInput.value;
+        const lineStart = val.lastIndexOf('\n', start - 1) + 1;
+        const lineUpToCursor = val.slice(lineStart, start);
+
+        if (/^\s*[-*•]\s+$/.test(lineUpToCursor)) {
+          e.preventDefault();
+          bodyInput.value = val.slice(0, lineStart) + val.slice(start);
+          bodyInput.setSelectionRange(lineStart, lineStart);
+        } else if (/^\s*[-*•]\s+\S/.test(lineUpToCursor)) {
+          e.preventDefault();
+          const insert = '\n- ';
+          bodyInput.value = val.slice(0, start) + insert + val.slice(end);
+          bodyInput.setSelectionRange(start + insert.length, start + insert.length);
+        }
+      }
+    });
 
     function renderPreviews() {
       previewGrid.innerHTML = '';
@@ -599,8 +863,8 @@
       const repo = repoInput.value.trim();
       const branch = branchInput.value.trim() || 'main';
       const token = tokenInput.value.trim();
-      const title = headerInput.value.trim();
-      const body = bodyInput.value.trim();
+      const title = cleanInputText(headerInput.value).replace(/[ \t]+/g, ' ').trim();
+      const body = cleanInputText(bodyInput.value).trim();
 
       if (!owner || !repo || !token) {
         settingsPanel.classList.remove('hidden');
@@ -673,7 +937,11 @@
         }
 
         // 3. Prepend new article & commit my-news.json
-        const flatBody = body.replace(/\s+/g, ' ').trim();
+        const flatBody = body
+          .replace(/\*\*(.+?)\*\*/g, '$1')
+          .replace(/^\s*[-*•]\s+/gm, '')
+          .replace(/\s+/g, ' ')
+          .trim();
         const summary = flatBody.length > 220 ? flatBody.slice(0, 217) + '...' : flatBody;
 
         const newArticle = {
@@ -705,8 +973,15 @@
           throw new Error((putRes.data && putRes.data.message) || 'Failed to save my-news.json');
         }
 
+        const slug = title
+          .toLowerCase()
+          .replace(/[^a-z0-9]+/g, '-')
+          .replace(/^-+|-+$/g, '')
+          .slice(0, 80) || 'story';
+
         headerInput.value = '';
         bodyInput.value = '';
+        ensureWriteMode();
         pinInput.checked = false;
         selectedFiles = [];
         renderPreviews();
@@ -714,7 +989,7 @@
 
         showStatus(
           'success',
-          'Published to GitHub! GitHub Pages usually updates <strong>www.lankapress.com</strong> within 30–60 seconds. <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>'
+          `Published to GitHub! GitHub Pages usually builds your new page within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
         );
       } catch (err) {
         showStatus('error', 'Error: ' + err.message);
