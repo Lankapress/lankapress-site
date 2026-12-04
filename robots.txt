@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /post-news.html
+
+Sitemap: https://www.lankapress.com/sitemap.xml
