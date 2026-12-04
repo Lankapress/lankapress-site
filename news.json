@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-04T07:27:11.511Z",
+  "updatedAt": "2026-12-04T08:00:36.919Z",
   "articles": [
+    {
+      "title": "Patients severely inconvenienced as doctors strike in three provinces",
+      "link": "https://www.newswire.lk/2026/12/04/patients-severely-inconvenienced-as-doctors-strike-in-three-provinces/",
+      "summary": "By Newswire Editorial Patients were severely inconvenienced today (04) as hospital services were disrupted due to a token strike launched Continue Reading The post Patients severely inconvenienced as doctors...",
+      "date": "Fri, 04 Dec 2026 07:35:42 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Doctors-strike.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka to overhaul agriculture policy with market-driven reforms: Minister",
       "link": "https://economynext.com/sri-lanka-to-overhaul-agriculture-policy-with-market-driven-reforms-minister-292019/",
@@ -57,16 +67,6 @@
       "summary": "By Newswire Editorial Opposition Leader Sajith Premadasa has questioned the failure of the Kaduwela Municipal Council to establish its own Continue Reading The post Rs. 1.8 billion in revenue but no firefigh...",
       "date": "Fri, 04 Dec 2026 05:46:58 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ranjan-Jayalal-Sajith.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Bank cards stolen mid-flight: Sri Lankan entrepreneur highlights growing threat of in-flight theft",
-      "link": "https://www.newswire.lk/2026/12/04/bank-cards-stolen-mid-flight-sri-lankan-entrepreneur-highlights-growing-threat-of-in-flight-theft/",
-      "summary": "Sri Lankan entrepreneur Harsha Purasinghe has warned international travellers to be extra vigilant about their valuables after several of his Continue Reading The post Bank cards stolen mid-flight: Sri Lanka...",
-      "date": "Fri, 04 Dec 2026 05:44:52 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_134410_ChatGPT.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -186,7 +186,7 @@
       "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
       "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
       "date": "Fri, 04 Dec 2026 07:16:32 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e49d/live/89358800-efb2-11f1-99b6-a35a62fa4264.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51aa/live/76e34c10-efb6-11f1-a094-5fdc692f3e33.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
