@@ -1,167 +1,305 @@
 {
-  "updatedAt": "2026-12-04T06:54:12.961Z",
+  "updatedAt": "2026-12-04T06:56:17.431Z",
   "articles": [
     {
-      "title": "A 12-year look at Sri Lankan elephants shows how population loss breaks up elephant friendships - Earth.com",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPdnhvazVodHFDZ2Rpb09zVEk5VXNRc2FHWVlYa0RDZHFDT1hUOC1IaUNfVG1ZNjIxakhvVGtNZHUxNDhmV2t0SF8xdGV5RGttXzVZTFpNN1RtdkRFeVBlZVpjM0dQcURDbVgzOC1COEM0RU1qWmVJVzk5WkV2WllXdmJ6aWowUm5YdXZNNlFFd2VweExCQVFHUU5nQ1ptTTFmUWt1UmdmNUIwQXRpZW1CZ2M2Vk9Celk4cTd5cVBfaVQ3LWtsNzRJVW9fR0NBb1g4aGpR?oc=5",
-      "summary": "A 12-year look at Sri Lankan elephants shows how population loss breaks up elephant friendships &nbsp;&nbsp; Earth.com",
-      "date": "Thu, 03 Dec 2026 23:00:00 GMT",
+      "title": "Woman accused of attacking Kaduwela Mayor further remanded",
+      "link": "https://www.newswire.lk/2026/12/04/woman-accused-of-attacking-kaduwela-mayor-further-remanded/",
+      "summary": "By Newswire Editorial The female suspect arrested in connection with the attack on Kaduwela Mayor Ranjan Jayalal has been further Continue Reading The post Woman accused of attacking Kaduwela Mayor further r...",
+      "date": "Fri, 04 Dec 2026 06:31:57 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ranjan-Jayalala-attack.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "12-hour water cut in several areas from 8.00 pm today",
+      "link": "https://www.newswire.lk/2026/12/04/12-hour-water-cut-in-several-areas-from-8-00-pm-today/",
+      "summary": "By Newswire Editorial The National Water Supply and Drainage Board (NWSDB) has announced a 12-hour water cut in several areas Continue Reading The post 12-hour water cut in several areas from 8.00 pm today a...",
+      "date": "Fri, 04 Dec 2026 06:23:06 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/09/1571399672-18-hour-water-cut-for-Colombo-tomorrow-L.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "SJB TU Leader Ananda Palitha further remanded until December 11",
+      "link": "https://www.newswire.lk/2026/12/04/sjb-tu-leader-ananda-palitha-further-remanded-until-december-11/",
+      "summary": "By Newswire Editorial Samagi Jana Balawegaya (SJB) Trade Union Leader Ananda Palitha, who was arrested in connection with an alleged Continue Reading The post SJB TU Leader Ananda Palitha further remanded un...",
+      "date": "Fri, 04 Dec 2026 06:20:12 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Ananda-Palithaa.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Rs. 1.8 billion in revenue but no firefighting unit: Sajith questions Kaduwela MC",
+      "link": "https://www.newswire.lk/2026/12/04/rs-1-8-billion-in-revenue-but-no-firefighting-unit-sajith-questions-kaduwela-mc/",
+      "summary": "By Newswire Editorial Opposition Leader Sajith Premadasa has questioned the failure of the Kaduwela Municipal Council to establish its own Continue Reading The post Rs. 1.8 billion in revenue but no firefigh...",
+      "date": "Fri, 04 Dec 2026 05:46:58 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ranjan-Jayalal-Sajith.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Bank cards stolen mid-flight: Sri Lankan entrepreneur highlights growing threat of in-flight theft",
+      "link": "https://www.newswire.lk/2026/12/04/bank-cards-stolen-mid-flight-sri-lankan-entrepreneur-highlights-growing-threat-of-in-flight-theft/",
+      "summary": "Sri Lankan entrepreneur Harsha Purasinghe has warned international travellers to be extra vigilant about their valuables after several of his Continue Reading The post Bank cards stolen mid-flight: Sri Lanka...",
+      "date": "Fri, 04 Dec 2026 05:44:52 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261204_134410_ChatGPT.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Third school term of 2026 ends today",
+      "link": "https://www.newswire.lk/2026/12/04/third-school-term-of-2026-ends-today/",
+      "summary": "By Newswire Editorial The third school term of 2026 for government and government-approved private schools across Sri Lanka ends today Continue Reading The post Third school term of 2026 ends today appeared ...",
+      "date": "Fri, 04 Dec 2026 05:39:38 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2025/04/school.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Merchant Bank of Sri Lanka & Finance to raise up to Rs1bn in debentures",
+      "link": "https://economynext.com/merchant-bank-of-sri-lanka-finance-to-raise-up-to-rs1bn-in-debentures-292003/",
+      "summary": "The subscription list is set to open on December 14.",
+      "date": "Fri, 04 Dec 2026 05:30:51 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka stocks trend higher; insurance leads early turnover",
+      "link": "https://economynext.com/sri-lanka-stocks-trend-higher-insurance-leads-early-turnover-292010/",
+      "summary": "ECONOMYNEXT -Sri Lanka’s Colombo Stock Exchange opened higher on Friday, CSE data showed, with the benchmark All Share Price Index moving up 0.15 percent. The ASPI was up 32.66 points at 21,177.22, while the...",
+      "date": "Fri, 04 Dec 2026 05:21:03 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0dJTDZ4NDlwa3JRbkxlSEtjczdxMW4yOVJJVTVkaHpsQlRCUUJCbXRuZENhQl94WXRSVnVJbGFLM25xbV9OV2N1MTN2NnJSQzV6c0RUQ1ZqUHhJZ0hKVzNxWnAyRm9XSmZyd3dYenlYOW9ER0o0eWdYeldiLVRmVHNEUGs3VHlkRVNJQVhmVy1rUQ?oc=5",
+      "summary": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series & & Yahoo Sports",
+      "date": "Fri, 04 Dec 2026 04:34:00 GMT",
       "image": "",
       "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka names squads for India white-ball tour - Yahoo Sports",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQc3djWHN3Yms3R3RiLWZ0emwxLWU0RXNCbENRSW5FUnZuYWVsLW5fenpPR2lnY21qVEZaT01EWXpaOHNJY2Y4aTlkSWdIOTRZZTctbTFRQmJ3Z09XNVBzN2FJX3I1QzlINFhVUUlXX19zOXhZODhHWklSLUtOMGV5QTY2aEUtTHpPdk5VNGxR?oc=5",
-      "summary": "Sri Lanka names squads for India white-ball tour &nbsp;&nbsp; Yahoo Sports",
-      "date": "Thu, 03 Dec 2026 10:54:35 GMT",
+      "title": "Sri Lanka delays property tax to build 75,000-home valuation database",
+      "link": "https://economynext.com/sri-lanka-delays-property-tax-to-build-75000-home-valuation-database-291987/",
+      "summary": "Excludes primary residences",
+      "date": "Fri, 04 Dec 2026 04:33:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Public meetings in Sri Lanka: Two years of JVP/NPP rule—the way forward for the working class against government attacks - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZWRqRzdrTTlZYlpHdzJVMnNYcWU5QXEwMEpGdXdrNGxORUtYT2hEY1puUndHN3kySEUtQTRJcmdPc0owemEzbWRySHFnNE9QWW9Cb2dEdVVyWWtxWTQ5ejhUWXB6RXBr?oc=5",
+      "summary": "Public meetings in Sri Lanka: Two years of JVP/NPP rule—the way forward for the working class against government attacks & & World Socialist Web Site",
+      "date": "Fri, 04 Dec 2026 04:29:28 GMT",
       "image": "",
       "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
     },
     {
-      "title": "IMF approves $340 million program funding for Sri Lanka - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSU1zTldiODhhcW9fb010Y0xrQ3hDX1RORTQ2Zlk3RTd4b19jbVE1QU85UjJJc1hzS0FuSHBDTUlBVk9MZFBzSE9TM05IQnBfbmJURFNHcVJCRzB4VnRmODU5eDVCXzNHdTl3TVNoV1ZaX2d0SkhETGtUYm1TRzVqNXFwWjZWMl9ISTlWelhEQmpFSXRNbUU5Zkg1U1pTWWtURXkxQl8zbVI?oc=5",
-      "summary": "IMF approves $340 million program funding for Sri Lanka &nbsp;&nbsp; Reuters",
-      "date": "Wed, 02 Dec 2026 23:32:10 GMT",
+      "title": "IMF warns Sri Lanka central bank must stay ready to hike rates as inflation hits 9.4-pct",
+      "link": "https://economynext.com/imf-warns-sri-lanka-central-bank-must-stay-ready-to-hike-rates-as-inflation-hits-9-4-pct-291975/",
+      "summary": "Headline inflation climbed to 9.4 percent in November",
+      "date": "Fri, 04 Dec 2026 04:01:21 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka rupee at 332.85/95 to US dollar spot, bond yields steady",
+      "link": "https://economynext.com/sri-lanka-rupee-at-332-85-95-to-us-dollar-spot-bond-yields-steady-291976/",
+      "summary": "Bond yields were broadly steady, dealers said.",
+      "date": "Fri, 04 Dec 2026 03:48:29 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka secures $340 mn IMF tranche after seventh EFF review - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3dlUGFfcGt3RHpVdUw3eGxta0U1QjVoTlc5anBjeXMwNnVnaFNlSmsyR3hSTFVnWjhBOTNUa2JydmxsSVRZYnJGemx5eWwzVE9XQUNOdTRkaGtUdEFGR0hFdkRhMHZnZFphbUw2NDRnWkUwdUVpMVg5ZTlZdjM0V2VORGg3UU5zTVFWS0RFMUNlY1o2NTdXRHJjR01PQndKSzlsWDFHUmZMZTNnQjBxTzBJdkhfaTE5dHc1T3hyVDhELTVpeUNDcUpXSEU?oc=5",
+      "summary": "Sri Lanka secures $340 mn IMF tranche after seventh EFF review & & Fibre2Fashion",
+      "date": "Fri, 04 Dec 2026 03:26:13 GMT",
       "image": "",
       "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
     },
     {
-      "title": "Beyond the beaches: Sri Lanka’s wilder side - CNN",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPN2lQUVQ5Uk9HZVgweDNTTW5tRlBPblJ0VkE0aXphcWR3TDV3Xy1ZTWhrT0JfeFZ5NzJBYnZGX3VtTHBKX0NORVkwZU9TeHN3bThhVDZJeFBvaVdRVW1qeFp4TzA0bEhvbHhmVEg4Rm1fSi0wQllwaUJDbnlucTdlTUtIZVBGaHJsbjlQbnRfVVpFaEhxQ2Zwal8zYUF3MWk4djRhY29nd0JjVjVpaUF4bm9zUUZOM2w2MEVfRXdpdlFJdEdyVjUyUnBn?oc=5",
-      "summary": "Beyond the beaches: Sri Lanka’s wilder side &nbsp;&nbsp; CNN",
-      "date": "Tue, 01 Dec 2026 15:36:43 GMT",
+      "title": "Heavy showers above 100 mm are likely at some places in the Eastern and Uva provinces and in Polonnaruwa, Hambantota, Matale and Nuwara-Eliya districts.",
+      "link": "http://island.lk/heavy-showers-above-100-mm-are-likely-at-some-places-in-the-eastern-and-uva-provinces-and-in-polonnaruwa-hambantota-matale-and-nuwara-eliya-districts/",
+      "summary": "WEATHER FORECAST FOR 04 December 2026 Issued at 05.30 a.m. on 04 December 2026 by the Department of Meteorology The Northeast monsoon condition is gradually establishing over the island. The low-pressure are...",
+      "date": "Fri, 04 Dec 2026 02:30:23 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
     },
     {
-      "title": "Murder suspect crashes into elephant while fleeing police in Sri Lanka - CBS News",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZW1icFFyUHlJOEdUQk05OVBUbl9qVkdoRU5ibEJzMjlsZ3dqZlNJaVBrUG1WZzloTVBkQ3gtLUthenNsbm05OGZocFJlcTg2dUk3M0dVTVNDT1NqRzFuZEZKT3U3Q21mMzJlMWRRYTRSVzFrUjZFQ0lEekxrZW96WEduQkVNV1NvR3lGRFh6Zw?oc=5",
-      "summary": "Murder suspect crashes into elephant while fleeing police in Sri Lanka &nbsp;&nbsp; CBS News",
-      "date": "Fri, 27 Nov 2026 12:31:39 GMT",
+      "title": "COPF proposes uniform remuneration for members of all commissions",
+      "link": "http://island.lk/copf-proposes-uniform-remuneration-for-members-of-all-commissions/",
+      "summary": "Salaries paid to members of all commissions should be standardised, Chairman of the Committee on Public Finance (COPF) Dr. Harsha de Silva has proposed. Dr. de Silva told Parliament yesterday that there were...",
+      "date": "Fri, 04 Dec 2026 00:06:16 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
     },
     {
-      "title": "It's all over! Sri Lanka A crush India A's Asia Cup Rising Stars dream with stunning chase - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNQThoLS0ybE8wd3RFMElrSFdZUmwzc05LUnVwWUl6MGFDRks2SzQ1X1lBSW9fd29uMTkwYjBaQkw5QllBZmtmYTUydHVzczZIVWItXzRjcDRFQWEybmVCYjl3cnFvOTlCcUNtYmNsbFh0LTFkOTdBYXVzUENrNGFxckRhaUFhVWtRTDhUdzVPck54Vk5NUlpWSnIxTGJ2VmdPY25JSkZ5WG5rRE40R21RZHZaWU9WWnJqNS1KTFdUOEZONmt5d3ZaVC1ySjFGekNkX3EtTEtTV1ptS0FEVTlTQmk0YU9RR2JGRjJqa3I5VFQ0Q19mbEZUM2tEZVBjd9IBgwJBVV95cUxQLWxxX2RmYzhobEN0MFA2WVVFRDVKbnRuWm9MRm5WdXBfbHFNeUtkNlhXak1vRHhuT21IZ192Rjg4UkFjQjFfNnF6Z0pUVGtwcGxTdzdmNk16UVBZeHl1UW9JRmkwWEpHM2VDZi1vRkpmcUVKWTA5QksxM3dZOW5udHZSdm5iaDlFRV9EQldIU3RYclFPSzg2WDZsYkcxYUFRel9DQzBmYVZEbE9BRm9UNkluVHBKUGJDVTlCWUdOLS1UMHczdXZwdzRjbnlLcnlXaV9ZbnlQRGdNNGoyazNBLW9aU0h4ZWZpYWhWMVJVRHJabFZJam9FTTk0REF2QUlQbG04?oc=5",
-      "summary": "It's all over! Sri Lanka A crush India A's Asia Cup Rising Stars dream with stunning chase &nbsp;&nbsp; The Times of India",
-      "date": "Thu, 26 Nov 2026 17:34:00 GMT",
+      "title": "Sajith raises question of privilege over Minister Vidyarathna’s remarks",
+      "link": "http://island.lk/sajith-raises-question-of-privilege-over-minister-vidyarathnas-remarks/",
+      "summary": "Opposition and SJB Leader Sajith Premadasa yesterday raised a question of privilege in Parliament over remarks made by Minister Samantha Vidyarathna regarding an alleged commemoration of the members of a ban...",
+      "date": "Fri, 04 Dec 2026 00:05:28 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre - Al Jazeera",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTDg0RERYTk96TnNVYUFfNjlNT2VDV3FsZV9GaEFCeGVKN2FOMmNnOFppVzBaM0VHcGJYcGtaZk1adU1GUnByQ1hsc3U4OWZKcVB6X3ZOcDhZZmxrMnZKM2lQZUpMSU44UGFaVGFPaGFkbVV2V0pCVnVNenZNcHNTOWc2Y0F1a1FVN3hlelZQMExoUk5XV09sUm5KdGdTTndfbHh6a3J2RjBFeXBoNVdQcl9mOGNrOW9s0gG-AUFVX3lxTE00Znkta2FIdUhaeDRxN1V0Slo2NWtKdm9zYjZBdl9VRkRmS2tSdkNOdFc1QkRCR2dEV3ZyQkdxTGZEenV1TWlNSmdRamlaZVFIYmQ3Zm4tX0JIM1FTS29nS3ZjXzM5NTVTemlWUlpLMGVoRHFTWHVoNE5BdDFsc1NHOWZsYllTa3dYQzBWQjJ4UF9zeVVEMlZ1bUsta1RnN2tER0NzZjMxRGQ5dHZpR3pLcFE4Y3RJeFQzQjU2YXc?oc=5",
-      "summary": "Sri Lanka mass grave revives quest for answers to forgotten Muslim massacre &nbsp;&nbsp; Al Jazeera",
-      "date": "Thu, 26 Nov 2026 06:14:13 GMT",
+      "title": "Case against businessman Mohamed Ibrahim and two sons for withholding Easter attack info",
+      "link": "http://island.lk/case-against-businessman-mohamed-ibrahim-and-two-sons-for-withholding-easter-attack-info/",
+      "summary": "The Colombo High Court yesterday fixed 16 Feb,, 2027 for further hearing of a case against Dematagoda-based businessman Mohamed Ibrahim and two of his sons, who are accused of withholding information about t...",
+      "date": "Fri, 04 Dec 2026 00:04:25 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
     },
     {
-      "title": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdVg4TG9pNTJCUFhKOTlmV0NTblI1SGF1QkFxcG14OVA4eWhzSUEwXzduRnZsbDVxVkg1Q055c3FxWHFGei15OHZXSVJ6MFI0MDVYdEZyeWtLZ2dQRXFQMmJrT1RkM29FSTBPaEZCamhZMmdlaXR2NVNYZ0c5aWwyTEpVT09BaV9UN3RuUWNXNW1GUjFOVUdMNF81Y19rOGpscDZpWnRSQkpJcElocU1rcDVzaFNqelVJQTNONnlHcw?oc=5",
-      "summary": "Sri Lankan asylum seeker killed himself after being sent by UK to Eswatini &nbsp;&nbsp; The Guardian",
-      "date": "Wed, 25 Nov 2026 08:00:00 GMT",
+      "title": "Israeli settlers want to rid the Holy Land of Christians",
+      "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
+      "summary": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
+      "date": "Fri, 04 Dec 2026 06:48:59 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Sri Lanka to Give Permanent Residency to Investors, Family Dual Citizenship Free - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZVdIWUQxV3Y1dG1hbmQ5MU9tQWhwbnRtT3lhcGVjMy1MTlM2ZGVDTERhTFE5RFJaMXRDR2pKQjJ0Q2JQT0ZxSlFRNjFaTHp0Z1VDYlh6YUhaOFZ0d2JnWnFrdElfZUFsRTFGXzQ2SFlSX1l3aUFuQjY1b3BNYURKMVFKalBpZTd0b3pSRzVIQ0FRaU5JTmJ3T3QwNUtZU3o2NWI4NF9kMndfQ1ZjQU8zUGJn?oc=5",
-      "summary": "Sri Lanka to Give Permanent Residency to Investors, Family Dual Citizenship Free &nbsp;&nbsp; monetabrief.com",
-      "date": "Fri, 13 Nov 2026 08:00:00 GMT",
+      "title": "The Gambia’s Barrow seeks re-election on a broken promise",
+      "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
+      "summary": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
+      "date": "Fri, 04 Dec 2026 06:47:39 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "‘No one cares about the little guy’: plastic nurdles still washing ashore in Sri Lanka five years after toxic spill - The Guardian",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWnNjdENpeGJKZlRtLWFHZ0wwT1dha1A4Z0ZDMU12Mk5Wc3BaUzF5VGtjdGk4WkdJMGZpZEJua2o4R3FCSFpoRTFiN3BlcHc1MzdNZ2Exc2M0YkV3LTRWdFdRbFByeDh6MWFIMXpWV3BuNnFabTU4M1VhVHpHUDQ1NG1JRURJc0pMdURBbGMtRi1ZLWYyc2lUaHdMaEJ0NEc3d1BEM1A3ZGxXV2R6UjhLSjdleDEwSmswbTVzczk1dU13bXcxeTlPbGZFcEc0NlZ2TDYxVldWRERMQ25UbUdjb2RR?oc=5",
-      "summary": "‘No one cares about the little guy’: plastic nurdles still washing ashore in Sri Lanka five years after toxic spill &nbsp;&nbsp; The Guardian",
-      "date": "Thu, 05 Nov 2026 08:00:00 GMT",
+      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
+      "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
+      "summary": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
+      "date": "Fri, 04 Dec 2026 06:14:51 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Stranded in the Cook Islands: Why I can't get home to Sri Lanka - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE00US1UaGQwZ01iMjJkVGoycUVtNnBUNTNqNngwemN6QklzdUNheW1ETnBIVzE1Yk1TVFkyb2pHOHE2SGRHd0k3NFQ1WHFGamVlT0RxV3pjdXJ3Z0U?oc=5",
-      "summary": "Stranded in the Cook Islands: Why I can't get home to Sri Lanka &nbsp;&nbsp; BBC",
-      "date": "Sat, 31 Oct 2026 07:00:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire"
+      "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+      "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+      "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions ta...",
+      "date": "Fri, 04 Dec 2026 05:24:32 GMT",
+      "image": "https://i.guim.co.uk/img/media/4c88d1add099c6c3b3ded55639b8edc0d08fe00e/488_0_5807_4648/master/5807.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6a367353f78b6f4d6d6f1c95863c4e81",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
     },
     {
-      "title": "Social Media Backlash Over Sri Lankan Cricket Legend's Ryanair 'Racist' Remark - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV3I3NEpuSGJ0QlFRdHpnRzhJU0pSTENzMkJVN0pYOTN4WE83eWZLN2FDNFRMWUtadnFnWWktSTVhc2otVUMySE03RU9tUDA2eFJHWnBiSDdjTXFaNDV0YWFaRVFQekJ2cVIweTM0d1FoLThRZWRmSkh6b3l2Wjd0U3BBSWpZaEJxaE9jV2R4dXZHc2pad3BFRTFzR1A4b3RrV2s2QjVDOXRvY3Nm?oc=5",
-      "summary": "Social Media Backlash Over Sri Lankan Cricket Legend's Ryanair 'Racist' Remark &nbsp;&nbsp; monetabrief.com",
-      "date": "Fri, 30 Oct 2026 07:00:00 GMT",
+      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
+      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
+      "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
+      "date": "Fri, 04 Dec 2026 05:24:06 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Sri Lanka Cricket Legend's Complaint Against Ryanair Sparks Social Media Debate - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMU5ReVhKOVc4XzJIYXBMUDBzelNHSWg5V0cyQm0wM25wWk9OR3VkR0M3SDdPWkFHOVdIc1FmWUhzUmtwTlpUaUx3N016Mkx1azZhdE0yU2thU29jMF8xc3VTalVfdWpyd2xZUFU0Z280VG5xaWN2WndQeXE5NndJZDY5Qm9ESUlyNGF1ZU91MkVpQUpBSGZSLVY2bDdrWDBRTU5IRjBVVl8zRHhRSGoyUA?oc=5",
-      "summary": "Sri Lanka Cricket Legend's Complaint Against Ryanair Sparks Social Media Debate &nbsp;&nbsp; monetabrief.com",
-      "date": "Thu, 29 Oct 2026 07:00:00 GMT",
+      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
+      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
+      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
+      "date": "Fri, 04 Dec 2026 05:22:45 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Sri Lanka Port City 'POGO' Casinos Get COPF Money Laundering Warning - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOaVIzVlpWZDh6dlFFWTNXdzBOY3hZMk5mUU9IT0l3c1RrcjRnSlVsRW55VldvZFFTTlR5cWswR2RQUkFCbHdQcGQ1eWhnal9ad29RX0hiSHdub2JxUk9aUFJ4SHZCRFp1cFpXU0l4ckJsMjd0OEo1TjRzQm42VmFZcVc3YktwLTZJY1AtalJaU0pkX09HbWNPRHo1NERiVHNs?oc=5",
-      "summary": "Sri Lanka Port City 'POGO' Casinos Get COPF Money Laundering Warning &nbsp;&nbsp; monetabrief.com",
-      "date": "Fri, 23 Oct 2026 07:00:00 GMT",
+      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
+      "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
+      "date": "Fri, 04 Dec 2026 05:12:21 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Sri Lanka Shifts Rooftop Solar to New Net Plus Tariff Structure - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSWRwV21oX0wtZUVBaU8xOElORnRmaTlFSVNiU1FkQkhlak1zZEpaRFYxVVRRZTQydUJCNzM2VVFLMThsSVk3aExvZUtvbVZBMFN0eW5FN2JxX2JvdEdfMWRhY3BYcFlBVzV0M1g0UnM5UmtxRmtOcUZCc190UHBsTEMzX2NDeU1SdEwzTFlTSWluNUdhZ0tkaUhsckI?oc=5",
-      "summary": "Sri Lanka Shifts Rooftop Solar to New Net Plus Tariff Structure &nbsp;&nbsp; monetabrief.com",
-      "date": "Sat, 26 Sep 2026 07:00:00 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
+      "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
+      "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
+      "date": "Fri, 04 Dec 2026 04:38:48 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     },
     {
-      "title": "MonetaBrief Privacy Policy - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9pam9pcHVPblB0MjNZTFBhcnVYLVh2eGNXUGlqRThBS2MwU254WUFDYWR1QzZrdnpfVDZ4RU5UcXB6M1d5Q292QTZRRmJEVmtBSEppTVJ5aW81ajdWZGZJU1RfaG9ZaFU0?oc=5",
-      "summary": "MonetaBrief Privacy Policy &nbsp;&nbsp; monetabrief.com",
-      "date": "Sun, 20 Sep 2026 13:32:05 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
+      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
+      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
+      "date": "Fri, 04 Dec 2026 04:22:31 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     },
     {
-      "title": "Sri Lanka’s Rajapaksa Son Received $800K bribe From Airbus Deal: CIABOC - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQYzhfYkt0eHNTaURfWk5LbXZES0pPTUoxT1FWM3ctdkVXazU2blpzclprbnhXaGlMYjZSWlhUSzA4Um1ndS0tSW5vQTlPUjhoY0IyQjdRZkgzN0Q2S01QYlBRRVczd1dZeGd2TWs2SUdlbXY5ZkNUQWxBeWhaZG1ZdlVwbmxHYWFPem1vY24yMjBPeDVkcW9sUG9adlZ5WngtOVdB?oc=5",
-      "summary": "Sri Lanka’s Rajapaksa Son Received $800K bribe From Airbus Deal: CIABOC &nbsp;&nbsp; monetabrief.com",
-      "date": "Fri, 04 Sep 2026 07:00:00 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+      "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
+      "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+      "date": "Fri, 04 Dec 2026 03:39:36 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4dd7/live/64b2f960-efa1-11f1-b217-e5f31e8aed83.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     },
     {
-      "title": "Main Categories - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE93cUFrcW5IV2FoN090WDRIdDVLTEZ1T29KWkk3ZlZjQTNjSW4zSjV4T3lpUHVzTzFZaVRzSDFWRF9TQUI2WF9OVUdSZnRCNDg?oc=5",
-      "summary": "Main Categories &nbsp;&nbsp; monetabrief.com",
-      "date": "Fri, 17 Jul 2026 09:13:59 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief"
+      "title": "Number of billionaires hits record high, banking giant says",
+      "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
+      "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+      "date": "Fri, 04 Dec 2026 01:51:56 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13f2/live/8c8ff0b0-ef7d-11f1-9a02-21b7fa3f7630.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Carney abandons 2030 climate target as his major projects bill advances",
+      "link": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+      "summary": "Carney says previous climate goals don't meet current challenges facing Canada, while Bill C-39, which speeds major projects approvals, clears a key House of Commons vote.",
+      "date": "Fri, 04 Dec 2026 01:41:18 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28e8/live/0562ea60-ef65-11f1-8d3a-df41663ad6e4.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     }
   ]
 }
