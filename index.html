@@ -96,6 +96,13 @@
       gap: 12px;
     }
 
+    .brand-block {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+    }
+
     .header-banner-link {
       display: inline-block;
     }
@@ -539,10 +546,12 @@
   <!-- Masthead -->
   <header class="masthead">
     <div class="container masthead-inner">
-      <a class="header-banner-link" href="./">
-        <img class="header-banner" src="w.svg" alt="LankaPress — Sri Lanka News &amp; Current Affairs Portal" />
-      </a>
-      <div class="masthead-tagline">Sri Lanka News &amp; Current Affairs Portal</div>
+      <div class="brand-block">
+        <a class="header-banner-link" href="./">
+          <img class="header-banner" src="w.svg" alt="LankaPress — Sri Lanka News &amp; Current Affairs Portal" />
+        </a>
+        <div class="masthead-tagline">Sri Lanka News &amp; Current Affairs Portal</div>
+      </div>
     </div>
   </header>
 
