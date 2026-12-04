@@ -1,14 +1,84 @@
 {
-  "updatedAt": "2026-12-04T08:00:36.919Z",
+  "updatedAt": "2026-12-04T09:44:30.114Z",
   "articles": [
     {
-      "title": "Patients severely inconvenienced as doctors strike in three provinces",
-      "link": "https://www.newswire.lk/2026/12/04/patients-severely-inconvenienced-as-doctors-strike-in-three-provinces/",
-      "summary": "By Newswire Editorial Patients were severely inconvenienced today (04) as hospital services were disrupted due to a token strike launched Continue Reading The post Patients severely inconvenienced as doctors...",
-      "date": "Fri, 04 Dec 2026 07:35:42 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Doctors-strike.jpg",
+      "title": "Vijay’s minister meets Sri Lankan Speaker",
+      "link": "https://www.newswire.lk/2026/12/04/vijays-minister-meets-sri-lankan-speaker/",
+      "summary": "By Newswire Editorial Tamil Nadu Minister for Minorities Welfare A.M. Shahjahan, who is currently on a visit to Sri Lanka, Continue Reading The post Vijay’s minister meets Sri Lankan Speaker appeared first o...",
+      "date": "Fri, 04 Dec 2026 09:31:03 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Tamil-Nadu-minister-Speaker.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "100 electric buses to be introduced in Sri Lanka under Chinese grant",
+      "link": "https://www.newswire.lk/2026/12/04/100-electric-buses-to-be-introduced-in-sri-lanka-under-chinese-grant/",
+      "summary": "By Newswire Editorial Sri Lanka plans to introduce 100 electric buses into service under a grant from the Chinese government, Continue Reading The post 100 electric buses to be introduced in Sri Lanka under ...",
+      "date": "Fri, 04 Dec 2026 09:15:03 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/01/China-electric-bus.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Browns Investments to acquire three tea companies in Argentina and US in US$ 15 million deal",
+      "link": "https://www.newswire.lk/2026/12/04/browns-investments-to-acquire-three-tea-companies-in-argentina-and-us-in-us-15-million-deal/",
+      "summary": "By Newswire Editorial Browns Investments PLC has entered into an agreement to acquire the entire issued share capital of three Continue Reading The post Browns Investments to acquire three tea companies in A...",
+      "date": "Fri, 04 Dec 2026 08:55:40 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Browns-Finlays.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s Lankem Developments plans rights issue to fund Kotagala acquisition",
+      "link": "https://economynext.com/sri-lankas-lankem-developments-plans-rights-issue-to-fund-kotagala-acquisition-292046/",
+      "summary": "Plans to acquire a 51.43 percent controlling stake in Kotagala Plantations PLC from its parent company",
+      "date": "Fri, 04 Dec 2026 08:45:03 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "SLC mourns passing of veteran cricket administrator Janaka Pathirana",
+      "link": "https://www.newswire.lk/2026/12/04/slc-mourns-passing-of-veteran-cricket-administrator-janaka-pathirana/",
+      "summary": "By Newswire Editorial Sri Lanka Cricket (SLC) has expressed its deepest condolences over the passing of veteran cricket administrator Janaka Continue Reading The post SLC mourns passing of veteran cricket ad...",
+      "date": "Fri, 04 Dec 2026 08:28:53 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Janaka-Pathirana.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Thunderstorm warning issued for 13 districts",
+      "link": "https://www.newswire.lk/2026/12/04/thunderstorm-warning-issued-for-13-districts/",
+      "summary": "By Newswire Editorial The Department of Meteorology has issued an Amber warning for severe lightning and thundershowers in several areas Continue Reading The post Thunderstorm warning issued for 13 districts...",
+      "date": "Fri, 04 Dec 2026 08:15:53 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-thunderstorm.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Train services to Badulla expected to resume by January 15",
+      "link": "https://www.newswire.lk/2026/12/04/train-services-to-badulla-expected-to-resume-by-january-15/",
+      "summary": "By Newswire Editorial Plans are underway to restore train services to Badulla by January 15, 2027, following repairs to the Continue Reading The post Train services to Badulla expected to resume by January 1...",
+      "date": "Fri, 04 Dec 2026 08:05:42 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Train-service.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka targets $250 daily tourist spend by 2030 as shopping outlays drop",
+      "link": "https://economynext.com/sri-lanka-targets-250-daily-tourist-spend-by-2030-as-shopping-outlays-drop-292021/",
+      "summary": "Rupee earnings appear higher because the dollar rose from around 160–170 rupees to 330 rupees, the country still needs",
+      "date": "Fri, 04 Dec 2026 08:00:59 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -19,56 +89,6 @@
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Wasantha Samarasinghe expresses regret over remarks on elephants",
-      "link": "https://www.newswire.lk/2026/12/04/wasantha-samarasinghe-expresses-regret-over-remarks-on-elephants/",
-      "summary": "By Newswire Editorial Minister Wasantha Samarasinghe has issued a clarification and expressed regret over his remarks concerning elephants during a Continue Reading The post Wasantha Samarasinghe expresses r...",
-      "date": "Fri, 04 Dec 2026 07:15:17 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Wasantha-Samaraisnghe.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Woman accused of attacking Kaduwela Mayor further remanded",
-      "link": "https://www.newswire.lk/2026/12/04/woman-accused-of-attacking-kaduwela-mayor-further-remanded/",
-      "summary": "By Newswire Editorial The female suspect arrested in connection with the attack on Kaduwela Mayor Ranjan Jayalal has been further Continue Reading The post Woman accused of attacking Kaduwela Mayor further r...",
-      "date": "Fri, 04 Dec 2026 06:31:57 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ranjan-Jayalala-attack-1.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "12-hour water cut in several areas from 8.00 pm today",
-      "link": "https://www.newswire.lk/2026/12/04/12-hour-water-cut-in-several-areas-from-8-00-pm-today/",
-      "summary": "By Newswire Editorial The National Water Supply and Drainage Board (NWSDB) has announced a 12-hour water cut in several areas Continue Reading The post 12-hour water cut in several areas from 8.00 pm today a...",
-      "date": "Fri, 04 Dec 2026 06:23:06 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/09/1571399672-18-hour-water-cut-for-Colombo-tomorrow-L.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "SJB TU Leader Ananda Palitha further remanded until December 11",
-      "link": "https://www.newswire.lk/2026/12/04/sjb-tu-leader-ananda-palitha-further-remanded-until-december-11/",
-      "summary": "By Newswire Editorial Samagi Jana Balawegaya (SJB) Trade Union Leader Ananda Palitha, who was arrested in connection with an alleged Continue Reading The post SJB TU Leader Ananda Palitha further remanded un...",
-      "date": "Fri, 04 Dec 2026 06:20:12 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/11/Ananda-Palithaa.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Rs. 1.8 billion in revenue but no firefighting unit: Sajith questions Kaduwela MC",
-      "link": "https://www.newswire.lk/2026/12/04/rs-1-8-billion-in-revenue-but-no-firefighting-unit-sajith-questions-kaduwela-mc/",
-      "summary": "By Newswire Editorial Opposition Leader Sajith Premadasa has questioned the failure of the Kaduwela Municipal Council to establish its own Continue Reading The post Rs. 1.8 billion in revenue but no firefigh...",
-      "date": "Fri, 04 Dec 2026 05:46:58 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ranjan-Jayalal-Sajith.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
       "category": "sri-lanka"
     },
     {
@@ -92,6 +112,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series - Yahoo Sports",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZ0dJTDZ4NDlwa3JRbkxlSEtjczdxMW4yOVJJVTVkaHpsQlRCUUJCbXRuZENhQl94WXRSVnVJbGFLM25xbV9OV2N1MTN2NnJSQzV6c0RUQ1ZqUHhJZ0hKVzNxWnAyRm9XSmZyd3dYenlYOW9ER0o0eWdYeldiLVRmVHNEUGs3VHlkRVNJQVhmVy1rUQ?oc=5",
+      "summary": "Ishan Kishan ahead of Shreyas Iyer: India to field wicket-keeper batter at No. 4 in upcoming Sri Lanka ODI series & & Yahoo Sports",
+      "date": "Fri, 04 Dec 2026 04:34:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Sri Lanka delays property tax to build 75,000-home valuation database",
       "link": "https://economynext.com/sri-lanka-delays-property-tax-to-build-75000-home-valuation-database-291987/",
       "summary": "Excludes primary residences",
@@ -102,23 +132,23 @@
       "category": "sri-lanka"
     },
     {
-      "title": "IMF warns Sri Lanka central bank must stay ready to hike rates as inflation hits 9.4-pct",
-      "link": "https://economynext.com/imf-warns-sri-lanka-central-bank-must-stay-ready-to-hike-rates-as-inflation-hits-9-4-pct-291975/",
-      "summary": "Headline inflation climbed to 9.4 percent in November",
-      "date": "Fri, 04 Dec 2026 04:01:21 +0000",
+      "title": "Public meetings in Sri Lanka: Two years of JVP/NPP rule—the way forward for the working class against government attacks - World Socialist Web Site",
+      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1OZWRqRzdrTTlZYlpHdzJVMnNYcWU5QXEwMEpGdXdrNGxORUtYT2hEY1puUndHN3kySEUtQTRJcmdPc0owemEzbWRySHFnNE9QWW9Cb2dEdVVyWWtxWTQ5ejhUWXB6RXBr?oc=5",
+      "summary": "Public meetings in Sri Lanka: Two years of JVP/NPP rule—the way forward for the working class against government attacks & & World Socialist Web Site",
+      "date": "Fri, 04 Dec 2026 04:29:28 GMT",
       "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka rupee at 332.85/95 to US dollar spot, bond yields steady",
-      "link": "https://economynext.com/sri-lanka-rupee-at-332-85-95-to-us-dollar-spot-bond-yields-steady-291976/",
-      "summary": "Bond yields were broadly steady, dealers said.",
-      "date": "Fri, 04 Dec 2026 03:48:29 +0000",
+      "title": "Sri Lanka secures $340 mn IMF tranche after seventh EFF review - Fibre2Fashion",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc3dlUGFfcGt3RHpVdUw3eGxta0U1QjVoTlc5anBjeXMwNnVnaFNlSmsyR3hSTFVnWjhBOTNUa2JydmxsSVRZYnJGemx5eWwzVE9XQUNOdTRkaGtUdEFGR0hFdkRhMHZnZFphbUw2NDRnWkUwdUVpMVg5ZTlZdjM0V2VORGg3UU5zTVFWS0RFMUNlY1o2NTdXRHJjR01PQndKSzlsWDFHUmZMZTNnQjBxTzBJdkhfaTE5dHc1T3hyVDhELTVpeUNDcUpXSEU?oc=5",
+      "summary": "Sri Lanka secures $340 mn IMF tranche after seventh EFF review & & Fibre2Fashion",
+      "date": "Fri, 04 Dec 2026 03:26:13 GMT",
       "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -152,34 +182,74 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Case against businessman Mohamed Ibrahim and two sons for withholding Easter attack info",
-      "link": "http://island.lk/case-against-businessman-mohamed-ibrahim-and-two-sons-for-withholding-easter-attack-info/",
-      "summary": "The Colombo High Court yesterday fixed 16 Feb,, 2027 for further hearing of a case against Dematagoda-based businessman Mohamed Ibrahim and two of his sons, who are accused of withholding information about t...",
-      "date": "Fri, 04 Dec 2026 00:04:25 +0000",
+      "title": "Philippine VP Sara Duterte testifies at impeachment trial",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/philippine-vp-sara-duterte-testifies-at-impeachment-trial?traffic_source=rss",
+      "summary": "Protesters gathered outside the Senate demanding Philippine Vice President's conviction.",
+      "date": "Fri, 04 Dec 2026 09:23:45 +0000",
       "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
-      "title": "Negombo HC orders suspension of transactions involving property allegedly acquired with drug money",
-      "link": "http://island.lk/negombo-hc-orders-suspension-of-transactions-involving-property-allegedly-acquired-with-drug-money/",
-      "summary": "The Negombo High Court has ordered a six-month suspension of transactions involving a property allegedly acquired by an organised criminal gang member using proceeds from drug trafficking. According to the P...",
-      "date": "Fri, 04 Dec 2026 00:01:23 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
+      "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+      "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+      "summary": "A key research facility in the closed town of Sarov has reported an accident, but local officials say there is no cause for concern.",
+      "date": "Fri, 04 Dec 2026 09:21:24 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d797/live/d1c5b040-efbc-11f1-a716-1bf9cf1a0445.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     },
     {
-      "title": "Education reform: Where we went wrong and the way forward",
-      "link": "http://island.lk/education-reform-where-we-went-wrong-and-the-way-forward/",
-      "summary": "Challenges facing school, higher and technical education in Sri Lanka and changes required By Professor Ranjith Bandara The success of education reform cannot be judged simply by whether new curricula have b...",
-      "date": "Thu, 03 Dec 2026 23:55:13 +0000",
+      "title": "Man rescued from railway tracks seconds before train passes in Vietnam",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/4-12-clip-vietnam-train?traffic_source=rss",
+      "summary": "A man in Vietnam risked his life to pull an unconscious motorcyclist from railway tracks seconds before a train passed.",
+      "date": "Fri, 04 Dec 2026 09:09:47 +0000",
       "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israel and Hamas urged to remove obstacles to aid as storms batter Gaza",
+      "link": "https://www.aljazeera.com/news/2026/12/4/israel-and-hamas-urged-to-remove-obstacles-to-aid-as-storms-batter-gaza?traffic_source=rss",
+      "summary": "UN says Israeli restrictions hampering relief efforts. Board of Peace reports allegations against Hamas.",
+      "date": "Fri, 04 Dec 2026 09:09:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Five staff killed in fire ‘incident’ at Russian nuclear research centre",
+      "link": "https://www.aljazeera.com/news/2026/12/4/five-staff-killed-in-incident-at-russian-nuclear-research-centre?traffic_source=rss",
+      "summary": "Emergency services say radiation levels are within normal range after incident.",
+      "date": "Fri, 04 Dec 2026 08:54:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "David Beckham backs Mauricio Pochettino to revive Manchester United",
+      "link": "https://www.aljazeera.com/sports/2026/12/4/david-beckham-backs-mauricio-pochettino-to-revive-manchester-united?traffic_source=rss",
+      "summary": "Former Man United star David Beckham backs ex-USA coach Mauricio Pochettino to flip the fortunes of Premier League club.",
+      "date": "Fri, 04 Dec 2026 08:28:11 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Global number of billionaires passes 3,000 for first time, Swiss bank finds",
+      "link": "https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss",
+      "summary": "World's billionaires command nearly& $20 trillion& between them,& according to annual wealth report by UBS.",
+      "date": "Fri, 04 Dec 2026 08:22:12 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
@@ -212,36 +282,6 @@
       "category": "international"
     },
     {
-      "title": "Israeli settlers want to rid the Holy Land of Christians",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/israeli-settlers-want-to-rid-the-holy-land-of-christians?traffic_source=rss",
-      "summary": "Backed by the Israeli state and emboldened by international inaction, settlers have turned their attention to churches.",
-      "date": "Fri, 04 Dec 2026 06:48:59 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "The Gambia’s Barrow seeks re-election on a broken promise",
-      "link": "https://www.aljazeera.com/opinions/2026/12/4/the-gambias-barrow-seeks-re-election-on-a-broken-promise?traffic_source=rss",
-      "summary": "The president is seeking a third term under the constitution he repeatedly pledged to replace.",
-      "date": "Fri, 04 Dec 2026 06:47:39 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Quail farming becoming a lifeline for families in Gaza Strip",
-      "link": "https://www.aljazeera.com/news/2026/12/4/quail-farming-grows-as-lifeline-for-families-in-gaza-strip?traffic_source=rss",
-      "summary": "Gaza quail breeders are rebuilding their flocks to feed their families and make a living.",
-      "date": "Fri, 04 Dec 2026 06:14:51 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
       "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
       "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss its 2030 emissions ta...",
@@ -252,51 +292,11 @@
       "category": "international"
     },
     {
-      "title": "Why is the UK delaying a decision on Rosebank oil until 2027?",
-      "link": "https://www.aljazeera.com/news/2026/12/4/why-is-burnham-pushing-a-call-on-uks-rosebank-oil-field-back-to-2027?traffic_source=rss",
-      "summary": "UK pushes Rosebank oilfield decision to next year as Labour MPs split over climate, jobs and energy security.",
-      "date": "Fri, 04 Dec 2026 05:24:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war",
-      "link": "https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war?traffic_source=rss",
-      "summary": "The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow.",
-      "date": "Fri, 04 Dec 2026 05:22:45 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Venezuela’s Rodriguez asks for unity as Edmundo returns from exile",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/venezuelas-rodriguez-asks-for-unity-as-edmundo-returns-from-exile?traffic_source=rss",
-      "summary": "Venezuelan opposition leader Edmundo Gonzalez received a hero’s welcome after two years in exile.",
-      "date": "Fri, 04 Dec 2026 05:12:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Hong Kong influencer Abby Choi's ex-husband and in-laws convicted of her murder",
       "link": "https://www.bbc.co.uk/news/articles/ckm2my74gn6ro?at_medium=RSS&at_campaign=rss",
       "summary": "The case sent shockwaves through Hong Kong due to Choi's prominence and the grisly nature of her death.",
       "date": "Fri, 04 Dec 2026 04:38:48 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c48f/live/251f4960-eefd-11f1-a5b4-fff2d6983830.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Exiled opposition leader Edmundo González returns to Venezuela",
-      "link": "https://www.bbc.co.uk/news/articles/c3702117kdj5o?at_medium=RSS&at_campaign=rss",
-      "summary": "He is seen by many as the rightful winner of disputed 2024 elections, which were claimed by Nicolás Maduro.",
-      "date": "Fri, 04 Dec 2026 04:22:31 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3b65/live/158f41d0-ef9d-11f1-9475-63e4841fc6c1.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
