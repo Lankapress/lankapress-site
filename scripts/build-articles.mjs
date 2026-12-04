@@ -70,6 +70,12 @@ function makeSlug(item) {
   return base || 'story';
 }
 
+function toIsoDate(dateStr) {
+  if (!dateStr) return new Date().toISOString();
+  const d = new Date(dateStr);
+  return Number.isNaN(d.getTime()) ? new Date().toISOString() : d.toISOString();
+}
+
 function formatDate(dateStr) {
   if (!dateStr) return '';
   const d = new Date(dateStr);
@@ -101,10 +107,12 @@ function toAbsoluteUrl(path) {
 }
 
 function renderArticleHtml(item, slug) {
-  const pageUrl = `${SITE_URL.replace(/\/+$/, '')}/articles/${slug}.html`;
+  const baseSite = SITE_URL.replace(/\/+$/, '');
+  const pageUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'Lankapress Report');
   const summary = cleanText(item.summary || '').replace(/\*\*(.+?)\*\*/g, '$1');
   const sourceLabel = cleanText(item.sourceLabel || 'Lankapress');
+  const isoDate = toIsoDate(item.date);
   const dateText = formatDate(item.date);
 
   const allImages = [];
@@ -115,7 +123,9 @@ function renderArticleHtml(item, slug) {
     }
   }
 
-  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${SITE_URL.replace(/\/+$/, '')}/w.svg`;
+  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${baseSite}/w.svg`;
+  const absoluteImages = allImages.map((src) => toAbsoluteUrl(src)).filter(Boolean);
+
   const imagesHtml = allImages
     .map((src) => toRelativeFromArticles(src))
     .filter(Boolean)
@@ -127,6 +137,30 @@ function renderArticleHtml(item, slug) {
   const encodedUrl = encodeURIComponent(pageUrl);
   const encodedTitle = encodeURIComponent(title);
 
+  const newsSchema = {
+    '@context': 'https://schema.org',
+    '@type': 'NewsArticle',
+    headline: title,
+    description: summary,
+    datePublished: isoDate,
+    dateModified: isoDate,
+    mainEntityOfPage: {
+      '@type': 'WebPage',
+      '@id': pageUrl
+    },
+    image: absoluteImages.length ? absoluteImages : [ogImage],
+    author: {
+      '@type': 'Organization',
+      name: sourceLabel
+    },
+    publisher: {
+      '@type': 'NewsMediaOrganization',
+      name: 'Lankapress',
+      url: `${baseSite}/`
+    }
+  };
+  const safeSchemaJson = JSON.stringify(newsSchema, null, 2).replace(/</g, '\\u003c');
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -134,6 +168,8 @@ function renderArticleHtml(item, slug) {
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(title)} — Lankapress</title>
   <meta name="description" content="${escapeHtml(summary)}" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="${escapeHtml(pageUrl)}" />
 
   <!-- Open Graph / Facebook / WhatsApp -->
   <meta property="og:type" content="article" />
@@ -142,12 +178,18 @@ function renderArticleHtml(item, slug) {
   <meta property="og:description" content="${escapeHtml(summary)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
+  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />
 
   <!-- X / Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(title)}" />
   <meta name="twitter:description" content="${escapeHtml(summary)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+
+  <!-- NewsArticle Structured Data -->
+  <script type="application/ld+json">
+  ${safeSchemaJson}
+  </script>
 
   <style>
     :root {
@@ -293,7 +335,7 @@ function renderArticleHtml(item, slug) {
   <main class="container">
     <article class="article-card">
       <div class="article-header">
-        <div class="article-meta">${escapeHtml(sourceLabel)}${dateText ? ' &bull; ' + escapeHtml(dateText) : ''}</div>
+        <div class="article-meta">${escapeHtml(sourceLabel)}${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}</div>
         <h1>${escapeHtml(title)}</h1>
       </div>
 
@@ -323,30 +365,50 @@ function renderArticleHtml(item, slug) {
 `;
 }
 
+function buildSitemap(entries) {
+  const baseSite = SITE_URL.replace(/\/+$/, '');
+  const nowIso = new Date().toISOString();
+
+  const urls = [
+    `  <url>\n    <loc>${escapeHtml(baseSite + '/')}</loc>\n    <lastmod>${nowIso}</lastmod>\n    <changefreq>hourly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+    ...entries.map(
+      (e) =>
+        `  <url>\n    <loc>${escapeHtml(e.url)}</loc>\n    <lastmod>${escapeHtml(e.lastmod)}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`
+    )
+  ];
+
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`;
+}
+
 function run() {
-  if (!existsSync('my-news.json')) {
-    console.log('No my-news.json found; skipping article build.');
-    return;
+  const baseSite = SITE_URL.replace(/\/+$/, '');
+  const sitemapEntries = [];
+
+  if (existsSync('my-news.json')) {
+    const list = JSON.parse(readFileSync('my-news.json', 'utf8'));
+    if (!Array.isArray(list)) {
+      throw new Error('my-news.json must be a JSON array');
+    }
+
+    mkdirSync('articles', { recursive: true });
+
+    for (const item of list) {
+      if (!item || !item.title) continue;
+      const slug = makeSlug(item);
+      const outPath = `articles/${slug}.html`;
+      writeFileSync(outPath, renderArticleHtml(item, slug), 'utf8');
+      sitemapEntries.push({
+        url: `${baseSite}/articles/${slug}.html`,
+        lastmod: toIsoDate(item.date)
+      });
+      console.log(`Built ${outPath}`);
+    }
+  } else {
+    console.log('No my-news.json found; building homepage-only sitemap.');
   }
 
-  const list = JSON.parse(readFileSync('my-news.json', 'utf8'));
-  if (!Array.isArray(list)) {
-    throw new Error('my-news.json must be a JSON array');
-  }
-
-  mkdirSync('articles', { recursive: true });
-
-  let count = 0;
-  for (const item of list) {
-    if (!item || !item.title) continue;
-    const slug = makeSlug(item);
-    const outPath = `articles/${slug}.html`;
-    writeFileSync(outPath, renderArticleHtml(item, slug), 'utf8');
-    count += 1;
-    console.log(`Built ${outPath}`);
-  }
-
-  console.log(`Generated ${count} article page(s).`);
+  writeFileSync('sitemap.xml', buildSitemap(sitemapEntries), 'utf8');
+  console.log(`Generated ${sitemapEntries.length} article page(s) and sitemap.xml`);
 }
 
 run();
