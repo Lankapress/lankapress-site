@@ -1001,7 +1001,9 @@
             images: Array.isArray(item.images) ? item.images : [],
             pinned: Boolean(item.pinned),
             source: 'lankapress.com',
-            sourceLabel: item.sourceLabel || 'Lankapress Exclusive',
+            sourceLabel: (!item.sourceLabel || /^lankapress\s+exclusive$/i.test(String(item.sourceLabel).trim()))
+              ? 'Lankapress'
+              : item.sourceLabel,
             category: 'original'
           }));
       } catch {
