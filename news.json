@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T17:17:53.750Z",
+  "updatedAt": "2026-12-05T17:52:52.217Z",
   "articles": [
     {
       "title": "Vehicle import surcharge removal: Deputy Finance Minister responds to IMF commitment",
@@ -182,6 +182,56 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+      "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+      "date": "Sat, 05 Dec 2026 17:18:22 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
+      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
+      "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
+      "date": "Sat, 05 Dec 2026 17:15:37 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
+      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
+      "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
+      "date": "Sat, 05 Dec 2026 17:04:52 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
+      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
+      "summary": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
+      "date": "Sat, 05 Dec 2026 17:00:39 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
+      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
+      "summary": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
+      "date": "Sat, 05 Dec 2026 16:51:11 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Rare white lion cubs delight visitors at Pakistan zoo",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
       "summary": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
@@ -196,56 +246,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
       "summary": "ICE officers shoot and critically injure Texas man",
       "date": "Sat, 05 Dec 2026 16:22:01 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-      "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
-      "date": "Sat, 05 Dec 2026 15:39:33 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/76ff/live/e20020f0-f082-11f1-9b2c-21ae2dafa001.png",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Iran can’t hit US soil, but it can bomb US bases: Araghchi at Doha Forum",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/iran-cant-hit-us-soil-but-it-can-bomb-us-bases-araghchi-at-doha-forum?traffic_source=rss",
-      "summary": "Iranian Foreign Minister Abbas Araghchi says Iran targets US bases in neighbouring nations as it cannot strike US soil.",
-      "date": "Sat, 05 Dec 2026 15:33:49 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Iran’s Araghchi says US war goals have failed, urges negotiated solution",
-      "link": "https://www.aljazeera.com/news/2026/12/5/irans-araghchi-says-us-war-goals-have-failed-urges-negotiated-solution?traffic_source=rss",
-      "summary": "Foreign minister says Tehran has the right to defend itself by carrying out strikes on US targets in the region.",
-      "date": "Sat, 05 Dec 2026 15:20:01 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Chelsea beat Liverpool 3-0 as Caicedo shines, but Barcola sent off for Reds",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/chelsea-beat-liverpool-3-0-as-caicedo-shines-but-barcola-sent-off-for-reds?traffic_source=rss",
-      "summary": "Moises Caicedo, Emmanuel Emegha and Estevao Willian net for Blues in Premier League, but Reds' Bradley Barcola sent off.",
-      "date": "Sat, 05 Dec 2026 15:19:25 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "UK spy chief urges leaders to ‘act now’ to contain risks posed by AI",
-      "link": "https://www.aljazeera.com/news/2026/12/5/uk-spy-chief-urges-leaders-to-act-now-to-contain-risks-posed-by-ai?traffic_source=rss",
-      "summary": "Head of MI6, Blaise Metreweli, says that only a global effort can contain the dangers at stake.",
-      "date": "Sat, 05 Dec 2026 15:01:59 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",

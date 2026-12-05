@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-05T17:17:52.856Z</lastmod>
+    <lastmod>2026-12-05T17:52:50.996Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-cricket-bill-passed-bringing-major-overhaul-of-governance.html</loc>
+    <lastmod>2026-12-05T17:52:20.646Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/controversial-mp-dr-ramanathan-archchuna-resigns-kaushalya-narendran-in-line-to-.html</loc>
