@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:59:51.395Z",
+  "updatedAt": "2026-12-05T02:59:34.897Z",
   "articles": [
     {
       "title": "US F-16 fighter jet crashes near Strait of Hormuz, pilot rescued",
@@ -162,16 +162,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sanju Samson dropped for Sri Lanka T20Is; KL Rahul replaces Shreyas Iyer as ODI vice-captain | Cricket - Hindustan Times",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOellRM2NRanhKV3VOc2ktYVVOYTJRa2REQUxjSWtUWWdNOXBKRFRLdlVVZ1pwSTM5Z0ZlUWRJU0psOXdFOEp2SmhQMXdIamFGaUZCWkpVRnZmNDBBZ19wYjNvanZOU0w4blRxY050UUZaX3B6X2pUcWtTZC1vcGcwUm9Qak1OM1NCejdXSGU0ODhaQjlETTJZa3NsY294NFBGaWpNYm9JeE1oN1F0SWVibFgyd1Q0V2JSUERyUWZmdDd2Vk5Fbk8wTHNJVkxOajJ5ZmY5aFE2T2NYUzhmcElleU1PVW7SAeoBQVVfeXFMT2FxYVFfaVFfd09JNWI5WWNGYnFVd0EyelllS1daTVZRdGlDX2Fpb2Q1Qi1VZUZ3czZUMEN3UjF0clpCWkU5VTg2RGJFRjBHT1JiUXJuRG0wcWtaZE9maWFqMmtEOEwxMEZQOWx0aS0xQ2tmanBTbkNIeUNJR1lMeUxKYlU4WHFVYkNiR1pDN0h5YWVBN3ZUalRFMmFzSUdLQWF4YXFuRzlCamhWQkdCX0pOODkwTk9rT05HZEhwSmo0cmNFcWVwVEZDN09GRW9RZ09sZjl6SV9PYXg2dTRhMTlDTHJnWEpXQk93?oc=5",
-      "summary": "Sanju Samson dropped for Sri Lanka T20Is; KL Rahul replaces Shreyas Iyer as ODI vice-captain | Cricket & & Hindustan Times",
-      "date": "Fri, 04 Dec 2026 13:52:03 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka rupee closes at 332.95/333.10 to US dollar spot, bond yields steady",
       "link": "https://economynext.com/sri-lanka-rupee-closes-at-332-95-333-10-to-us-dollar-spot-bond-yields-steady-292083/",
       "summary": "Rupee weakened",
@@ -180,6 +170,46 @@
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka pushing farmers out of paddy fields via $88mn rice imports: MP",
+      "link": "https://economynext.com/sri-lanka-pushing-farmers-out-of-paddy-fields-via-88mn-rice-imports-mp-292054/",
+      "summary": "Namal Rajapaksa said state purchasing mechanism is failing and fertilizer does not reach farmers on time.",
+      "date": "Fri, 04 Dec 2026 10:53:10 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+      "date": "Sat, 05 Dec 2026 02:34:15 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "ICC hears testimony linking ex-Philippines president to death squads",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/icc-hears-testimony-linking-ex-philippines-president-to-death-squads?traffic_source=rss",
+      "summary": "A former UN investigator has told the ICC he didn’t believe Rodrigo Duterte’s denials about a death squad.",
+      "date": "Sat, 05 Dec 2026 02:27:54 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "US F-16 jet crashes near Strait of Hormuz, Trump says pilot ‘in good shape’",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape?traffic_source=rss",
+      "summary": "Investigation under way to determine whether the aircraft went down due to enemy fire or a technical malfunction.",
+      "date": "Sat, 05 Dec 2026 02:14:48 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Rights group urges probe into suspected Israeli looting of property in Gaza",
@@ -222,16 +252,6 @@
       "category": "international"
     },
     {
-      "title": "Four children among 23 migrants found dead after boat sinks off Tunisia",
-      "link": "https://www.aljazeera.com/news/2026/12/4/four-children-among-23-migrants-found-dead-after-boat-sinks-off-tunisia?traffic_source=rss",
-      "summary": "The accident is the latest deadly incident involving migrants attempting to cross the Mediterranean.",
-      "date": "Fri, 04 Dec 2026 23:02:12 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
       "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
@@ -242,31 +262,11 @@
       "category": "international"
     },
     {
-      "title": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/4/how-gukesh-dommaraju-is-inspiring-indias-next-chess?traffic_source=rss",
-      "summary": "How Gukesh Dommaraju is inspiring India’s next ‘chess superheroes’",
-      "date": "Fri, 04 Dec 2026 21:50:58 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
       "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
       "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
       "date": "Fri, 04 Dec 2026 21:14:42 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cdaa/live/282eaa60-effc-11f1-9413-21c989950c18.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-      "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-      "date": "Fri, 04 Dec 2026 21:13:36 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/82d3/live/a79b13e0-efea-11f1-94e8-f5fc2bd6120d.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
