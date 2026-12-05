@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T19:27:44.531Z",
+  "updatedAt": "2026-12-05T20:22:28.656Z",
   "articles": [
     {
       "title": "Vehicle import surcharge removal: Deputy Finance Minister responds to IMF commitment",
@@ -184,11 +184,71 @@
     {
       "title": "US military executes Fort Hood attacker by firing squad",
       "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-      "summary": "The execution, the first carried out by the US military since 1961, was been the subject of a years-long legal battle.",
-      "date": "Sat, 05 Dec 2026 19:27:04 GMT",
+      "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+      "date": "Sat, 05 Dec 2026 20:08:19 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Is Iran’s influence weakening in Iraq?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/5/is-irans-influence-weakening-in-iraq?traffic_source=rss",
+      "summary": "Drive for state control of oil and arms rises tension with Tehran.",
+      "date": "Sat, 05 Dec 2026 20:06:41 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Serbia’s next gov’t to stop arms exports to Israel, says student movement",
+      "link": "https://www.aljazeera.com/news/2026/12/5/serbias-next-govt-to-stop-arms-exports-to-israel-says-student-movement?traffic_source=rss",
+      "summary": "Student List members tell Palestinian ambassador they will advocate a policy classifying Israel’s Gaza war as genocide.",
+      "date": "Sat, 05 Dec 2026 19:56:43 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "December 6 deadline looms for Israel’s government: Where do things stand?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/december-6-deadline-looms-for-israels-government-where-do-things-stand?traffic_source=rss",
+      "summary": "Eisenkot is expected to tell Israel’s president he has a government. Ultra-Orthodox and Arab parties hold its fate.",
+      "date": "Sat, 05 Dec 2026 19:42:57 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Activists open spoof Ray-Ban store to demand Meta glasses ban",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/activists-open-spoof-ray-ban-store-to-demand-meta-glasses-ban-2?traffic_source=rss",
+      "summary": "Activist group Everyone Hates Elon took Al Jazeera inside its spoof Ray-Ban store, calling for a ban on Meta glasses.",
+      "date": "Sat, 05 Dec 2026 19:40:40 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Luigi Mangione says he’s ‘not a hero’ as he requests 25 year jail sentence",
+      "link": "https://www.aljazeera.com/news/2026/12/5/luigi-mangione-says-hes-not-a-hero-as-he-requests-25-year-jail-sentence?traffic_source=rss",
+      "summary": "Mangione, who fatally shot UnitedHealthcare CEO Brian Thompson, says popular admiration 'unwarranted and misplaced'.",
+      "date": "Sat, 05 Dec 2026 19:35:28 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Doha Forum 2026: Can global trust be rebuilt?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/doha-forum-2026-can-global-trust-be-rebuilt?traffic_source=rss",
+      "summary": "Nearly 7,000 delegates from 126 countries gather at the Doha Forum amid Middle East wars and tensions.",
+      "date": "Sat, 05 Dec 2026 19:34:10 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -197,6 +257,16 @@
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "date": "Sat, 05 Dec 2026 19:04:15 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Hezbollah says it is launching political movement to defend its existence",
+      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
+      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
+      "date": "Sat, 05 Dec 2026 18:55:01 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
@@ -212,81 +282,11 @@
       "category": "international"
     },
     {
-      "title": "Hezbollah chief vows political campaign to defend group’s ‘existence’",
-      "link": "https://www.aljazeera.com/news/2026/12/5/hezbollah-chief-vows-political-campaign-to-defend-groups?traffic_source=rss",
-      "summary": "Naim Qassem criticises government after explosives case referred to Judicial Council, says protests will continue.",
-      "date": "Sat, 05 Dec 2026 17:15:37 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Polls close in The Gambia as Adama Barrow seeks third term",
-      "link": "https://www.aljazeera.com/news/2026/12/5/polls-close-in-the-gambia-as-adama-barrow-seeks-third-term?traffic_source=rss",
-      "summary": "Economic hardship and stalled democratic reforms weigh on voters.",
-      "date": "Sat, 05 Dec 2026 17:04:52 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Stones thrown at Venezuelan opposition leader Machado’s convoy",
-      "link": "https://www.aljazeera.com/news/2026/12/5/stones-thrown-at-venezuelan-opposition-leader-machados-convoy?traffic_source=rss",
-      "summary": "The incident marks the first reported threat against the country's opposition since Machado's return in October.",
-      "date": "Sat, 05 Dec 2026 17:00:39 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Armed men kill at least 30 in village attacks in central Nigeria",
-      "link": "https://www.aljazeera.com/news/2026/12/5/armed-men-kill-at-least-30-in-village-attacks-in-central-nigeria?traffic_source=rss",
-      "summary": "Thousands reportedly flee their homes as renewed violence in Plateau State raises security concerns ahead of elections.",
-      "date": "Sat, 05 Dec 2026 16:51:11 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Rare white lion cubs delight visitors at Pakistan zoo",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/rare-white-lion-cubs-delight-visitors-at-pakistan-zoo?traffic_source=rss",
-      "summary": "Two rare two-month-old white lion cubs are captivating visitors at Peshawar Zoo in north-western Pakistan",
-      "date": "Sat, 05 Dec 2026 16:35:31 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "ICE officers shoot and critically injure Texas man",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/ice-officers-shoot-and-critically-injure-texas-man?traffic_source=rss",
-      "summary": "ICE officers shoot and critically injure Texas man",
-      "date": "Sat, 05 Dec 2026 16:22:01 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
       "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
       "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
       "date": "Sat, 05 Dec 2026 10:04:08 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "'There's no way to prepare': The Americans who have witnessed firing squad executions",
-      "link": "https://www.bbc.co.uk/news/articles/crp3eze24w1po?at_medium=RSS&at_campaign=rss",
-      "summary": "The Fort Hood attacker's death by firing squad, scheduled for Saturday, will be the first military firing squad execution since 1945.",
-      "date": "Sat, 05 Dec 2026 08:54:40 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4297/live/e9293c20-f011-11f1-b798-c3540079c0bd.png",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
