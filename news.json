@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-05T11:47:15.771Z",
+  "updatedAt": "2026-12-05T12:54:03.694Z",
   "articles": [
+    {
+      "title": "Will vehicle prices really drop if the surcharge is removed?",
+      "link": "https://www.newswire.lk/2026/12/05/will-vehicle-prices-really-drop-if-the-surcharge-is-removed/",
+      "summary": "Vehicle prices in Sri Lanka are unlikely to decline significantly even if the government removes the existing import surcharge, automotive Continue Reading The post Will vehicle prices really drop if the sur...",
+      "date": "Sat, 05 Dec 2026 12:49:16 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261205_204756_ChatGPT.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Japan Job Opportunities : Key announcement",
+      "link": "https://www.newswire.lk/2026/12/05/japan-job-opportunities-key-announcement/",
+      "summary": "The Sri Lanka Bureau of Foreign Employment (SLBFE) has announced an awareness and recruitment programme for employment opportunities in Japan’s Continue Reading The post Japan Job Opportunities : Key announc...",
+      "date": "Sat, 05 Dec 2026 11:48:16 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-05-at-13.03.49.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rs. 31.8 billion supplementary estimate approved by CoPF for development projects",
       "link": "https://www.newswire.lk/2026/12/05/rs-31-8-billion-supplementary-estimate-approved-by-copf-for-development-projects/",
@@ -37,26 +57,6 @@
       "summary": "Six spill gates of the Deduru Oya Reservoir have been opened by one foot each due to increased water inflows Continue Reading The post Six spill gates opened at Deduru Oya Reservoir appeared first on Newswire .",
       "date": "Sat, 05 Dec 2026 10:05:32 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Deduru_Oya_-spill-gates.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "US: Trump appoints UN ambassador Mike Waltz as press secretary",
-      "link": "https://www.newswire.lk/2026/12/05/us-trump-appoints-un-ambassador-mike-waltz-as-press-secretary/",
-      "summary": "US President Donald Trump has appointed a new White House press secretary after more than a month without one, with Continue Reading The post US: Trump appoints UN ambassador Mike Waltz as press secretary ap...",
-      "date": "Sat, 05 Dec 2026 10:02:01 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-05-153046.png",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "One lane reopened on Kandy–Mahiyanganaya road after rockfall",
-      "link": "https://www.newswire.lk/2026/12/05/one-lane-reopened-on-kandy-mahiyanganaya-road-after-rockfall/",
-      "summary": "One lane of the Kandy–Mahiyanganaya road has been reopened after falling rocks completely blocked the route near Kahathagolla Bridge in Continue Reading The post One lane reopened on Kandy–Mahiyanganaya road...",
-      "date": "Sat, 05 Dec 2026 09:59:00 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Kalani-News-1.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -182,6 +182,66 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Qatar’s PM says diplomacy requires courage not weakness at Doha Forum",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/qatars-pm-says-diplomacy-requires-courage-not-weakness-at-doha-forum?traffic_source=rss",
+      "summary": "Qatar’s prime minister has defended diplomacy as an act of courage, urging continued dialogue to resolve conflicts.",
+      "date": "Sat, 05 Dec 2026 12:44:30 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+      "link": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+      "summary": "The Saudi-led coalition said it intercepted and destroyed several drones launched by the Houthis towards the kingdom.",
+      "date": "Sat, 05 Dec 2026 12:31:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+      "date": "Sat, 05 Dec 2026 12:28:39 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "‘The public needs to know which voting records are AI’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/the-public-needs-to-know-which-voting-records-are?traffic_source=rss",
+      "summary": "‘The public needs to know which voting records are AI’",
+      "date": "Sat, 05 Dec 2026 12:06:30 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Reko Diq attack: Can Pakistan protect its biggest mining bet?",
+      "link": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+      "summary": "Pakistan’s security assurances under scrutiny after Baloch separatists stormed a camp at its biggest mining project.",
+      "date": "Sat, 05 Dec 2026 11:55:42 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "First snowfall of the season blankets Kashmir, bringing relief from smog",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-kashmir-first-snowfall-of-season-brings-relief-from-smog?traffic_source=rss",
+      "summary": "Snow has blanketed parts of Indian-administered Kashmir as northern areas see the season's first snowfall.",
+      "date": "Sat, 05 Dec 2026 11:54:55 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
       "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
       "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
@@ -192,73 +252,33 @@
       "category": "international"
     },
     {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "date": "Sat, 05 Dec 2026 11:20:56 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
+      "title": "US F-16 aircraft downed near Hormuz: What happened and how?",
+      "link": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+      "summary": "Conflicting reports emerge as US F-16 jet crashes near Iranian waters.",
+      "date": "Sat, 05 Dec 2026 11:29:30 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+      "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+      "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+      "date": "Sat, 05 Dec 2026 10:59:40 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/caf5/live/0e9cdfb0-f05e-11f1-99a1-253766e7ad8b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
     },
     {
-      "title": "Qatar PM calls for dialogue ‘to save lives’ in Middle East and beyond",
-      "link": "https://www.aljazeera.com/news/2026/12/5/qatar-pm-calls-for-dialogue-to-save-lives-in-middle-east-and-beyond?traffic_source=rss",
-      "summary": "Heads of government and ministers meet in Doha to discuss cooperation and reducing reliance on Washington in diplomacy.",
-      "date": "Sat, 05 Dec 2026 11:11:23 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Costs are high for Sudan’s voluntary food kitchens, but a lifeline for many",
-      "link": "https://www.aljazeera.com/features/2026/12/5/costs-are-high-for-sudans-voluntary-food-kitchens-but-a-lifeline-for-many?traffic_source=rss",
-      "summary": "Food kitchens have kept millions of families in Sudan fed as humanitarian support dwindles.",
-      "date": "Sat, 05 Dec 2026 11:08:45 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Gaza families face winter storms in fragile, flooded tents",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/5/gaza-families-face-winter-storms-in-fragile-flooded-tents?traffic_source=rss",
-      "summary": "Displaced families in Gaza are struggling to survive winter in fragile tents, with little food and no shelter.",
-      "date": "Sat, 05 Dec 2026 10:54:13 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "South Africa’s Pretorius becomes youngest to sweep Test, T20, and ODI 100s",
-      "link": "https://www.aljazeera.com/sports/2026/12/5/lhuan-dre-pretorius-south-africa-youngest-player-century-all-formats?traffic_source=rss",
-      "summary": "Lhuan-dre Pretorious of South Africa breaks record at 20 years of age to claim centuries in all cricket formats.",
-      "date": "Sat, 05 Dec 2026 10:44:10 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "What’s next for Lebanon; could Hezbollah clash with the government?",
-      "link": "https://www.aljazeera.com/news/2026/12/5/whats-next-for-lebanon-could-hezbollah-clash-with-the-government?traffic_source=rss",
-      "summary": "Protests continue to rage as government aims to disarm Iran-backed group - could it lead to a conflict?",
-      "date": "Sat, 05 Dec 2026 10:42:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Stopping war in Trump’s age of hard power | Episode 3",
-      "link": "https://www.aljazeera.com/video/the-art-of-negotiation/2026/12/5/stopping-war-in-trumps-age-of-hard-power-episode-3?traffic_source=rss",
-      "summary": "In an age of quick-fix peace deals, drone warfare and shifting powers, is the art of conflict negotiation dead?",
-      "date": "Sat, 05 Dec 2026 10:39:19 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
+      "title": "From 'Signalgate' to White House press secretary: Who is Trump's new spokesman Mike Waltz?",
+      "link": "https://www.bbc.co.uk/news/articles/cwvg2vqem094o?at_medium=RSS&at_campaign=rss",
+      "summary": "Waltz is set to take over in January, after the role was left vacant following Katie Zacharia's five-day tenure in October.",
+      "date": "Sat, 05 Dec 2026 10:04:08 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/220a/live/92bcbd50-f087-11f1-ba96-a9afcfe9c466.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
       "category": "international"
     },
     {
@@ -277,26 +297,6 @@
       "summary": "A lorry caught fire inside a highway tunnel in a southern province of China, according to state media.",
       "date": "Sat, 05 Dec 2026 06:05:38 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b9ca/live/5e135f40-f06f-11f1-b723-01dcedbb92b1.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
-      "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
-      "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
-      "date": "Sat, 05 Dec 2026 05:25:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf78/live/23adfa40-f06a-11f1-99a1-253766e7ad8b.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-      "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-      "date": "Sat, 05 Dec 2026 03:48:08 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a14b/live/671b5ce0-f05c-11f1-9d29-6f315bc15854.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
