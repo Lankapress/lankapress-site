@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-06T19:49:37.578Z",
+  "updatedAt": "2026-12-06T20:43:51.931Z",
   "articles": [
+    {
+      "title": "Sri Lanka eyes non-borrowing IMF monitoring after March EFF exit",
+      "link": "https://economynext.com/sri-lanka-eyes-non-borrowing-imf-monitoring-after-march-eff-exit-292113/",
+      "summary": "Sri Lanka does not plan to seek another borrowing program when its International Monetary Fund (IMF) Extended Fund Facil",
+      "date": "Sun, 06 Dec 2026 20:08:09 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rumesh Tharanga speaks of athletes’ struggles, leads by example with generous gesture",
       "link": "https://www.newswire.lk/2026/12/06/rumesh-tharanga-speaks-of-athletes-struggles-leads-by-example-with-generous-gesture/",
@@ -172,14 +182,24 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka Railways’ Rs1.2trn standard-gauge plan clashes with budget documents",
-      "link": "https://economynext.com/sri-lanka-railways-rs1-2trn-standard-gauge-plan-clashes-with-budget-documents-292057/",
-      "summary": "ECONOMYNEXT – Sri Lanka Railways’ planned 1.2 trillion rupee suburban rail electrification project faces scrutiny from lawmakers over a costly switch from broad gauge to standard gauge and a legal mismatch w...",
-      "date": "Fri, 04 Dec 2026 14:05:24 +0000",
+      "title": "Massive car bomb used in Pakistani mining camp attack, officials say",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
+      "summary": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
+      "date": "Sun, 06 Dec 2026 19:50:15 +0000",
       "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israel coalition live: Eisenkot reaches agreement to form new government",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/6/israel-coalition-live-eisenkot-reaches-agreement-to-form-new-government?traffic_source=rss",
+      "summary": "Gadi Eisenkot, leader of the centrist Yashar party, will now seek parliament's approval to unseat Benjamin Netanyahu.",
+      "date": "Sun, 06 Dec 2026 19:37:35 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Schumer’s victory: The Establishment Strikes Back",
@@ -192,9 +212,9 @@
       "category": "international"
     },
     {
-      "title": "Eisenkot secures agreement to form government in Israel",
+      "title": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
       "link": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel?traffic_source=rss",
-      "summary": "Gadi Eiskenkot had been tasked by Israel's President to form a new government after Israel's October election.",
+      "summary": "Gadi Eisenkot had been tasked by Israel's president to form a new government after the election in October.",
       "date": "Sun, 06 Dec 2026 19:28:45 +0000",
       "image": "",
       "source": "aljazeera.com",
@@ -222,33 +242,13 @@
       "category": "international"
     },
     {
-      "title": "Why are right-wing parties winning more votes in Europe?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/6/why-are-right-wing-parties-winning-more-votes-in-europe?traffic_source=rss",
-      "summary": "Vote share for right-wing parties is on the rise across the European Union.",
-      "date": "Sun, 06 Dec 2026 18:25:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
       "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
       "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
       "date": "Sun, 06 Dec 2026 18:02:44 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0f40/live/6929d060-f1a2-11f1-b840-d5fc1d3f36fd.jpg",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9d75/live/ac9cdcb0-f1b2-11f1-99a1-253766e7ad8b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Iran grants women motorcycle licences, requires hijab",
-      "link": "https://www.aljazeera.com/news/2026/12/6/iran-grants-women-motorcycle-licences-requires-hijab?traffic_source=rss",
-      "summary": "Female officers and instructors to train and test women for new licenses.",
-      "date": "Sun, 06 Dec 2026 18:00:11 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
