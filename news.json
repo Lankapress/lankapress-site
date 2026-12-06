@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-06T04:58:23.362Z",
+  "updatedAt": "2026-12-06T05:57:50.790Z",
   "articles": [
+    {
+      "title": "Low-pressure area near Sri Lanka: Very rough seas expected from Pottuvil to Galle",
+      "link": "https://www.newswire.lk/2026/12/06/low-pressure-area-near-sri-lanka-very-rough-seas-expected-from-pottuvil-to-galle/",
+      "summary": "The Department of Meteorology has warned of rough to very rough sea conditions along parts of Sri Lanka’s southern and Continue Reading The post Low-pressure area near Sri Lanka: Very rough seas expected fro...",
+      "date": "Sun, 06 Dec 2026 05:37:31 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4789.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Spill gates opened at Rajanganaya and Angamuwa reservoirs; residents warned",
+      "link": "https://www.newswire.lk/2026/12/06/spill-gates-opened-at-rajanganaya-and-angamuwa-reservoirs-residents-warned/",
+      "summary": "The Irrigation Department has increased the opening levels of spill gates at the Rajanganaya Reservoir and opened spill gates at Continue Reading The post Spill gates opened at Rajanganaya and Angamuwa reser...",
+      "date": "Sun, 06 Dec 2026 05:28:16 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4788.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rs. 600 million five-storey medical ward complex opened at Kalpitiya Base Hospital",
       "link": "https://www.newswire.lk/2026/12/06/rs-600-million-five-storey-medical-ward-complex-opened-at-kalpitiya-base-hospital/",
@@ -37,26 +57,6 @@
       "summary": "MP Jeevan Thondaman has urged Prime Minister and Minister of Education Dr. Harini Amarasuriya to take action against groups allegedly Continue Reading The post Pineapples to prevent pregnancy? Jeevan raises ...",
       "date": "Sun, 06 Dec 2026 04:14:22 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261205_221355_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka receives 1,500 WFP-donated water tanks ahead of anticipated El Niño impact",
-      "link": "https://www.newswire.lk/2026/12/06/sri-lanka-receives-1500-wfp-donated-water-tanks-ahead-of-anticipated-el-nino-impact/",
-      "summary": "Defence Secretary Air Vice Marshal Sampath Thuyacontha (Retd) received 1,500 water storage tanks donated by the World Food Programme (WFP), Continue Reading The post Sri Lanka receives 1,500 WFP-donated wate...",
-      "date": "Sun, 06 Dec 2026 04:03:01 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1b69e08c-ab26-4456-befe-dcc4d26019bc.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Anojan Sivarasa arrives in Sri Lanka following release in Saudi Arabia",
-      "link": "https://www.newswire.lk/2026/12/06/anojan-sivarasa-arrives-in-sri-lanka-following-release-in-saudi-arabia/",
-      "summary": "Sri Lankan national Anojan Sivarasa, who had been sentenced to death in Saudi Arabia, returned to the island this morning Continue Reading The post Anojan Sivarasa arrives in Sri Lanka following release in S...",
-      "date": "Sun, 06 Dec 2026 03:43:50 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4766.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -212,6 +212,16 @@
       "category": "international"
     },
     {
+      "title": "Surfer dies in shark attack in eastern Australia",
+      "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+      "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+      "date": "Sun, 06 Dec 2026 03:04:45 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
       "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
       "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
@@ -277,16 +287,6 @@
       "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
       "date": "Sat, 05 Dec 2026 19:04:15 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Hezbollah says it is launching political campaign to defend its existence",
-      "link": "https://www.bbc.co.uk/news/articles/cklyezl0e366o?at_medium=RSS&at_campaign=rss",
-      "summary": "It comes after days of protests by Hezbollah supporters, marking a significant escalation of political tensions in Lebanon.",
-      "date": "Sat, 05 Dec 2026 18:55:01 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/464a/live/ddbe78a0-f0cf-11f1-a094-5fdc692f3e33.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
