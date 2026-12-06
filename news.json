@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-06T05:57:50.790Z",
+  "updatedAt": "2026-12-06T07:07:14.670Z",
   "articles": [
+    {
+      "title": "“I once again seek forgiveness from the Muslim community for the mistake I made”",
+      "link": "https://www.newswire.lk/2026/12/06/i-once-again-seek-forgiveness-from-the-muslim-community-for-the-mistake-i-made/",
+      "summary": "Anojan Sivarasa, the Sri Lankan who previously faced a death sentence in Saudi Arabia over a social media comment, has Continue Reading The post “I once again seek forgiveness from the Muslim community for t...",
+      "date": "Sun, 06 Dec 2026 06:07:08 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261206-WA0028.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Low-pressure area near Sri Lanka: Very rough seas expected from Pottuvil to Galle",
       "link": "https://www.newswire.lk/2026/12/06/low-pressure-area-near-sri-lanka-very-rough-seas-expected-from-pottuvil-to-galle/",
@@ -47,16 +57,6 @@
       "summary": "Prime Minister Dr. Harini Amarasuriya visited the Jewels 2026 International Gem and Jewellery Trade Exhibition on December 5. Organised by Continue Reading The post Prime Minister visits Jewels 2026 Internat...",
       "date": "Sun, 06 Dec 2026 04:24:58 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4776.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Pineapples to prevent pregnancy? Jeevan raises alarm over false claims targeting schoolchildren",
-      "link": "https://www.newswire.lk/2026/12/06/pineapples-to-prevent-pregnancy-jeevan-raises-alarm-over-false-claims-targeting-schoolchildren/",
-      "summary": "MP Jeevan Thondaman has urged Prime Minister and Minister of Education Dr. Harini Amarasuriya to take action against groups allegedly Continue Reading The post Pineapples to prevent pregnancy? Jeevan raises ...",
-      "date": "Sun, 06 Dec 2026 04:14:22 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261205_221355_Editor-Lite.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -182,20 +182,60 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Albanian prosecutors probe former defence minister for corruption",
-      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
-      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
-      "date": "Sun, 06 Dec 2026 04:11:53 +0000",
+      "title": "Netanyahu’s embrace of the far right may bring his demise",
+      "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
+      "summary": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
+      "date": "Sun, 06 Dec 2026 07:00:36 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "Flash floods injure at least five, displace dozens in Portugal’s Azores",
-      "link": "https://www.aljazeera.com/news/2026/12/6/flash-floods-injure-at-least-five-displace-dozens-in-portugals-azores?traffic_source=rss",
-      "summary": "Floodwaters sweep away cars and inundate homes on Sao Miguel, the archipelago's largest island.",
-      "date": "Sun, 06 Dec 2026 03:40:01 +0000",
+      "title": "Children in war zones cannot wait for another anniversary",
+      "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
+      "summary": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
+      "date": "Sun, 06 Dec 2026 06:51:17 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
+      "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
+      "summary": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
+      "date": "Sun, 06 Dec 2026 06:17:58 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
+      "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
+      "date": "Sun, 06 Dec 2026 05:48:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
+      "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
+      "summary": "At least one dead and three others missing, the national emergency services say.",
+      "date": "Sun, 06 Dec 2026 05:45:29 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Albanian prosecutors probe former defence minister for corruption",
+      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
+      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
+      "date": "Sun, 06 Dec 2026 04:11:53 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -219,46 +259,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5257/live/73600020-f113-11f1-89b1-c5570cfb5faa.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Hegseth calls Fort Hood execution by firing squad ‘justice’",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/hegseth-calls-fort-hood-execution-by-firing-squad?traffic_source=rss",
-      "summary": "US Defense Secretary Pete Hegseth called the firing squad execution of Fort Hood gunman Nidal Hasan ‘justice’.",
-      "date": "Sun, 06 Dec 2026 02:51:02 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Israeli ultra-Orthodox leaders discuss Eisenkot’s coalition proposal",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israeli-ultra-orthodox-leaders-discuss-eisenkots-coalition-proposal?traffic_source=rss",
-      "summary": "Talks over military service exemptions continue as Eisenkot faces a deadline to form a new government.",
-      "date": "Sun, 06 Dec 2026 02:28:16 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Grenade injures Lebanese security forces during Hezbollah protests",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_grenade-injures-lebanese-security-forces-hezbollah-051226?traffic_source=rss",
-      "summary": "More than 80 Lebanese soldiers and security personnel have been injured in clashes in pro-Hezbollah protests.",
-      "date": "Sun, 06 Dec 2026 02:19:56 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Fears of another rebel takeover in DRC grow as fighting nears Uvira",
-      "link": "https://www.aljazeera.com/news/2026/12/6/fears-of-another-rebel-takeover-in-drc-grow-as-fighting-nears-uvira?traffic_source=rss",
-      "summary": "Renewed clashes force families from their homes with many fleeing to neighbouring Burundi.",
-      "date": "Sun, 06 Dec 2026 02:02:16 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
