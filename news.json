@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-06T07:22:25.201Z",
+  "updatedAt": "2026-12-06T07:42:57.076Z",
   "articles": [
+    {
+      "title": "73-year-old woman dies after being assaulted by son",
+      "link": "https://www.newswire.lk/2026/12/06/73-year-old-woman-dies-after-being-assaulted-by-son/",
+      "summary": "A 73-year-old woman has died after being assaulted by her son following a domestic dispute in the Kahawala area of Continue Reading The post 73-year-old woman dies after being assaulted by son appeared first...",
+      "date": "Sun, 06 Dec 2026 07:30:58 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/D834FFF5-5FB9-4695-9A3B-5B5766AB1039.png",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "“I once again seek forgiveness from the Muslim community for the mistake I made”",
       "link": "https://www.newswire.lk/2026/12/06/i-once-again-seek-forgiveness-from-the-muslim-community-for-the-mistake-i-made/",
@@ -47,16 +57,6 @@
       "summary": "Forty Sri Lankan women who had travelled to Kuwait for domestic work and subsequently faced various difficulties have been deported Continue Reading The post 40 Sri Lankan women deported from Kuwait over dom...",
       "date": "Sun, 06 Dec 2026 04:41:09 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/5F106EDA-6EFC-45C0-878B-E20141B4CEA6.png",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Prime Minister visits Jewels 2026 International Gem and Jewellery Exhibition",
-      "link": "https://www.newswire.lk/2026/12/06/prime-minister-visits-jewels-2026-international-gem-and-jewellery-exhibition/",
-      "summary": "Prime Minister Dr. Harini Amarasuriya visited the Jewels 2026 International Gem and Jewellery Trade Exhibition on December 5. Organised by Continue Reading The post Prime Minister visits Jewels 2026 Internat...",
-      "date": "Sun, 06 Dec 2026 04:24:58 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4776.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -182,6 +182,36 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
+      "date": "Sun, 06 Dec 2026 07:26:23 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Women’s World Cup: England lead European qualifiers as Iceland seal debut",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/womens-world-cup-england-lead-european-qualifiers-as-iceland-seal-debut?traffic_source=rss",
+      "summary": "European champions England beat Ukraine 3-0 while Ireland defeat Poland in front of a packed home crowd to seal a spot.",
+      "date": "Sun, 06 Dec 2026 07:15:07 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israeli settlers are targeting West Bank workers to cripple civilian life",
+      "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
+      "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
+      "date": "Sun, 06 Dec 2026 07:14:50 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Netanyahu’s embrace of the far right may bring his demise",
       "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
       "summary": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
@@ -204,7 +234,7 @@
     {
       "title": "Israel says it killed Hamas commander Nafez Sabih in Gaza attack",
       "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-      "summary": "Source at al-Shifa Hospital says at least four people killed in an air attack on a residential building in Gaza City.",
+      "summary": "A relative of Sabih confirmed to Al Jazeera that he was killed and said that a funeral procession would be held later.",
       "date": "Sun, 06 Dec 2026 06:17:58 +0000",
       "image": "",
       "source": "aljazeera.com",
@@ -216,26 +246,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
       "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
       "date": "Sun, 06 Dec 2026 05:48:16 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Heavy rains trigger floods and landslides in Ecuador as El Nino intensifies",
-      "link": "https://www.aljazeera.com/news/2026/12/6/heavy-rains-trigger-floods-and-landslides-in-ecuador-as-el-nino-intensifies?traffic_source=rss",
-      "summary": "At least one dead and three others missing, the national emergency services say.",
-      "date": "Sun, 06 Dec 2026 05:45:29 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Albanian prosecutors probe former defence minister for corruption",
-      "link": "https://www.aljazeera.com/news/2026/12/6/albanian-prosecutors-probe-former-defence-minister-for-corruption?traffic_source=rss",
-      "summary": "Prosecutors suspect that funds for a public event were channelled to Olta Xhacka's husband using fake invoices.",
-      "date": "Sun, 06 Dec 2026 04:11:53 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -277,16 +287,6 @@
       "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
       "date": "Sat, 05 Dec 2026 20:46:13 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-      "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-      "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
-      "date": "Sat, 05 Dec 2026 19:04:15 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a48e/live/d8a47b20-f03f-11f1-a03b-e1b9e12fea38.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
