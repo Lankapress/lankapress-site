@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-06T08:27:52.823Z",
+  "updatedAt": "2026-12-06T09:25:24.241Z",
   "articles": [
+    {
+      "title": "“Don’t ever act in a racist or religiously divisive manner”: FM Vijitha advises Anojan",
+      "link": "https://www.newswire.lk/2026/12/06/dont-ever-act-in-a-racist-or-religiously-divisive-manner-fm-vijitha-advises-anojan/",
+      "summary": "Foreign Minister Vijitha Herath has urged Anojan Sivarasa, who returned to Sri Lanka after being freed from a death sentence Continue Reading The post “Don’t ever act in a racist or religiously divisive mann...",
+      "date": "Sun, 06 Dec 2026 08:54:20 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261206-WA0072.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Heavy rain warning issued for several districts in Sri Lanka",
       "link": "https://www.newswire.lk/2026/12/06/heavy-rain-warning-issued-for-several-districts-in-sri-lanka/",
@@ -47,16 +57,6 @@
       "summary": "The Department of Meteorology has warned of rough to very rough sea conditions along parts of Sri Lanka’s southern and Continue Reading The post Low-pressure area near Sri Lanka: Very rough seas expected fro...",
       "date": "Sun, 06 Dec 2026 05:37:31 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4789.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Spill gates opened at Rajanganaya and Angamuwa reservoirs; residents warned",
-      "link": "https://www.newswire.lk/2026/12/06/spill-gates-opened-at-rajanganaya-and-angamuwa-reservoirs-residents-warned/",
-      "summary": "The Irrigation Department has increased the opening levels of spill gates at the Rajanganaya Reservoir and opened spill gates at Continue Reading The post Spill gates opened at Rajanganaya and Angamuwa reser...",
-      "date": "Sun, 06 Dec 2026 05:28:16 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_4788.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -145,7 +145,7 @@
       "title": "India squad for Sri Lanka T20 2026 series - full cricket team - Olympics",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWt6OF80Y2R4Wk5PRUtDeGN4NzVKWGFza3UzQ3Z2eDJVbmZuZXBjX3dEZzRjaTRJcWw5OGtweFU5QjJ6UkRjaVdFb1N1VnpZZGxERjRwaG1IRFlyb3NZRFd2NUs2Wnd6c1pmS0ljeW9ycGlRbDlIampJTTlGd281RXFJMXVpazFZZmlZ?oc=5",
       "summary": "India squad for Sri Lanka T20 2026 series - full cricket team & & Olympics",
-      "date": "Fri, 04 Dec 2026 14:26:00 GMT",
+      "date": "Fri, 04 Dec 2026 14:47:34 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -182,13 +182,63 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+      "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+      "summary": "Thousands are gathering in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+      "date": "Sun, 06 Dec 2026 09:12:23 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/faf1/live/bcfd03b0-f14d-11f1-9170-c12af563799c.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
       "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
       "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-      "date": "Sun, 06 Dec 2026 08:13:55 GMT",
+      "date": "Sun, 06 Dec 2026 09:08:08 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Witnesses describe ‘surreal’ near-silent execution of Fort Hood gunman",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/witnesses-describe-surreal-near-silent-execution-of-fort-hood-gunman?traffic_source=rss",
+      "summary": "Two journalists attended the execution of Fort Hood shooter Nidal Hasan, describing it as a 'surreal' near-silent event.",
+      "date": "Sun, 06 Dec 2026 09:03:59 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "‘They know it’s racist’: Netherlands’ Black Pete tradition on its way out",
+      "link": "https://www.aljazeera.com/features/2026/12/6/they-know-its-racist-netherlands-black-pete-tradition-on-its-way-out?traffic_source=rss",
+      "summary": "The racist depiction of St Nicholas's aide has long been a Dutch staple. That is now changing.",
+      "date": "Sun, 06 Dec 2026 08:28:15 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "David Benavidez stops Michal Cieslak to win WBC cruiserweight belt",
+      "link": "https://www.aljazeera.com/sports/2026/12/6/david-benavidez-stops-michal-cieslak-to-win-wbc-cruiserweight-belt?traffic_source=rss",
+      "summary": "The win, Benavidez's 27th by knockout, improves his professional career record to 33-0.",
+      "date": "Sun, 06 Dec 2026 08:14:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Mike Waltz says he’ll be a ‘blocker, tackler, fighter’ as White House press",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/mike-waltz-says-hell-be-a-blocker-tackler-fighter-as-white-house-press?traffic_source=rss",
+      "summary": "Mike Waltz says he will be a ‘fighter’ for President Donald Trump as he prepares to become new White House",
+      "date": "Sun, 06 Dec 2026 08:08:14 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -206,46 +256,6 @@
       "link": "https://www.aljazeera.com/features/2026/12/6/israeli-settlers-are-targeting-west-bank-workers-to-cripple-civilian-life?traffic_source=rss",
       "summary": "Settler pogroms on utility workers are affecting power and water services in the occupied West Bank.",
       "date": "Sun, 06 Dec 2026 07:14:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Netanyahu’s embrace of the far right may bring his demise",
-      "link": "https://www.aljazeera.com/opinions/2026/12/6/netanyahus-embrace-of-the-far-right-may-bring-his-demise?traffic_source=rss",
-      "summary": "The alliance with far-right parties helped him stay in power. It may now end his political career.",
-      "date": "Sun, 06 Dec 2026 07:00:36 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Children in war zones cannot wait for another anniversary",
-      "link": "https://www.aljazeera.com/opinions/2026/12/6/children-in-war-zones-cannot-wait-for-another-anniversary?traffic_source=rss",
-      "summary": "Urgent steps need to be taken by governments and the UN to protect children in conflict zones.",
-      "date": "Sun, 06 Dec 2026 06:51:17 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Israel says it kills Hamas commander Nafez Sabih in Gaza attack",
-      "link": "https://www.aljazeera.com/news/2026/12/6/israel-says-it-killed-hamas-commander-nafez-sabih-in-gaza-attack?traffic_source=rss",
-      "summary": "A relative of Sabih confirms to Al Jazeera that he was killed and says a funeral procession will be held.",
-      "date": "Sun, 06 Dec 2026 06:17:58 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Chavistas attack Machado convoy en route to Venezuelan shrine",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/aje-onl-nf_chavistas-attack-machado-convoy-venezuela-shrine-061226?traffic_source=rss",
-      "summary": "Pro-Maduro supporters have attacked a Venezuelan opposition convoy as it traveled on its ‘Pilgrimage of Hope’.",
-      "date": "Sun, 06 Dec 2026 05:48:16 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -277,16 +287,6 @@
       "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
       "date": "Sat, 05 Dec 2026 21:48:29 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02a6/live/12b78e20-f008-11f1-8975-399a36592ce4.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-      "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-      "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-      "date": "Sat, 05 Dec 2026 20:46:13 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/16da/live/a6fc9070-f0db-11f1-9e7a-2f3e6e7f1688.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
