@@ -1,22 +1,22 @@
 {
-  "updatedAt": "2026-12-06T08:07:37.173Z",
+  "updatedAt": "2026-12-06T08:26:46.265Z",
   "articles": [
+    {
+      "title": "Heavy rain warning issued for several districts in Sri Lanka",
+      "link": "https://www.newswire.lk/2026/12/06/heavy-rain-warning-issued-for-several-districts-in-sri-lanka/",
+      "summary": "The Department of Meteorology has issued an orange-level weather warning for heavy rainfall in several parts of the country, effective Continue Reading The post Heavy rain warning issued for several district...",
+      "date": "Sun, 06 Dec 2026 08:10:40 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/B2C8BABB-BF1E-459B-A996-82C22425F3C9.png",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka hosts maritime nuclear threat response exercise with Bangladesh",
       "link": "https://www.newswire.lk/2026/12/06/sri-lanka-hosts-maritime-nuclear-threat-response-exercise-with-bangladesh/",
       "summary": "A three-week international training exercise aimed at strengthening capabilities to detect and respond to radiological and nuclear threats at sea Continue Reading The post Sri Lanka hosts maritime nuclear th...",
       "date": "Sun, 06 Dec 2026 08:07:00 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261206_133317_WhatsApp.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Rs. 600 million five-storey hospital complex opened in Kalpitiya",
-      "link": "https://www.newswire.lk/2026/12/06/rs-600-million-five-storey-hospital-complex-opened-in-kalpitiya/",
-      "summary": "A new five-storey medical ward complex constructed at the Kalpitiya Base Hospital at a cost of Rs. 600 million was Continue Reading The post Rs. 600 million five-storey hospital complex opened in Kalpitiya a...",
-      "date": "Sun, 06 Dec 2026 08:01:27 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1-28.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -142,16 +142,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Into the misty peaks of Ceylon tea country - CNN",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTBYeVFuV0VrSHM3RWdUdmJRTWdqZW8xT2NoYmtaQ0U1ZGdLVTZIYTVYMmhUcVNNSDNtT0g0NzloQS1JX0U5T0ZZbnh3WGM2SXVWZUhRMVRZTDBKWXJIb2dtdW5SZlFWMWJ5YVF3bllhU2hCNDJZblIzM09NS01Say12TGxlWFdLMmhCMFZDTU1hVGc1QnAtVm5kV1JNajg3enZmakwtSW5ZVGh1VGRJTHZpY2Q0eHc3RWNuVw?oc=5",
-      "summary": "Into the misty peaks of Ceylon tea country & & CNN",
-      "date": "Fri, 04 Dec 2026 20:56:22 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "India squad for Sri Lanka T20 2026 series - full cricket team - Olympics",
       "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWt6OF80Y2R4Wk5PRUtDeGN4NzVKWGFza3UzQ3Z2eDJVbmZuZXBjX3dEZzRjaTRJcWw5OGtweFU5QjJ6UkRjaVdFb1N1VnpZZGxERjRwaG1IRFlyb3NZRFd2NUs2Wnd6c1pmS0ljeW9ycGlRbDlIampJTTlGd281RXFJMXVpazFZZmlZ?oc=5",
       "summary": "India squad for Sri Lanka T20 2026 series - full cricket team & & Olympics",
@@ -182,10 +172,20 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Israel says it targeted Hamas military chief in overnight Gaza strike",
+      "title": "Sri Lanka rupee closes at 332.95/333.10 to US dollar spot, bond yields steady",
+      "link": "https://economynext.com/sri-lanka-rupee-closes-at-332-95-333-10-to-us-dollar-spot-bond-yields-steady-292083/",
+      "summary": "Rupee weakened",
+      "date": "Fri, 04 Dec 2026 13:07:40 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
       "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-      "summary": "It is not clear if Nafiz Sabih, the fifth head of Hamas's military wing since the start of the Gaza war, was killed in the strike.",
-      "date": "Sun, 06 Dec 2026 07:26:23 GMT",
+      "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+      "date": "Sun, 06 Dec 2026 08:13:55 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/097e/live/2a050c00-f144-11f1-a241-ff45795296e4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
