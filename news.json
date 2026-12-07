@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T14:42:45.149Z",
+  "updatedAt": "2026-12-07T15:21:43.657Z",
   "articles": [
     {
       "title": "Travelling to Nuwara Eliya? Important advice for visitors",
@@ -9,6 +9,16 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261207_200006_Chrome.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years - Cricinfo",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPSVRwRFZETGczNjIycDJoaHJuYWN4UlhHTVJPbzhQdEZjOVZCRVUzYjl4a2FOWG1SZFR2SFFxb01CUXlBOTU0SlR6ZFVoYkRPWjJ5a2tXVzBndEZwMmJna2M1d3E4Z1BkbVE1WjNsN05TRWNjaUpoam5uLWNTM0dXLTl4algzT2plZTNRLWx5X29WZ0xLN2N1b21NdjZoZVVGbndqVUlxSkhOTzVBZEUwWVpzdmZnQ1JEZGM0M2xuVVJKVTJDR3VodE5vX03SAd4BQVVfeXFMTjk2V1JtWU1ocEgwQWFZRTNCa1NzYnAzbGh5MmdWX3A3cHBhN2lLM0g2ZEx6djk2STBaWFFLaUlpVXZxYUhJN0hnX0UwbWtyR05LMmtlc25JYjFtQ3E2NHVsQ2VkR3M4alc0bVBaamxDRGt5dDVGdVM4eTJPSDhwU3drODFlVkdMT1diNDlGbG5qc051OXFRVEdKeWVsVGppdzJlVkpZNHE1ZGpFVEtucHh0R2NUUzRQRmtLSjMwV2tvSVFfcDBVVEl2bzVCUXZfYjRCbDhHNW1ZdTk4RW9B?oc=5",
+      "summary": "Sri Lanka Cricket Bill to end sports ministers' influence on team selection after 53 years & & Cricinfo",
+      "date": "Mon, 07 Dec 2026 14:26:15 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -172,14 +182,54 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Imported dried chilli prices soar past Rs. 2,600",
-      "link": "http://island.lk/imported-dried-chilli-prices-soar-past-rs-2600/",
-      "summary": "Prices of imported dried chillies have surged by more than Rs. 1,000 a kilo at some markets over the past month, with retail prices now exceeding Rs. 2,600. According to the latest Weekly Economic Indicators...",
-      "date": "Mon, 07 Dec 2026 00:05:53 +0000",
+      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
+      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
+      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
+      "date": "Mon, 07 Dec 2026 15:21:07 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Ukraine’s Zelenskyy warns of Russian attacks on European financial systems",
+      "link": "https://www.aljazeera.com/news/2026/12/7/ukraines-zelenskyy-warns-of-russian-attacks-on-european-financial-systems?traffic_source=rss",
+      "summary": "Russia 'hates' the UK, Ukraine's President Zelenskyy tells British Prime Minister Andy Burnham in London.",
+      "date": "Mon, 07 Dec 2026 15:05:55 +0000",
       "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/unrwa-hopes-relationship-with-israeli-govt-improves-under-eisenkot?traffic_source=rss",
+      "summary": "UNRWA hopes relationship with Israeli gov’t improves under Eisenkot",
+      "date": "Mon, 07 Dec 2026 14:53:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "French billionaire Bollore slapped as he arrives at court for trial",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/french-billionaire-bollore-slapped-as-he-arrives-at-court-for-trial?traffic_source=rss",
+      "summary": "French billionaire Vincent Bollore was slapped as he arrived at court in Paris to face corruption charges.",
+      "date": "Mon, 07 Dec 2026 14:50:04 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Barcelona vs Man City: Champions League – Preview, team news, predictions",
+      "link": "https://www.aljazeera.com/sports/2026/12/7/barcelona-vs-man-city-champions-league-preview-team-news-predictions?traffic_source=rss",
+      "summary": "Barcelona take on Manchester City for only the seventh time in the Champions League, as Hansi Flick meets Enzo Maresca.",
+      "date": "Mon, 07 Dec 2026 14:47:23 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Iranians fear renewed attacks despite Israel’s leadership change",
@@ -202,61 +252,21 @@
       "category": "international"
     },
     {
-      "title": "Qatar Red Crescent: ‘Time is not in our favour’ getting aid to Sudan",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/qatar-red-crescent-time-is-not-in-our-favour-getting-aid-to-sudan?traffic_source=rss",
-      "summary": "At the Doha Forum, Qatar Red Crescent Society says they've overcome challenges to get medical aid to people in Sudan.",
-      "date": "Mon, 07 Dec 2026 14:21:37 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Iran refutes UN chief’s claim that NPT caps enrichment: Who’s right?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/iran-refutes-un-chiefs-claim-that-npt-caps-enrichment-whos-right?traffic_source=rss",
-      "summary": "The Nuclear Non-Proliferation Treaty (NPT) does not set a specific numerical percentage or limit on uranium enrichment.",
-      "date": "Mon, 07 Dec 2026 14:13:15 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "World facing ‘full-scale assault’ on humanitarian law warns UN chief",
-      "link": "https://www.aljazeera.com/news/2026/12/7/world-facing-full-scale-assault-on-humanitarian-law-warns-un-chief?traffic_source=rss",
-      "summary": "From Gaza to Ukraine, Guterres decries disregard for laws safeguarding civilians in conflicts worldwide.",
-      "date": "Mon, 07 Dec 2026 14:09:42 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Why has Israel’s Eisenkot not named members of his government?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/why-has-israels-eisenkot-not-named-members-of-his-government?traffic_source=rss",
-      "summary": "Details of Gadi Eisenkot's minority coalition remain under wraps as he seeks to widen support before a Knesset vote.",
-      "date": "Mon, 07 Dec 2026 14:06:26 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Elon Musk's Tesla and SpaceX call off talks over mega-merger",
-      "link": "https://www.bbc.co.uk/news/articles/cmq5v9qpz638o?at_medium=RSS&at_campaign=rss",
-      "summary": "A combination of the two companies would have marked one of the largest mergers in history.",
-      "date": "Mon, 07 Dec 2026 13:04:24 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0ad9/live/b9373db0-f240-11f1-a094-5fdc692f3e33.jpg",
+      "title": "New stained-glass windows unveiled in Notre-Dame Cathedral",
+      "link": "https://www.bbc.co.uk/news/articles/cmd71jr7p5qzo?at_medium=RSS&at_campaign=rss",
+      "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
+      "date": "Mon, 07 Dec 2026 13:43:25 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
     },
     {
-      "title": "Eisenkot in talks to broaden coalition ahead of vote that would unseat Netanyahu as Israel PM",
-      "link": "https://www.bbc.co.uk/news/articles/cmp3e89w1k08o?at_medium=RSS&at_campaign=rss",
-      "summary": "Gadi Eisenkot has been negotiating with former coalition partners of Benjamin Netanyahu for weeks.",
-      "date": "Mon, 07 Dec 2026 12:48:42 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b147/live/ee7d19f0-f244-11f1-99b6-a35a62fa4264.jpg",
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "date": "Mon, 07 Dec 2026 13:10:26 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
@@ -267,16 +277,6 @@
       "summary": "The Malaysia Airlines jet vanished in 2014, sparking one of the largest search operations in aviation history.",
       "date": "Mon, 07 Dec 2026 11:28:46 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8c3d/live/d0809f00-f1de-11f1-be28-a7c392c6bd17.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "One of last WW2 Navajo Code Talkers dies",
-      "link": "https://www.bbc.co.uk/news/articles/cqvg20m43ld3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Thomas Begay was one of hundreds of Navajo men who used their language to create and deploy a code the Japanese could not crack.",
-      "date": "Mon, 07 Dec 2026 11:16:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4846/live/16c41320-f220-11f1-805c-8fbfca3a3de6.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
