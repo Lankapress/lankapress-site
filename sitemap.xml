@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-07T15:59:57.943Z</lastmod>
+    <lastmod>2026-12-07T16:38:39.096Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/us-and-india-issue-weather-warnings-for-sri-lanka-as-depression-intensifies.html</loc>
+    <lastmod>2026-12-07T16:38:05.219Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-issues-red-alert-as-depression-nears-southern-coast.html</loc>
