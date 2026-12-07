@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T21:08:21.608Z",
+  "updatedAt": "2026-12-07T21:55:16.933Z",
   "articles": [
     {
       "title": "Why is the search for MH370 flight resuming after 12 years?",
@@ -165,7 +165,7 @@
       "title": "Rumesh Tharanga ends 2026 season with record performance at 50th National Sports Festival in Sri Lanka - Olympics",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0wxSDhlSno1U0w0N0VYNHFvNnhOcDhQVG9tYmFHNjZMWXRDTEVjWXlCdmt4LXYzX3hNSEhjQlNQRWlFYmRZc1dINWRfX1FwY08tVHNTSXBKOFR2XzlucW4zRlhBWkNELVdWZkpUc0tzdE56RmFwcnB1MjBJTVl4Y1ZkWERydE5GSTlFaTczLXozZWpwOGdzaEJQbDJYS2JoTEdzandUbGEwTkR5b3c?oc=5",
       "summary": "Rumesh Tharanga ends 2026 season with record performance at 50th National Sports Festival in Sri Lanka & & Olympics",
-      "date": "Mon, 07 Dec 2026 08:49:05 GMT",
+      "date": "Mon, 07 Dec 2026 08:37:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -180,6 +180,56 @@
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka"
+    },
+    {
+      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
+      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
+      "summary": "Nvidia said it found \"material weaknesses\" in its internal controls over financial reporting related to Huang's affair.",
+      "date": "Mon, 07 Dec 2026 21:16:30 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Israeli cruise ship faces pro-Palestinian protests in Italy",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/israeli-cruise-ship-faces-pro-palestinian-protests-in-italy?traffic_source=rss",
+      "summary": "An Israeli cruise ship carrying around 1,500 tourists was met with rival chants and protests in Catania, Italy.",
+      "date": "Mon, 07 Dec 2026 21:14:02 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Hezbollah supporters block roads, burn tyres as protests in Lebanon persist",
+      "link": "https://www.aljazeera.com/news/2026/12/7/hezbollah-supporters-block-roads-burn-tyres-as-protests-in-lebanon-persist?traffic_source=rss",
+      "summary": "A political and legal battle is playing out on the streets of Beirut as Lebanon seeks to end Hezbollah's influence.",
+      "date": "Mon, 07 Dec 2026 21:11:38 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "UK police probe packages sent to barracks, Ireland links suspected",
+      "link": "https://www.aljazeera.com/news/2026/12/7/uk-police-probing-packages-sent-to-barracks-ireland-links-suspected?traffic_source=rss",
+      "summary": "Packages resemble explosive devices sent by post recently in Northern Ireland, spurring suspicion of Republican role.",
+      "date": "Mon, 07 Dec 2026 20:57:40 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Search on for Canadian pilot who crash-landed in Florida after Cuba stunt",
+      "link": "https://www.aljazeera.com/news/2026/12/7/search-on-for-canadian-pilot-who-crash-landed-in-florida-after-cuba-stunt?traffic_source=rss",
+      "summary": "Canadian pilot evades authorities after dropping leaflets over Cuba, crash-landing twice in US's Florida within days.",
+      "date": "Mon, 07 Dec 2026 20:47:43 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Trump administration diverts $300m TikTok settlement to DC projects",
@@ -202,61 +252,11 @@
       "category": "international"
     },
     {
-      "title": "What is the new ‘Perijove’ COVID variant and where has it spread?",
-      "link": "https://www.aljazeera.com/news/2026/12/7/what-is-the-new-perijove-covid-variant-and-where-has-it-spread?traffic_source=rss",
-      "summary": "The latest fast-growing COVID-19 variant has been detected in at least 18 countries and 30 US states.",
-      "date": "Mon, 07 Dec 2026 20:17:46 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Is Pakistan able to stem rising security threats in Balochistan?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss",
-      "summary": "Questions persist over Balochistan's ability to prevent separatist violence after an attack on a major mining project.",
-      "date": "Mon, 07 Dec 2026 20:07:33 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "What we know about New York subway killing of chef Liang Jie Cai",
       "link": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
       "summary": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
       "date": "Mon, 07 Dec 2026 20:04:54 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/21c1/live/ceea5c40-f25a-11f1-96a0-edd3735fea89.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "DC lawmakers call on new Democratic governors to withdraw US National Guard",
-      "link": "https://www.aljazeera.com/news/2026/12/7/dc-lawmakers-call-on-new-democratic-governors-to-withdraw-us-national-guard?traffic_source=rss",
-      "summary": "Trump relies on mostly Republican governors to support DC deployment, but midterms have brought shift in state leaders.",
-      "date": "Mon, 07 Dec 2026 20:01:14 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Trial begins for US soldier in Maduro betting scandal",
-      "link": "https://www.aljazeera.com/economy/2026/12/7/trial-begins-for-us-soldier-in-maduro-betting-scandal?traffic_source=rss",
-      "summary": "Prosecutors allege insider trading, wire fraud, and misuse of classified data on Polymarket.",
-      "date": "Mon, 07 Dec 2026 20:00:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Nvidia shares fall further as Huang's affair delays financial filing",
-      "link": "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss",
-      "summary": "The chipmaker said those weaknesses related to Huang's affair and other policy violations.",
-      "date": "Mon, 07 Dec 2026 17:49:22 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc9e/live/fcdb04b0-f255-11f1-a7b6-7f8dac36caa4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
