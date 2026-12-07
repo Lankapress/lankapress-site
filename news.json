@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-07T00:57:16.300Z",
+  "updatedAt": "2026-12-07T02:21:12.598Z",
   "articles": [
+    {
+      "title": "Low-pressure area likely to intensify into depression today; heavy rain expected",
+      "link": "https://www.newswire.lk/2026/12/07/low-pressure-area-likely-to-intensify-into-depression-today-heavy-rain-expected/",
+      "summary": "The Department of Meteorology says the low-pressure area southeast of Sri Lanka is likely to intensify into a depression today, Continue Reading The post Low-pressure area likely to intensify into depression...",
+      "date": "Mon, 07 Dec 2026 01:20:16 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Rain-weather-1.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Who will care for us when we grow old?",
       "link": "http://island.lk/who-will-care-for-us-when-we-grow-old/",
@@ -122,16 +132,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Jayasuriya joins ‘Walk with your Doctor’ initiative in Galle",
-      "link": "https://www.newswire.lk/2026/12/06/mjayasuriya-joins-walk-with-your-doctor-initiative-in-galle/",
-      "summary": "Former Sri Lanka cricket captain Sanath Jayasuriya joined a community health initiative organised by the Galle Medical Association at the Continue Reading The post Jayasuriya joins ‘Walk with your Doctor’ in...",
-      "date": "Sun, 06 Dec 2026 14:09:02 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261206_193706_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka parliament passes law to pave way for new cricket administration after corruption allegations; what it means - Yahoo Sports",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPaGJjd3pESnQ1SjltaE1vNEx2QlI5NGtlOWhZeFQ5djN0RTE2VWJnek5DMFU4bTNGQmQ0Y1Rac2QwRk5kZl9xOFBZajV5Rl84aVJ3Z05YQmxEWVBTMXkzWFpWallzMmY5VzZjZ1VSd05STDk0YkI2WnplNklwQnItenU4aWN1aGlGaHowaERZLWIwZw?oc=5",
       "summary": "Sri Lanka parliament passes law to pave way for new cricket administration after corruption allegations; what it means & & Yahoo Sports",
@@ -172,14 +172,54 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Into the misty peaks of Ceylon tea country - CNN",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUTBYeVFuV0VrSHM3RWdUdmJRTWdqZW8xT2NoYmtaQ0U1ZGdLVTZIYTVYMmhUcVNNSDNtT0g0NzloQS1JX0U5T0ZZbnh3WGM2SXVWZUhRMVRZTDBKWXJIb2dtdW5SZlFWMWJ5YVF3bllhU2hCNDJZblIzM09NS01Say12TGxlWFdLMmhCMFZDTU1hVGc1QnAtVm5kV1JNajg3enZmakwtSW5ZVGh1VGRJTHZpY2Q0eHc3RWNuVw?oc=5",
-      "summary": "Into the misty peaks of Ceylon tea country & & CNN",
-      "date": "Fri, 04 Dec 2026 20:56:22 GMT",
+      "title": "India squad for Sri Lanka T20 2026 series - full cricket team - Olympics",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWWt6OF80Y2R4Wk5PRUtDeGN4NzVKWGFza3UzQ3Z2eDJVbmZuZXBjX3dEZzRjaTRJcWw5OGtweFU5QjJ6UkRjaVdFb1N1VnpZZGxERjRwaG1IRFlyb3NZRFd2NUs2Wnd6c1pmS0ljeW9ycGlRbDlIampJTTlGd281RXFJMXVpazFZZmlZ?oc=5",
+      "summary": "India squad for Sri Lanka T20 2026 series - full cricket team & & Olympics",
+      "date": "Fri, 04 Dec 2026 14:26:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
+    },
+    {
+      "title": "Eisenkot says he's ready to form Israeli government",
+      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
+      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
+      "date": "Mon, 07 Dec 2026 01:32:32 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Eisenkot wants to be different from Netanyahu",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/eisenkot-wants-to-be-different-from-netanyahu?traffic_source=rss",
+      "summary": "Al Jazeera’s Marwan Bishara says Eisenkot’s bid to replace Netanyahu is a turning point for Israeli politics.",
+      "date": "Mon, 07 Dec 2026 01:24:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Context as Eisenkot says he has formed a new government in Israel",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/7/context-as-eisenkot-says-he-has-formed-a-new-government-in-israel?traffic_source=rss",
+      "summary": "Gadi Eisenkot says he is ready to present a new government to Israel’s parliament, potentially ending Netanyahu's rule.",
+      "date": "Mon, 07 Dec 2026 01:22:26 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israeli opposition leader Eisenkot forms a government. What’s next?",
+      "link": "https://www.aljazeera.com/news/2026/12/7/israeli-opposition-leader-eisenkot-forms-a-government-whats-next?traffic_source=rss",
+      "summary": "The Knesset meets this week to vote on Eisenkot's government, which could mark the end of Netanyahu's political career.",
+      "date": "Mon, 07 Dec 2026 01:14:39 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Fighter jet downed near Hormuz was 'friendly fire' incident, US military says",
@@ -194,7 +234,7 @@
     {
       "title": "US military launches another boat strike in Caribbean Sea, killing two",
       "link": "https://www.aljazeera.com/news/2026/12/7/us-military-launches-another-boat-strike-in-caribbean-sea-killing-two?traffic_source=rss",
-      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to nearly 250 since its launch in September 2025.",
+      "summary": "The death toll from Donald Trump's boat-strike campaign has risen to more than 250 since its launch in September 2025.",
       "date": "Mon, 07 Dec 2026 00:40:11 +0000",
       "image": "",
       "source": "aljazeera.com",
@@ -219,46 +259,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Traveller returning from DRC tested for possible Ebola in Australia",
-      "link": "https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss",
-      "summary": "New South Wales health authorities say the person has 'non-specific symptoms of an infection' similar to those of Ebola.",
-      "date": "Sun, 06 Dec 2026 23:48:53 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US says F-16 likely downed by ‘incorrect targeting’ near Iran",
-      "link": "https://www.aljazeera.com/news/2026/12/6/us-says-f-16-likely-downed-by-incorrect-targeting-near-iran?traffic_source=rss",
-      "summary": "A preliminary US assessment supports Iran's claim that another US aircraft targeted the fighter jet.",
-      "date": "Sun, 06 Dec 2026 23:36:49 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Trump calls for ‘giant’ rate cut ahead of Federal Reserve meeting",
-      "link": "https://www.aljazeera.com/economy/2026/12/6/trump-calls-for-giant-rate-cut-ahead-of-federal-reserve-meeting?traffic_source=rss",
-      "summary": "The US president argues lower borrowing costs would benefit businesses and consumers, despite inflation concerns.",
-      "date": "Sun, 06 Dec 2026 23:28:36 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Eisenkot says he's ready to form Israeli government",
-      "link": "https://www.bbc.co.uk/news/articles/c6z9d0gqe2pno?at_medium=RSS&at_campaign=rss",
-      "summary": "His declaration puts him a step closer to replacing Benjamin Netanyahu on a path to a minority government.",
-      "date": "Sun, 06 Dec 2026 22:43:46 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     },
     {
