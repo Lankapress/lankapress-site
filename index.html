@@ -278,7 +278,28 @@
     }
 
     .sidebar-x-embed {
-      min-height: 160px;
+      min-height: 0;
+    }
+
+    .sidebar-x-fallback {
+      padding: 10px;
+      background: #f8fafd;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      font-size: 13px;
+      color: var(--text-main);
+    }
+
+    .sidebar-x-fallback strong {
+      display: block;
+      color: var(--brand-dark);
+      margin-bottom: 4px;
+    }
+
+    .sidebar-x-fallback p {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-bottom: 8px;
     }
 
     .sidebar-x-footer {
@@ -656,17 +677,22 @@
           <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">Profile &rarr;</a>
         </div>
         <div class="sidebar-x-body">
-          <div class="sidebar-x-embed">
+          <div class="sidebar-x-embed" id="x-timeline-mount">
             <a
               class="twitter-timeline"
-              data-width="100%"
+              data-width="234"
               data-height="340"
               data-theme="light"
               data-dnt="true"
-              href="https://twitter.com/rangaba?ref_src=twsrc%5Etfw"
+              href="https://twitter.com/rangaba"
             >
               Loading posts by @rangaba...
             </a>
+          </div>
+          <div class="sidebar-x-fallback" id="x-fallback-card" style="display: none;">
+            <strong>Ranga Sirilal (@rangaba)</strong>
+            <p>Live X timeline is restricted for logged-out browsers or blocked by tracking protection.</p>
+            <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">Read @rangaba&rsquo;s latest posts on X &rarr;</a>
           </div>
           <div class="sidebar-x-footer">
             <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">View @rangaba on X &rarr;</a>
@@ -1130,6 +1156,19 @@
     loadNews();
     setInterval(loadNews, 15 * 60 * 1000);
   </script>
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+  <script>
+    function showXFallbackIfBlocked() {
+      const mount = document.getElementById('x-timeline-mount');
+      const fallback = document.getElementById('x-fallback-card');
+      if (!mount || !fallback) return;
+      const rendered = mount.querySelector('iframe.twitter-timeline, iframe[id^="twitter-widget"]');
+      if (!rendered || rendered.offsetHeight < 40) {
+        mount.style.display = 'none';
+        fallback.style.display = 'block';
+      }
+    }
+    setTimeout(showXFallbackIfBlocked, 4000);
+  </script>
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8" onerror="showXFallbackIfBlocked()"></script>
 </body>
 </html>
