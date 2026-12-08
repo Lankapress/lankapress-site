@@ -26,6 +26,10 @@ function cleanText(str) {
     .trim();
 }
 
+function hasSinhala(str) {
+  return /[\u0D80-\u0DFF]/.test(String(str || ''));
+}
+
 function hashText(str) {
   return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16);
 }
@@ -83,35 +87,98 @@ function formatDate(dateStr) {
   }) + ' IST';
 }
 
-// --- Translation Helpers ---
+// --- Multi-Provider Free Translation ---
 
-async function translateViaGoogleFree(text) {
-  const trimmed = String(text || '').trim();
-  if (!trimmed) return '';
-
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(trimmed)}`;
-  const res = await fetch(url, {
-    headers: { 'User-Agent': 'LankapressTranslator/1.0' },
+async function translateViaClients5(text) {
+  const res = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=si', {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
+      'User-Agent': 'Mozilla/5.0'
+    },
+    body: new URLSearchParams({ q: text }).toString(),
     signal: AbortSignal.timeout(12000)
   });
-  if (!res.ok) throw new Error(`Translate HTTP ${res.status}`);
+  if (!res.ok) throw new Error(`clients5 HTTP ${res.status}`);
   const data = await res.json();
-  if (!Array.isArray(data) || !Array.isArray(data[0])) {
-    throw new Error('Unexpected translate response');
+  if (Array.isArray(data)) {
+    const first = data[0];
+    if (typeof first === 'string') return first.trim();
+    if (Array.isArray(first) && typeof first[0] === 'string') return first[0].trim();
   }
+  if (data && Array.isArray(data.sentences)) {
+    return data.sentences.map((s) => s.trans || '').join('').trim();
+  }
+  throw new Error('Unexpected clients5 response');
+}
+
+async function translateViaGtx(text) {
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(text)}`;
+  const res = await fetch(url, {
+    headers: { 'User-Agent': 'Mozilla/5.0' },
+    signal: AbortSignal.timeout(12000)
+  });
+  if (!res.ok) throw new Error(`gtx HTTP ${res.status}`);
+  const data = await res.json();
+  if (!Array.isArray(data) || !Array.isArray(data[0])) throw new Error('Unexpected gtx response');
   return data[0].map((seg) => (seg && seg[0]) || '').join('').trim();
+}
+
+async function translateViaMyMemory(text) {
+  // MyMemory allows up to ~500 bytes per request
+  const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
+  const smallChunks = [];
+  let buf = '';
+  for (const s of sentences) {
+    if ((buf + s).length > 380 && buf) {
+      smallChunks.push(buf.trim());
+      buf = s;
+    } else {
+      buf += s;
+    }
+  }
+  if (buf.trim()) smallChunks.push(buf.trim());
+
+  const parts = [];
+  for (const part of smallChunks) {
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(part.slice(0, 420))}&langpair=en|si&de=editor@lankapress.com`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
+    if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}`);
+    const data = await res.json();
+    if (data?.responseStatus !== 200 || !data?.responseData?.translatedText) {
+      throw new Error(`MyMemory status ${data?.responseStatus}`);
+    }
+    parts.push(data.responseData.translatedText);
+    await sleep(150);
+  }
+  return parts.join(' ').trim();
+}
+
+async function translateChunk(chunk) {
+  const providers = [translateViaClients5, translateViaGtx, translateViaMyMemory];
+  let lastErr = null;
+  for (const fn of providers) {
+    try {
+      const out = await fn(chunk);
+      if (out && hasSinhala(out)) return out;
+    } catch (err) {
+      lastErr = err;
+    }
+  }
+  throw lastErr || new Error('All free translation providers failed');
 }
 
 async function translateText(text) {
   const input = String(text || '').trim();
   if (!input) return '';
-  // Split long texts into ~1400-char paragraph chunks
+  if (hasSinhala(input)) return input;
+
   const paragraphs = input.split(/\n{2,}/);
   const chunks = [];
   let current = '';
 
   for (const p of paragraphs) {
-    if ((current + '\n\n' + p).length > 1400 && current) {
+    if ((current + '\n\n' + p).length > 1100 && current) {
       chunks.push(current);
       current = p;
     } else {
@@ -122,7 +189,7 @@ async function translateText(text) {
 
   const out = [];
   for (const chunk of chunks) {
-    const translated = await translateViaGoogleFree(chunk);
+    const translated = await translateChunk(chunk);
     out.push(translated.replace(/\*\*\s*(.+?)\s*\*\*/g, '**$1**'));
     await sleep(180);
   }
@@ -204,8 +271,7 @@ async function translateOriginalItem(item) {
       summary: cleanText(item.summarySi || item.summary || ''),
       fullText: String(item.fullTextSi || item.fullText || item.summarySi || ''),
       seoTitle: cleanText(item.seoTitleSi || item.titleSi),
-      seoDescription: cleanText(item.seoDescriptionSi || item.summarySi || ''),
-      keywords: Array.isArray(item.keywords) ? item.keywords : []
+      seoDescription: cleanText(item.seoDescriptionSi || item.summarySi || '')
     };
   }
 
@@ -223,14 +289,15 @@ async function translateOriginalItem(item) {
         seoDescription: cleanText(item.seoDescription || cleanSummary)
       });
       await sleep(250);
-      return {
-        title: cleanText(translated.title || cleanTitle),
-        summary: cleanText(translated.summary || cleanSummary),
-        fullText: String(translated.fullText || fullBody),
-        seoTitle: cleanText(translated.seoTitle || translated.title || cleanTitle),
-        seoDescription: cleanText(translated.seoDescription || translated.summary || cleanSummary),
-        keywords: Array.isArray(item.keywords) ? item.keywords : []
-      };
+      if (hasSinhala(translated.title)) {
+        return {
+          title: cleanText(translated.title),
+          summary: cleanText(translated.summary || cleanSummary),
+          fullText: String(translated.fullText || fullBody),
+          seoTitle: cleanText(translated.seoTitle || translated.title),
+          seoDescription: cleanText(translated.seoDescription || translated.summary || cleanSummary)
+        };
+      }
     } catch (err) {
       console.warn(`Gemini fallback for "${cleanTitle}":`, err.message);
     }
@@ -241,12 +308,11 @@ async function translateOriginalItem(item) {
   const fullTextSi = fullBody ? await translateBodyPreservingEmbeds(fullBody) : summarySi;
 
   return {
-    title: titleSi || cleanTitle,
-    summary: summarySi || cleanSummary,
-    fullText: fullTextSi || fullBody,
-    seoTitle: item.seoTitle ? await translateText(item.seoTitle) : (titleSi || cleanTitle),
-    seoDescription: item.seoDescription ? await translateText(item.seoDescription) : (summarySi || cleanSummary),
-    keywords: Array.isArray(item.keywords) ? item.keywords : []
+    title: titleSi,
+    summary: summarySi,
+    fullText: fullTextSi,
+    seoTitle: item.seoTitle ? await translateText(item.seoTitle) : titleSi,
+    seoDescription: item.seoDescription ? await translateText(item.seoDescription) : summarySi
   };
 }
 
@@ -261,10 +327,12 @@ async function translateWireItem(item) {
         summary: cleanSummary
       });
       await sleep(200);
-      return {
-        title: cleanText(translated.title || cleanTitle),
-        summary: cleanText(translated.summary || cleanSummary)
-      };
+      if (hasSinhala(translated.title)) {
+        return {
+          title: cleanText(translated.title),
+          summary: cleanText(translated.summary || cleanSummary)
+        };
+      }
     } catch (err) {
       console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message);
     }
@@ -272,10 +340,7 @@ async function translateWireItem(item) {
 
   const titleSi = await translateText(cleanTitle);
   const summarySi = cleanSummary ? await translateText(cleanSummary) : '';
-  return {
-    title: titleSi || cleanTitle,
-    summary: summarySi || cleanSummary
-  };
+  return { title: titleSi, summary: summarySi };
 }
 
 // --- Sinhala Article Page Renderer ---
@@ -524,7 +589,6 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <link rel="canonical" href="${escapeHtml(pageUrl)}" />
   <link rel="alternate" hreflang="si" href="${escapeHtml(pageUrl)}" />
   <link rel="alternate" hreflang="en" href="${escapeHtml(enUrl)}" />
-
   <meta property="og:type" content="article" />
   <meta property="og:locale" content="si_LK" />
   <meta property="og:site_name" content="Lankapress සිංහල" />
@@ -533,251 +597,68 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
   <meta property="article:published_time" content="${escapeHtml(isoDate)}" />
-
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(seoTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
-
   <script type="application/ld+json">
   ${safeSchemaJson}
   </script>
-
   <style>
-    :root {
-      --bg-page: #fffff8;
-      --brand-dark: #003366;
-      --brand-primary: #5577cb;
-      --link-blue: #054bbb;
-      --text-main: #1f2937;
-      --text-muted: #556070;
-      --border-color: #d6dfed;
-    }
+    :root { --bg-page: #fffff8; --brand-dark: #003366; --brand-primary: #5577cb; --link-blue: #054bbb; --text-main: #1f2937; --text-muted: #556070; --border-color: #d6dfed; }
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: "Noto Sans Sinhala", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
-      background: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.7;
-      font-size: 16px;
-    }
+    body { font-family: "Noto Sans Sinhala", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-page); color: var(--text-main); line-height: 1.7; font-size: 16px; }
     a { color: var(--link-blue); text-decoration: none; }
     a:hover { text-decoration: underline; }
     .container { max-width: 820px; margin: 0 auto; padding: 0 16px; }
-    .masthead {
-      background: #ffffff;
-      border-bottom: 3px solid var(--brand-primary);
-      padding: 12px 0;
-    }
-    .masthead-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    .masthead { background: #ffffff; border-bottom: 3px solid var(--brand-primary); padding: 12px 0; }
+    .masthead-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
     .header-banner { display: block; max-height: 70px; width: auto; max-width: 100%; }
-    .nav-actions {
-      display: flex;
-      gap: 14px;
-      align-items: center;
-      flex-wrap: wrap;
-    }
-    .back-link {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--brand-dark);
-    }
-    .lang-pill {
-      background: var(--brand-dark);
-      color: #ffffff;
-      padding: 5px 11px;
-      border-radius: 999px;
-      font-size: 12.5px;
-      font-weight: 700;
-    }
+    .nav-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
+    .back-link { font-size: 14px; font-weight: 700; color: var(--brand-dark); }
+    .lang-pill { background: var(--brand-dark); color: #ffffff; padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700; }
     .lang-pill:hover { background: var(--brand-primary); text-decoration: none; }
-    .article-card {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: 8px;
-      margin: 24px 0 48px;
-      overflow: hidden;
-      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.05);
-    }
-    .article-header {
-      background: var(--brand-dark);
-      color: #ffffff;
-      padding: 20px 24px;
-    }
-    .article-meta {
-      font-size: 12px;
-      font-weight: 700;
-      color: #ffcccc;
-      margin-bottom: 8px;
-    }
-    .article-header h1 {
-      font-size: 1.55rem;
-      line-height: 1.38;
-    }
-    .article-image {
-      width: 100%;
-      max-height: 440px;
-      object-fit: cover;
-      object-position: center top;
-      display: block;
-      background: #e5ecf6;
-    }
-    .article-video {
-      width: 100%;
-      max-height: 460px;
-      display: block;
-      background: #000000;
-    }
+    .article-card { background: #ffffff; border: 1px solid var(--border-color); border-radius: 8px; margin: 24px 0 48px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
+    .article-header { background: var(--brand-dark); color: #ffffff; padding: 20px 24px; }
+    .article-meta { font-size: 12px; font-weight: 700; color: #ffcccc; margin-bottom: 8px; }
+    .article-header h1 { font-size: 1.55rem; line-height: 1.38; }
+    .article-image { width: 100%; max-height: 440px; object-fit: cover; object-position: center top; display: block; background: #e5ecf6; }
+    .article-video { width: 100%; max-height: 460px; display: block; background: #000000; }
     .inline-video { margin: 18px 0; border-radius: 6px; }
     .article-figure { margin: 18px 0; }
-    .article-figure img {
-      width: 100%;
-      max-height: 440px;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 6px;
-      display: block;
-      background: #e5ecf6;
-    }
+    .article-figure img { width: 100%; max-height: 440px; object-fit: cover; object-position: center top; border-radius: 6px; display: block; background: #e5ecf6; }
     .article-figure figcaption { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
-    .embed-responsive {
-      position: relative;
-      padding-bottom: 56.25%;
-      height: 0;
-      overflow: hidden;
-      margin: 18px 0;
-      border-radius: 6px;
-      background: #000000;
-    }
-    .embed-responsive iframe {
-      position: absolute;
-      top: 0;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
+    .embed-responsive { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 18px 0; border-radius: 6px; background: #000000; }
+    .embed-responsive iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
     .social-embed { margin: 18px 0; display: flex; justify-content: center; }
-    .fb-embed iframe {
-      width: 100%;
-      max-width: 500px;
-      min-height: 420px;
-      border: none;
-      overflow: hidden;
-    }
-    .embed-link-card {
-      margin: 16px 0;
-      padding: 12px 14px;
-      background: #f4f7fc;
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      font-weight: 600;
-      word-break: break-all;
-    }
+    .fb-embed iframe { width: 100%; max-width: 500px; min-height: 420px; border: none; overflow: hidden; }
+    .embed-link-card { margin: 16px 0; padding: 12px 14px; background: #f4f7fc; border: 1px solid var(--border-color); border-radius: 6px; font-weight: 600; word-break: break-all; }
     .article-body { padding: 24px; }
     .article-body p { margin-bottom: 16px; }
     .article-body ul { margin: 0 0 16px 20px; padding-left: 16px; list-style-type: disc; }
     .article-body li { margin-bottom: 8px; }
     .article-body strong { font-weight: 700; color: #111827; }
-    .share-bar {
-      margin-top: 24px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border-color);
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-    }
+    .share-bar { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border-color); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
     .share-label { font-size: 13px; font-weight: 700; color: var(--text-muted); }
-    .share-btn {
-      display: inline-block;
-      padding: 7px 12px;
-      border-radius: 4px;
-      font-size: 13px;
-      font-weight: 700;
-      color: #ffffff;
-      border: none;
-      cursor: pointer;
-      font-family: inherit;
-    }
+    .share-btn { display: inline-block; padding: 7px 12px; border-radius: 4px; font-size: 13px; font-weight: 700; color: #ffffff; border: none; cursor: pointer; font-family: inherit; }
     .share-fb { background: #1877f2; }
     .share-x { background: #111827; }
     .share-wa { background: #16a34a; }
     .share-copy { background: var(--brand-primary); }
     .share-btn:hover { opacity: 0.9; text-decoration: none; }
-    .most-read-section {
-      margin-top: 28px;
-      padding-top: 20px;
-      border-top: 2px solid var(--border-color);
-    }
-    .most-read-heading {
-      font-size: 16px;
-      font-weight: 700;
-      color: var(--brand-dark);
-      border-left: 4px solid var(--brand-primary);
-      padding-left: 10px;
-      margin-bottom: 14px;
-    }
+    .most-read-section { margin-top: 28px; padding-top: 20px; border-top: 2px solid var(--border-color); }
+    .most-read-heading { font-size: 16px; font-weight: 700; color: var(--brand-dark); border-left: 4px solid var(--brand-primary); padding-left: 10px; margin-bottom: 14px; }
     .most-read-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    .most-read-item {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 10px 12px;
-      background: #f8fafd;
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-    }
-    .most-read-rank {
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      background: var(--brand-dark);
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      flex-shrink: 0;
-    }
+    .most-read-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: #f8fafd; border: 1px solid var(--border-color); border-radius: 6px; }
+    .most-read-rank { width: 26px; height: 26px; border-radius: 50%; background: var(--brand-dark); color: #ffffff; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
     .most-read-thumb-link { flex-shrink: 0; }
-    .most-read-thumb {
-      width: 56px;
-      height: 56px;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 4px;
-      display: block;
-      background: #e5ecf6;
-    }
+    .most-read-thumb { width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 4px; display: block; background: #e5ecf6; }
     .most-read-info { flex: 1; min-width: 0; }
-    .most-read-info a {
-      font-size: 14.5px;
-      font-weight: 700;
-      color: var(--brand-dark);
-      line-height: 1.4;
-      display: block;
-    }
+    .most-read-info a { font-size: 14.5px; font-weight: 700; color: var(--brand-dark); line-height: 1.4; display: block; }
     .most-read-date { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
-    .site-footer {
-      background: var(--brand-dark);
-      color: #dbeafe;
-      padding: 20px 0;
-      font-size: 13px;
-      text-align: center;
-    }
+    .site-footer { background: var(--brand-dark); color: #dbeafe; padding: 20px 0; font-size: 13px; text-align: center; }
     .site-footer a { color: #ffffff; font-weight: 600; }
-    @media (max-width: 600px) {
-      .article-header h1 { font-size: 1.25rem; }
-      .article-body { padding: 18px; }
-    }
+    @media (max-width: 600px) { .article-header h1 { font-size: 1.25rem; } .article-body { padding: 18px; } }
   </style>
 </head>
 <body>
@@ -790,20 +671,16 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
       </div>
     </div>
   </header>
-
   <main class="container">
     <article class="article-card">
       <div class="article-header">
         <div class="article-meta">ලංකාප්‍රෙස්${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}</div>
         <h1>${escapeHtml(title)}</h1>
       </div>
-
       ${imagesHtml}
       ${videosHtml}
-
       <div class="article-body">
         ${bodyHtml}
-
         <div class="share-bar">
           <span class="share-label">බෙදාගන්න:</span>
           <a class="share-btn share-wa" href="https://api.whatsapp.com/send?text=${encodedTitle}%20${encodedUrl}" target="_blank" rel="noopener noreferrer">WhatsApp</a>
@@ -811,12 +688,10 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
           <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
           <button class="share-btn share-copy" type="button" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.textContent = 'පිටපත් විය!'; setTimeout(() => this.textContent = 'සබැඳිය පිටපත් කරන්න', 2000); })">සබැඳිය පිටපත් කරන්න</button>
         </div>
-
         ${mostReadHtml}
       </div>
     </article>
   </main>
-
   <footer class="site-footer">
     <div class="container">
       <p>&copy; ${new Date().getFullYear()} Lankapress.com &bull; <a href="../si.html">සිංහල පිටුව</a> &bull; <a href="../">English</a></p>
@@ -828,8 +703,6 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
 `;
 }
 
-// --- Main Run ---
-
 function readJsonSafe(path, fallback) {
   if (!existsSync(path)) return fallback;
   try {
@@ -840,11 +713,12 @@ function readJsonSafe(path, fallback) {
 }
 
 async function run() {
-  // 1. Translate Original Reports (my-news.json -> my-news-si.json + articles-si/*.html)
   const originalRaw = readJsonSafe('my-news.json', []);
   const prevOriginalSi = readJsonSafe('my-news-si.json', []);
   const prevOriginalMap = new Map(
-    (Array.isArray(prevOriginalSi) ? prevOriginalSi : []).map((item) => [item._hash, item])
+    (Array.isArray(prevOriginalSi) ? prevOriginalSi : [])
+      .filter((item) => item && item._hash && hasSinhala(item.title))
+      .map((item) => [item._hash, item])
   );
 
   const translatedOriginals = [];
@@ -881,19 +755,13 @@ async function run() {
             seoTitle: translated.seoTitle,
             seoDescription: translated.seoDescription,
             sourceLabel: 'ලංකාප්‍රෙස්',
-            _hash: sourceHash
+            _hash: hasSinhala(translated.title) ? sourceHash : ''
           };
         } catch (err) {
           console.warn(`Skipped translation for ${slug}: ${err.message}`);
-          siFields = {
-            ...item,
-            slug,
-            sourceLabel: 'ලංකාප්‍රෙස්',
-            _hash: '' // Do not cache failed translation so next run retries
-          };
+          siFields = { ...item, slug, sourceLabel: 'ලංකාප්‍රෙස්', _hash: '' };
         }
       } else {
-        // Keep fresh metadata (pin/mostRead/images) even when text is cached
         siFields = {
           ...siFields,
           pinned: Boolean(item.pinned),
@@ -921,12 +789,11 @@ async function run() {
 
   writeFileSync('my-news-si.json', JSON.stringify(translatedOriginals, null, 2));
 
-  // 2. Translate Live Wire & World News (news.json -> news-si.json)
   const wireRaw = readJsonSafe('news.json', { updatedAt: new Date().toISOString(), articles: [] });
   const prevWireSi = readJsonSafe('news-si.json', { articles: [] });
   const prevWireMap = new Map(
     (Array.isArray(prevWireSi.articles) ? prevWireSi.articles : [])
-      .filter((a) => a && a._hash)
+      .filter((a) => a && a._hash && hasSinhala(a.title))
       .map((a) => [a._hash, a])
   );
 
@@ -947,14 +814,11 @@ async function run() {
         ...item,
         title: tr.title,
         summary: tr.summary,
-        _hash: wireHash
+        _hash: hasSinhala(tr.title) ? wireHash : ''
       });
     } catch (err) {
       console.warn(`Wire translation fallback for "${item.title}": ${err.message}`);
-      translatedWire.push({
-        ...item,
-        _hash: '' // Retry on next scheduled run
-      });
+      translatedWire.push({ ...item, _hash: '' });
     }
   }
 
