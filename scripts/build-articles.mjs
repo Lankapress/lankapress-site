@@ -111,7 +111,8 @@ function renderArticleHtml(item, slug) {
   const pageUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'Lankapress Report');
   const summary = cleanText(item.summary || '').replace(/\*\*(.+?)\*\*/g, '$1');
-  const sourceLabel = cleanText(item.sourceLabel || 'Lankapress');
+  const rawSourceLabel = cleanText(item.sourceLabel || 'Lankapress');
+  const sourceLabel = /^lankapress\s+exclusive$/i.test(rawSourceLabel) ? 'Lankapress' : rawSourceLabel;
   const isoDate = toIsoDate(item.date);
   const dateText = formatDate(item.date);
 
@@ -258,6 +259,7 @@ function renderArticleHtml(item, slug) {
       width: 100%;
       max-height: 440px;
       object-fit: cover;
+      object-position: center top;
       display: block;
       background: #e5ecf6;
     }
