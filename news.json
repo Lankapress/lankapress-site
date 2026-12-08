@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T04:42:44.999Z",
+  "updatedAt": "2026-12-08T05:05:11.713Z",
   "articles": [
+    {
+      "title": "Flood warning issued for Kala Oya Basin: Four areas at risk",
+      "link": "https://www.newswire.lk/2026/12/08/flood-warning-issued-for-kala-oya-basin-four-areas-at-risk/",
+      "summary": "By Newswire Editorial The Irrigation Department has issued an Amber flood warning for the Kala Oya Basin, warning of possible Continue Reading The post Flood warning issued for Kala Oya Basin: Four areas at ...",
+      "date": "Tue, 08 Dec 2026 04:50:02 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/spill-gate-floods.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka rupee at 332.96/333.05 to US dollar spot, bond yields steady",
       "link": "https://economynext.com/sri-lanka-rupee-at-332-96-333-05-to-us-dollar-spot-bond-yields-steady-292267/",
@@ -67,16 +77,6 @@
       "summary": "By Newswire Editorial A 19-year-old motorcyclist has died following a collision between a motorcycle and a van in the Kidelpitiya Continue Reading The post 19-year-old motorcyclist killed in accident in Band...",
       "date": "Tue, 08 Dec 2026 03:41:29 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Motorcycle-accident.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Young mother killed while fleeing attackers in Ambalangoda",
-      "link": "https://www.newswire.lk/2026/12/08/young-mother-killed-while-fleeing-attackers-in-ambalangoda/",
-      "summary": "By Newswire Editorial A 27-year-old woman was killed in a sharp weapon attack while attempting to flee two unidentified individuals Continue Reading The post Young mother killed while fleeing attackers in Am...",
-      "date": "Tue, 08 Dec 2026 03:36:19 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/murder-Police-2.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -182,6 +182,26 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Pakistani air strike kills three Afghan soldiers in Nimroz, official says",
+      "link": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says?traffic_source=rss",
+      "summary": "The attack heightens Afghan-Pakistani border tensions, which have stayed strained since deadly February clashes.",
+      "date": "Tue, 08 Dec 2026 04:43:57 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Australia’s business conditions plummet amid recession fears, survey finds",
+      "link": "https://www.aljazeera.com/economy/2026/12/8/australias-business-conditions-plummet-amid-recession-fears-survey-finds?traffic_source=rss",
+      "summary": "Conditions weakest since global financial crisis, excluding COVID-19 pandemic, National Australia Bank survey shows.",
+      "date": "Tue, 08 Dec 2026 04:32:37 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "New York subway teens face murder over Chinese immigrant death",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
       "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
@@ -206,26 +226,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
       "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
       "date": "Tue, 08 Dec 2026 02:51:36 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Australian police arrest citizen accused of spying for China",
-      "link": "https://www.aljazeera.com/news/2026/12/8/australian-police-arrest-citizen-accused-of-spying-for-china?traffic_source=rss",
-      "summary": "Police allege a Sydney man collected details on a pro-Hong Kong democracy activist for China's state security.",
-      "date": "Tue, 08 Dec 2026 02:29:42 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Reports of up to 100 killed in southern Somalia",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/reports-of-up-to-100-killed-in-southern-somalia?traffic_source=rss",
-      "summary": "Fighting has intensified in southwestern Somalia between the central government and an ousted state leader",
-      "date": "Tue, 08 Dec 2026 02:14:29 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
