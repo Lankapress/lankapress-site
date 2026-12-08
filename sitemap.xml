@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-08T14:19:51.189Z</lastmod>
+    <lastmod>2026-12-08T14:35:23.867Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/bay-of-bengal-system-intensifies-into-deep-depression-near-sri-lanka-cyclone-exp.html</loc>
+    <lastmod>2026-12-08T14:35:08.194Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-postpones-two-days-of-gce-o-l-exams-amid-heavy-rain-and-flooding.html</loc>
