@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:35:25.286Z",
+  "updatedAt": "2026-12-08T14:40:29.286Z",
   "articles": [
     {
       "title": "Only Rs. 87.6 billion spent of Rs. 500 billion allocated for disaster relief in 2026",
@@ -182,16 +182,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Major flood warning issued for low-lying areas of Deduru Oya Basin - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zNG5vZGZMc3dUcTdhcnNySkZ5T3o0NmNoR2JuRmRmaS1OdmFITldtckVSSGpBUGpxYXphMGlLSjc5UGlySEpJ?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Tue, 08 Dec 2026 07:03:49 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Indian fishing trawler seized for illegal fishing in Sri Lankan waters",
       "link": "http://island.lk/indian-fishing-trawler-seized-for-illegal-fishing-in-sri-lankan-waters/",
       "summary": "An Indian fishing trawler and 15 Indian fishermen were apprehended in Sri Lankan waters off the Delft island in Jaffna, during a joint operation by the Sri Lanka Navy and the Coast Guard on the night of 07 D...",
@@ -202,16 +192,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Alysa Liu, Eileen Gu, Victor Wembanyama, Carlos Alcaraz & Naomi Osaka among ‘65 Most Stylish People of 2026,’ according to New York Times - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zbEVQU3JCVFhQdTlFaTQ1NS11ak9WQ3V6ZkRCdXM1bXAyYmZ6YmppaVVORFFCc3NzU0lFX3k3Q1JJNGhfbkhJ?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Tue, 08 Dec 2026 05:32:43 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka Foreign Reserves Pick Up to US$7225Mn in November - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3pnRjJfejZud0dTZ0RBNzZCQ1RmeGp5aXgxeVk0aXVvc29jX0JIYkJDZE9BbG56VElVakhhMXhSR0FGX0tTM1UyNHhPelc2LU95c0RGQVpGSGc2eUNOS082QXc3NnVSQkh4VFo3U3JFUWhYLVhsOGt5MXpzQm11TndWemgydzdGX1pLUm13d2lQVlFfYnc?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -219,6 +199,26 @@
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Minor flood warning issued for low-lying areas of Kala Oya Basin - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE56OWNyYkpjaFJHM2JMZk9hUnk5ZWRBQlVKYjIyMjJyY1Qxc3k2NDBGQzdBRHk1Z043b1lzUW03VDNOU1lDTERv?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Tue, 08 Dec 2026 02:35:56 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Nasa publishes first images of the Universe from new space telescope - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWWxzRl9jQ3ctVndsdmM2TkRCaUVRRHZPeXNEOGYtdTVSSUc5Q2RNbGs3b3Z5Z2loMHNjU3lra3d5aFN4QWNv?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Tue, 08 Dec 2026 01:02:30 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
       "category": "sri-lanka"
     },
     {
@@ -392,6 +392,16 @@
       "category": "international"
     },
     {
+      "title": "RSF raids in South Kordofan kill 14 civilians, force thousands to flee",
+      "link": "https://www.aljazeera.com/news/2026/12/8/rsf-raids-in-south-kordofan-kill-14-civilians-force-thousands-to-flee?traffic_source=rss",
+      "summary": "Thousands displaced as Sudanese forces advance towards Darfur and Kordofan regions.",
+      "date": "Tue, 08 Dec 2026 14:11:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
       "link": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
       "summary": "The announcement comes after Senate Minority Leader Chuck Schumer announced he will retire.",
@@ -456,16 +466,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/8/mpox-outbreak-declared-in-toronto-what-we-know?traffic_source=rss",
       "summary": "Toronto health officials confirm 113 new cases of the viral infection since September.",
       "date": "Tue, 08 Dec 2026 13:42:23 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "AOC announces 2028 Senate bid following Schumer retirement news",
-      "link": "https://www.aljazeera.com/news/2026/12/8/aoc-announces-2028-senate-bid-following-schumer-retirement-news?traffic_source=rss",
-      "summary": "The New York congresswoman enters the race for the seat Schumer will vacate.",
-      "date": "Tue, 08 Dec 2026 13:41:23 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
