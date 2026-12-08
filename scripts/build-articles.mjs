@@ -29,10 +29,90 @@ function formatInline(str) {
   return safe.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
 }
 
+function isUnsafeUri(path) {
+  return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
+}
+
+function toRelativeFromArticles(path) {
+  if (!path || isUnsafeUri(path)) return '';
+  if (/^https?:\/\//i.test(path)) return path;
+  return '../' + path.replace(/^\/+/, '');
+}
+
+function toAbsoluteUrl(path) {
+  if (!path || isUnsafeUri(path)) return '';
+  if (/^https?:\/\//i.test(path)) return path;
+  return `${SITE_URL.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
+}
+
+function renderEmbedHtml(rawUrl, flags) {
+  const url = String(rawUrl || '').trim();
+  if (!/^https?:\/\//i.test(url) || isUnsafeUri(url)) return '';
+
+  // 1. YouTube (watch, youtu.be, shorts, embed)
+  const ytMatch = url.match(
+    /^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i
+  );
+  if (ytMatch) {
+    const src = `https://www.youtube-nocookie.com/embed/${ytMatch[1]}`;
+    return `<div class="embed-responsive"><iframe src="${escapeHtml(src)}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  }
+
+  // 2. Vimeo
+  const vimeoMatch = url.match(/^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)/i);
+  if (vimeoMatch) {
+    const src = `https://player.vimeo.com/video/${vimeoMatch[1]}`;
+    return `<div class="embed-responsive"><iframe src="${escapeHtml(src)}" title="Vimeo video" loading="lazy" allowfullscreen></iframe></div>`;
+  }
+
+  // 3. Direct MP4 / WebM / OGG video
+  if (/\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(url)) {
+    return `<video class="article-video inline-video" controls preload="metadata"><source src="${escapeHtml(url)}" /></video>`;
+  }
+
+  // 4. X / Twitter post
+  const xMatch = url.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
+  if (xMatch) {
+    flags.hasTwitter = true;
+    const twitterUrl = `https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`;
+    return `<div class="social-embed"><blockquote class="twitter-tweet" data-dnt="true"><a href="${escapeHtml(twitterUrl)}">View post on X</a></blockquote></div>`;
+  }
+
+  // 5. Instagram post / reel
+  const igMatch = url.match(/^https?:\/\/(?:www\.)?instagram\.com\/(p|reel|tv)\/([A-Za-z0-9_-]+)/i);
+  if (igMatch) {
+    flags.hasInstagram = true;
+    const igUrl = `https://www.instagram.com/${igMatch[1].toLowerCase()}/${igMatch[2]}/`;
+    return `<div class="social-embed"><blockquote class="instagram-media" data-instgrm-permalink="${escapeHtml(igUrl)}" data-instgrm-version="14"><a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener noreferrer">View post on Instagram</a></blockquote></div>`;
+  }
+
+  // 6. TikTok video
+  const ttMatch = url.match(/^https?:\/\/(?:www\.)?tiktok\.com\/@([^/]+)\/video\/(\d+)/i);
+  if (ttMatch) {
+    flags.hasTikTok = true;
+    const ttUrl = `https://www.tiktok.com/@${ttMatch[1]}/video/${ttMatch[2]}`;
+    return `<div class="social-embed"><blockquote class="tiktok-embed" cite="${escapeHtml(ttUrl)}" data-video-id="${escapeHtml(ttMatch[2])}"><section><a href="${escapeHtml(ttUrl)}" target="_blank" rel="noopener noreferrer">View post on TikTok</a></section></blockquote></div>`;
+  }
+
+  // 7. Facebook post / video
+  if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:facebook\.com|fb\.watch)\//i.test(url)) {
+    const isFbPlugin = /\/plugins\/(?:post|video)\.php/i.test(url);
+    const isFbVideo = /\/(?:videos|watch|reel)\b|fb\.watch/i.test(url);
+    const pluginSrc = isFbPlugin
+      ? url
+      : `https://www.facebook.com/plugins/${isFbVideo ? 'video' : 'post'}.php?href=${encodeURIComponent(url)}&show_text=${isFbVideo ? 'false' : 'true'}&width=500`;
+    return `<div class="${isFbVideo ? 'embed-responsive' : 'social-embed fb-embed'}"><iframe src="${escapeHtml(pluginSrc)}" title="Facebook post" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>`;
+  }
+
+  // 8. Fallback link card for other URLs
+  return `<div class="embed-link-card"><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(url)} &rarr;</a></div>`;
+}
+
 function formatBodyHtml(text) {
   const lines = String(text || '').replace(/\r\n/g, '\n').split('\n');
   const blocks = [];
   let listItems = [];
+  const flags = { hasTwitter: false, hasInstagram: false, hasTikTok: false };
 
   const flushList = () => {
     if (listItems.length) {
@@ -48,6 +128,38 @@ function formatBodyHtml(text) {
       continue;
     }
 
+    // Inline image shortcode: [image: URL | optional caption] or ![caption](URL)
+    const imgShortcode = line.match(/^\[image:\s*(https?:\/\/[^\]|\s]+)(?:\s*\|\s*([^\]]+))?\]$/i);
+    const mdImg = line.match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/);
+    if (imgShortcode || mdImg) {
+      flushList();
+      const src = imgShortcode ? imgShortcode[1] : mdImg[2];
+      const caption = imgShortcode ? (imgShortcode[2] || '') : (mdImg[1] || '');
+      if (!isUnsafeUri(src)) {
+        blocks.push(
+          `<figure class="article-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Article image')}" loading="lazy" onerror="this.style.display='none'" />${caption ? `<figcaption>${escapeHtml(caption.trim())}</figcaption>` : ''}</figure>`
+        );
+      }
+      continue;
+    }
+
+    // Embed shortcode: [embed: URL]
+    const embedShortcode = line.match(/^\[embed:\s*(https?:\/\/[^\]\s]+)\]$/i);
+    if (embedShortcode) {
+      flushList();
+      const html = renderEmbedHtml(embedShortcode[1], flags);
+      if (html) blocks.push(html);
+      continue;
+    }
+
+    // Standalone social/video URL on its own line
+    if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:youtube\.com|youtu\.be|vimeo\.com|x\.com|twitter\.com|instagram\.com|facebook\.com|fb\.watch|tiktok\.com)\/\S+$/i.test(line) || /^https?:\/\/\S+\.(?:mp4|webm|ogg)(?:\?\S*)?$/i.test(line)) {
+      flushList();
+      const html = renderEmbedHtml(line, flags);
+      if (html) blocks.push(html);
+      continue;
+    }
+
     const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
     if (bulletMatch) {
       listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
@@ -58,7 +170,7 @@ function formatBodyHtml(text) {
   }
 
   flushList();
-  return blocks.join('\n      ');
+  return { html: blocks.join('\n      '), flags };
 }
 
 function makeSlug(item) {
@@ -90,37 +202,74 @@ function formatDate(dateStr) {
   }) + ' IST';
 }
 
-function isUnsafeUri(path) {
-  return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
+function getKeywords(item) {
+  if (Array.isArray(item.keywords)) {
+    return item.keywords.map((k) => cleanText(k)).filter(Boolean);
+  }
+  if (typeof item.keywords === 'string') {
+    return item.keywords.split(',').map((k) => cleanText(k)).filter(Boolean);
+  }
+  return [];
 }
 
-function toRelativeFromArticles(path) {
-  if (!path || isUnsafeUri(path)) return '';
-  if (/^https?:\/\//i.test(path)) return path;
-  return '../' + path.replace(/^\/+/, '');
+function isVideoPath(path) {
+  return /\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(String(path || ''));
 }
 
-function toAbsoluteUrl(path) {
-  if (!path || isUnsafeUri(path)) return '';
-  if (/^https?:\/\//i.test(path)) return path;
-  return `${SITE_URL.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
+function getMostReadStories(allItems, currentSlug, limit = 5) {
+  const candidates = allItems
+    .filter((item) => item && item.title)
+    .map((item) => ({ item, slug: makeSlug(item) }))
+    .filter((entry) => entry.slug !== currentSlug);
+
+  candidates.sort((a, b) => {
+    const viewsDiff = (Number(b.item.views) || 0) - (Number(a.item.views) || 0);
+    if (viewsDiff !== 0) return viewsDiff;
+
+    const mostReadDiff = (b.item.mostRead ? 1 : 0) - (a.item.mostRead ? 1 : 0);
+    if (mostReadDiff !== 0) return mostReadDiff;
+
+    const pinDiff = (b.item.pinned ? 1 : 0) - (a.item.pinned ? 1 : 0);
+    if (pinDiff !== 0) return pinDiff;
+
+    return (Date.parse(b.item.date) || 0) - (Date.parse(a.item.date) || 0);
+  });
+
+  return candidates.slice(0, limit);
 }
 
-function renderArticleHtml(item, slug) {
+function renderArticleHtml(item, slug, allItems) {
   const baseSite = SITE_URL.replace(/\/+$/, '');
   const pageUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'Lankapress Report');
-  const summary = cleanText(item.summary || '').replace(/\*\*(.+?)\*\*/g, '$1');
+  const rawSummary = cleanText(item.summary || '')
+    .replace(/\[(?:image|embed):[^\]]+\]/gi, '')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+
+  const seoTitle = cleanText(item.seoTitle || title);
+  const seoDescription = cleanText(item.seoDescription || rawSummary);
+  const keywords = getKeywords(item);
+
   const rawSourceLabel = cleanText(item.sourceLabel || 'Lankapress');
   const sourceLabel = /^lankapress\s+exclusive$/i.test(rawSourceLabel) ? 'Lankapress' : rawSourceLabel;
   const isoDate = toIsoDate(item.date);
   const dateText = formatDate(item.date);
 
   const allImages = [];
-  if (item.image) allImages.push(item.image);
+  if (item.image && !isVideoPath(item.image)) allImages.push(item.image);
   if (Array.isArray(item.images)) {
     for (const src of item.images) {
-      if (src && !allImages.includes(src)) allImages.push(src);
+      if (src && !isVideoPath(src) && !allImages.includes(src)) allImages.push(src);
+    }
+  }
+
+  const allVideos = [];
+  if (item.image && isVideoPath(item.image)) allVideos.push(item.image);
+  if (Array.isArray(item.videos)) {
+    for (const src of item.videos) {
+      if (src && !allVideos.includes(src)) allVideos.push(src);
     }
   }
 
@@ -133,7 +282,13 @@ function renderArticleHtml(item, slug) {
     .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`)
     .join('\n      ');
 
-  const bodyHtml = formatBodyHtml(item.fullText || item.summary || '');
+  const videosHtml = allVideos
+    .map((src) => toRelativeFromArticles(src))
+    .filter(Boolean)
+    .map((src) => `<video class="article-video" controls preload="metadata"><source src="${escapeHtml(src)}" /></video>`)
+    .join('\n      ');
+
+  const { html: bodyHtml, flags } = formatBodyHtml(item.fullText || item.summary || '');
 
   const encodedUrl = encodeURIComponent(pageUrl);
   const encodedTitle = encodeURIComponent(title);
@@ -141,8 +296,8 @@ function renderArticleHtml(item, slug) {
   const newsSchema = {
     '@context': 'https://schema.org',
     '@type': 'NewsArticle',
-    headline: title,
-    description: summary,
+    headline: seoTitle,
+    description: seoDescription,
     datePublished: isoDate,
     dateModified: isoDate,
     mainEntityOfPage: {
@@ -150,6 +305,7 @@ function renderArticleHtml(item, slug) {
       '@id': pageUrl
     },
     image: absoluteImages.length ? absoluteImages : [ogImage],
+    ...(keywords.length ? { keywords: keywords.join(', ') } : {}),
     author: {
       '@type': 'Organization',
       name: sourceLabel
@@ -162,29 +318,69 @@ function renderArticleHtml(item, slug) {
   };
   const safeSchemaJson = JSON.stringify(newsSchema, null, 2).replace(/</g, '\\u003c');
 
+  const keywordsMetaHtml = keywords.length
+    ? `\n  <meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`
+    : '';
+  const ogTagsHtml = keywords
+    .map((tag) => `\n  <meta property="article:tag" content="${escapeHtml(tag)}" />`)
+    .join('');
+
+  const mostReadEntries = getMostReadStories(allItems, slug, 5);
+  const mostReadHtml = mostReadEntries.length
+    ? `
+      <section class="most-read-section" aria-label="Most Read Stories">
+        <h2 class="most-read-heading">Most Read Stories</h2>
+        <ol class="most-read-list">
+          ${mostReadEntries
+            .map(({ item: other, slug: otherSlug }, idx) => {
+              const thumbSrc = other.image && !isVideoPath(other.image)
+                ? toRelativeFromArticles(other.image)
+                : '';
+              const otherDate = formatDate(other.date);
+              return `
+          <li class="most-read-item">
+            <span class="most-read-rank">${idx + 1}</span>
+            ${thumbSrc ? `<a href="./${escapeHtml(otherSlug)}.html" class="most-read-thumb-link"><img class="most-read-thumb" src="${escapeHtml(thumbSrc)}" alt="${escapeHtml(cleanText(other.title))}" loading="lazy" onerror="this.style.display='none'" /></a>` : ''}
+            <div class="most-read-info">
+              <a href="./${escapeHtml(otherSlug)}.html">${escapeHtml(cleanText(other.title))}</a>
+              ${otherDate ? `<div class="most-read-date">${escapeHtml(otherDate)}</div>` : ''}
+            </div>
+          </li>`;
+            })
+            .join('')}
+        </ol>
+      </section>`
+    : '';
+
+  const embedScriptsHtml = [
+    flags.hasTwitter ? '<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>' : '',
+    flags.hasInstagram ? '<script async src="https://www.instagram.com/embed.js"></script>' : '',
+    flags.hasTikTok ? '<script async src="https://www.tiktok.com/embed.js"></script>' : ''
+  ].filter(Boolean).join('\n  ');
+
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${escapeHtml(title)} — Lankapress</title>
-  <meta name="description" content="${escapeHtml(summary)}" />
+  <title>${escapeHtml(seoTitle)} — Lankapress</title>
+  <meta name="description" content="${escapeHtml(seoDescription)}" />${keywordsMetaHtml}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="${escapeHtml(pageUrl)}" />
 
   <!-- Open Graph / Facebook / WhatsApp -->
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Lankapress" />
-  <meta property="og:title" content="${escapeHtml(title)}" />
-  <meta property="og:description" content="${escapeHtml(summary)}" />
+  <meta property="og:title" content="${escapeHtml(seoTitle)}" />
+  <meta property="og:description" content="${escapeHtml(seoDescription)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
-  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />
+  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${ogTagsHtml}
 
   <!-- X / Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="${escapeHtml(title)}" />
-  <meta name="twitter:description" content="${escapeHtml(summary)}" />
+  <meta name="twitter:title" content="${escapeHtml(seoTitle)}" />
+  <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
 
   <!-- NewsArticle Structured Data -->
@@ -263,6 +459,71 @@ function renderArticleHtml(item, slug) {
       display: block;
       background: #e5ecf6;
     }
+    .article-video {
+      width: 100%;
+      max-height: 460px;
+      display: block;
+      background: #000000;
+    }
+    .inline-video {
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+    .article-figure {
+      margin: 18px 0;
+    }
+    .article-figure img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 6px;
+      display: block;
+      background: #e5ecf6;
+    }
+    .article-figure figcaption {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+    .embed-responsive {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      margin: 18px 0;
+      border-radius: 6px;
+      background: #000000;
+    }
+    .embed-responsive iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .social-embed {
+      margin: 18px 0;
+      display: flex;
+      justify-content: center;
+    }
+    .fb-embed iframe {
+      width: 100%;
+      max-width: 500px;
+      min-height: 420px;
+      border: none;
+      overflow: hidden;
+    }
+    .embed-link-card {
+      margin: 16px 0;
+      padding: 12px 14px;
+      background: #f4f7fc;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-weight: 600;
+      word-break: break-all;
+    }
     .article-body {
       padding: 24px;
     }
@@ -312,6 +573,80 @@ function renderArticleHtml(item, slug) {
     .share-wa { background: #16a34a; }
     .share-copy { background: var(--brand-primary); }
     .share-btn:hover { opacity: 0.9; text-decoration: none; }
+
+    /* Most Read Stories */
+    .most-read-section {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border-color);
+    }
+    .most-read-heading {
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--brand-dark);
+      border-left: 4px solid var(--brand-primary);
+      padding-left: 10px;
+      margin-bottom: 14px;
+    }
+    .most-read-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .most-read-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      background: #f8fafd;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+    }
+    .most-read-rank {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--brand-dark);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .most-read-thumb-link {
+      flex-shrink: 0;
+    }
+    .most-read-thumb {
+      width: 56px;
+      height: 56px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px;
+      display: block;
+      background: #e5ecf6;
+    }
+    .most-read-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .most-read-info a {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      line-height: 1.35;
+      display: block;
+    }
+    .most-read-date {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
     .site-footer {
       background: var(--brand-dark);
       color: #dbeafe;
@@ -342,6 +677,7 @@ function renderArticleHtml(item, slug) {
       </div>
 
       ${imagesHtml}
+      ${videosHtml}
 
       <div class="article-body">
         ${bodyHtml}
@@ -353,6 +689,8 @@ function renderArticleHtml(item, slug) {
           <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=${encodedTitle}&url=${encodedUrl}" target="_blank" rel="noopener noreferrer">X / Twitter</a>
           <button class="share-btn share-copy" type="button" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.textContent = 'Copied!'; setTimeout(() => this.textContent = 'Copy Link', 2000); })">Copy Link</button>
         </div>
+
+        ${mostReadHtml}
       </div>
     </article>
   </main>
@@ -362,6 +700,7 @@ function renderArticleHtml(item, slug) {
       <p>&copy; ${new Date().getFullYear()} Lankapress.com &bull; <a href="../">Home</a> &bull; <a href="mailto:editor@lankapress.com">editor@lankapress.com</a></p>
     </div>
   </footer>
+  ${embedScriptsHtml}
 </body>
 </html>
 `;
@@ -398,7 +737,7 @@ function run() {
       if (!item || !item.title) continue;
       const slug = makeSlug(item);
       const outPath = `articles/${slug}.html`;
-      writeFileSync(outPath, renderArticleHtml(item, slug), 'utf8');
+      writeFileSync(outPath, renderArticleHtml(item, slug, list), 'utf8');
       sitemapEntries.push({
         url: `${baseSite}/articles/${slug}.html`,
         lastmod: toIsoDate(item.date)
