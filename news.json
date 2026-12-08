@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-08T06:21:14.393Z",
+  "updatedAt": "2026-12-08T06:47:54.567Z",
   "articles": [
+    {
+      "title": "Rs. 4 billion investment fraud: Another suspect arrested",
+      "link": "https://www.newswire.lk/2026/12/08/rs-4-billion-investment-fraud-another-suspect-arrested/",
+      "summary": "By Newswire Editorial Another suspect has been arrested in connection with an alleged large-scale financial fraud involving approximately Rs. 4 Continue Reading The post Rs. 4 billion investment fraud: Anoth...",
+      "date": "Tue, 08 Dec 2026 06:46:47 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Pvt-company-fraud.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Foreign Ministry seeks public assistance to identify Sri Lankan national in Saudi Arabia",
+      "link": "https://www.newswire.lk/2026/12/08/foreign-ministry-seeks-public-assistance-to-identify-sri-lankan-national-in-saudi-arabia/",
+      "summary": "By Newswire Editorial The Ministry of Foreign Affairs, Foreign Employment and Tourism has sought public assistance to establish the identity Continue Reading The post Foreign Ministry seeks public assistance...",
+      "date": "Tue, 08 Dec 2026 06:42:28 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Saudi-woman-identification.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka issues red alert as Bay of Bengal deep depression heads toward cyclone",
+      "link": "https://economynext.com/sri-lanka-issues-red-alert-as-bay-of-bengal-deep-depression-heads-toward-cyclone-292316/",
+      "summary": "The weather bureau advised fishermen and naval operators not to venture into deep or shallow sea areas",
+      "date": "Tue, 08 Dec 2026 06:41:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka arrests 15 Indian fishermen, second such incident within five days - India Today",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPUlM1VDJnLWVQc0dXRkZadFdfREIxQm1ELUtVX1VEbVA1djh2cDM3ZkFWSjBPWmZVWV9KNkQydnV4OFlUNmVRV1RNRENQN2l2Mko5QzZlenVBUnRFbUtYVHFCcml2QlQyNWZOU1lyNjZ5WEtsSVB3VHMzQkU5UlZmR181TzV6cHdlRkhiQjRYaEI2V0N3RUQ0VUZiWGRXYlNwX2RVU1hCNTF2S1V5WmhURkR6UmN0NUI1S0piNVZhRkNXQ3pDdlNIaGVhMERwTnpnVlhLV2ctY3pHRGdDVC1FdUxib2h0MGcwSUgybEIyTTlrQkc1Q2YzOWVDTHMxN3UzV3ZCMmp30gGLAkFVX3lxTE5vMHluc01adHk1YlgwYmpBa0tWdW9ndWlmWjVGVDFxU1NYZkJ1YVdJYjVIUk9BaHIxNm1aUG9iUHdrWHBiaXBqd2c1WENsVENad0ZZUWF4ZHRUNlk5V3JEbkMxV1Y2MXdSTmZXOVpKekR4d3B2elUzeG5XQWVXcDlWNS1FOXBqa2JsUm90NjByUWpRd3hVSzh3U0R2OXRvZmJybDJKZnJBS2gzUXkxZHNkS21WYWxEYXQ2dy00b1Jra1VTcTMxUWptX2YxRGxpVkgzbnRrMmRxNGZRUGVuM2tQU0tGZk5vM09fUWw3YTlWUVkyaDI2eUFHYWcwX1JPTWJNTUtFM21FQlZCMA?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 08 Dec 2026 06:39:21 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "India Issues Travel Advisory For Nationals In Sri Lanka Amid Adverse Weather - Cobrapost",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQ25mY2U2Q1NXci1NYkdZWUVHNm1MbTRzMmJCN1BGVUp5NGszU19uMHBEMmNocUJWUHlyeG1Rb3dyOGNCM0JrRTltRTJKdGVpcXlrNFM4RHMzV1ZaZXNXMmFEUTgxQ1dCZzhaWWZDZndFejRKMnNYMVpsSEQwdk84VEl1TlJQV3FrOHAzNndHNDNRZXZhTGE3a1htOTRBSTFEV05XRFZ3?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 08 Dec 2026 06:37:12 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Central Bank buys US$336mn in November; over US$2bn in first 11 months - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDRZSEEzakxFTVZlQnRFUmE3c19ONnNRTUpCUklucmUwRTcwRzBncEFVNWRIOFZyYVdMSnpzbW1aTzBXbV8tUUNEZGtwUnBkeDY1QW9wN0pOWklNZEtmbDdGSVJLM1BJQVdQdmUtS1Y1MmtTZ1NQT3hZeE5uXzFBLXAxejFoalZCc1AxUENVN0JrVGI0bGxtVmR1WlJsa25DSVg2Q2E1UWg1R2VDNEE?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 08 Dec 2026 06:33:45 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "One year after Ditwah: Rs. 321 million in donations help rebuild Chilaw Hospital",
       "link": "https://www.newswire.lk/2026/12/08/one-year-after-ditwah-rs-321-million-in-donations-help-rebuild-chilaw-hospital/",
@@ -12,6 +72,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "India issues travel advisory for Sri Lanka amid depression over Bay of Bengal - DD India",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPLUtNeTF3VVF6WWJvYklrMUE2cVJ1anRoWk82UGdtS2FfNDA3Sm5sS044ZTZoRV94Y2R4QkZfd3diSXlfVUtXUnVjQ1FKUExZa2dyMzd6c2diMWlENTAtZGtVam1VTDBxRlN5Y0hfMDh5MHVTT1ozN1RpdVZFYUZ3Y1N4bWxCbFdENjhMLWFTU2lyTlEzTDhEVktJSDR2QV9kSUVVMHo1N0RURl83?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 08 Dec 2026 06:08:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Sri Lanka’s Alpha Fire Services buys Maxaire for Rs129mn",
       "link": "https://economynext.com/sri-lankas-alpha-fire-services-buys-maxaire-for-rs129mn-292312/",
       "summary": "A 99.55 percent controlling stake in electrical and fire detection contractor",
@@ -19,6 +89,16 @@
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Škoda enters Sri Lanka with three made-in-India models - Automotive World",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZWVxMGhMTWl4R2JCRVV0TnVLX0stVldEcHhPdWlORVFFOEVHTWlwbm9hRmtMUHhoaGdMWFc1SkxQdmltVVVGUk9OaEFlbGctM29CYlNLWUFneFB4UjYyNmd5MTRwQ2lHN1dZNHVQYkJkRmlPV0tVMzFFZHBaU2lJNGhnMG5PcWtRS2RVbWVCR3BocVBCZVF3?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 08 Dec 2026 05:50:20 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -52,23 +132,13 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Dollar Rate today: Sri Lankan Rupee steady against USD",
-      "link": "https://www.newswire.lk/2026/12/08/dollar-rate-today-sri-lankan-rupee-steady-against-usd-10/",
-      "summary": "By Newswire Editorial The Sri Lankan Rupee remains steady against the US Dollar at commercial banks in Sri Lanka today Continue Reading The post Dollar Rate today: Sri Lankan Rupee steady against USD appeare...",
-      "date": "Tue, 08 Dec 2026 05:31:56 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2023/08/Dollar-Rupee.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Lasantha, Thajudeen, MiG deal: Minister reveals list of reopened investigations",
-      "link": "https://www.newswire.lk/2026/12/08/lasantha-thajudeen-mig-deal-minister-reveals-list-of-reopened-investigations/",
-      "summary": "By Newswire Editorial Investigations into several high-profile cases, including the murders of journalist Lasantha Wickrematunge and ruggerite Wasim Thajudeen, as Continue Reading The post Lasantha, Thajudee...",
-      "date": "Tue, 08 Dec 2026 05:19:39 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Reopned-probes-Ananda-Wijepala.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
+      "title": "Alysa Liu, Eileen Gu, Victor Wembanyama, Carlos Alcaraz & Naomi Osaka among ‘65 Most Stylish People of 2026,’ according to New York Times - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zbEVQU3JCVFhQdTlFaTQ1NS11ak9WQ3V6ZkRCdXM1bXAyYmZ6YmppaVVORFFCc3NzU0lFX3k3Q1JJNGhfbkhJ?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Tue, 08 Dec 2026 05:32:43 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
       "category": "sri-lanka"
     },
     {
@@ -92,23 +162,13 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Four spill gates of Kantale Reservoir opened amid heavy rainfall - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DNFdVR192c3M4VE5yTWRuTzctN1o4LXVyY0kyWmV1dnRpNnowbi1KdktSWXRCSTY1QS1wRWJyeF9ha2pEZ1NV?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Tue, 08 Dec 2026 04:37:51 GMT",
+      "title": "Sri Lanka Foreign Reserves Pick Up to US$7225Mn in November - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3pnRjJfejZud0dTZ0RBNzZCQ1RmeGp5aXgxeVk0aXVvc29jX0JIYkJDZE9BbG56VElVakhhMXhSR0FGX0tTM1UyNHhPelc2LU95c0RGQVpGSGc2eUNOS082QXc3NnVSQkh4VFo3U3JFUWhYLVhsOGt5MXpzQm11TndWemgydzdGX1pLUm13d2lQVlFfYnc?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Tue, 08 Dec 2026 03:23:52 GMT",
       "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka rupee at 332.96/333.05 to US dollar spot, bond yields steady",
-      "link": "https://economynext.com/sri-lanka-rupee-at-332-96-333-05-to-us-dollar-spot-bond-yields-steady-292267/",
-      "summary": "Bond yields were quoted steady to higher on selected tenors, dealers said.",
-      "date": "Tue, 08 Dec 2026 04:23:11 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -202,6 +262,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka Private Credit Growth Eases to Rs128Bn In Oct - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTBGZ2xjOE9RUFNDOWtkdl90UTRTMVVPazQ2Zzkxak0wbE5Ga3F4RUtfZW5ocHg1TUlYMjd4SzJNWFQxMnNhSXpKd0d1c3NMWmpDTUpVZmd4OHhhTXdYVzZMMUVDQUhKT2Fsak5kUzRWdE9URG5MUERRMkFKeUFORHEyZlZyVkFZOTlhUHJ5QS1EUQ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Mon, 07 Dec 2026 03:42:12 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Print Edition - The Sunday Times, Sri Lanka - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
       "summary": "Latest report from Sunday Times.",
@@ -232,6 +302,36 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka Police Raid Chinese-Run Scam Centre After New Agreement - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTR4NkNvWk9UZDBIUkxBWm9ad1c3M3JFSXphajRFVFlmQVVlSzV2bFJFRlRPdVJESzBDdnU3Q19kclhYNVlMcmJ0M0hkbXJXaUU0enlPWl82TkZRQVJOeHYydDB2R0tyMS1FV2ZvVk5XZXhEd0RwMUROc2pMMU9qU2FGMHRTa19ydHFRN2V1NFprcVBNb2k2cXJEMndIYlU?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Sat, 05 Dec 2026 08:35:08 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka to Exempt Low-Income Earners from Tax Return Filing - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmxDR3VEVng0bzdzUm1Cc2h2emU2VXh0RzZ6eDZMUWtJTUlKU2RzVXByZ2hlODNGOFRKY0x1dkhGaXUwUFlrX1ZiUHlXUklMZkVIeS16S1FaTjRONkZEdkQ0RVo5di1td1BoNHh5UHAteS00YjVUeGk0bWZRcHNUSWptdm9pMUt3V0Y1NXBZV3RaNmdjbWVRajdR?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Sat, 05 Dec 2026 08:01:22 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka's France-Backed Maritime Study Centre Counters Indian Ocean Challenges - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnNXOUxoc21XYW0tYzIzU1ZCSlBGajVMY2lyOWtQOXdBSnVHa0tQM0tFSFh4OXFha2xSQkJSRWNPT2locGo2RTJUQnNaMUVQRXpoUkpFYkktMkVoaloxZ1A3N0Vxb0gxc1RuQmpURWdOMlZPa3l1RkUxVm5KMlQ1QndycEdoQ3FqREtQUzAxU2dIRkpuaC1wSXFZaVowNUN6NU5hM3RoNnRreTI3WE9Nci1n?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Sat, 05 Dec 2026 00:49:41 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Budget 2027 highlights at a glance - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
       "summary": "Latest report from Sunday Times.",
@@ -250,6 +350,26 @@
       "source": "sundaytimes.lk",
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
+    },
+    {
+      "title": "Messi to consider football future ‘year by year’ after difficult period",
+      "link": "https://www.aljazeera.com/sports/2026/12/8/lionel-messi-argentina-football-future-inter-miami-major-league-soccer-mls?traffic_source=rss",
+      "summary": "The star forward led Argentina to the World Cup final in July before losing his father, Jorge, the following month.",
+      "date": "Tue, 08 Dec 2026 06:23:15 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Trump demands ‘retribution’ over fatal subway attack",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/trump-demands-retribution-over-fatal-subway-attack?traffic_source=rss",
+      "summary": "US President Donald Trump called a 13-year-old murder suspect an ‘animal’ in the fatal beating of a Chinese chef in NYC.",
+      "date": "Tue, 08 Dec 2026 06:02:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "‘Like a giant sponge’: restoring UK temperate rainforests may reduce downstream flood risk",
@@ -349,26 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/66c0/live/cefe9a60-f2c4-11f1-93f6-e19f06b0e08b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "New York subway teens face murder over Chinese immigrant death",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/new-york-subway-teens-face-murder-over-chinese-immigrant-death?traffic_source=rss",
-      "summary": "New York’s Brooklyn District Attorney is charging a 17-year-old with murder in the fatal beating of chef ‘Jacky’.",
-      "date": "Tue, 08 Dec 2026 04:08:12 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Brazilian scientists discover world’s largest tropical marine forest",
-      "link": "https://www.aljazeera.com/news/2026/12/8/brazilian-scientists-discover-worlds-largest-tropical-marine-forest?traffic_source=rss",
-      "summary": "Scientists say they have mapped the world's largest tropical marine forest off Brazil's coast.",
-      "date": "Tue, 08 Dec 2026 04:00:16 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
