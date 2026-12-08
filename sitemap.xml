@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-08T22:53:21.535Z</lastmod>
+    <lastmod>2026-12-08T23:29:05.878Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/rare-twin-cyclones-form-across-equator-in-indian-ocean-threatening-maldives-whil.html</loc>
+    <lastmod>2026-12-08T23:28:28.144Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/cyclonic-storm-kaani-intensifies-south-of-sri-lanka-tracking-toward-maldives-as-.html</loc>
