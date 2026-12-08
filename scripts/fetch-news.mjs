@@ -21,6 +21,18 @@ const FEEDS = [
     category: 'sri-lanka'
   },
   {
+    url: 'https://news.google.com/rss/search?q=site:adaderana.lk&hl=en-US&gl=US&ceid=US:en',
+    source: 'adaderana.lk',
+    label: 'Ada Derana',
+    category: 'sri-lanka'
+  },
+  {
+    url: 'https://news.google.com/rss/search?q=site:sundaytimes.lk&hl=en-US&gl=US&ceid=US:en',
+    source: 'sundaytimes.lk',
+    label: 'Sunday Times',
+    category: 'sri-lanka'
+  },
+  {
     url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
     source: 'monetabrief.com',
     label: 'MonetaBrief',
@@ -96,6 +108,15 @@ function getImage(block) {
   return img && isValidImageUrl(img[1]) ? img[1] : '';
 }
 
+function isNonArticleTitle(title) {
+  return /\b(?:privacy policy|terms of service|terms and conditions|main categories|contact us|about us)\b/i.test(title);
+}
+
+function cleanGoogleTitle(title) {
+  // Strip trailing " - SourceName" from Google News titles if desired, or keep clean spacing
+  return title.replace(/\s+/g, ' ').trim();
+}
+
 async function run() {
   const responses = await Promise.all(
     FEEDS.map(async (feed) => {
@@ -121,32 +142,59 @@ async function run() {
   const seenLinks = new Set();
   const seenTitles = new Set();
 
+  const byDateDesc = (a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
+
   for (const { feed, xml } of responses) {
     if (!xml) continue;
+    const isGoogleFeed = feed.url.includes('news.google.com');
     const items = xml.match(/<item[\s\S]*?<\/item>/gi) || [];
 
-    for (const item of items.slice(0, 6)) {
-      const title = stripTags(getTag(item, 'title'));
+    const parsedFeedItems = items.map((item) => {
+      const rawTitle = stripTags(getTag(item, 'title'));
+      const title = isGoogleFeed ? cleanGoogleTitle(rawTitle) : rawTitle;
       const link = decodeEntities(getTag(item, 'link')).trim();
       const rawDesc = getTag(item, 'description') || getTag(item, 'content:encoded');
       const cleanDesc = stripTags(rawDesc);
-      const summary = cleanDesc.length > 210 ? cleanDesc.slice(0, 207) + '...' : cleanDesc;
+
+      let summary = cleanDesc.length > 210 ? cleanDesc.slice(0, 207) + '...' : cleanDesc;
+      if (isGoogleFeed && cleanDesc.toLowerCase().startsWith(title.slice(0, 30).toLowerCase())) {
+        summary = `Latest report from ${feed.label}.`;
+      }
+
       const date = stripTags(getTag(item, 'pubDate'));
       const image = getImage(item);
+      return { title, link, summary, date, image };
+    });
 
-      const titleKey = title.toLowerCase().replace(/\s+/g, ' ');
-      if (!title || !/^https?:\/\//i.test(link) || seenLinks.has(link) || seenTitles.has(titleKey)) {
+    // Sort newest first per feed before capping at 5 items per source
+    parsedFeedItems.sort(byDateDesc);
+
+    let addedForFeed = 0;
+    for (const parsed of parsedFeedItems) {
+      if (addedForFeed >= 5) break;
+
+      const titleKey = parsed.title.toLowerCase().replace(/\s+/g, ' ');
+      if (
+        !parsed.title ||
+        parsed.title.length < 12 ||
+        isNonArticleTitle(parsed.title) ||
+        !/^https?:\/\//i.test(parsed.link) ||
+        seenLinks.has(parsed.link) ||
+        seenTitles.has(titleKey)
+      ) {
         continue;
       }
-      seenLinks.add(link);
+
+      seenLinks.add(parsed.link);
       seenTitles.add(titleKey);
+      addedForFeed++;
 
       const entry = {
-        title,
-        link,
-        summary,
-        date,
-        image,
+        title: parsed.title,
+        link: parsed.link,
+        summary: parsed.summary,
+        date: parsed.date,
+        image: parsed.image,
         source: feed.source,
         sourceLabel: feed.label,
         category: feed.category
@@ -160,11 +208,10 @@ async function run() {
     }
   }
 
-  const byDateDesc = (a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0);
   sriLankaArticles.sort(byDateDesc);
   worldArticles.sort(byDateDesc);
 
-  const topSriLanka = sriLankaArticles.slice(0, 18);
+  const topSriLanka = sriLankaArticles.slice(0, 35);
   const topWorld = worldArticles.slice(0, 12);
 
   const payload = {
