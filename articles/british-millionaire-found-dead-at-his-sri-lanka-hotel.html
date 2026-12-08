@@ -122,6 +122,71 @@
       display: block;
       background: #e5ecf6;
     }
+    .article-video {
+      width: 100%;
+      max-height: 460px;
+      display: block;
+      background: #000000;
+    }
+    .inline-video {
+      margin: 18px 0;
+      border-radius: 6px;
+    }
+    .article-figure {
+      margin: 18px 0;
+    }
+    .article-figure img {
+      width: 100%;
+      max-height: 440px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 6px;
+      display: block;
+      background: #e5ecf6;
+    }
+    .article-figure figcaption {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+    .embed-responsive {
+      position: relative;
+      padding-bottom: 56.25%;
+      height: 0;
+      overflow: hidden;
+      margin: 18px 0;
+      border-radius: 6px;
+      background: #000000;
+    }
+    .embed-responsive iframe {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+    .social-embed {
+      margin: 18px 0;
+      display: flex;
+      justify-content: center;
+    }
+    .fb-embed iframe {
+      width: 100%;
+      max-width: 500px;
+      min-height: 420px;
+      border: none;
+      overflow: hidden;
+    }
+    .embed-link-card {
+      margin: 16px 0;
+      padding: 12px 14px;
+      background: #f4f7fc;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-weight: 600;
+      word-break: break-all;
+    }
     .article-body {
       padding: 24px;
     }
@@ -171,6 +236,80 @@
     .share-wa { background: #16a34a; }
     .share-copy { background: var(--brand-primary); }
     .share-btn:hover { opacity: 0.9; text-decoration: none; }
+
+    /* Most Read Stories */
+    .most-read-section {
+      margin-top: 28px;
+      padding-top: 20px;
+      border-top: 2px solid var(--border-color);
+    }
+    .most-read-heading {
+      font-size: 16px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      color: var(--brand-dark);
+      border-left: 4px solid var(--brand-primary);
+      padding-left: 10px;
+      margin-bottom: 14px;
+    }
+    .most-read-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .most-read-item {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 12px;
+      background: #f8fafd;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+    }
+    .most-read-rank {
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      background: var(--brand-dark);
+      color: #ffffff;
+      font-size: 13px;
+      font-weight: 700;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .most-read-thumb-link {
+      flex-shrink: 0;
+    }
+    .most-read-thumb {
+      width: 56px;
+      height: 56px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 4px;
+      display: block;
+      background: #e5ecf6;
+    }
+    .most-read-info {
+      flex: 1;
+      min-width: 0;
+    }
+    .most-read-info a {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      line-height: 1.35;
+      display: block;
+    }
+    .most-read-date {
+      font-size: 11.5px;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
     .site-footer {
       background: var(--brand-dark);
       color: #dbeafe;
@@ -201,6 +340,7 @@
       </div>
 
       
+      
 
       <div class="article-body">
         <p>COLOMBO (Lankapress) – A 60-year-old British millionaire who owned a hotel in Sri Lanka was found dead on the property on the outskirts of the capital, Colombo.</p>
@@ -214,6 +354,54 @@
           <a class="share-btn share-x" href="https://twitter.com/intent/tweet?text=British%20Millionaire%20Found%20Dead%20at%20His%20Sri%20Lanka%20Hotel&url=https%3A%2F%2Fwww.lankapress.com%2Farticles%2Fbritish-millionaire-found-dead-at-his-sri-lanka-hotel.html" target="_blank" rel="noopener noreferrer">X / Twitter</a>
           <button class="share-btn share-copy" type="button" onclick="navigator.clipboard.writeText(window.location.href).then(() => { this.textContent = 'Copied!'; setTimeout(() => this.textContent = 'Copy Link', 2000); })">Copy Link</button>
         </div>
+
+        
+      <section class="most-read-section" aria-label="Most Read Stories">
+        <h2 class="most-read-heading">Most Read Stories</h2>
+        <ol class="most-read-list">
+          
+          <li class="most-read-item">
+            <span class="most-read-rank">1</span>
+            <a href="./depression-near-sri-lanka-expected-to-intensify-into-cyclonic-storm-by-wednesday.html" class="most-read-thumb-link"><img class="most-read-thumb" src="../uploads/1796693678330-7jpq-image_4cb8722f.jpg" alt="Depression near Sri Lanka expected to intensify into cyclonic storm by Wednesday; India,US issues travel advisory" loading="lazy" onerror="this.style.display='none'" /></a>
+            <div class="most-read-info">
+              <a href="./depression-near-sri-lanka-expected-to-intensify-into-cyclonic-storm-by-wednesday.html">Depression near Sri Lanka expected to intensify into cyclonic storm by Wednesday; India,US issues travel advisory</a>
+              <div class="most-read-date">Dec 8, 2026, 07:04 AM IST</div>
+            </div>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-rank">2</span>
+            <a href="./sri-lanka-introduces-new-legislation-to-prevent-rabies.html" class="most-read-thumb-link"><img class="most-read-thumb" src="../uploads/1796677665089-zalv-image_36101268.jpg" alt="Sri Lanka Introduces New Legislation to Prevent Rabies" loading="lazy" onerror="this.style.display='none'" /></a>
+            <div class="most-read-info">
+              <a href="./sri-lanka-introduces-new-legislation-to-prevent-rabies.html">Sri Lanka Introduces New Legislation to Prevent Rabies</a>
+              <div class="most-read-date">Dec 8, 2026, 02:37 AM IST</div>
+            </div>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-rank">3</span>
+            <a href="./us-and-india-issue-weather-warnings-for-sri-lanka-as-depression-intensifies.html" class="most-read-thumb-link"><img class="most-read-thumb" src="../uploads/1796661481852-6sgc-image_13f41a2b.jpg" alt="US and India issue weather warnings for Sri Lanka as depression intensifies" loading="lazy" onerror="this.style.display='none'" /></a>
+            <div class="most-read-info">
+              <a href="./us-and-india-issue-weather-warnings-for-sri-lanka-as-depression-intensifies.html">US and India issue weather warnings for Sri Lanka as depression intensifies</a>
+              <div class="most-read-date">Dec 7, 2026, 10:08 PM IST</div>
+            </div>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-rank">4</span>
+            <a href="./sri-lanka-issues-red-alert-as-depression-nears-southern-coast.html" class="most-read-thumb-link"><img class="most-read-thumb" src="../uploads/1796656868276-os8c-image_15ba30c.jpg" alt="Sri Lanka issues RED alert as depression nears southern coast" loading="lazy" onerror="this.style.display='none'" /></a>
+            <div class="most-read-info">
+              <a href="./sri-lanka-issues-red-alert-as-depression-nears-southern-coast.html">Sri Lanka issues RED alert as depression nears southern coast</a>
+              <div class="most-read-date">Dec 7, 2026, 08:51 PM IST</div>
+            </div>
+          </li>
+          <li class="most-read-item">
+            <span class="most-read-rank">5</span>
+            <a href="./polluted-winds-from-india-affect-sri-lanka-s-air-quality-cea-issues-health-advis.html" class="most-read-thumb-link"><img class="most-read-thumb" src="../uploads/1796627594437-7krg-image_8e30be74.jpg" alt="Polluted Winds from India Affect Sri Lanka&#39;s Air Quality, CEA issues health advisory" loading="lazy" onerror="this.style.display='none'" /></a>
+            <div class="most-read-info">
+              <a href="./polluted-winds-from-india-affect-sri-lanka-s-air-quality-cea-issues-health-advis.html">Polluted Winds from India Affect Sri Lanka&#39;s Air Quality, CEA issues health advisory</a>
+              <div class="most-read-date">Dec 7, 2026, 12:43 PM IST</div>
+            </div>
+          </li>
+        </ol>
+      </section>
       </div>
     </article>
   </main>
@@ -223,5 +411,6 @@
       <p>&copy; 2026 Lankapress.com &bull; <a href="../">Home</a> &bull; <a href="mailto:editor@lankapress.com">editor@lankapress.com</a></p>
     </div>
   </footer>
+  
 </body>
 </html>
