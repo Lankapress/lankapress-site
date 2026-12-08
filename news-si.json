@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:02:26.055Z",
+  "updatedAt": "2026-12-08T14:04:13.475Z",
   "articles": [
     {
       "title": "ශ්‍රී ලංකාවේ ඩිජිටල් යටිතල පහසුකම් නවීකරණය කිරීම සඳහා එක්සත් ජනපදය ඩොලර් මිලියන 15 ක සැලැස්මක් එළිදක්වයි",
@@ -22,6 +22,17 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "af229833e1213152"
+    },
+    {
+      "title": "ජොකී, ඔගිල්වි ශ්‍රී ලංකා, වීබීජේ, ෆුඩ්ස්ට්‍රෝං, ට්වාරා සහ දත්ත ප්‍රමුඛ බලපෑම් ඇති කිරීම සඳහා ක්ලග් ක්ලග් නැවත සකසන්න - MediaNews4U",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTE1ULXhWQmJFa1pDR19NQjlIbDhWZ2VhNmNvZThCN1FxdXAzTnQ2d0tncWwyTzFKa3Q4OXpJSFRRd1ZSc2F6UFE3azJrbmkxV0xrMFlpY1FYWEhSdUNScW9FTlhWMU5mWUg0T2NxMmpHWG1nS0MxZ1VuazZIZG9ROVZxQXVUNmRIUnB5ZkhrVHZmNng0QXc1TDhpbV9yM2Z1V3QzNUJPOEVqcW5BN1ZzUDJOazAtX0VQOGtSaWdyZVUwdzBaY3RqcXhfcHZGcjQ?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 08 Dec 2026 13:58:17 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "413d069cd4f41b80"
     },
     {
       "title": "අද නිව්ස් ඩයිජෙස්ට් - දෙසැම්බර් 8",
@@ -66,17 +77,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "c9f16888ba4e90fa"
-    },
-    {
-      "title": "KlugKlug විසින් Jockey, Ogilvy Sri Lanka සහ ඉන්දියානු සන්නාම හතරක් බලපෑම් බුද්ධි අංශ හවුල්කරුවන් ලෙස සුරක්ෂිත කරයි - Social Samosa",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPTVJYSjl1QXVqT2VXdHFFakZxWDBTdDhLZkhpSnlnNWFvTy1uenZ6UXBtNENRN1k4YXdvZzN6dS10UGVjVFBtYnNTSWswRlVlbkhlcmQyWWl5UVNvSWhwZkZWdGFaZmQzQUZ4aUh4bGZOazhyZVFzM0F0YkxhTkViY0NhSi1TNGI5ekppVEEzZFRGWUhkb0FVWnEtM1Bwdjk5Ym1IVEVOVDRZVmQ0MkszN3RwU01PLVFHeEQyNDZfaGQ5MzFkMFR1cE0zY0FqZ2dCN2lmVHlB0gHWAUFVX3lxTE9NUlhKOXVBdWpPZVd0cUVqRnFYMFN0OEtmSGlKeWc1YW9PLW56dnpRcG00Q1E3WThhd29nM3p1LXRQZWNUUG1ic1NJazBGVWVuSGVyZDJZaXlRU29JaHBmRlZ0YVpmZDNBRnhpSHhsZk5rOHJlUXMzQXRiTGFORWJjQ2FKLVM0Yjl6SmlUQTNkVEZZSGRvQVVacS0zUHB2OTlibUhURU5UNFlWZDQySzM3dHBTTU8tUUd4RDI0Nl9oZDkzMWQwVHVwTTNjQWpnZ0I3aWZUeUE?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 08 Dec 2026 13:08:50 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "ba97fd4f9b527182"
     },
     {
       "title": "VIDA ඉන්දියානු සංචාරය සඳහා ප්‍රධාන අනුග්‍රාහකයා ලෙස ශ්‍රී ලංකා ජාතික ක්‍රිකට් කණ්ඩායම සමඟ හවුල් වේ - Social Samosa",
@@ -200,6 +200,17 @@
       "_hash": "f39fcdf37eeadab3"
     },
     {
+      "title": "දැදුරුඔය ද්‍රෝණියේ පහත් බිම් සඳහා ප්‍රධාන ගංවතුර අනතුරු ඇඟවීමක් නිකුත් කර ඇත - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0zNG5vZGZMc3dUcTdhcnNySkZ5T3o0NmNoR2JuRmRmaS1OdmFITldtckVSSGpBUGpxYXphMGlLSjc5UGlySEpJ?oc=5",
+      "summary": "නවතම වාර්තාව අද දෙරණ.",
+      "date": "Tue, 08 Dec 2026 07:03:49 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "c341ab522d6128dc"
+    },
+    {
       "title": "නීතිවිරෝධී ලෙස ශ්‍රී ලංකා මුහුදු සීමාවේ මසුන් ඇල්ලූ ඉන්දීය ධීවර යාත්‍රාවක් අත්අඩංගුවට",
       "link": "http://island.lk/indian-fishing-trawler-seized-for-illegal-fishing-in-sri-lankan-waters/",
       "summary": "ශ්‍රී ලංකා නාවික හමුදාව සහ වෙරළාරක්ෂක දෙපාර්තමේන්තුව එක්ව 07 වැනිදා රාත්‍රියේ සිදුකළ මෙහෙයුමකදී යාපනයේ ඩෙල්ෆ් දූපතට ඔබ්බෙන් වූ ශ්‍රී ලංකා මුහුදු තීරයේදී ඉන්දීය ධීවර යාත්‍රාවක් සහ ඉන්දීය ධීවරයින් 15 දෙනෙකු අත්අඩංගුවට ගෙන තිබේ.",
@@ -211,15 +222,26 @@
       "_hash": "7b42a8fcd327b0c6"
     },
     {
-      "title": "නාසා ආයතනය නව අභ්‍යවකාශ දුරේක්ෂයෙන් විශ්වයේ පළමු ඡායාරූප ප්‍රකාශයට පත් කරයි - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1fWWxzRl9jQ3ctVndsdmM2TkRCaUVRRHZPeXNEOGYtdTVSSUc5Q2RNbGs3b3Z5Z2loMHNjU3lra3d5aFN4QWNv?oc=5",
+      "title": "නිව් යෝර්ක් ටයිම්ස් පුවත්පතට අනුව ‘2026 වසරේ වඩාත්ම හැඩකාර පුද්ගලයන් 65 දෙනා අතරට Alysa Liu, Eileen Gu, Victor Wembanyama, Carlos Alcaraz සහ Naomi Osaka",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE8zbEVQU3JCVFhQdTlFaTQ1NS11ak9WQ3V6ZkRCdXM1bXAyYmZ6YmppaVVORFFCc3NzU0lFX3k3Q1JJNGhfbkhJ?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
-      "date": "Tue, 08 Dec 2026 01:02:30 GMT",
+      "date": "Tue, 08 Dec 2026 05:32:43 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
-      "_hash": "cf1815795781f0e0"
+      "_hash": "0b3eb1540e393cf9"
+    },
+    {
+      "title": "ශ්‍රී ලංකා විදේශ සංචිත නොවැම්බර් මාසයේදී ඇමෙරිකානු ඩොලර් මිලියන 7225 දක්වා ඉහළ යයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3pnRjJfejZud0dTZ0RBNzZCQ1RmeGp5aXgxeVk0aXVvc29jX0JIYkJDZE9BbG56VElVakhhMXhSR0FGX0tTM1UyNHhPelc2LU95c0RGQVpGSGc2eUNOS082QXc3NnVSQkh4VFo3U3JFUWhYLVhsOGt5MXpzQm11TndWemgydzdGX1pLUm13d2lQVlFfYnc?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 08 Dec 2026 03:23:52 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "1a654aac3f820e5d"
     },
     {
       "title": "උතුරු-මැද, නැගෙනහිර, මධ්‍යම, ඌව සහ දකුණු පළාත්වල මිලිමීටර් 100ක පමණ වැසි ඇති විය හැක.",
@@ -266,15 +288,15 @@
       "_hash": "ca17fabcab8aff35"
     },
     {
-      "title": "දීඝවාපි ස්ථුපයේ කොටස අඩුවන බව ඇමති පාර්ලිමේන්තුවට දන්වයි - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5kWGg4UWhwYzN4aUZtV1BmSUhOcTVsNTZVV3JibGxjSXVRcWo0eEdwQ09zNFdjOVpxcG40b3dVcTJiVWJBS2Nr?oc=5",
-      "summary": "නවතම වාර්තාව අද දෙරණ.",
-      "date": "Mon, 07 Dec 2026 05:00:03 GMT",
+      "title": "ශ්‍රී ලංකා පුද්ගලික ණය වර්ධනය ඔක්තෝබර් මාසයේදී රුපියල් බිලියන 128 දක්වා අඩු වේ - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNTBGZ2xjOE9RUFNDOWtkdl90UTRTMVVPazQ2Zzkxak0wbE5Ga3F4RUtfZW5ocHg1TUlYMjd4SzJNWFQxMnNhSXpKd0d1c3NMWmpDTUpVZmd4OHhhTXdYVzZMMUVDQUhKT2Fsak5kUzRWdE9URG5MUERRMkFKeUFORHEyZlZyVkFZOTlhUHJ5QS1EUQ?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Mon, 07 Dec 2026 03:42:12 GMT",
       "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka",
-      "_hash": "94e48e4d04b42fdb"
+      "_hash": "5d9c24daf31d2b81"
     },
     {
       "title": "මුද්‍රණ සංස්කරණය - The Sunday Times, Sri Lanka - The Sunday Times, Sri Lanka",
@@ -308,6 +330,39 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "1ec4c92167d66437"
+    },
+    {
+      "title": "නව ගිවිසුමෙන් පසු ශ්‍රී ලංකා පොලිසිය චීන-ධාවන වංචා මධ්‍යස්ථානය වැටලීම - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOQTR4NkNvWk9UZDBIUkxBWm9ad1c3M3JFSXphajRFVFlmQVVlSzV2bFJFRlRPdVJESzBDdnU3Q19kclhYNVlMcmJ0M0hkbXJXaUU0enlPWl82TkZRQVJOeHYydDB2R0tyMS1FV2ZvVk5XZXhEd0RwMUROc2pMMU9qU2FGMHRTa19ydHFRN2V1NFprcVBNb2k2cXJEMndIYlU?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Sat, 05 Dec 2026 08:35:08 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "c2e2be3c9150c302"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව අඩු ආදායම්ලාභීන් බදු වාර්තා ගොනු කිරීමෙන් නිදහස් කිරීමට - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYmxDR3VEVng0bzdzUm1Cc2h2emU2VXh0RzZ6eDZMUWtJTUlKU2RzVXByZ2hlODNGOFRKY0x1dkhGaXUwUFlrX1ZiUHlXUklMZkVIeS16S1FaTjRONkZEdkQ0RVo5di1td1BoNHh5UHAteS00YjVUeGk0bWZRcHNUSWptdm9pMUt3V0Y1NXBZV3RaNmdjbWVRajdR?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Sat, 05 Dec 2026 08:01:22 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "f927c07cf9889025"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ ප්‍රංශයේ පිටුබලය ලබන සමුද්‍රීය අධ්‍යයන මධ්‍යස්ථානය ඉන්දියානු සාගර අභියෝගවලට මුහුණ දෙයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPSnNXOUxoc21XYW0tYzIzU1ZCSlBGajVMY2lyOWtQOXdBSnVHa0tQM0tFSFh4OXFha2xSQkJSRWNPT2locGo2RTJUQnNaMUVQRXpoUkpFYkktMkVoaloxZ1A3N0Vxb0gxc1RuQmpURWdOMlZPa3l1RkUxVm5KMlQ1QndycEdoQ3FqREtQUzAxU2dIRkpuaC1wSXFZaVowNUN6NU5hM3RoNnRreTI3WE9Nci1n?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Sat, 05 Dec 2026 00:49:41 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "95173711dd30942c"
     },
     {
       "title": "2027 අයවැය ඉස්මතු කිරීම් බැලූ බැල්මට - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
