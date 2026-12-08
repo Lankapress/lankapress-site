@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-08T03:52:29.956Z",
+  "updatedAt": "2026-12-08T03:57:03.400Z",
   "articles": [
+    {
+      "title": "UK to enforce under-16 social media ban from May 2027",
+      "link": "https://www.newswire.lk/2026/12/08/uk-to-enforce-under-16-social-media-ban-from-may-2027/",
+      "summary": "The United Kingdom’s government has announced that its ban on children under 16 using social media platforms will take effect Continue Reading The post UK to enforce under-16 social media ban from May 2027 a...",
+      "date": "Tue, 08 Dec 2026 03:54:38 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Social-media.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka climbs 11 places in global passport ranking",
       "link": "https://www.newswire.lk/2026/12/08/sri-lanka-climbs-11-places-in-global-passport-ranking/",
@@ -47,16 +57,6 @@
       "summary": "By Newswire Editorial The Yal Devi express train will operate daily between Colombo Fort and Kankesanthurai from today (08), the Continue Reading The post Yal Devi express train to operate daily from today a...",
       "date": "Tue, 08 Dec 2026 03:32:41 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Yal-Devi-train.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Doctors and dental surgeons launch 24-hour strike in three provinces today",
-      "link": "https://www.newswire.lk/2026/12/08/doctors-and-dental-surgeons-launch-24-hour-strike-in-three-provinces-today/",
-      "summary": "By Newswire Editorial The Government Medical Officers’ Association (GMOA) and the Government Dental Surgeons’ Association (GDSA) have launched a 24-hour Continue Reading The post Doctors and dental surgeons ...",
-      "date": "Tue, 08 Dec 2026 03:09:03 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Doctor-strike.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -182,16 +182,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "UK to enforce under-16 social media ban from May 2027",
-      "link": "https://www.aljazeera.com/news/2026/12/8/uk-to-enforce-under-16-social-media-ban-from-may-2027?traffic_source=rss",
-      "summary": "Government says non-compliant platforms face fines of up to 10 percent of qualifying global revenue.",
-      "date": "Tue, 08 Dec 2026 03:26:32 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "India’s Modi mocked over staged ‘act of devotion’",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/8/indias-modi-mocked-over-staged-act-of?traffic_source=rss",
       "summary": "Indian PM Modi’s latest temple visit has sparked online jokes, with netizens mocking the elaborate camera arrangements.",
@@ -297,6 +287,16 @@
       "summary": "The new windows replace windows from the 1860s, which were undamaged by the 2019 fire that destroyed much of the cathedral.",
       "date": "Mon, 07 Dec 2026 13:43:25 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2fcd/live/b184ff50-f243-11f1-9dd6-fbf6818d6ef3.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+      "link": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+      "summary": "The divided parliament must approve Gadi Eisenkot's new government in a precarious confidence vote in the next seven days.",
+      "date": "Mon, 07 Dec 2026 13:10:26 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0262/live/bc554ac0-f239-11f1-a094-5fdc692f3e33.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
