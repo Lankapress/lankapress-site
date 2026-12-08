@@ -35,7 +35,6 @@ jobs:
         run: node scripts/build-articles.mjs
 
       - name: Fetch latest news
-      - name: Fetch latest news
         run: node scripts/fetch-news.mjs
 
       - name: Translate news and build Sinhala pages
@@ -48,19 +47,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add news.json news-si.json my-news-si.json articles/ articles-si/ sitemap.xml
-          if git diff --staged --quiet; then
-            echo "No updates to commit."
-          else
-            git commit -m "Update news and article pages [skip ci]"
-            git push
-          fi
-        run: node scripts/fetch-news.mjs
-
-      - name: Commit updated news and articles
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add news.json articles/ sitemap.xml
           if git diff --staged --quiet; then
             echo "No updates to commit."
           else
