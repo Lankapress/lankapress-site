@@ -3,12 +3,6 @@ import { writeFileSync } from 'node:fs';
 const FEEDS = [
   // Sri Lanka Sources
   {
-    url: 'https://monetabrief.com/feed/',
-    source: 'monetabrief.com',
-    label: 'MONETABRIEF',
-    category: 'sri-lanka'
-  },
-  {
     url: 'https://economynext.com/feed/',
     source: 'economynext.com',
     label: 'EconomyNext',
