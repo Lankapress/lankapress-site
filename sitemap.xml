@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-09T17:56:48.125Z</lastmod>
+    <lastmod>2026-12-09T18:46:27.204Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/over-23-700-affected-across-sri-lanka-as-cyclone-kaani-brings-heavy-rains-coasta.html</loc>
+    <lastmod>2026-12-09T18:46:11.618Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/kausalya-narendran-sworn-in-as-sri-lankan-mp-lifting-female-representation-above.html</loc>
