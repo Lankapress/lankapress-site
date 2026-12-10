@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:27:38.109Z",
+  "updatedAt": "2026-12-10T04:42:04.788Z",
   "articles": [
     {
       "title": "Muhammed Fazl arrested amid recent complaints over controversial remarks",
@@ -12,9 +12,19 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka cannot lower power bills while keeping 100-pct state monopoly: Harsha",
-      "link": "https://economynext.com/sri-lanka-cannot-lower-power-bills-while-keeping-100-pct-state-monopoly-harsha-292589/",
-      "summary": "ECONOMYNEXT – Sri Lanka’s government must drop its insistence on keeping 100 percent state control over unbundled power entities and instead attract massive private investment and introduce market competitio...",
+      "title": "Sri Lanka rupee at 333.10/15 to US dollar spot, bond yields steady to higher",
+      "link": "https://economynext.com/sri-lanka-rupee-at-333-10-15-to-us-dollar-spot-bond-yields-steady-to-higher-292613/",
+      "summary": "Bond yields were quoted steady to higher, dealers said.",
+      "date": "Thu, 10 Dec 2026 04:19:56 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka cannot lower power bills with state monopoly: Harsha",
+      "link": "https://economynext.com/sri-lanka-cannot-lower-power-bills-with-state-monopoly-harsha-292589/",
+      "summary": "Must attract private investment, introduce market competition to lower electricity tariffs, opposition legislator says",
       "date": "Thu, 10 Dec 2026 04:13:32 +0000",
       "image": "",
       "source": "economynext.com",
@@ -202,16 +212,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka seeks to spur fintech innovation with revamped regulatory sandbox",
-      "link": "https://economynext.com/sri-lanka-seeks-to-spur-fintech-innovation-with-revamped-regulatory-sandbox-291793/",
-      "summary": "The framework allows proposals involving CDD/KYC regulatory relaxations to be evaluated by the Financial Intelligence Un",
-      "date": "Wed, 09 Dec 2026 10:30:32 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka abstains from vote on UN resolution on colonialism - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FdDMzbW5WeENzeDhCUVZ5Ri1lbUpvR3h2bjk4eUE3QmJCcy1zZHdnLTdzYVdiSVVBNVlCUTZGR01sT2p0UWdr?oc=5",
       "summary": "Latest report from Ada Derana.",
@@ -355,10 +355,30 @@
       "title": "Australia cyber-attack live news: Woolworths, AusPost hack; 4WD Supacentre data breach; ; NAB online banking services return after outage – latest updates",
       "link": "https://www.theguardian.com/business/live/2026/dec/10/woolworths-outage-live-updates-albanese-says-no-indication-foreign-actor-behind-hacks-as-burke-says-australians-in-new-era-of-cyber-attacks",
       "summary": "Woolworths’ website and apps remain offline due to a major security breach, a day after NAB also suffered an online banking outage. Follow live updates Reader callout: tell us your experience with the Woolwo...",
-      "date": "Thu, 10 Dec 2026 04:12:45 GMT",
+      "date": "Thu, 10 Dec 2026 04:18:30 GMT",
       "image": "https://i.guim.co.uk/img/media/1a8784442535682957178411b57700b6377c9827/1365_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=77bd243de9bbc87372a36858d9d4a4cd",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Colombia’s president says drone missed him but killed a woman",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+      "summary": "Colombia’s president says a ‘terrorist’ drone attack missed his helicopter, but killed one woman.",
+      "date": "Thu, 10 Dec 2026 04:08:43 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "WHO calls for six-month truce to contain DR Congo Ebola outbreak",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+      "summary": "Violence in eastern DR Congo is impacting efforts to contain the country's deadliest Ebola outbreak on record.",
+      "date": "Thu, 10 Dec 2026 04:07:08 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -436,26 +456,6 @@
       "link": "https://www.aljazeera.com/economy/2026/12/10/nvidia-cuts-jensen-huangs-pay-to-1-warns-of-material-penalties-risk?traffic_source=rss",
       "summary": "Chip giant releases latest quarterly earnings after missing deadline over 'weaknesses' in internal controls.",
       "date": "Thu, 10 Dec 2026 02:21:22 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Ukraine, US and Europe weigh peace talks with Russia",
-      "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-      "summary": "US envoy Jared Kushner warns efforts to end the Russia-Ukraine war still face 'significant challenges'.",
-      "date": "Thu, 10 Dec 2026 02:05:53 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US Secretary of State Rubio calls for immediate 90-day ceasefire in Sudan",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-      "summary": "The move comes shortly after the UAE withdrew from the Quad bloc of nations that aimed to end the devastating conflict.",
-      "date": "Thu, 10 Dec 2026 02:00:56 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T04:27:38.109Z",
+  "updatedAt": "2026-12-10T04:42:04.788Z",
   "articles": [
     {
       "title": "ආන්දෝලනාත්මක ප්‍රකාශ සම්බන්ධයෙන් මෑත කාලීන පැමිණිලි මධ්‍යයේ මුහම්මද් ෆාස්ල් අත්අඩංගුවට ගනු ලැබීය",
@@ -13,15 +13,26 @@
       "_hash": "ed59ba647ceb741e"
     },
     {
-      "title": "සියයට 100ක රාජ්‍ය ඒකාධිකාරයක් තබා ගනිමින් ශ්‍රී ලංකාවට විදුලි බිල අඩු කළ නොහැක: හර්ෂ",
-      "link": "https://economynext.com/sri-lanka-cannot-lower-power-bills-while-keeping-100-pct-state-monopoly-harsha-292589/",
-      "summary": "ECONOMYNEXT - ශ්‍රී ලංකාවේ ආන්ඩුව නොබැඳි බලශක්ති ආයතන කෙරෙහි සියයට 100 ක රාජ්‍ය පාලනයක් තබා ගැනීමට සහ ඒ වෙනුවට දැවැන්ත පුද්ගලික ආයෝජන ආකර්ෂණය කර වෙළඳපොල තරඟකාරීත්වය හඳුන්වා දීමේ අවධාරනය අත්හැරිය යුතුය.",
+      "title": "ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට 333.10/15 හි අගයක් ගනී, බැඳුම්කර අස්වැන්න ස්ථාවර ලෙස ඉහළ යයි",
+      "link": "https://economynext.com/sri-lanka-rupee-at-333-10-15-to-us-dollar-spot-bond-yields-steady-to-higher-292613/",
+      "summary": "බැඳුම්කර ඵලදාව ස්ථාවරව ඉහළ අගයක් ගත් බව අලෙවි නියෝජිතයෝ පවසති.",
+      "date": "Thu, 10 Dec 2026 04:19:56 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "105b3a2d0934d383"
+    },
+    {
+      "title": "රාජ්‍ය ඒකාධිකාරය ඇතිව ශ්‍රී ලංකාවට විදුලි බිල අඩු කළ නොහැක: හර්ෂ",
+      "link": "https://economynext.com/sri-lanka-cannot-lower-power-bills-with-state-monopoly-harsha-292589/",
+      "summary": "පුද්ගලික ආයෝජන ආකර්ශනය කර ගත යුතු අතර, විදුලි ගාස්තු අඩු කිරීමට වෙළඳපල තරඟයක් හඳුන්වා දිය යුතු බව විපක්ෂ මන්ත්‍රීවරයා පවසයි",
       "date": "Thu, 10 Dec 2026 04:13:32 +0000",
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
-      "_hash": "a93ee82230b92dfc"
+      "_hash": "dd210394bbaa1e63"
     },
     {
       "title": "පුත්තලම ප්‍රදේශයේ ගංවතුරට හසුවූ බස් රථයේ සිටි පුද්ගලයින් 10 දෙනෙකු නාවික හමුදාව විසින් බේරා ගැනේ",
@@ -222,17 +233,6 @@
       "_hash": "9b32e3c826964c48"
     },
     {
-      "title": "ශ්‍රී ලංකාව නවීකරණය කරන ලද නියාමන වැලිපිල්ල සමඟින් ෆින්ටෙක් නවෝත්පාදනය වේගවත් කිරීමට උත්සාහ කරයි",
-      "link": "https://economynext.com/sri-lanka-seeks-to-spur-fintech-innovation-with-revamped-regulatory-sandbox-291793/",
-      "summary": "CDD/KYC නියාමන ලිහිල් කිරීම් ඇතුළත් යෝජනා මූල්‍ය බුද්ධි අංශ විසින් ඇගයීමට රාමුව ඉඩ දෙයි.",
-      "date": "Wed, 09 Dec 2026 10:30:32 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "a41bc90c1d2c5e4a"
-    },
-    {
       "title": "යටත් විජිතවාදය පිළිබඳ එක්සත් ජාතීන්ගේ යෝජනාවට ඡන්දය දීමෙන් ශ්‍රී ලංකාව වැළකී සිටියි - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FdDMzbW5WeENzeDhCUVZ5Ri1lbUpvR3h2bjk4eUE3QmJCcy1zZHdnLTdzYVdiSVVBNVlCUTZGR01sT2p0UWdr?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
@@ -398,6 +398,28 @@
       "_hash": "a00df4108514ec0c"
     },
     {
+      "title": "කොලොම්බියාවේ ජනාධිපති පවසන්නේ ඩ්‍රෝන යානයට තමාව මග හැරුණු නමුත් කාන්තාවක් මිය ගිය බවයි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/colombias-president-says-drone-missed-him-but-killed-a-woman?traffic_source=rss",
+      "summary": "කොලොම්බියාවේ ජනාධිපති පවසන්නේ ‘ත්‍රස්තවාදී’ ඩ්‍රෝන ප්‍රහාරයකින් තම හෙලිකොප්ටරය මග හැරුණු නමුත් එක් කාන්තාවක් මිය ගිය බවයි.",
+      "date": "Thu, 10 Dec 2026 04:08:43 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "f0bb49f0ef6bdf48"
+    },
+    {
+      "title": "ඩීආර් කොංගෝ ඉබෝලා පැතිරීම පාලනය කිරීම සඳහා ලෝක සෞඛ්‍ය සංවිධානය මාස හයක සටන් විරාමයක් ඉල්ලා සිටී",
+      "link": "https://www.aljazeera.com/news/2026/12/10/who-calls-for-six-month-truce-to-contain-dr-congo-ebola-outbreak?traffic_source=rss",
+      "summary": "නැගෙනහිර ඩීආර් කොංගෝවේ ප්‍රචණ්ඩත්වය වාර්තාගත ලෙස රටේ මාරාන්තික ඉබෝලා පැතිරීම පාලනය කිරීමේ උත්සාහයට බලපායි.",
+      "date": "Thu, 10 Dec 2026 04:07:08 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "13a546cb84d57e76"
+    },
+    {
       "title": "සවුදි අරාබිය, හූතිවරුන් දරුණු පහරවල් වෙළඳාම් කරන විට සානා වෙත ගුවන් ප්‍රහාර තීව්‍ර වේ",
       "link": "https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows?traffic_source=rss",
       "summary": "රජයේ හමුදා ප්‍රකාශ කළේ පැය 24ක කාලයක් තුළ සානා හි හූතිවරුන්ට එරෙහිව ගුවන් ප්‍රහාර 133ක් එල්ල කර ඇති බවයි.",
@@ -484,28 +506,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "1792cb1f8c56fdab"
-    },
-    {
-      "title": "යුක්රේනය, එක්සත් ජනපදය සහ යුරෝපය රුසියාව සමඟ සාම සාකච්ඡා කිරා මැන බලයි",
-      "link": "https://www.aljazeera.com/news/2026/12/10/ukraine-us-and-europe-weigh-peace-talks-with-russia?traffic_source=rss",
-      "summary": "රුසියානු-යුක්රේන යුද්ධය අවසන් කිරීමට දරන ප්‍රයත්නයන් තවමත් 'සැලකිය යුතු අභියෝගවලට' මුහුණ දෙන බවට එක්සත් ජනපද නියෝජිත ජරෙඩ් කුෂ්නර් අනතුරු අඟවයි.",
-      "date": "Thu, 10 Dec 2026 02:05:53 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "330530323d2b06af"
-    },
-    {
-      "title": "එක්සත් ජනපද රාජ්‍ය ලේකම් රුබියෝ සුඩානයේ දින 90ක සටන් විරාමයක් වහාම ක්‍රියාත්මක කරන ලෙස ඉල්ලා සිටී",
-      "link": "https://www.aljazeera.com/news/2026/12/10/us-secretary-of-state-rubio-calls-for-immediate-90-day-ceasefire-in-sudan?traffic_source=rss",
-      "summary": "එක්සත් අරාබි එමීර් රාජ්‍යය විනාශකාරී ගැටුම අවසන් කිරීම අරමුණු කරගත් Quad of ජාතීන්ගෙන් ඉවත් වීමෙන් ටික කලකට පසුව මෙම පියවර ගෙන ඇත.",
-      "date": "Thu, 10 Dec 2026 02:00:56 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "d6541c179fb0b8a8"
     },
     {
       "title": "අල්ට්‍රා ඕතඩොක්ස් පක්ෂය සමඟ එකඟ වූ ගිවිසුමක් ලෙස ඊශ්‍රායලයේ අයිසන්කොට් ඡන්දයට පෙර සභාගය පුළුල් කරයි",
