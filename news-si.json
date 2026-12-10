@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T20:35:26.468Z",
+  "updatedAt": "2026-12-10T20:47:32.389Z",
   "articles": [
     {
       "title": "‘ශ්‍රී ලංකාව නිම නොකළ ව්‍යාපාරයක්’ - නවනීදන් පිල්ලේ යුද්ධයෙන් විපතට පත් වූවන්ට යුක්තිය ඉල්ලා හඬ නඟයි - ටැමිල් ගාඩියන්",
@@ -376,15 +376,15 @@
       "_hash": "7fe31424e0529586"
     },
     {
-      "title": "කොළඹ වරායේ ගින්නක් - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOVmNjRHlLQlN2WnFmdEd2MXhmZTdsNlJGM3NNWmR1REFNaFFsdjRGR05wVWI5ejNadWhSd1NGUzZMUU1FbHNUQUNGdDhtOW5YYURNdFNhNkRtU2UzSXJrWDJFTEVPUUpsZFVndGNZV2diR2V4MDFkWmpqTmU3ekhvUXhWUmFyUQ?oc=5",
-      "summary": "ශ්‍රී ලංකාවේ කොළඹ වරායේ සහ සන්ඩේ ටයිම්ස්හි ගින්නක් හටගනී",
-      "date": "Fri, 19 Jul 2024 14:40:27 GMT",
+      "title": "උතුරුමැද පළාත් හිටපු මහ ඇමති එස්.එම්. රංජිත්ට වසර 16 ක සිරදඬුවමක් RI - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNGlERnMxNjdyWVZyT1VrcFM5STNMenJXM0pFVWdiUDk4VVliTFVienJvWjQxV3puSl9YMUFzNFhILXJLRTdnUWtCeEdOSW1XOG9BVWg4c2pMQ2haZ25RYS1YejlMdjhrNVRzUFQxb3VNWVplRENZdUZya1BWZFc3c05rcG9ReW1wQXdpTTYtYjlQSHlUYmt5U2Qwc09Oay12Z1dKemY3cjd3LWktSm9KMVlRNnNJQXNJdWM0NjhR?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
+      "date": "Wed, 02 Apr 2025 07:00:00 GMT",
       "image": "",
       "source": "sundaytimes.lk",
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
-      "_hash": "94bd85543d15e18b"
+      "_hash": "5fb8d913f89598c4"
     },
     {
       "title": "Gadi Eisenkot අගමැති වීමට Knesset ඡන්දය දිනා ගැනීමෙන් පසු බෙන්ජමින් නෙතන්යාහු ඉවත් කරයි - සජීවීව",
@@ -442,6 +442,28 @@
       "_hash": "262c4ae19a3f8ca1"
     },
     {
+      "title": "ඊශ්‍රායලයේ නව අගමැති ගාඩි අයිසන්කොට් කවුද?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/who-is-israels-new-prime-minister-gadi-eisenkot?traffic_source=rss",
+      "summary": "හිටපු IDF ප්‍රධානියා වන ගාඩි අයිසන්කොට් ඊශ්‍රායලයේ නව අගමැති වේ.",
+      "date": "Thu, 10 Dec 2026 20:22:42 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "7b0e19f0cc5f09f3"
+    },
+    {
+      "title": "නෙතන්යාහු වෙනුවට ගාඩි අයිසන්කොට් ඊශ්‍රායලයේ නව අගමැති බවට පත් වෙයි",
+      "link": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm?traffic_source=rss",
+      "summary": "Knesset හි ඡන්දදායක නීති සම්පාදකයින් 58 දෙනෙකු විශ්වාසභංගයේ දී අයිසන්කොට්ට සහාය දක්වන අතර ඔහුට විරුද්ධව ඡන්ද 50 ක්.",
+      "date": "Thu, 10 Dec 2026 20:21:38 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "da9324420c6dcc09"
+    },
+    {
       "title": "නයිජීරියාවේ පාසල් වැටලීමකදී තුවක්කුකරුවන් ගුරුවරියක් මරා දමා සිසුන් පැහැරගෙන යයි",
       "link": "https://www.bbc.co.uk/news/articles/cvlyjxkx377go?at_medium=RSS&at_campaign=rss",
       "summary": "අඟහරුවාදා ප්‍රහාරයෙන් පසු සිසුන් තිදෙනෙකු බේරාගෙන ඇති අතර, අවම වශයෙන් 23 දෙනෙකු වහල්භාවයේ සිටින බව පොලිසිය පවසයි.",
@@ -484,28 +506,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "a37caf0a69c1708f"
-    },
-    {
-      "title": "ට්‍රම්ප් NYC උමං මාර්ගයේ චීන සංක්‍රමණිකයා ඝාතනය කිරීම ගැන Xi සමඟ කතා කරයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/trump-speaks-to-xi-about-murder-of-chinese-immigrant-on-nyc-subway?traffic_source=rss",
-      "summary": "එක්සත් ජනපද මුද්‍රණාලය ඩොනල්ඩ් ට්‍රම්ප් පවසන්නේ නිව් යෝර්ක් නගරයේ දී චීන ජාතිකයෙකුට පහර දී මිය යාම සම්බන්ධයෙන් තමන් ජනාධිපති ෂී ජින්පිං සමඟ කතා කළ බවයි.",
-      "date": "Thu, 10 Dec 2026 20:01:57 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ffd1ac9937b6db96"
-    },
-    {
-      "title": "පුටින්ගේ වසර අවසාන ප්‍රවෘත්ති සාකච්ඡාව: ප්‍රධාන ගත කිරීම් මොනවාද?",
-      "link": "https://www.aljazeera.com/news/2026/12/10/putins-year-in-review-in-russia-what-are-the-key-takeaways?traffic_source=rss",
-      "summary": "පූර්ණ පාලනය සඳහා වසන්තය ඉලක්ක කර ගනිමින් යුක්රේනයේ ඩොනෙට්ස්ක්හි මොස්කව් ඉදිරියට යන බව පුටින් පවසයි.",
-      "date": "Thu, 10 Dec 2026 20:00:35 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "23d146223b5aa633"
     },
     {
       "title": "AI සමාගම්වලට ඕස්ට්‍රේලියාවට ප්‍රකාශන හිමිකම් නීති වෙනස් කිරීමට අවශ්‍යයි - කලාකරුවන් අඬනවා",
