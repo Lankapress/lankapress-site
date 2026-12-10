@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-10T06:43:18.982Z</lastmod>
+    <lastmod>2026-12-10T06:45:39.578Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-ev-surge-exposes-regulatory-shortcomings-infrastructure-gaps-and-fir.html</loc>
+    <lastmod>2026-12-10T06:45:22.905Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/u-s-trains-sri-lankan-law-enforcement-to-curb-maritime-drug-trafficking.html</loc>
