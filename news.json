@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T06:32:24.448Z",
+  "updatedAt": "2026-12-11T06:37:08.635Z",
   "articles": [
     {
       "title": "Lanka Hospitals Advances Sustainability Leadership with Cross-Functional Strategy Workshop Aligned to IFRS S1 and S2 - Howl.Link",
@@ -29,6 +29,16 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Lightning-alert.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s 30-pct crypto tax will push investors out: Namal - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRjZ0M1c2X1BEMHdJSGNjWkZTcDJ1NTBudzdpa0NaelBPLXBKR1FDNG8waE5ldXZKb0kxNF83bU4yLW13N2M1dlRzQUE4b2NmOE5LMWE5TEs3aXgxOFkxR2ZmYUZCX0EwWHRJOXN3U2JPTjdTR1JrbVJHMnl4X3k2TDNvMldpaDJBcUlLRFdDbU52bmRR?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Fri, 11 Dec 2026 06:14:20 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -99,16 +109,6 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261210-WA0095.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "One-second handshake, no words! Virat Kohli and Gautam Gambhir's quick meet-up ahead of Sri Lanka series - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNeDV3OVFvZm8zaGcyNlkxNVROUmc2T2xpRW83LXRmalNFb2NWT1ZGZFkzUEJxZ0lsdkRpQnFtYi1QYmxITnV0LVlWZDQyXzVNWU9rdERMbmoyMW93d09lZFYxazBST3hTc2RZWHFrNHJCTHowaEJPNWpmZVpIN2ZkNDZkZWFEa3otZFczdEdmM3dXajM3M3lRUVJqSEZ5MExUYnA5bThKbTJJMkxyMEZpbEttQ1FwRlZ2QXdhSG44ZXllVGdWVzZhWkR6WEcwRzAwUG1DTjZsOWl3OG5IOEFQeV9QemJSSTJhN0w4WVg3ZjhJSmlCQnM3UHEtdWpPTTExQ21RZllpLUl1aTF0TnQ1WNIBlgJBVV95cUxNM2IxTllyTWNlSFNWc0FqSmNIX3hQcTRkNzhNb3FYc2ZkSDRuNmZsQVhmWVJuU3NuVmprNmZvSllXTGdKVXZnYmJiN1gzLXAyOTJtNzBUYlFidnBBWVlVTnpyUkVpeXdPckl3dzhWSXVGTkVGOEczN3F4c09leWlVV1l6aTJJQXg1NGg2bEhoeEVDU3dHc3ZDVWV0alpsQ0ZSWVllcXJMcm9EZGJfSGs1cFdRM3RBQTRNaFM2VGs3VjJFdjFCQVEwclBWSWVHOEVwUjhualU3Wmp6RkNGN2xfOUtoTjJpR2xnUnllOUNIcjJWMXFVWGd5bFh3MmFhX3kzV0M1OW5EclRmRlo1X05oM3JsY0lQUQ?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Fri, 11 Dec 2026 05:18:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -352,10 +352,20 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Colombian president says 20 Farc dissidents killed in airstrike on camp",
+      "link": "https://www.theguardian.com/world/2026/dec/11/colombia-20-farc-dissidents-killed-airstrike-camp",
+      "summary": "Deadly strike comes a day after De la Espriella survived what he said was an attempted drone attack on his helicopter Colombian president Abelardo de la Espriella said a “devastating” government airstrike ha...",
+      "date": "Fri, 11 Dec 2026 06:23:16 GMT",
+      "image": "https://i.guim.co.uk/img/media/c43c9b87a7d86a6c05530ef92c7d8d63fea20331/439_0_3743_2994/master/3743.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0b4c8ac79742965fd3748296f8cacdc0",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
       "title": "Australia cyber-attacks live: Taylor accuses government of failing to protect country from ’tsunami of cyber-attacks’; Burke blames AI ‘in the hands of criminal gangs’ – latest news",
       "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
-      "summary": "Attorney general’s department confirms cyber incident with unauthorised access to personal information held in family dispute resolution register Exclusive: Woolworths cyber-attack was far greater than repor...",
-      "date": "Fri, 11 Dec 2026 06:12:03 GMT",
+      "summary": "This blog is now closed Exclusive: Woolworths cyber-attack was far greater than reported Australian attorney general’s department hit by cyber-attack as Woolworths remains offline Albo said that “we are in a...",
+      "date": "Fri, 11 Dec 2026 06:16:00 GMT",
       "image": "https://i.guim.co.uk/img/media/04378f6e2f5179fdacf9e821b29fa83b5a20e882/295_0_2952_2363/master/2952.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=84448f8fb1a3e249fce28ae652bc51b6",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
@@ -397,16 +407,6 @@
       "summary": "Shifting rules for permanent residency are taking a severe toll on mental health – forcing people to delay buying homes, starting families and planning futures People who are close to gaining the right to re...",
       "date": "Fri, 11 Dec 2026 06:00:48 GMT",
       "image": "https://i.guim.co.uk/img/media/d233ca33b57189a568fac479f51399d78068c3c8/498_0_6829_5464/master/6829.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a3e9cd9110ac54410a9377c4380619bd",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "NDIS cuts, no cost-of-living support and no gas tax: five key takeaways from Jim Chalmers’ Myefo 2026",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/11/myefo-2026-key-takeaways-ndis-cuts-cost-of-living-gas-tax-midyear-budget-update-explained",
-      "summary": "The treasurer says the midyear economic and fiscal outlook strikes a ‘careful balance’ but critics say cuts should be aimed at big business Get our daily political email , free app or daily news podcast The ...",
-      "date": "Fri, 11 Dec 2026 05:39:56 GMT",
-      "image": "https://i.guim.co.uk/img/media/13eccfb5551ed4d7996e41d487c2e5e04630cd8b/507_0_5196_4157/master/5196.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0428661037c3d0abfcbccfeb12c85afa",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
