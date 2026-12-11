@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-11T12:19:39.253Z</lastmod>
+    <lastmod>2026-12-11T13:27:23.956Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-iconic-mount-lavinia-hotel-put-up-for-auction-to-recover-bank-loans.html</loc>
+    <lastmod>2026-12-11T13:26:16.497Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-rs-32-billion-infosys-digital-id-deal-faces-scrutiny-over-overspendi.html</loc>
