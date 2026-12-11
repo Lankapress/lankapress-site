@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-11T14:13:45.336Z</lastmod>
+    <lastmod>2026-12-11T14:52:46.139Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/new-sri-lankan-mp-kaushalya-narendran-names-predecessor-ramanathan-archchuna-as.html</loc>
+    <lastmod>2026-12-11T14:52:28.281Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-iconic-mount-lavinia-hotel-put-up-for-auction-to-recover-bank-loans.html</loc>
