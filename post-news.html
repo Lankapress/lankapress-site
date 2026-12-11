@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Publish Original News — Lankapress</title>
+  <title>Publish &amp; Edit News — Lankapress</title>
   <style>
     :root {
       --bg-page: #fffff8;
@@ -78,6 +78,11 @@
       justify-content: space-between;
       align-items: center;
       gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    .composer-header.editing-mode {
+      background: var(--brand-dark);
     }
 
     .composer-header h1 {
@@ -155,6 +160,36 @@
       font-weight: 600;
       color: var(--text-main);
       cursor: pointer;
+    }
+
+    /* Edit Published Story Bar */
+    .edit-bar {
+      background: #eef3fb;
+      border-bottom: 1px solid var(--border-color);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .edit-bar-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--brand-dark);
+      white-space: nowrap;
+    }
+
+    .edit-bar select {
+      flex: 1;
+      min-width: 220px;
+      padding: 6px 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text-main);
     }
 
     .email-row {
@@ -481,8 +516,8 @@
 
     .preview-item {
       position: relative;
-      width: 112px;
-      height: 112px;
+      width: 118px;
+      height: 118px;
       border-radius: 6px;
       overflow: hidden;
       border: 1px solid var(--border-color);
@@ -507,6 +542,10 @@
       font-weight: 700;
       padding: 2px 6px;
       border-radius: 4px;
+      max-width: calc(100% - 8px);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
     }
 
     .remove-pic {
@@ -626,8 +665,8 @@
 
   <div class="container">
     <form class="composer-card" id="composer-form">
-      <div class="composer-header">
-        <h1>New Original News Report</h1>
+      <div class="composer-header" id="composer-header">
+        <h1 id="composer-title">New Original News Report</h1>
         <button type="button" class="settings-toggle" id="settings-toggle">GitHub Setup</button>
       </div>
 
@@ -655,6 +694,16 @@
           </label>
           <span>Settings collapse automatically once saved</span>
         </div>
+      </div>
+
+      <!-- Edit Published Story Bar -->
+      <div class="edit-bar">
+        <span class="edit-bar-label">Edit Published:</span>
+        <button type="button" class="tool-btn" id="load-stories-btn">Load Published Stories</button>
+        <select id="edit-story-select" disabled aria-label="Select published story to edit">
+          <option value="">-- Click "Load Published Stories" to edit an existing report --</option>
+        </select>
+        <button type="button" class="tool-btn" id="new-story-btn" style="display:none;">+ New Story</button>
       </div>
 
       <div class="email-row">
@@ -704,6 +753,7 @@
         <div class="toolbar-group">
           <button type="button" class="tool-btn" id="btn-bold" title="Bold (Ctrl+B)"><strong>B</strong> Bold</button>
           <button type="button" class="tool-btn" id="btn-bullet" title="Add Bullet Point">&bull; Bullet List</button>
+          <button type="button" class="tool-btn" id="btn-update-note" title="Insert timestamped Update / Clarification">+ Update / Clarification</button>
           <button type="button" class="tool-btn" id="btn-inline-img" title="Insert Picture by URL">+ Inline Picture</button>
           <button type="button" class="tool-btn" id="btn-embed" title="Embed Video or Social Media Post">+ Video / Social</button>
         </div>
@@ -732,7 +782,7 @@
       <div class="attach-area">
         <div class="attach-controls">
           <label class="attach-btn" for="picture-input">&#128206; Attach Pictures / Videos</label>
-          <span class="attach-hint">First picture is the cover image. Videos: MP4/WebM up to 20 MB (or use + Video / Social for YouTube/X/FB).</span>
+          <span class="attach-hint">Photos are auto-compressed (max 1200px). First picture is the cover image.</span>
           <input
             type="file"
             id="picture-input"
@@ -753,6 +803,10 @@
             <input type="checkbox" id="most-read-story" />
             Feature in Most Read
           </label>
+          <label class="pin-label" id="update-timestamp-wrap" style="display:none;">
+            <input type="checkbox" id="update-timestamp" checked />
+            Mark as Updated (add updated time)
+          </label>
         </div>
 
         <button type="submit" class="btn-primary" id="publish-btn">
@@ -766,8 +820,13 @@
 
   <script>
     const STORAGE_KEY = 'lankapress_gh_config_v1';
+    const MAX_IMAGE_DIM = 1200;
+    const IMAGE_QUALITY = 0.82;
+    const SKIP_COMPRESS_BYTES = 150 * 1024;
 
     const form = document.getElementById('composer-form');
+    const composerHeader = document.getElementById('composer-header');
+    const composerTitle = document.getElementById('composer-title');
     const settingsPanel = document.getElementById('github-settings');
     const settingsToggle = document.getElementById('settings-toggle');
     const ownerInput = document.getElementById('gh-owner');
@@ -775,6 +834,10 @@
     const branchInput = document.getElementById('gh-branch');
     const tokenInput = document.getElementById('gh-token');
     const rememberInput = document.getElementById('remember-gh');
+
+    const loadStoriesBtn = document.getElementById('load-stories-btn');
+    const editStorySelect = document.getElementById('edit-story-select');
+    const newStoryBtn = document.getElementById('new-story-btn');
 
     const headerInput = document.getElementById('news-header');
     const slugInput = document.getElementById('news-slug');
@@ -787,6 +850,7 @@
     const bodyPreview = document.getElementById('body-preview');
     const btnBold = document.getElementById('btn-bold');
     const btnBullet = document.getElementById('btn-bullet');
+    const btnUpdateNote = document.getElementById('btn-update-note');
     const btnInlineImg = document.getElementById('btn-inline-img');
     const btnEmbed = document.getElementById('btn-embed');
     const btnPreview = document.getElementById('btn-preview');
@@ -800,15 +864,21 @@
 
     const pinInput = document.getElementById('pin-story');
     const mostReadInput = document.getElementById('most-read-story');
+    const updateTimestampWrap = document.getElementById('update-timestamp-wrap');
+    const updateTimestampInput = document.getElementById('update-timestamp');
     const pictureInput = document.getElementById('picture-input');
     const previewGrid = document.getElementById('preview-grid');
     const publishBtn = document.getElementById('publish-btn');
     const statusMsg = document.getElementById('status-msg');
 
     let selectedFiles = [];
+    let existingImages = [];
+    let existingVideos = [];
+    let loadedStories = [];
+    let editingTarget = null; // { originalSlug, originalTitle, originalDate, originalViews }
     let isPreviewOpen = false;
     let slugManuallyEdited = false;
-    let embedMode = null; // 'image' | 'embed'
+    let embedMode = null;
 
     // Load saved GitHub settings if present
     try {
@@ -836,11 +906,12 @@
 
     function updateSlugPreview() {
       const current = toSlug(slugInput.value) || toSlug(headerInput.value) || 'story';
-      slugPreview.textContent = `URL: https://www.lankapress.com/articles/${current}.html`;
+      const note = editingTarget ? ' (Editing existing story — keep slug unchanged to preserve shared links)' : '';
+      slugPreview.textContent = `URL: https://www.lankapress.com/articles/${current}.html${note}`;
     }
 
     headerInput.addEventListener('input', () => {
-      if (!slugManuallyEdited) {
+      if (!slugManuallyEdited && !editingTarget) {
         slugInput.value = toSlug(headerInput.value);
       }
       updateSlugPreview();
@@ -854,9 +925,11 @@
     slugInput.addEventListener('blur', () => {
       if (slugInput.value.trim()) {
         slugInput.value = toSlug(slugInput.value);
-      } else {
+      } else if (!editingTarget) {
         slugManuallyEdited = false;
         slugInput.value = toSlug(headerInput.value);
+      } else {
+        slugInput.value = editingTarget.originalSlug;
       }
       updateSlugPreview();
     });
@@ -881,22 +954,246 @@
         .replace(/\r\n/g, '\n');
     }
 
+    function formatBytes(bytes) {
+      if (bytes < 1024) return bytes + ' B';
+      if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + ' KB';
+      return (bytes / (1024 * 1024)).toFixed(1) + ' MB';
+    }
+
+    function resetToNewStoryMode(keepStatus = false) {
+      editingTarget = null;
+      existingImages = [];
+      existingVideos = [];
+      selectedFiles = [];
+      slugManuallyEdited = false;
+
+      composerHeader.classList.remove('editing-mode');
+      composerTitle.textContent = 'New Original News Report';
+      publishBtn.textContent = 'Publish to Lankapress';
+      newStoryBtn.style.display = 'none';
+      editStorySelect.value = '';
+      updateTimestampWrap.style.display = 'none';
+
+      headerInput.value = '';
+      slugInput.value = '';
+      seoTitleInput.value = '';
+      seoDescInput.value = '';
+      seoKeywordsInput.value = '';
+      bodyInput.value = '';
+      pinInput.checked = false;
+      mostReadInput.checked = false;
+
+      ensureWriteMode();
+      closeEmbedDrawer();
+      renderPreviews();
+      updateSlugPreview();
+
+      if (!keepStatus) {
+        statusMsg.className = 'status-msg';
+        statusMsg.innerHTML = '';
+      }
+    }
+
+    function loadStoryIntoForm(item) {
+      const itemSlug = toSlug(item.slug || item.title) || 'story';
+      editingTarget = {
+        originalSlug: itemSlug,
+        originalTitle: String(item.title || ''),
+        originalDate: item.date || new Date().toISOString(),
+        originalViews: item.views
+      };
+
+      const imgs = Array.isArray(item.images) && item.images.length
+        ? item.images.filter((p) => p && !/\.(?:mp4|webm|ogg)$/i.test(p))
+        : (item.image && !/\.(?:mp4|webm|ogg)$/i.test(item.image) ? [item.image] : []);
+      const vids = Array.isArray(item.videos) ? [...item.videos] : [];
+
+      existingImages = [...imgs];
+      existingVideos = [...vids];
+      selectedFiles = [];
+
+      headerInput.value = item.title || '';
+      slugInput.value = itemSlug;
+      slugManuallyEdited = true;
+      seoTitleInput.value = item.seoTitle || '';
+      seoDescInput.value = item.seoDescription || '';
+      seoKeywordsInput.value = Array.isArray(item.keywords)
+        ? item.keywords.join(', ')
+        : (item.keywords || '');
+      bodyInput.value = item.fullText || item.summary || '';
+      pinInput.checked = Boolean(item.pinned);
+      mostReadInput.checked = Boolean(item.mostRead);
+
+      composerHeader.classList.add('editing-mode');
+      composerTitle.textContent = 'Editing Published Story';
+      publishBtn.textContent = 'Save Story Update';
+      newStoryBtn.style.display = 'inline-block';
+      updateTimestampWrap.style.display = 'inline-flex';
+      updateTimestampInput.checked = true;
+
+      ensureWriteMode();
+      closeEmbedDrawer();
+      renderPreviews();
+      updateSlugPreview();
+      showStatus('info', `Loaded story for editing: <strong>${escapeHtml(item.title)}</strong>`);
+    }
+
+    newStoryBtn.addEventListener('click', () => resetToNewStoryMode(false));
+
+    editStorySelect.addEventListener('change', () => {
+      const idx = editStorySelect.value;
+      if (idx === '') {
+        resetToNewStoryMode(false);
+        return;
+      }
+      const item = loadedStories[Number(idx)];
+      if (item) loadStoryIntoForm(item);
+    });
+
+    loadStoriesBtn.addEventListener('click', async () => {
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+
+      if (!owner || !repo || !token) {
+        settingsPanel.classList.remove('hidden');
+        showStatus('error', 'Please fill in your GitHub Setup details first to load published stories.');
+        return;
+      }
+
+      loadStoriesBtn.disabled = true;
+      loadStoriesBtn.textContent = 'Loading...';
+
+      try {
+        const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
+        const { res, data } = await githubRequest(
+          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`,
+          token
+        );
+
+        if (res.status === 404) {
+          showStatus('info', 'No published stories found yet in my-news.json.');
+          return;
+        }
+        if (!res.ok || !data.content) {
+          throw new Error((data && data.message) || `Failed to load my-news.json (HTTP ${res.status})`);
+        }
+
+        const parsed = JSON.parse(base64ToUtf8(data.content) || '[]');
+        loadedStories = Array.isArray(parsed) ? parsed.filter((x) => x && x.title) : [];
+
+        editStorySelect.innerHTML = '<option value="">-- Select a story to edit --</option>';
+        loadedStories.forEach((story, index) => {
+          const opt = document.createElement('option');
+          opt.value = String(index);
+          const dateLabel = story.date
+            ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Colombo' })
+            : '';
+          const shortTitle = story.title.length > 72 ? story.title.slice(0, 69) + '...' : story.title;
+          opt.textContent = `${dateLabel ? `[${dateLabel}] ` : ''}${shortTitle}`;
+          editStorySelect.appendChild(opt);
+        });
+
+        editStorySelect.disabled = loadedStories.length === 0;
+        showStatus('success', `Loaded ${loadedStories.length} published stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above to edit.`);
+      } catch (err) {
+        showStatus('error', 'Error loading stories: ' + err.message);
+      } finally {
+        loadStoriesBtn.disabled = false;
+        loadStoriesBtn.textContent = 'Load Published Stories';
+      }
+    });
+
+    function compressImageFile(file) {
+      return new Promise((resolve) => {
+        if (!file.type.startsWith('image/') || file.type === 'image/gif') {
+          resolve(file);
+          return;
+        }
+
+        const objectUrl = URL.createObjectURL(file);
+        const img = new Image();
+
+        img.onload = () => {
+          try {
+            const origW = img.naturalWidth || img.width;
+            const origH = img.naturalHeight || img.height;
+            const needsResize = origW > MAX_IMAGE_DIM || origH > MAX_IMAGE_DIM;
+
+            if (!needsResize && file.size <= SKIP_COMPRESS_BYTES) {
+              URL.revokeObjectURL(objectUrl);
+              resolve(file);
+              return;
+            }
+
+            const scale = needsResize ? Math.min(MAX_IMAGE_DIM / origW, MAX_IMAGE_DIM / origH) : 1;
+            const targetW = Math.max(1, Math.round(origW * scale));
+            const targetH = Math.max(1, Math.round(origH * scale));
+
+            const canvas = document.createElement('canvas');
+            canvas.width = targetW;
+            canvas.height = targetH;
+
+            const ctx = canvas.getContext('2d');
+            if (!ctx) {
+              URL.revokeObjectURL(objectUrl);
+              resolve(file);
+              return;
+            }
+
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, targetW, targetH);
+            ctx.drawImage(img, 0, 0, targetW, targetH);
+
+            canvas.toBlob(
+              (blob) => {
+                URL.revokeObjectURL(objectUrl);
+                if (!blob) {
+                  resolve(file);
+                  return;
+                }
+                if (blob.size < file.size || needsResize) {
+                  const baseName = file.name.replace(/\.[^.]+$/, '') || 'image';
+                  resolve(
+                    new File([blob], `${baseName}.jpg`, {
+                      type: 'image/jpeg',
+                      lastModified: Date.now()
+                    })
+                  );
+                } else {
+                  resolve(file);
+                }
+              },
+              'image/jpeg',
+              IMAGE_QUALITY
+            );
+          } catch {
+            URL.revokeObjectURL(objectUrl);
+            resolve(file);
+          }
+        };
+
+        img.onerror = () => {
+          URL.revokeObjectURL(objectUrl);
+          resolve(file);
+        };
+
+        img.src = objectUrl;
+      });
+    }
+
     function extractUrlFromInput(raw) {
       const val = String(raw || '').trim();
       if (!val) return '';
-      // Extract X/Twitter status URL from pasted blockquote HTML
       const xMatch = val.match(/https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/[A-Za-z0-9_]+\/status\/\d+/i);
       if (xMatch) return xMatch[0];
-      // Extract Instagram URL from pasted blockquote HTML
       const igMatch = val.match(/https?:\/\/(?:www\.)?instagram\.com\/(?:p|reel|tv)\/[A-Za-z0-9_-]+/i);
       if (igMatch) return igMatch[0];
-      // Extract TikTok URL from pasted blockquote HTML
       const ttMatch = val.match(/https?:\/\/(?:www\.)?tiktok\.com\/@[^/"'\s]+\/video\/\d+/i);
       if (ttMatch) return ttMatch[0];
-      // Extract iframe src
       const iframeMatch = val.match(/<iframe[^>]+src=["']([^"']+)["']/i);
       if (iframeMatch) return iframeMatch[1];
-      // Plain URL
       if (/^https?:\/\/\S+$/i.test(val)) return val;
       return '';
     }
@@ -924,19 +1221,30 @@
       embedMode = null;
     }
 
-    function insertAtCursor(snippet) {
+    function insertAtCursor(snippet, addBlankLines = true) {
       const val = bodyInput.value;
       const start = bodyInput.selectionStart;
       const end = bodyInput.selectionEnd;
       const before = val.slice(0, start);
       const after = val.slice(end);
-      const prefix = before && !before.endsWith('\n\n') ? (before.endsWith('\n') ? '\n' : '\n\n') : '';
-      const suffix = after && !after.startsWith('\n\n') ? (after.startsWith('\n') ? '\n' : '\n\n') : '';
+      const prefix = addBlankLines && before && !before.endsWith('\n\n') ? (before.endsWith('\n') ? '\n' : '\n\n') : '';
+      const suffix = addBlankLines && after && !after.startsWith('\n\n') ? (after.startsWith('\n') ? '\n' : '\n\n') : '';
       bodyInput.value = before + prefix + snippet + suffix + after;
-      const caret = (before + prefix + snippet + suffix).length;
+      const caret = (before + prefix + snippet).length;
       bodyInput.focus();
       bodyInput.setSelectionRange(caret, caret);
     }
+
+    btnUpdateNote.addEventListener('click', () => {
+      ensureWriteMode();
+      const istDate = new Date().toLocaleDateString('en-US', {
+        month: 'short',
+        day: 'numeric',
+        year: 'numeric',
+        timeZone: 'Asia/Colombo'
+      });
+      insertAtCursor(`**Update (${istDate}):** `, true);
+    });
 
     btnInlineImg.addEventListener('click', () => openEmbedDrawer('image'));
     btnEmbed.addEventListener('click', () => openEmbedDrawer('embed'));
@@ -1131,10 +1439,80 @@
       }
     });
 
+    function resolveSavedMediaSrc(path) {
+      if (/^https?:\/\//i.test(path)) return path;
+      return './' + String(path || '').replace(/^\/+/, '');
+    }
+
     function renderPreviews() {
       previewGrid.innerHTML = '';
       let coverAssigned = false;
 
+      // 1. Existing saved images (in Edit mode)
+      existingImages.forEach((imgPath, index) => {
+        const item = document.createElement('div');
+        item.className = 'preview-item';
+
+        const img = document.createElement('img');
+        img.src = resolveSavedMediaSrc(imgPath);
+        img.alt = imgPath;
+        item.appendChild(img);
+
+        const badge = document.createElement('span');
+        badge.className = 'cover-badge';
+        if (!coverAssigned) {
+          coverAssigned = true;
+          badge.textContent = 'Cover • Saved';
+        } else {
+          badge.textContent = 'Saved';
+        }
+        item.appendChild(badge);
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'remove-pic';
+        removeBtn.title = 'Remove saved image';
+        removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => {
+          existingImages.splice(index, 1);
+          renderPreviews();
+        });
+        item.appendChild(removeBtn);
+
+        previewGrid.appendChild(item);
+      });
+
+      // 2. Existing saved videos (in Edit mode)
+      existingVideos.forEach((vidPath, index) => {
+        const item = document.createElement('div');
+        item.className = 'preview-item';
+
+        const video = document.createElement('video');
+        video.src = resolveSavedMediaSrc(vidPath);
+        video.muted = true;
+        video.playsInline = true;
+        item.appendChild(video);
+
+        const badge = document.createElement('span');
+        badge.className = 'cover-badge';
+        badge.textContent = 'Video • Saved';
+        item.appendChild(badge);
+
+        const removeBtn = document.createElement('button');
+        removeBtn.type = 'button';
+        removeBtn.className = 'remove-pic';
+        removeBtn.title = 'Remove saved video';
+        removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => {
+          existingVideos.splice(index, 1);
+          renderPreviews();
+        });
+        item.appendChild(removeBtn);
+
+        previewGrid.appendChild(item);
+      });
+
+      // 3. Newly attached files
       selectedFiles.forEach((file, index) => {
         const isVideo = file.type.startsWith('video/');
         const item = document.createElement('div');
@@ -1149,7 +1527,7 @@
 
           const badge = document.createElement('span');
           badge.className = 'cover-badge';
-          badge.textContent = 'Video';
+          badge.textContent = `Video • ${formatBytes(file.size)}`;
           item.appendChild(badge);
         } else {
           const reader = new FileReader();
@@ -1161,13 +1539,15 @@
           };
           reader.readAsDataURL(file);
 
+          const badge = document.createElement('span');
+          badge.className = 'cover-badge';
           if (!coverAssigned) {
             coverAssigned = true;
-            const badge = document.createElement('span');
-            badge.className = 'cover-badge';
-            badge.textContent = 'Cover';
-            item.appendChild(badge);
+            badge.textContent = `Cover • ${formatBytes(file.size)}`;
+          } else {
+            badge.textContent = formatBytes(file.size);
           }
+          item.appendChild(badge);
         }
 
         const removeBtn = document.createElement('button');
@@ -1185,18 +1565,23 @@
       });
     }
 
-    pictureInput.addEventListener('change', () => {
+    pictureInput.addEventListener('change', async () => {
       const files = Array.from(pictureInput.files || []);
+      pictureInput.value = '';
+      if (!files.length) return;
+
       for (const f of files) {
-        if (f.type.startsWith('video/') && f.size > 20 * 1024 * 1024) {
-          alert(`${f.name} is over 20 MB. Please upload a smaller MP4/WebM or use "+ Video / Social" with a YouTube/X/Facebook link.`);
-          continue;
-        }
-        if (f.type.startsWith('image/') || f.type.startsWith('video/')) {
+        if (f.type.startsWith('video/')) {
+          if (f.size > 20 * 1024 * 1024) {
+            alert(`${f.name} is over 20 MB. Please upload a smaller MP4/WebM or use "+ Video / Social" with a YouTube/X/Facebook link.`);
+            continue;
+          }
           selectedFiles.push(f);
+        } else if (f.type.startsWith('image/')) {
+          const optimized = await compressImageFile(f);
+          selectedFiles.push(optimized);
         }
       }
-      pictureInput.value = '';
       renderPreviews();
     });
 
@@ -1279,19 +1664,20 @@
         localStorage.removeItem(STORAGE_KEY);
       }
 
+      const isEditing = Boolean(editingTarget);
       publishBtn.disabled = true;
-      publishBtn.textContent = 'Publishing...';
+      publishBtn.textContent = isEditing ? 'Saving Update...' : 'Publishing...';
 
       const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
 
       try {
-        // 1. Upload attached pictures & videos to uploads/
+        // 1. Upload any newly attached pictures & videos to uploads/
         const uploadedImages = [];
         const uploadedVideos = [];
 
         for (let i = 0; i < selectedFiles.length; i++) {
           const file = selectedFiles[i];
-          showStatus('info', `Uploading media ${i + 1} of ${selectedFiles.length}...`);
+          showStatus('info', `Uploading media ${i + 1} of ${selectedFiles.length} (${formatBytes(file.size)})...`);
 
           const cleanName = file.name.toLowerCase().replace(/[^a-z0-9.\-_]+/g, '-');
           const uniqueName = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}-${cleanName}`;
@@ -1319,10 +1705,10 @@
           }
         }
 
-        // 2. Fetch existing my-news.json
+        // 2. Fetch latest my-news.json
         showStatus('info', 'Updating my-news.json...');
         const getRes = await githubRequest(
-          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}`,
+          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`,
           token
         );
 
@@ -1338,7 +1724,7 @@
           throw new Error((getRes.data && getRes.data.message) || 'Could not read my-news.json');
         }
 
-        // 3. Prepend new article & commit my-news.json
+        // 3. Build article object
         const flatBody = body
           .replace(/^\[(?:image|embed):[^\]]+\]\s*$/gim, '')
           .replace(/\*\*(.+?)\*\*/g, '$1')
@@ -1347,26 +1733,52 @@
           .trim();
         const summary = flatBody.length > 220 ? flatBody.slice(0, 217) + '...' : flatBody;
 
-        const newArticle = {
+        const finalImages = [...existingImages, ...uploadedImages];
+        const finalVideos = [...existingVideos, ...uploadedVideos];
+
+        const articlePayload = {
           title,
           slug,
           summary,
           fullText: body,
-          date: new Date().toISOString(),
-          image: uploadedImages[0] || '',
-          images: uploadedImages,
-          videos: uploadedVideos,
+          date: isEditing ? editingTarget.originalDate : new Date().toISOString(),
+          image: finalImages[0] || '',
+          images: finalImages,
+          videos: finalVideos,
           pinned: pinInput.checked,
           mostRead: mostReadInput.checked,
           sourceLabel: 'Lankapress',
+          ...(isEditing && updateTimestampInput.checked ? { updatedAt: new Date().toISOString() } : {}),
+          ...(isEditing && editingTarget.originalViews !== undefined ? { views: editingTarget.originalViews } : {}),
           ...(seoTitle ? { seoTitle } : {}),
           ...(seoDescription ? { seoDescription } : {}),
           ...(keywords.length ? { keywords } : {})
         };
 
-        const updatedList = [newArticle, ...existingList];
+        let updatedList;
+        if (isEditing) {
+          const matchIndex = existingList.findIndex((item) => {
+            if (!item) return false;
+            const itemSlug = toSlug(item.slug || item.title);
+            return itemSlug === editingTarget.originalSlug || item.title === editingTarget.originalTitle;
+          });
+
+          if (matchIndex >= 0) {
+            updatedList = [...existingList];
+            updatedList[matchIndex] = articlePayload;
+          } else {
+            updatedList = [articlePayload, ...existingList];
+          }
+        } else {
+          updatedList = [articlePayload, ...existingList];
+        }
+
+        const commitMsg = isEditing
+          ? `Update news: ${title.slice(0, 60)}`
+          : `Publish news: ${title.slice(0, 60)}`;
+
         const jsonPayload = {
-          message: `Publish news: ${title.slice(0, 60)}`,
+          message: commitMsg,
           content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
           branch
         };
@@ -1382,31 +1794,19 @@
           throw new Error((putRes.data && putRes.data.message) || 'Failed to save my-news.json');
         }
 
-        headerInput.value = '';
-        slugInput.value = '';
-        slugManuallyEdited = false;
-        updateSlugPreview();
-        seoTitleInput.value = '';
-        seoDescInput.value = '';
-        seoKeywordsInput.value = '';
-        bodyInput.value = '';
-        ensureWriteMode();
-        closeEmbedDrawer();
-        pinInput.checked = false;
-        mostReadInput.checked = false;
-        selectedFiles = [];
-        renderPreviews();
+        loadedStories = updatedList.filter((x) => x && x.title);
+        resetToNewStoryMode(true);
         settingsPanel.classList.add('hidden');
 
         showStatus(
           'success',
-          `Published to GitHub! GitHub Pages usually builds your new page within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
+          `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} GitHub Pages usually rebuilds within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
         );
       } catch (err) {
         showStatus('error', 'Error: ' + err.message);
       } finally {
         publishBtn.disabled = false;
-        publishBtn.textContent = 'Publish to Lankapress';
+        publishBtn.textContent = editingTarget ? 'Save Story Update' : 'Publish to Lankapress';
       }
     });
   </script>
