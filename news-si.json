@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T04:43:45.295Z",
+  "updatedAt": "2026-12-11T04:48:47.045Z",
   "articles": [
     {
       "title": "Sysco LABS ශ්‍රී ලංකාව ඩොලර් මිලියන 500 ක කාර්යක්ෂමතාවයකින් ගෝලීය AI කේන්ද්‍රස්ථානය ලෙස සේවය කරයි - EconomyNext",
@@ -343,6 +343,17 @@
       "_hash": "456edd4f17504021"
     },
     {
+      "title": "රිපබ්ලිකානුවන් හතර දෙනෙකුගේ සහාය ඇතිව ඉරානයට එරෙහි යුද්ධය අවසන් කිරීමට එක්සත් ජනපද මන්ත්‍රී මණ්ඩලය නැවත ඡන්දය දෙයි",
+      "link": "https://www.aljazeera.com/news/2026/12/11/us-house-votes-again-to-end-war-on-iran-with-support-of-four-republicans?traffic_source=rss",
+      "summary": "නීති සම්පාදකයින් ද යුද්ධය සඳහා අරමුදල් කපා හැරීමට තල්ලු කරන බැවින් රිපබ්ලිකානුවන් හතර දෙනෙකු ඩිමොක්‍රටික් පාක්ෂිකයින්ට මෙම පියවරට සහාය දක්වයි.",
+      "date": "Fri, 11 Dec 2026 04:16:11 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "493e7ff75d6edad3"
+    },
+    {
       "title": "ඕස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර සජීවීව: රජයට පැතිරී ඇති හැකර් අර්බුදය සම්බන්ධයෙන් අගමැති ජාතිය ඇමතීමට - නවතම පුවත්",
       "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
       "summary": "නීතිපති දෙපාර්තමේන්තුව පවුල් ආරවුල් විසඳීමේ ලේඛනයේ ඇති පුද්ගලික තොරතුරු සඳහා අනවසරයෙන් ප්‍රවේශ වීමත් සමඟ සයිබර් සිද්ධිය තහවුරු කරයි.",
@@ -373,7 +384,7 @@
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "60b767cce6f73e0b"
+      "_hash": "0d3428b9e6d5fbe8"
     },
     {
       "title": "තායිලන්ත අගමැති Anutin Charnvirakul විශ්වාසභංගයෙන් බේරෙයි",
@@ -440,17 +451,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "fb863946359ddde1"
-    },
-    {
-      "title": "එක්සත් ජනපද නීති සම්පාදකයින් රහසිගත ඇසීමෙන් පසු Nvidia ප්‍රධාන විධායක නිලධාරියා පුපුරවා හරින ලදී",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
-      "summary": "එක්සත් ජනපද නීති සම්පාදකයින් ප්‍රතිචාර දක්වන්නේ Nvidia ප්‍රධාන විධායක නිලධාරී ජෙන්සන් හුවාං පැය තුනකට ආසන්න, වසා දැමූ දොර ඇසීමකදී ග්‍රිල් කිරීමෙන් පසුවය.",
-      "date": "Fri, 11 Dec 2026 01:50:51 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "774a11a189f7cc59"
     },
     {
       "title": "නරඹන්න: තෝමස් මාක්ල් වරද පිළිගන්නා ලෙස BBC අධිකරණය තුළ",
