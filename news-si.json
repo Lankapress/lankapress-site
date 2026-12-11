@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-11T04:37:32.621Z",
+  "updatedAt": "2026-12-11T04:43:45.295Z",
   "articles": [
+    {
+      "title": "Sysco LABS ශ්‍රී ලංකාව ඩොලර් මිලියන 500 ක කාර්යක්ෂමතාවයකින් ගෝලීය AI කේන්ද්‍රස්ථානය ලෙස සේවය කරයි - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbnBnekRXMDd4VmxuOHlVTXRnSEZpeWZ2WnJEXzJHcWd4VUppLU95cWZfcmtoakMyY2lucVp2ZG5va1ZyQkw0NFJ0ck5HZ2k1SWtpVks1WWdla191VnpvWTdra3JDQTViajhFOW1lLVRBQVlzVWhkQWJEY0VhcUJoYjB6V1hzc2Z1dXNjMWlJdDVIdnQ3NUpEeWdTUzc0VkNOTE5BV2FPOA?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Fri, 11 Dec 2026 04:39:26 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "c9ecb17f909449c4"
+    },
     {
       "title": "රුවන්පුර අධිවේගී මාර්ගය: සිව් ගුණයක පිරිවැය වැඩිවීම මධ්‍යයේ CoPF නැවුම් ශක්‍යතා අධ්‍යයනයක් ඉල්ලා සිටී",
       "link": "https://www.newswire.lk/2026/12/11/ruwanpura-expressway-copf-calls-for-fresh-feasibility-study-amid-fourfold-cost-increase/",
@@ -11,17 +22,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "6b4eb4ca6e0c2ee0"
-    },
-    {
-      "title": "Sysco LABS Sri Lanka $mn 500mn කාර්යක්ෂමතාවයකින් ගෝලීය AI කේන්ද්‍රස්ථානය ලෙස සේවය කිරීමට නියමිතය",
-      "link": "https://economynext.com/sysco-labs-sri-lanka-to-serve-as-global-ai-hub-in-500mn-efficiency-drive-292772/",
-      "summary": "ශ්‍රී ලංකා වහල් තාක්‍ෂණ මධ්‍යස්ථානයේ AI-ස්වදේශික ඉංජිනේරු හැකියාවන් පුළුල් කිරීමේ සැලසුම් අද්වානි ගෙනහැර දැක්වීය.",
-      "date": "Fri, 11 Dec 2026 04:34:41 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "a326813659d758ac"
     },
     {
       "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව G1 - Kayo Sports",
@@ -66,28 +66,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "967b4d910efacba1"
-    },
-    {
-      "title": "ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට 332.85/90 ට, බැඳුම්කර අස්වැන්න ස්ථාවර වේ",
-      "link": "https://economynext.com/sri-lanka-rupee-at-332-85-90-to-us-dollar-spot-bond-yields-steady-292783/",
-      "summary": "කොටස් විවෘත විය",
-      "date": "Fri, 11 Dec 2026 04:10:25 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "5bc57af7384ae2d7"
-    },
-    {
-      "title": "ඉහළ ප්‍රෝටීන් මිලක් මධ්‍යයේ ශ්‍රී ලංකාවේ නීති සම්පාදකයින් බඩ ඉරිඟු බද්ද, කුකුළු මස් සඳහා වැට් බද්ද පටවයි",
-      "link": "https://economynext.com/sri-lanka-lawmakers-slam-maize-tax-vat-on-chicken-amid-high-protein-prices-292601/",
-      "summary": "ප්‍රතිපත්ති යනු සාමාන්‍ය පාරිභෝගිකයින්ට ලබා ගත නොහැකි ප්‍රෝටීන් මිල කිරීමයි.",
-      "date": "Fri, 11 Dec 2026 03:57:17 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "9bd2c830ec6404a2"
     },
     {
       "title": "නීතිවිරෝධී ලෙස ශ්‍රී ලංකා මුහුදු සීමාවේ මසුන් ඇල්ලූ ඉන්දීය ධීවරයින් 11 දෙනෙකු අත්අඩංගුවට",
@@ -187,39 +165,6 @@
       "sourceLabel": "The Island",
       "category": "sri-lanka",
       "_hash": "e1296c3506bb4e13"
-    },
-    {
-      "title": "ශ්‍රී ලංකා තුන්කොන් තරඟාවලිය - BCCI",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNdDMtUU91aGdMX0FmOWZSa2xFazJqZ0MzTEQzcER4UTAzQWJnVjdkZmxhNlJ2YVZuWWVqREx6M25sLVh5MExRRlBGU1RieWNPZEhSOGJLNFVPOHQ0bGNXaGctRlRUaVJWTG9aUGpkS0hlSTBaVjkyaER5NndOdHljaEdoaU9yVktKNDRraWtoNFFEQ05TdFp0TzZmendVWnVYaEJud1NR?oc=5",
-      "summary": "ශ්‍රී ලංකා තුන්කොන් තරඟාවලිය සහ සහ BCCI",
-      "date": "Thu, 10 Dec 2026 23:58:27 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "fcc7af3e56cb666f"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව ‘වංචා ප්‍රාග්ධන’ අවදානමකට මුහුණ දෙයි, මාර්ගගත ක්‍රීඩා සඳහා නීති නොමැත: හර්ෂ",
-      "link": "https://economynext.com/sri-lanka-faces-scam-capital-risk-lacks-rules-for-online-gaming-harsha-292750/",
-      "summary": "නීතිවිරෝධී ඔන්ලයින් සූදු සහ සයිබර් වංචා පවත්වාගෙන යන විදේශීය ක්‍රියාකරුවන් කොළඹ ඉහළ ප්‍රදේශවලට සංක්‍රමණය වී ඇත",
-      "date": "Thu, 10 Dec 2026 10:28:36 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "5c663d24825a1b9f"
-    },
-    {
-      "title": "ශ්‍රී ලංකා කොටස් 0.17% කින් වසා දමයි, රක්ෂණ අංශය පිරිවැටුම ඉදිරියෙන් සිටී",
-      "link": "https://economynext.com/sri-lanka-stocks-close-down-0-17-pct-insurance-sector-leads-turnover-292767/",
-      "summary": "ASPI සඳහා ධනාත්මක දායකයන් වූයේ SMB Finance, Hayleys, Overseas Realty, Commercial Bank සහ Odel ය.",
-      "date": "Thu, 10 Dec 2026 09:53:01 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "e0d38b3e202666aa"
     },
     {
       "title": "කානි සුළි කුණාටුවේ බලපෑම අඩුවීමත් සමඟ දකුණු වෙරළ තීරයේ ධීවර තහනම ඉවත් කෙරේ - Ada Derana",
