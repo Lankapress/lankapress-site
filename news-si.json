@@ -1,16 +1,60 @@
 {
-  "updatedAt": "2026-12-11T00:36:09.862Z",
+  "updatedAt": "2026-12-11T02:46:02.291Z",
   "articles": [
     {
-      "title": "ඉතියෝපියාවේ උපත ලද ආයෝජකයෙකු වන Kanessa Muluneh ඇල්ල - Island.lk හි බුටික් හෝටලයක් සමඟ ශ්‍රී ලංකාවට ව්‍යාප්ත කරයි",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOVEJNelhiZENmRi1OaFhiVHlKNlZVQ3ZpSFVBdzlRbldMVGFQd3JjMXNKdk9DQmtTOFVpb3BtR1htUlN1ZXlIc1FGWlZTZ1RFcldVb2lRVzdTcE1mY3BmbHp1U3B5RVpsOHBPazF5OGpuVFdyTnpyZ0xsZEtlRE0tV0J6YTQ3TXdwODJURGU4TlZPUWZhTm5Ud0dteklyLTdhYnNUaFloYkd5VUE3Z2NGYg?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Fri, 11 Dec 2026 00:00:00 GMT",
+      "title": "ඉන්දීය පීඩනය යටතේ චීන යාත්‍රාවට අවසර දීම ප්‍රතික්ෂේප කිරීම PNM ප්‍රශ්න කරයි",
+      "link": "http://island.lk/pnm-questions-refusal-to-allow-chinese-vessel-amid-alleged-indian-pressure/",
+      "summary": "දේශප්‍රේමී ජාතික ව්‍යාපාරයේ (PNM) ප්‍රධාන ලේකම් ආචාර්ය කේ.එම්. චීන යාත්‍රාවකට ශ්‍රී ලංකා මුහුදු සීමාවට ඇතුළු වීමට NPP රජය අවසර නොදීම සම්බන්ධයෙන් වසන්ත බණ්ඩාර කනස්සල්ල පළ කර ඇති අතර ඉන්දියාවට චෝදනා...",
+      "date": "Fri, 11 Dec 2026 00:06:27 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
       "category": "sri-lanka",
-      "_hash": "096f2bc062303a60"
+      "_hash": "282d5536671996bd"
+    },
+    {
+      "title": "අලුතින් සම්මත කරන ලද ශ්‍රී ලංකා ක්‍රිකට් පනත යටතේ සෘජු දේශපාලන මැදිහත්වීම් සඳහා එජාපය ඉඩ ප්‍රතික්ෂේප කරයි",
+      "link": "http://island.lk/unp-decries-space-for-outright-political-meddling-under-newly-adopted-slc-act/",
+      "summary": "අලුතින් සම්මත කරන ලද ශ්‍රී ලංකා ක්‍රිකට් (ශ්‍රී ලංකා ක්‍රිකට්) පනත සම්බන්ධයෙන් එජාපය බරපතල කනස්සල්ලක් මතු කර ඇති අතර, නීති සම්පාදනය විනිවිදභාවය මුවාවෙන් ක්‍රිකට් පරිපාලනයට දේශපාලන ඇඟිලි ගැසීම් ඇති කරන බවට චෝදනා කරයි.",
+      "date": "Fri, 11 Dec 2026 00:05:05 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "65c3d4ff0253ea4e"
+    },
+    {
+      "title": "IUTUF දැඩි වෘත්තීය සමිති ක්‍රියාමාර්ගයක් ගැන අනතුරු අඟවයි",
+      "link": "http://island.lk/iutuf-warns-of-tougher-trade-union-action/",
+      "summary": "පෙළ සහ පින්තූරය එස්.කේ. සමරනායක අනධ්‍යන කාර්ය මණ්ඩලවලට බලපාන වැටුප් විෂමතා නිවැරදි කිරීමට රජය අපොහොසත් වුවහොත් දැඩි වෘත්තීය ක්‍රියාමාර්ග ගන්නා බවට අන්තර් විශ්වවිද්‍යාල වෘත්තීය සමිති සම්මේලනය අනතුරු අඟවා තිබේ.",
+      "date": "Fri, 11 Dec 2026 00:04:12 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "6bc6598c46a9f6a9"
+    },
+    {
+      "title": "රජය කොටින්ගේ පිළිම වැදීම සම්බන්ධයෙන් නව මන්ත්‍රීවරයාට එරෙහිව පියවර ගැනීමට සහ විපක්ෂය එකඟ වේ",
+      "link": "http://island.lk/govt-and-opposition-agree-on-taking-action-against-new-mp-for-idolising-tigers/",
+      "summary": "යාපනය දිස්ත්‍රික් පාර්ලිමේන්තු මන්ත්‍රී කෞසල්යා නරෙන්දිරන් මන්ත්‍රීවරිය සිය මංගල කතාවේදී කළ ප්‍රකාශය සම්බන්ධයෙන් ක්‍රියාමාර්ගයක් ගන්නා ලෙස ආණ්ඩු පක්ෂයේ සහ විපක්ෂයේ මන්ත්‍රීවරුන් ඊයේ ඉල්ලා සිටියා.",
+      "date": "Fri, 11 Dec 2026 00:01:09 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "2476118c4b079670"
+    },
+    {
+      "title": "හිටපු නාවික හමුදාපති පියල් ද සිල්වා මහතා අභාවප්‍රාප්ත වෙයි",
+      "link": "http://island.lk/former-navy-commander-piyal-de-silva-passes-away/",
+      "summary": "ශ්‍රී ලංකාවේ සමුද්‍රීය ආරක්‍ෂාව වෙනුවෙන් දශක තුනකට අධික කාලයක් කැපවීමෙන් සේවය කළ ශ්‍රී ලංකා නාවික හමුදාවේ 23 වැනි නාවික හමුදාධිපති අද්මිරාල් පියල් ද සිල්වා මහතා අද, 2026 දෙසැම්බර් 09 වන දින අභාවප්‍රාප්ත විය.",
+      "date": "Fri, 11 Dec 2026 00:00:32 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "808c0b4fd33afd4a"
     },
     {
       "title": "ශ්‍රී ලංකා තුන්කොන් තරඟාවලිය - BCCI",
@@ -24,17 +68,6 @@
       "_hash": "fcc7af3e56cb666f"
     },
     {
-      "title": "චිප් ජාවාරම සහ ජාතික ආරක්‍ෂාව පිලිබඳ එක්සත් ජනපදයේ විමර්ශනය මධ්‍යයේ කොළඹ වරාය සාකච්ඡා කරයි",
-      "link": "http://island.lk/colombo-port-talks-amid-us-scrutiny-of-chip-smuggling-and-national-security-concerns/",
-      "summary": "වොෂින්ටනය දයා ගමගේ විසින් ශ්‍රී ලංකාවට දූත පිරිසක් එවයි සාමාන්‍ය තත්ත්වයන් යටතේ දෙසැම්බර් මස මුලදී කොළඹට පැමිණි එක්සත් ජනපද රාජ්‍ය දෙපාර්තමේන්තු නියෝජිත පිරිස සාමාන්‍ය රාජ්‍ය තාන්ත්‍රික සංචාරයක් ලෙස පෙනෙන්නට ඇත.",
-      "date": "Thu, 10 Dec 2026 23:55:05 +0000",
-      "image": "http://island.lk/wp-content/uploads/2026/12/US-1.jpg",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "23ad2892265c8132"
-    },
-    {
       "title": "Idea Cup තරඟ - BCCI",
       "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMk5CU1RiNm9EWW1KR2RzNFRwZW16Qmx5bG14THcyMVNHWXpuejdZUjM3bUlOSlljWTVCMFZBRXNaUS1yY3NXa3psbGt5ZXF1SE1vbi1LOUpZbjd3eHRGcHVBcjhJSF9sZU41dUtyS2Ewb3RLVF8yVmdESWNZRkpjc1dTM25fUlR3aXk4ZWN1a3RWME5IVVE?oc=5",
       "summary": "Idea කුසලාන තරඟ සහ BCCI",
@@ -46,50 +79,6 @@
       "_hash": "760034eb066adddc"
     },
     {
-      "title": "භාණ්ඩාගාරයේ මුදල් බෆරය රු. බිලියන 240 ක අලෙවි නියෝජිත පරීක්ෂණය",
-      "link": "http://island.lk/treasurys-cash-buffer-faces-rs-240bn-dealer-test/",
-      "summary": "සනත් නානායක්කාර විසින් ශ්‍රී ලංකාවේ ස්ථාවර ආදායම් වෙලඳපොල රාජ්‍ය ණය කළමනාකරණ කාර්යාලය (PDMO) සහ රටේ ප්‍රාථමික අලෙවිකරුවන් අතර විනයගරුක, ඉහළ කොටස්වල ගැටුමක් දැක තිබේ. අද එම උපක්‍රමශීලී...",
-      "date": "Thu, 10 Dec 2026 23:50:25 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "feb3f4ad01778953"
-    },
-    {
-      "title": "ලොව පුරා මුදල් දැඩි කිරීම",
-      "link": "http://island.lk/monetary-tightening-across-the-world/",
-      "summary": "2026 දෙසැම්බර් 11 වැනි සිකුරාදා එක්සත් ජනපද ෆෙඩරල් සංචිතය අවසානයේ ධවල මන්දිරයේ පීඩනය ජයගෙන උද්ධමනය පාලනය කිරීමේ ප්‍රයත්නයේ කොටසක් ලෙස එහි මිණුම් දණ්ඩ පොලී අනුපාතය සියයට 0.25 කින් ඉහළ දමා ඇත.",
-      "date": "Thu, 10 Dec 2026 23:50:02 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "891c07d1e7385e6f"
-    },
-    {
-      "title": "ජනශක්ති රක්‍ෂණ සමාගමේ මුළු හිමිකම ඉහළ නංවමින් අමානා තකාෆුල් හි 25.44% ක කොටස් මිලදී ගනී.",
-      "link": "http://island.lk/janashakthi-buys-25-44-stake-in-amana-takaful-upping-total-holding-in-insurer/",
-      "summary": "හිරාන් එච්. සෙනෙවිරත්න විසින් ජනශක්ති විසින් අමානා තකාෆුල් හි සියයට 25.44 ක කොටස් දළ වශයෙන් රුපියල් බිලියන 2.21 කට මිල දී ගෙන ඇති අතර එමඟින් රක්‍ෂණකරු සතු මුළු හිමිකම සියයට 28.00 දක්වා ඉහළ නංවා ඇති බව කොළඹ කොටස් වෙළෙඳපොළ ආරංචි මාර්ග පවසයි. ජන...",
-      "date": "Thu, 10 Dec 2026 23:45:56 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "216a286ae9469542"
-    },
-    {
-      "title": "පාසල් තුළ වන විනාශය: විනයට සහ අධ්‍යාපනික වටිනාකම්වලට වර්ධනය වන තර්ජනයක්",
-      "link": "http://island.lk/vandalism-in-schools-a-growing-threat-to-discipline-and-educational-values/",
-      "summary": "Saumya Aloysius saumyaaloysius@gmail.com පාසල් දරුවන් දැනුම, කුසලතා, විනය සහ යහපත් සදාචාරාත්මක වටිනාකම් වර්ධනය කරන ඉගෙනීමේ විහාරස්ථාන ලෙස සැලකේ. ඒවා හැඩගැස්වීමේදී වැදගත් කාර්යභාරයක් ඉටු කරයි ...",
-      "date": "Thu, 10 Dec 2026 23:45:43 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "f75ec77e0a047c69"
-    },
-    {
       "title": "ශ්‍රී ලංකාව ඉන්දියාවේ තරඟ - BCCI",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTF85Vm5zWlJqdkIzRllDc0R4dU1NSUdYV0EwaURnTVcxMzJuZXpnbms1UVFHanFmZzBoQnpaZm13R3JsMTRqbjdOMEFYT012RmIwbExYLXJoNnBHYlhRTnRNMWRyczFDalU4NTA2NlQ1d25uUFY5YW9Na2FXQ1UyNzhqMHBoaUtfSWVrQy13dHhIVTNQMUNBYV96aElHUGQ3YllR?oc=5",
       "summary": "ශ්‍රී ලංකාව ඉන්දියාවේ තරඟ සහ සහ BCCI",
@@ -99,6 +88,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "65bdc7737f58b78f"
+    },
+    {
+      "title": "CTC විසින් ශ්‍රී ලංකාවේ මල්ල මත අඩු සුරාබදු බද්දක් අය කරයි - දුම්කොළ වාර්තාකරු",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNT3ptSEhKdmk2VTc3eE9ibHNjelNIWHMtU3F1Q2RielBMRXpyYWE3bkhSODhtd1p5U3V5SGZ2YW1feHIybXZJZ3cxcndYYjlaSHVWUkJLX2dYWFJqcTBvUHhYTm5IT3RCb1E5VndJWTBZaU5QZDJVdi1IdUNnanFNUXE4VUVkQjdKcFdSanNKNEx1dHRfUUhVTGRUajhEQkhJ?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 10 Dec 2026 21:46:42 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "8431e63cf241c251"
     },
     {
       "title": "වයස අවුරුදු 23 දී, ආශා ඩි වොස් ඉන්දියන් සාගරයේ පාවෙන අසාමාන්‍ය දෙයක් දුටු අතර දිගු කලක් පැවති බෙලි - ද ටයිම්ස් ඔෆ් ඉන්දියා අභියෝගයට ලක් කළේය.",
@@ -167,6 +167,39 @@
       "_hash": "0a256672d32cf281"
     },
     {
+      "title": "Kaani සුළි කුණාටුව ශ්‍රී ලංකාවෙන් පිටවීමෙන් පසු කිලෝමීටර් 130ක සුළං සහිත මාලදිවයිනට ඉතා ඉහළ මුහුදක් - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEpqdEZfQmpmdkxmZVNHbE1Pc0pRTno0Y28taGVzdGJHaUxuaVhhTGZiZWlwa0gxVHRWaHYzOS0zX09DbDkxajdlcGRYNGI3dGt3Vm9KVzh5R2dLbjZiM0VWLXNNOHBkVWc2Yjh1SnlCXzk5bnN0bFd3WnhjMXgyOGY4d240X0Z6UzFyc1VwSmhTa0F0Y1JfVUxLSkItUXYzU1hseHR3a01HZHR6MTZGdkVOMXlFOVhTSXc?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 10 Dec 2026 11:59:02 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "ac740df2471a0252"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව ‘වංචා ප්‍රාග්ධන’ අවදානමකට මුහුණ දෙයි, මාර්ගගත ක්‍රීඩා සඳහා නීති නොමැත: හර්ෂ",
+      "link": "https://economynext.com/sri-lanka-faces-scam-capital-risk-lacks-rules-for-online-gaming-harsha-292750/",
+      "summary": "නීතිවිරෝධී ඔන්ලයින් සූදු සහ සයිබර් වංචා පවත්වාගෙන යන විදේශීය ක්‍රියාකරුවන් කොළඹ ඉහළ ප්‍රදේශවලට සංක්‍රමණය වී ඇත",
+      "date": "Thu, 10 Dec 2026 10:28:36 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "5c663d24825a1b9f"
+    },
+    {
+      "title": "ශ්‍රී ලංකා කොටස් 0.17% කින් වසා දමයි, රක්ෂණ අංශය පිරිවැටුම ඉදිරියෙන් සිටී",
+      "link": "https://economynext.com/sri-lanka-stocks-close-down-0-17-pct-insurance-sector-leads-turnover-292767/",
+      "summary": "ASPI සඳහා ධනාත්මක දායකයන් වූයේ SMB Finance, Hayleys, Overseas Realty, Commercial Bank සහ Odel ය.",
+      "date": "Thu, 10 Dec 2026 09:53:01 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "e0d38b3e202666aa"
+    },
+    {
       "title": "කානි සුළි කුණාටුවේ බලපෑම අඩුවීමත් සමඟ දකුණු වෙරළ තීරයේ ධීවර තහනම ඉවත් කෙරේ - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95OFg2SnNwTTc5UzlqMlZrdTlYWTRiSHR1elJ1QkVpLW1LT20zaGhDa1ZaV1pCRC10bVFyVjM5aE1QdkpRWElj?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
@@ -176,6 +209,61 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "29d7f5e2d50d85b8"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ Infosys ඩිජිටල් හැඳුනුම්පත පිරිවැය සහ ටෙන්ඩර් දිනුම් ඇදීම",
+      "link": "https://economynext.com/sri-lankas-infosys-digital-id-card-costs-and-tender-draw-fire-292725/",
+      "summary": "යුරෝ එක බැගින් පොලිකාබනේට් හැඳුනුම්පත් සඳහා රජය යුරෝ මිලියන 5ක් වැය කිරීම විවේචනයට ලක්විය.",
+      "date": "Thu, 10 Dec 2026 09:21:34 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "21d6ceff721e148e"
+    },
+    {
+      "title": "ශ්‍රී ලංකා ඩිජිටල් තල්ලුව මිලියන 8.5 නොබැඳි පුරවැසියන් ඇතුළත් විය යුතුය, පෞද්ගලිකත්වය ආරක්ෂා කරයි: පා.ම",
+      "link": "https://economynext.com/sri-lanka-digital-push-must-include-8-5-million-offline-citizens-guard-privacy-mp-292727/",
+      "summary": "සංවිධානාත්මක අපරාධ පනත් කෙටුම්පත යටතේ, අධිකරණ නියෝගයකින් තොරව නිලධාරීන්ට ඩිජිටල් නිරීක්ෂණ සිදු කළ හැකිය",
+      "date": "Thu, 10 Dec 2026 08:36:17 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "922a3813906c3ba9"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ 30-pct crypto බද්ද ආයෝජකයින් ඉවතට තල්ලු කරයි: නාමල්",
+      "link": "https://economynext.com/sri-lankas-30-pct-crypto-tax-will-push-investors-out-namal-292707/",
+      "summary": "විදේශ ඉපැයීම් මත සියයට 15ක බද්දක් පවසමින් නිදහස් සේවකයින්ට, ව්‍යවසායකයින්ට සහ ඩිජිටල් ව්‍යාපාරවලට හානි කරන අධික බදුකරණය",
+      "date": "Thu, 10 Dec 2026 07:41:45 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "833ca244ff753cec"
+    },
+    {
+      "title": "ප්‍රසම්පාදන ප්‍රමාදය මධ්‍යයේ ශ්‍රී ලංකා ගුවන් තොටුපළ පර්යන්තයේ පිරිවැය බිලියන ගණනකින් ඉහළ යයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 10 Dec 2026 04:37:57 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "03648482fcd2716f"
+    },
+    {
+      "title": "ෆෙඩරල් මහ බැංකුව අනුපාත 4.00-4.25-Pct දක්වා වැඩි කරයි අතිරික්ත ද්රවශීලතාව තබා ගනී - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDI1TEV6SFg2OFRycXlobUloMlZieW9kVjNmT1RZLUMwb3U2SGZpZ0NDaHl6RzFvXzJHcTJMVnNlTG5WNk16S3NuaDBHWXJOWXY5X0UySFRFVi1ha3gtSHlEdlBSSFJBLTQxZVNHYmVkTTk0azdaalZieWdLcVlVSEY5VXNqY2VNczFXSUNkVVQ?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 10 Dec 2026 00:47:45 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "4abca8fc4d49f136"
     },
     {
       "title": "යටත් විජිතවාදය පිළිබඳ එක්සත් ජාතීන්ගේ යෝජනාවට ඡන්දය දීමෙන් ශ්‍රී ලංකාව වැළකී සිටියි - Ada Derana",
@@ -244,39 +332,6 @@
       "_hash": "9ce8b9df073ef37e"
     },
     {
-      "title": "ශ්‍රී ලංකා විදේශ සංචිත නොවැම්බර් මාසයේදී ඇමරිකානු ඩොලර් මිලියන 7225 දක්වා ඉහළ යයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ3pnRjJfejZud0dTZ0RBNzZCQ1RmeGp5aXgxeVk0aXVvc29jX0JIYkJDZE9BbG56VElVakhhMXhSR0FGX0tTM1UyNHhPelc2LU95c0RGQVpGSGc2eUNOS082QXc3NnVSQkh4VFo3U3JFUWhYLVhsOGt5MXpzQm11TndWemgydzdGX1pLUm13d2lQVlFfYnc?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 08 Dec 2026 03:23:52 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "1a654aac3f820e5d"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව ලෝක බැංකු සහාය ඇතිව පුනර්ජනනීය බලශක්ති රෝද ධාවනය සඳහා ක්‍රියා කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPN0FlbmVQcGtWRnNYQ3dja3dtSmFsajNxRXFEa25yLWxjamxITEdtVTI1UEowcmxFMVN4aktSaHVMaTE2Mk9KVDl0NDJ6LVNfVERXalFXN2hORjBRTkJVR2cxN1VkQU1MQXRRd19ZcTNCcksxUGJ1Q3dmeEk1T3JEZ2pfN0paY2FOSzdWQzk4aVc5RHp5aGFGZlMwTVc?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 08 Dec 2026 00:56:28 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "d39479bffa5249f2"
-    },
-    {
-      "title": "සුළි කුණාටුව දෙසැම්බර් 09 වන විට ශ්‍රී ලංකාවට දකුණින් වර්ධනය වනු ඇත, ගේල් ෆෝර්ස් සුළං - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQM3FFTnU3RDI4RWlyWmFnN0Y1UFhCYXdobGd4NHJBcmEyQjlVTWhCTm1lMjVveVpwX0RYVjNMME5BdDJnQXlOZl9CZzAwUTVBcWEtVUJiTEk3YXZNSHdtMzhJRU5mSERTOXBDZTNGMmVKWjFvWU1LVVgwcWtNVnpTbEVocm1GdDdjUzJBMzNrZ2dPTTEyNk01VlRwQ3ptZw?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 08 Dec 2026 00:02:38 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "0e6dee512a4bb1c2"
-    },
-    {
       "title": "මුද්‍රණ සංස්කරණය - The Sunday Times, Sri Lanka - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
@@ -332,6 +387,28 @@
       "_hash": "5fb8d913f89598c4"
     },
     {
+      "title": "සල්මන් රුෂ්ඩි ප්‍රහාරකයාට හිස්බුල්ලා සංවිධානයට ආධාර කිරීම සඳහා තවත් වසර 10ක කාලයක් හිමිවේ",
+      "link": "https://www.aljazeera.com/news/2026/12/11/salman-rushdi-attacker-gets-10-more-years-for-aiding-hezbollah?traffic_source=rss",
+      "summary": "එක්සත් ජනපදය විසින් නම් කරන ලද ත්‍රස්තවාදී සංවිධානයක් වන හිස්බුල්ලා වෙනුවෙන් ක්‍රියා කිරීම සම්බන්ධයෙන් Hadi Matar වැරදිකරු විය.",
+      "date": "Fri, 11 Dec 2026 02:23:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "2b91f03e3b2c93f5"
+    },
+    {
+      "title": "ඕස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර සජීවීව: රජයට පැතිරී ඇති හැකර් අර්බුදය සම්බන්ධයෙන් අගමැති ජාතිය ඇමතීමට - නවතම පුවත්",
+      "link": "https://www.theguardian.com/technology/live/2026/dec/11/australia-cyber-attack-live-pm-address-nation-hack-hacking-crisis-data-breaches-security-latest-news-updates",
+      "summary": "සයිබර් ප්‍රහාරයට ලක්වූ ඔස්ට්‍රේලියානු නීතිපති දෙපාර්තමේන්තුවේ පවුල් ආරවුල් විසඳීමේ ලේඛනයේ ඇති පුද්ගලික තොරතුරුවලට අනවසරයෙන් ප්‍රවේශ වීම සමඟ සයිබර් සිද්ධියක් නීතිපති දෙපාර්තමේන්තුව තහවුරු කරයි.",
+      "date": "Fri, 11 Dec 2026 02:22:55 GMT",
+      "image": "https://i.guim.co.uk/img/media/4a52af8aeb7470a26acd832ac7e8f60ac0ed2a39/1379_0_7857_6286/master/7857.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18e1c31f8edd993d017ef6c913095540",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "8573839810cfb47f"
+    },
+    {
       "title": "නෙතන්යාහු නෙට්සෙට් ඡන්දයෙන් නෙතන්යාහු නෙරපා හැරීමෙන් පසු ඊශ්‍රායල අගමැති ලෙස අයිසන්කොට් තේරී පත්වීම ලෝක නායකයින් සාදරයෙන් පිළිගනී - සජීවීව",
       "link": "https://www.theguardian.com/world/live/2026/dec/10/israel-gadi-eisenkot-benjamin-netanyahu-knesset-vote-latest-news-updates",
       "summary": "එක්සත් ජනපදය, ප්‍රංශය, එක්සත් රාජධානිය, යුරෝපා සංගමය සහ යුක්රේනය යන රටවල නායකයින් අයිසන්කොට්ට සුබ පැතූ අය අතර, ඔහු බෙන්ජමින් නෙතන්යා ඉවත් කරමින් ඊශ්‍රායල අගමැති ලෙස දිවුරුම් දුන් ගාඩි අයිසන්කොට් පක්ෂපාතිත්වයේ ප්‍රතිඥාව කියවා අත්සන් කරන විට හැඟීම්බරව පෙනී සිටියේය.",
@@ -343,15 +420,37 @@
       "_hash": "2d04e0fd02862a8f"
     },
     {
-      "title": "ගාඩි අයිසන්කොට් විශ්වාසභංගයෙන් ජයග්‍රහණය කිරීමෙන් පසු නෙතන්යාහු ඊශ්‍රායලයේ අගමැති ධුරයෙන් පහ කළේය",
-      "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-      "summary": "හිටපු හමුදා ප්‍රධානියා ඊශ්‍රායලයේ දීර්ඝතම අගමැති ධුරය දැරීමෙන් පසු රටේ \"ගමන වෙනස් කිරීමට\" පොරොන්දු විය.",
-      "date": "Thu, 10 Dec 2026 21:51:00 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/61da/live/82058aa0-f4e7-11f1-a11e-7d1d67700488.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
+      "title": "න්‍යෂ්ටික සබ්මැරීන සහ ඉන්ධන සාකච්ඡා යළි ආරම්භ කිරීමට අමෙරිකාව සහ දකුණු කොරියාව එකඟ වෙයි",
+      "link": "https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks?traffic_source=rss",
+      "summary": "සෝල් හි පැවති පළමු සාකච්ඡා වටයෙන් මාස හයකට පසු ඇනහිට ඇති න්‍යෂ්ටික සාකච්ඡා නැවත පණ ගැන්වීමට එක්සත් ජනපදය සහ දකුණු කොරියාව එකඟ වේ.",
+      "date": "Fri, 11 Dec 2026 02:04:58 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "151bff03990deaae"
+      "_hash": "fb863946359ddde1"
+    },
+    {
+      "title": "හෙළිදරව් විය: Woolworths සයිබර් ප්‍රහාරය වාර්තා වූවාට වඩා බෙහෙවින් වැඩි ය, CCTV සහ උණුසුම් ආහාර පද්ධතිවලට පහර දෙයි",
+      "link": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff",
+      "summary": "සුවිශේෂී : Woolworths කාර්ය මණ්ඩලය වෙත යවන ලද අභ්‍යන්තර ලේඛන මගින් සුපිරි වෙළඳසැලේ අන්තර්ජාල සාප්පු සවාරි කඩාවැටීමට හේතු වූ අනවසරයෙන් ඇතුළුවීමේ ප්‍රමාණය හෙළි වේ.",
+      "date": "Fri, 11 Dec 2026 01:56:36 GMT",
+      "image": "https://i.guim.co.uk/img/media/282a5e1b6a7f0007001555046af47265450e9913/286_0_2864_2292/master/2864.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b02193a04d2e3ce5515512860fdab57e",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "bb5d7d5b9e2d90df"
+    },
+    {
+      "title": "එක්සත් ජනපද නීති සම්පාදකයින් රහසිගත ඇසීමෙන් පසු Nvidia ප්‍රධාන විධායක නිලධාරියා පුපුරවා හරින ලදී",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/us-lawmakers-blast-nvidia-ceo-after-classified-hearing?traffic_source=rss",
+      "summary": "එක්සත් ජනපද නීති සම්පාදකයින් ප්‍රතිචාර දක්වන්නේ Nvidia ප්‍රධාන විධායක නිලධාරී ජෙන්සන් හුවාං පැය තුනකට ආසන්න, වසා දැමූ දොර ඇසීමකදී ග්‍රිල් කිරීමෙන් පසුවය.",
+      "date": "Fri, 11 Dec 2026 01:50:51 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "774a11a189f7cc59"
     },
     {
       "title": "හවුස් යුධ බලතල පනත සම්මත කරයි ට්‍රම්ප් ඉරාන ගැටුමෙන් එක්සත් ජනපද හමුදා ඉවත් කර ගැනීමට යොමු කරයි - එක්සත් ජනපද දේශපාලනය සජීවීව",
@@ -365,103 +464,59 @@
       "_hash": "a379a1523f1f3984"
     },
     {
-      "title": "කෙන්යාවේ ස්ත්‍රී ඝාතන අර්බුදය: නිවස තවදුරටත් ආරක්ෂිත නොවන විට",
-      "link": "https://www.aljazeera.com/news/2026/12/11/kenyas-femicide-crisis-when-home-is-no-longer-safe?traffic_source=rss",
-      "summary": "නීතිමය ප්‍රතිසංස්කරණ තිබියදීත්, අයිතිවාසිකම් ක්‍රියාකාරීන් පවසන්නේ ආරක්ෂාව සහ යුක්තිය පිළිබඳ හිඩැස් කාන්තාවන් අවදානමට ලක් කරන බවයි.",
-      "date": "Fri, 11 Dec 2026 00:05:14 +0000",
+      "title": "උස්බෙකිස්තානයේ Javokhir Sindarov වයස අවුරුදු 21 දී ලෝක චෙස් ශූරතාව දිනා ගනී.",
+      "link": "https://www.aljazeera.com/news/2026/12/11/uzbekistans-javokhir-sindarov-wins-world-chess-championship-at-21?traffic_source=rss",
+      "summary": "ඉන්දියාවේ ගුකේෂ් දොමරජුට එරෙහිව තරග 14කින් සමන්විත තරගයේ තවත් තරගයක් ඉතිරිව තිබියදී සින්දාරොව් ශූරතාව තහවුරු කර ගත්තේය.",
+      "date": "Fri, 11 Dec 2026 01:42:30 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "0784d228a65d2724"
+      "_hash": "020275669a46392e"
     },
     {
-      "title": "Palantir හි NHS දත්ත කොන්ත්‍රාත්තුවේ පිරිවැය පවුම් මිලියන 570 දක්වා තුන් ගුණයකින් වැඩි වේ",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/nhs-palantir-bill-570m-national-audit-office",
-      "summary": "ජාතික විගණන කාර්යාලය AI දත්ත සමාගම සමඟ ගිවිසුමක් ද සොයා ගනී ඩොලර් මිලියන 241 ක පිරිවැයකින් ප්‍රතිලාභ £ 245 ක් ලබා දී ඇති බව Palantir හි මතභේදාත්මක NHS වෛද්‍ය දත්ත කොන්ත්‍රාත්තුවේ පිරිවැය තුන් ගුණයකට වඩා වැඩි වී ඇත ...",
-      "date": "Fri, 11 Dec 2026 00:01:41 GMT",
-      "image": "https://i.guim.co.uk/img/media/7ca1181a4138e0412b2c6313ada9da4dd8a1edde/780_464_3350_2681/master/3350.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a8ee72931825348640990aead8a4e017",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "c48c6c7c41022e88"
-    },
-    {
-      "title": "ඉරාන යුද්ධය සජීවීව: ටෙහෙරානය හිඟය නිසා බලශක්ති ඉතිරිකිරීම සඳහා සමහර පාසල් වසා දමයි",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit?traffic_source=rss",
-      "summary": "ටෙහෙරානය එක්සත් ජනපදය සමඟ මාස නවයක යුද්ධයේදී හිඟය නරක අතට හැරෙන හෙයින් බලශක්ති ඉතිරිකිරීම සඳහා සමහර පාසල් සහ විශ්ව විද්‍යාල වසා දමයි.",
-      "date": "Fri, 11 Dec 2026 00:00:00 +0000",
+      "title": "Nvidia හි Huang චීනය වෙත චිප් මාරු කිරීම වැළැක්වීම සඳහා නව ආරක්ෂණයන් නිවේදනය කරයි",
+      "link": "https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china?traffic_source=rss",
+      "summary": "එක්සත් ජනපද කොන්ග්‍රසය ඉදිරියේ ජෙන්සන් හුවාංගේ තුන්වන පැමිණීම නීති සම්පාදකයින්ගෙන් සිසිල් ප්‍රතිචාරයක් ලබයි.",
+      "date": "Fri, 11 Dec 2026 01:34:40 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "a30f67db73ccb744"
+      "_hash": "0cbd8ddaf006b1b3"
     },
     {
-      "title": "Woolworths නොබැඳිව පවතින බැවින් ඕස්ට්‍රේලියානු නීතිපති දෙපාර්තමේන්තුව සයිබර් ප්‍රහාරයකට ලක් විය",
-      "link": "https://www.theguardian.com/technology/2026/dec/11/australia-cyber-attacks-attorney-general-department-hack-woolworths-offline",
-      "summary": "‘මෙම ප්‍රහාර සියල්ලම එකම වේලාවක පැමිණෙන නමුත් ඒවා අවශ්‍යයෙන්ම පැමිණෙන්නේ එකම ස්ථානයකින් නොවේ,’ ඕස්ට්‍රේලියාව පුරා පැතිර යන සිදුවීම් ගැන භාණ්ඩාගාරික පවසයි අපගේ උණුසුම් පුවත් විද්‍යුත් තැපෑල ලබා ගන්න , නොමිලේ යෙදුමක් හෝ dai...",
-      "date": "Thu, 10 Dec 2026 23:56:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/5afa03d6ebb5fa632d8aada8b20408c28762d72c/278_0_6532_5226/master/6532.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=06904cf146489039dc1bd5d155639d5a",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "4acd7a475736df45"
-    },
-    {
-      "title": "දරුණු ගංවතුර හේතුවෙන් ඊසානදිග ඇෆ්ගනිස්ථානයේ ප්‍රදේශ ගංවතුරට ලක්ව ඇත",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/raging-floods-deluge-parts-of-northeast-afghanistan?traffic_source=rss",
-      "summary": "ඇෆ්ගනිස්ථාන ප්‍රවෘත්ති ආයතන විසින් ඊසානදිග බඩක්ෂාන් පළාතේ විනාශකාරී ගංවතුර පෙන්නුම් කරන වීඩියෝ දර්ශන ප්‍රකාශයට පත් කර ඇත.",
-      "date": "Thu, 10 Dec 2026 23:47:20 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "3e1d7e46d50151c1"
-    },
-    {
-      "title": "ඉරාන යුද්ධය අවසන් කිරීමේ උත්සාහයක් ලෙස එක්සත් ජනපද මන්ත්‍රී මණ්ඩලය සිව්වන යුද බලතල යෝජනාව සම්මත කරයි",
-      "link": "https://www.theguardian.com/us-news/2026/dec/10/us-house-passes-fourth-war-powers-resolution",
-      "summary": "තෝමස් මැසි විසින් ඉදිරිපත් කරන ලද යෝජනාව ඡන්ද 213-208 කින් සම්මත වේ, සියලු ඩිමොක්‍රටික් සහ රිපබ්ලිකානුවන් හතර දෙනෙකුගේ සහාය ඇතිව එක්සත් ජනපද නියෝජිත මන්ත්‍රී මණ්ඩලය බ්‍රහස්පතින්දා සිව්වන වරටත් අදහස් කරන ලද යෝජනාවක් අනුමත කළේය ...",
-      "date": "Thu, 10 Dec 2026 23:43:53 GMT",
-      "image": "https://i.guim.co.uk/img/media/a67553a60f7de9daa1baa9b90a832c8a5056ea31/683_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=16af575b09d9bfb5a31c4744963310bc",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "4a16e7a9b036f5e2"
-    },
-    {
-      "title": "ට්‍රම්ප් ගෞරවනීය එෆ්බීඅයි ඒජන්ත පදවිය ප්‍රදානය කළේ සාපරාධී වරදවල් නොතකා ය",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/10/aje-onl-nf_trump-awarded-honorary-fbi-agent-title-101226?traffic_source=rss",
-      "summary": "එක්සත් ජනපද ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් FBI උපාධි ප්‍රදානෝත්සවයේදී ගෞරවනීය FBI විශේෂ නියෝජිතයෙකු ලෙස නම් කරන ලදී.",
-      "date": "Thu, 10 Dec 2026 23:39:32 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "2452fdff9081e0ba"
-    },
-    {
-      "title": "චීනයේ බ්‍රසීලයේ 'පැන්ඩා බැඳුම්කර' එක්සත් ජනපද ඩොලරය අඩු කළ හැකිද?",
-      "link": "https://www.aljazeera.com/news/2026/12/10/can-brazils-panda-bonds-in-china-undercut-the-us-dollar?traffic_source=rss",
-      "summary": "චීනය සමඟ ආර්ථික සහයෝගීතාව ඉහළ නංවමින් පැන්ඩා බැඳුම්කර නිකුත් කළ පළමු ලතින් ඇමරිකානු රට බවට බ්‍රසීලය පත් වේ.",
-      "date": "Thu, 10 Dec 2026 23:07:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "4ed241f42b1b4f3c"
-    },
-    {
-      "title": "ඇමරිකානු පයි ගායක ඩොන් මැක්ලීන්ගේ වෘත්තීය ජීවිතය දෙස ආපසු හැරී බැලීම",
-      "link": "https://www.bbc.co.uk/news/videos/c95y1zjd23r0o?at_medium=RSS&at_campaign=rss",
-      "summary": "1971 වසරේ ජනප්‍රිය වූ American Pie ගීතය ඇතුළත් එක්සත් ජනපද ජන ගායක ඩොන් මැක්ලීන් මිය යන විට 81 වැනි වියේ පසු විය.",
-      "date": "Thu, 10 Dec 2026 22:16:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/aaf2/live/7eb802c0-f4e6-11f1-8195-9b194497d3ab.jpg",
+      "title": "නරඹන්න: තෝමස් මාක්ල් වරද පිළිගන්නා ලෙස BBC අධිකරණය තුළ",
+      "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+      "summary": "ළමා ලිංගික අපයෝජන රූප සන්තකයේ තබා ගැනීමේ චෝදනාව මත සසෙක්ස් හි ආදිපාදවරිය වන මේගන්ගේ වෙන් වූ පියා විනිසුරුවරයෙකු ඉදිරියේ පෙනී සිටින විට බීබීසීයේ ෂයිමා ඛලීල් කාමරයේ සිටියාය.",
+      "date": "Fri, 11 Dec 2026 00:57:03 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b4f5/live/e2048900-f4fc-11f1-8195-9b194497d3ab.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "64b673adfd83dc26"
+      "_hash": "865e82cd1867ffd0"
+    },
+    {
+      "title": "ෆ්ලොරිඩා ආණ්ඩුකාර Ron DeSantis ධූරයේ මරණ දණ්ඩනය 50 ක දරුණු සන්ධිස්ථානයක් පසු කරයි",
+      "link": "https://www.theguardian.com/us-news/2026/dec/10/ron-desantis-50th-florida-execution",
+      "summary": "කාලීන සීමා සහිත ආණ්ඩුකාරවරයාගේ අවසන් මරණීය දණ්ඩනය වූයේ 80 හැවිරිදි විලී ක්‍රේන් ය, 1998 දී ෆ්ලොරිඩාවේ රිපබ්ලිකන් ආණ්ඩුකාරවරයා වූ හත් හැවිරිදි දැරියක් වන රොන් ඩිසැන්ටිස් ඝාතනය කිරීම සම්බන්ධයෙන් ඝාතනය කරන ලදී.",
+      "date": "Fri, 11 Dec 2026 00:39:34 GMT",
+      "image": "https://i.guim.co.uk/img/media/61a7e99045eac32f8641307541fc7f94a12bd6f4/500_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d54521cb43bbf4c2160f7160614c3c3e",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "50603d8bd309dd03"
+    },
+    {
+      "title": "ගාඩි අයිසන්කොට් ඊශ්‍රායලයේ නව අගමැති - එය රට වෙනස් කරන්නේ කෙසේද?",
+      "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
+      "summary": "හිටපු හමුදා ප්‍රධානියා බෙන්ජමින් නෙතන්යාහු බලයෙන් ඉවත් කිරීම සඳහා ඊශ්‍රායල ඉතිහාසයේ වඩාත්ම විවිධාකාර සභාගයට නායකත්වය දී ඇත.",
+      "date": "Fri, 11 Dec 2026 00:12:22 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1b0c/live/f9e62e80-f4a1-11f1-a11e-7d1d67700488.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "90a32964575a2574"
     }
   ]
 }
