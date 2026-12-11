@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-11T14:52:46.996Z",
+  "updatedAt": "2026-12-11T15:12:50.931Z",
   "articles": [
+    {
+      "title": "AI firms push Australia to change copyright laws as artists cry foul",
+      "link": "https://www.newswire.lk/2026/12/11/ai-firms-push-australia-to-change-copyright-laws-as-artists-cry-foul/",
+      "summary": "Sir Elton John and leading figures in the Australian music and creative industries are opposing reported Australian government proposals to Continue Reading The post AI firms push Australia to change copyrig...",
+      "date": "Fri, 11 Dec 2026 15:02:23 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/85566b3025cf9fd8e7042ad0dc9f43dc.webp",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "PM Amarasuriya calls for export-grade standards in local production",
       "link": "https://www.newswire.lk/2026/12/11/pm-amarasuriya-calls-for-export-grade-standards-in-local-production/",
@@ -57,16 +67,6 @@
       "summary": "The Women Parliamentarians’ Caucus of the Parliament of Sri Lanka focused on safeguarding the independence of the National Commission on Continue Reading The post Parliamentarians’ Caucus focuses on National...",
       "date": "Fri, 11 Dec 2026 14:14:13 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000024774.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Police announces special festive season security programme",
-      "link": "https://www.newswire.lk/2026/12/11/sri-lanka-police-announces-special-festive-season-security-programme/",
-      "summary": "Sri Lanka Police is rolling out a special security programme ahead of the upcoming festive season and the 2027 New Continue Reading The post Sri Lanka Police announces special festive season security program...",
-      "date": "Fri, 11 Dec 2026 14:05:38 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-63.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -342,14 +342,54 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Former North-Central Province CM S.M. Ranjith sentenced to 16 years RI - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNNGlERnMxNjdyWVZyT1VrcFM5STNMenJXM0pFVWdiUDk4VVliTFVienJvWjQxV3puSl9YMUFzNFhILXJLRTdnUWtCeEdOSW1XOG9BVWg4c2pMQ2haZ25RYS1YejlMdjhrNVRzUFQxb3VNWVplRENZdUZya1BWZFc3c05rcG9ReW1wQXdpTTYtYjlQSHlUYmt5U2Qwc09Oay12Z1dKemY3cjd3LWktSm9KMVlRNnNJQXNJdWM0NjhR?oc=5",
+      "title": "Krishanthi Kumaraswami convicts FR dismissed by SC - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEt0Yi1vb1JqT2dwR25IOVF5UTA4NmtNMloxV0IyT0VDMlFsZEdkUDYwVlplZHZ4dmU5UENIa0xCcUszUDFQbWpoZ3EwZHJtRlBYNTJCRmZ0blJjWThHNUNwcUxBXy05MTJXLTdQalhWd0NVQzlSVmN5U0NvYUZXM1NYTTNaSTh1TkNaQkpQc2lkWjJkUlhrWU55NExodlcyNTVMRg?oc=5",
       "summary": "Latest report from Sunday Times.",
-      "date": "Wed, 02 Apr 2025 07:00:00 GMT",
+      "date": "Tue, 03 Jun 2025 07:00:00 GMT",
       "image": "",
       "source": "sundaytimes.lk",
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
+    },
+    {
+      "title": "DR Congo Ebola cases top 13,000 as insecurity plagues affected areas",
+      "link": "https://www.aljazeera.com/news/2026/12/11/dr-congo-ebola-cases-top-13000-as-insecurity-plagues-affected-areas?traffic_source=rss",
+      "summary": "Escalating violence and lack of vaccine for Bundibugyo strain are hampering efforts to control the spread.",
+      "date": "Fri, 11 Dec 2026 15:02:33 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email Senate Democrats have launched a probe...",
+      "date": "Fri, 11 Dec 2026 14:59:01 GMT",
+      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66baa3398af86ccc3b2ad118ff089bc0",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "‘The era of colonial domination is over’ says Ghana’s president",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/the-era-of-colonial-domination-is-over-says-ghanas-president?traffic_source=rss",
+      "summary": "Ghana’s President John Mahama urged Africa to reap the rewards of its own mineral wealth.",
+      "date": "Fri, 11 Dec 2026 14:55:38 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Burnham says those with ‘agenda’ are behind BBC funding attacks and all options still on table",
+      "link": "https://www.theguardian.com/media/2026/dec/11/andy-burnham-insists-all-funding-options-for-bbc-remain-on-the-table",
+      "summary": "Exclusive: Prime minister responds to recent backlash and says government on verge of unveiling plans for corporation Andy Burnham has insisted that all options for funding the BBC remain on the table, inclu...",
+      "date": "Fri, 11 Dec 2026 14:47:30 GMT",
+      "image": "https://i.guim.co.uk/img/media/424a8f8a490c3ee137cb54cc2f77670940e1e2cd/681_0_4835_3868/master/4835.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0f4b1472851436b5dd20b7094f61a5be",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
     },
     {
       "title": "Muslim student referred to counter-terrorism unit after Palestine protests",
@@ -362,11 +402,11 @@
       "category": "international"
     },
     {
-      "title": "Senior Ukrainian general killed in Kyiv car explosion, say sources – Europe live",
+      "title": "Zelenskyy slams ‘savage’ Russian strike on city bus, hours after Ukrainian general killed in Kyiv - Europe live",
       "link": "https://www.theguardian.com/world/live/2026/dec/11/france-lecornu-national-rally-ukraine-zelenskyy-latest-news-updates",
-      "summary": "Serhiy Sirchenko, deputy commander of ground operations in northern Ukraine, thought to be among four dead Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’...",
-      "date": "Fri, 11 Dec 2026 14:36:59 GMT",
-      "image": "https://i.guim.co.uk/img/media/7789afcb8a38d15519831781b665b443db135738/504_0_5040_4032/master/5040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b05ee42e0c43cc5a249d7f4bc749ae0",
+      "summary": "Ukraine’s president Volodymyr Zelenskyy said an attack on a bus in Zaporizhzhia was “deliberate” Four killed in suspected car bombing in central Kyiv Pivoting to Ukraine, the office of the country’s prosecut...",
+      "date": "Fri, 11 Dec 2026 14:46:09 GMT",
+      "image": "https://i.guim.co.uk/img/media/7d87df432bac2d78ad14e5f8dfb6724a8c219b8b/143_0_3490_2792/master/3490.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=664bf6570098de737334216c305100ed",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -412,50 +452,10 @@
       "category": "international"
     },
     {
-      "title": "Senate races to pass funding bill ahead of government shutdown deadline – US politics live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "summary": "There are growing hopes a shutdown can be avoided after Republican leaders ditched plans to push through broader spending package Sign up for the Breaking News US email Representative Maxine Waters will chai...",
-      "date": "Fri, 11 Dec 2026 14:22:08 GMT",
-      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66baa3398af86ccc3b2ad118ff089bc0",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "B&Q, Wickes and Travis Perkins websites shut in apparent cyber-attack",
-      "link": "https://www.theguardian.com/business/2026/dec/11/bq-wickes-travis-perkins-websites-cyber-attack-hack",
-      "summary": "Reports online suggest hack carried out by group specialising in data theft with aim of gaining ransom payments Business live – latest updates The websites of three of Britain’s biggest DIY retailers have be...",
-      "date": "Fri, 11 Dec 2026 14:10:41 GMT",
-      "image": "https://i.guim.co.uk/img/media/24171d42c83d9ebfacfd10970b18d058909be5ed/1250_668_2389_1912/master/2389.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dab5e512cfa7356489351838628be29b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Man City boss Maresca ‘cannot speak’ about Chelsea exit ahead of reunion",
       "link": "https://www.aljazeera.com/sports/2026/12/11/man-city-boss-maresca-cannot-speak-about-chelsea-exit-ahead-of-reunion?traffic_source=rss",
       "summary": "Manchester City face Chelsea in the Premier League, but Enzo Maresca cannot expand on his 'worst 48 hours' at the Blues.",
       "date": "Fri, 11 Dec 2026 14:03:39 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Why is Canada launching its first foreign spy agency?",
-      "link": "https://www.aljazeera.com/news/2026/12/11/why-is-canada-launching-its-first-foreign-spy-agency?traffic_source=rss",
-      "summary": "Analysts say strained ties with Trump's US are prompting Ottawa to rely less on US intelligence.",
-      "date": "Fri, 11 Dec 2026 14:02:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "LIVE: FIFA Women’s World Cup 2027 draw",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/live-fifa-womens-world-up-2027-draw?traffic_source=rss",
-      "summary": "Follow updates and live build-up to the draw for the 2027 FIFA Women's World Cup in Brazil.",
-      "date": "Fri, 11 Dec 2026 13:57:45 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
