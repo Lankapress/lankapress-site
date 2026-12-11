@@ -256,6 +256,8 @@ function renderArticleHtml(item, slug, allItems) {
   const sourceLabel = /^lankapress\s+exclusive$/i.test(rawSourceLabel) ? 'Lankapress' : rawSourceLabel;
   const isoDate = toIsoDate(item.date);
   const dateText = formatDate(item.date);
+  const isoModified = item.updatedAt ? toIsoDate(item.updatedAt) : isoDate;
+  const updatedText = item.updatedAt ? formatDate(item.updatedAt) : '';
 
   const allImages = [];
   if (item.image && !isVideoPath(item.image)) allImages.push(item.image);
@@ -299,7 +301,7 @@ function renderArticleHtml(item, slug, allItems) {
     headline: seoTitle,
     description: seoDescription,
     datePublished: isoDate,
-    dateModified: isoDate,
+    dateModified: isoModified,
     mainEntityOfPage: {
       '@type': 'WebPage',
       '@id': pageUrl
@@ -320,6 +322,9 @@ function renderArticleHtml(item, slug, allItems) {
 
   const keywordsMetaHtml = keywords.length
     ? `\n  <meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`
+    : '';
+  const modifiedMetaHtml = item.updatedAt
+    ? `\n  <meta property="article:modified_time" content="${escapeHtml(isoModified)}" />`
     : '';
   const ogTagsHtml = keywords
     .map((tag) => `\n  <meta property="article:tag" content="${escapeHtml(tag)}" />`)
@@ -375,7 +380,7 @@ function renderArticleHtml(item, slug, allItems) {
   <meta property="og:description" content="${escapeHtml(seoDescription)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
-  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${ogTagsHtml}
+  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${modifiedMetaHtml}${ogTagsHtml}
 
   <!-- X / Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
@@ -672,7 +677,7 @@ function renderArticleHtml(item, slug, allItems) {
   <main class="container">
     <article class="article-card">
       <div class="article-header">
-        <div class="article-meta">${escapeHtml(sourceLabel)}${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}</div>
+        <div class="article-meta">${escapeHtml(sourceLabel)}${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}${updatedText ? ` &bull; Updated <time datetime="${escapeHtml(isoModified)}">${escapeHtml(updatedText)}</time>` : ''}</div>
         <h1>${escapeHtml(title)}</h1>
       </div>
 
@@ -740,7 +745,7 @@ function run() {
       writeFileSync(outPath, renderArticleHtml(item, slug, list), 'utf8');
       sitemapEntries.push({
         url: `${baseSite}/articles/${slug}.html`,
-        lastmod: toIsoDate(item.date)
+        lastmod: toIsoDate(item.updatedAt || item.date)
       });
       console.log(`Built ${outPath}`);
     }
