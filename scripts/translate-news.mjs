@@ -87,7 +87,17 @@ function formatDate(dateStr) {
   }) + ' IST';
 }
 
-// --- Multi-Provider Free Translation ---
+function getKeywords(item) {
+  if (Array.isArray(item.keywords)) {
+    return item.keywords.map((k) => cleanText(k)).filter(Boolean);
+  }
+  if (typeof item.keywords === 'string') {
+    return item.keywords.split(',').map((k) => cleanText(k)).filter(Boolean);
+  }
+  return [];
+}
+
+// --- Multi-Provider Translation ---
 
 async function translateViaClients5(text) {
   const res = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=si', {
@@ -125,7 +135,6 @@ async function translateViaGtx(text) {
 }
 
 async function translateViaMyMemory(text) {
-  // MyMemory allows up to ~500 bytes per request
   const sentences = text.match(/[^.!?]+[.!?]*\s*/g) || [text];
   const smallChunks = [];
   let buf = '';
@@ -489,11 +498,20 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const pageUrl = `${baseSite}/articles-si/${slug}.html`;
   const enUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'ලංකාප්‍රෙස් වාර්තාව');
-  const summary = cleanText(item.summary || '').replace(/\*\*(.+?)\*\*/g, '$1');
+  const rawSummary = cleanText(item.summary || '')
+    .replace(/\[(?:image|embed):[^\]]+\]/gi, '')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+
   const seoTitle = cleanText(item.seoTitle || title);
-  const seoDescription = cleanText(item.seoDescription || summary);
+  const seoDescription = cleanText(item.seoDescription || rawSummary);
+  const keywords = getKeywords(item);
+
   const isoDate = toIsoDate(item.date);
   const dateText = formatDate(item.date);
+  const isoModified = item.updatedAt ? toIsoDate(item.updatedAt) : isoDate;
+  const updatedText = item.updatedAt ? formatDate(item.updatedAt) : '';
 
   const allImages = [];
   if (item.image && !isVideoPath(item.image)) allImages.push(item.image);
@@ -537,13 +555,24 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
     headline: seoTitle,
     description: seoDescription,
     datePublished: isoDate,
-    dateModified: isoDate,
+    dateModified: isoModified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     image: absoluteImages.length ? absoluteImages : [ogImage],
+    ...(keywords.length ? { keywords: keywords.join(', ') } : {}),
     author: { '@type': 'Organization', name: 'Lankapress' },
     publisher: { '@type': 'NewsMediaOrganization', name: 'Lankapress', url: `${baseSite}/` }
   };
   const safeSchemaJson = JSON.stringify(newsSchema, null, 2).replace(/</g, '\\u003c');
+
+  const keywordsMetaHtml = keywords.length
+    ? `\n  <meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`
+    : '';
+  const modifiedMetaHtml = item.updatedAt
+    ? `\n  <meta property="article:modified_time" content="${escapeHtml(isoModified)}" />`
+    : '';
+  const ogTagsHtml = keywords
+    .map((tag) => `\n  <meta property="article:tag" content="${escapeHtml(tag)}" />`)
+    .join('');
 
   const mostReadEntries = getMostReadStories(allItems, slug, 5);
   const mostReadHtml = mostReadEntries.length
@@ -584,7 +613,7 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(seoTitle)} — Lankapress සිංහල</title>
-  <meta name="description" content="${escapeHtml(seoDescription)}" />
+  <meta name="description" content="${escapeHtml(seoDescription)}" />${keywordsMetaHtml}
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <link rel="canonical" href="${escapeHtml(pageUrl)}" />
   <link rel="alternate" hreflang="si" href="${escapeHtml(pageUrl)}" />
@@ -596,7 +625,7 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <meta property="og:description" content="${escapeHtml(seoDescription)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
   <meta property="og:image" content="${escapeHtml(ogImage)}" />
-  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />
+  <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${modifiedMetaHtml}${ogTagsHtml}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(seoTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
@@ -674,7 +703,7 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <main class="container">
     <article class="article-card">
       <div class="article-header">
-        <div class="article-meta">ලංකාප්‍රෙස්${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}</div>
+        <div class="article-meta">ලංකාප්‍රෙස්${dateText ? ` &bull; <time datetime="${escapeHtml(isoDate)}">${escapeHtml(dateText)}</time>` : ''}${updatedText ? ` &bull; යාවත්කාලීන කළේ <time datetime="${escapeHtml(isoModified)}">${escapeHtml(updatedText)}</time>` : ''}</div>
         <h1>${escapeHtml(title)}</h1>
       </div>
       ${imagesHtml}
@@ -767,10 +796,12 @@ async function run() {
           pinned: Boolean(item.pinned),
           mostRead: Boolean(item.mostRead),
           views: item.views,
+          keywords: item.keywords,
           image: item.image,
           images: item.images,
           videos: item.videos,
-          date: item.date
+          date: item.date,
+          updatedAt: item.updatedAt
         };
       }
 
