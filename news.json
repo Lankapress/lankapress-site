@@ -1,11 +1,21 @@
 {
-  "updatedAt": "2026-12-11T20:21:55.832Z",
+  "updatedAt": "2026-12-11T21:36:12.870Z",
   "articles": [
     {
       "title": "UNICEF@80: - Unicef",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9yU2haM2s4UGRpazY4T2piSHRBY3lsU0FhZVlCdExhVnYtd2xQTlctZmFDYVRCaDNCTXJXYVFKMkF4TFlJejd1c1dVN05XYnpRc3c?oc=5",
       "summary": "UNICEF@80: & & Unicef",
       "date": "Fri, 11 Dec 2026 20:12:40 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka faces $1.5bn post-IMF gap, wages ‘game of wits’ to cap T-bill yields - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWFB4SEVjbHMyUERxc3p1dHRDWTZkYXJQRVNWOFVKX3l0MGcySzZmZ0lZTDhtVTdWSkp6cTJhdnVVWnlyOUlGd29kUXVOM2o2VkY5VWhzb2lyUFo5Z2ZJaFE3VWNsckpvU1RHWk9TRnFaQmVQX2lvZS05ZktLbC1nMkdUN3JVOExFWlZtcDE0aTRCd0ROa29GY2xjekFsdFI1Ui1hNFc2MXQ5Zw?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Fri, 11 Dec 2026 19:30:56 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -42,20 +52,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE51Zk9ILV9vcGlGYjhFZlk0MTdkcnhhWjkyc1JKNFd6TEhGUGZZdldCMVFRbk5Va2hKRU9tRlZLTlo1dHgxMllLOXRvUGtSNEM0RHpNUGZ0WVpzSnM?oc=5",
+      "title": "Dissanayake pledges to consult IMF as Sri Lanka breaches bailout conditions - Tamil Guardian",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOdjFRQ0hWNGNVTFRDY05QY0hfMnZwaWRYcElLOEVlU1Z4TVdvOGltN0d4VUhGN2hhR3FpUS1NZWNlUmU3aVlqejFHbUp6SHJ4dWNmeHNGUDVrTmM3YTgzZFZKUzlNSmFPVzlha3JVLW9Ib0FDRV9mZTF3eldmVFg4dGN5azZqdE5oXzZyM0MwdTBuajBzOURXWjhjUWpOWlRlM3JQdDNTcHJLNkN2bi1PbmlySHBJcG1VZ0s5dHBkYw?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Fri, 11 Dec 2026 17:03:26 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "India vs Sri Lanka: Upskilled Nitish Reddy for homecoming - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORHl6WUh6R0NQVE1jSEVuSnVJWU53UGkyQi1FeWhnR1FUSDBiYm5pLXFYdjRWMmdZdmZOdjdyZm9TdklPdVV6SWpKRmNYLWE4MXVjSWk2a2o2NUFjN25XZk1uaUJSaDFYbkF5TUtOeldlRkt3ZENTTlhFbUlDdzVKY2w4REMwQnAtc0xseFp1UGVjSTdUMW1Ud1ZuMWxGdHRxMTBpS2xWZGxfQjhSdW9UMFlWUktEUdIBwwFBVV95cUxPNEQ1THF4MktCVThCWEFZWno0ZGF0Umo1Vm1QNF9XTnNJSlJOX0E0a2ZaZGFzX0RQUHNZUTdXX05TY2NFQlR5MzJqYjg5OG1RR0pBVkxtaC1HdVRvMGFRNThaWEstaG9Rc29pbkd2b3QxdFFVMEQ5Y0ZaYWxFT2RBZmpkMXlZLTF4V242U0l6NGpiQjFiSEpER2dQM1pfcmF6SW82NUhRRVhKeDVqQnZxQ01zRjZpNlZVYVZIUEFaZlZzcUE?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Fri, 11 Dec 2026 16:50:29 GMT",
+      "date": "Fri, 11 Dec 2026 17:41:52 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -232,16 +232,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Fishing restrictions lifted along southern coast following reduced impact of Cyclone Kaani - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95OFg2SnNwTTc5UzlqMlZrdTlYWTRiSHR1elJ1QkVpLW1LT20zaGhDa1ZaV1pCRC10bVFyVjM5aE1QdkpRWElj?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Thu, 10 Dec 2026 09:35:59 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka Airport Terminal Cost Rise By Billions Amid Procurement Delay - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -292,6 +282,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "‘Harry Potter’ trailer: HBO unveils full-length look at series - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBKRFMtbDJpQ2xLWVM2b3o4bVZGTGNvZkJXTWdDQzhGVTFhT1Vhd1lnUHBSX0o0aENYNURiY2hEZUhyU2V4YkNj?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Wed, 09 Dec 2026 02:33:07 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Sri Lanka Budget Deficit Rs78Bn in Oct, Golden Rule Kept - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZkJfN25BcER4aDJDYmhGd19odG5TV2RhY0VfNWxrWmVCb21sYmJUaEcxZE53Ujl5eG1JaVBSZ0ZXLWJQQ2hWWUEtclZfWnZ5cDVfY2FacExKSzgwNFItTGJZMXctNVotSkJsSERiaUtIRm5ZQUVFSFAxbk9BdjduMUNmUzRVcXZjbGtLQkxyTy1VZw?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -332,16 +332,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Funday Times | Sundaytimes.lk - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBYbHN2c05rTjZmRk11QTZhSUZmQVJxYTYyNjdRdjlCQjBGSWZhUWVna0c3V013NEZPYTRFbXpLYXJNczQwUHdXWHFwQQ?oc=5",
-      "summary": "Latest report from Sunday Times.",
-      "date": "Fri, 19 Jun 2026 11:15:04 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Correction and Clarification: Sunday Times clarification on article dated April 12, 2026 - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNRldqaS1wRTg2dUJOWVpKaXlBRjlhY2dRSGhobWNRdGdYOXBVZWhWbTlvZ2dxV1lvTV9oVlg2NXZzbjJMV09ESHhKV0VFY1Y0QVlDV1hXNkVsZy12MEhzMHRsS1RTUUM0a0ktRVV2M19PbEIyRWU1MkxpZG92MVFhUjNMcFAtRk43OGRTUFBSYzdfdHUzYzJ6Sl9Ea3pDX25uTkUtTW5yWUE5UzUycWl5cExvd29VOEFOZE5GclhMWVdBOFpwWnJfNnJZMHlUcF94M2c?oc=5",
       "summary": "Latest report from Sunday Times.",
@@ -352,41 +342,31 @@
       "category": "sri-lanka"
     },
     {
-      "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – latest updates",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
-      "summary": "Downing St releases details of 54 events which covered the period when he was mayor of Greater Manchester Burnham ordered the GMCA to conduct a “manual trawl” of his interactions with Manchester City in Octo...",
-      "date": "Fri, 11 Dec 2026 20:11:28 GMT",
-      "image": "https://i.guim.co.uk/img/media/fcaa6ce646c72efbd655182f0fa10630e8b8673e/844_0_4273_3419/master/4273.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=13f0035d69762f0a5869be883ad7c997",
+      "title": "Krishanthi Kumaraswami convicts FR dismissed by SC - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQaEt0Yi1vb1JqT2dwR25IOVF5UTA4NmtNMloxV0IyT0VDMlFsZEdkUDYwVlplZHZ4dmU5UENIa0xCcUszUDFQbWpoZ3EwZHJtRlBYNTJCRmZ0blJjWThHNUNwcUxBXy05MTJXLTdQalhWd0NVQzlSVmN5U0NvYUZXM1NYTTNaSTh1TkNaQkpQc2lkWjJkUlhrWU55NExodlcyNTVMRg?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Tue, 03 Jun 2025 07:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Milwaukee Islamic center shooting latest updates: police respond to incident as official says ‘multiple victims’ possible",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
+      "summary": "Milwaukee police said there was a large police presence at the center and described it as an active scene Police respond to shooting at the Milwaukee Islamic Da’wa Center Wisconsin governor Tony Evers and Mi...",
+      "date": "Fri, 11 Dec 2026 21:28:30 GMT",
+      "image": "https://i.guim.co.uk/img/media/badeb1dfbd9995f83a131f01d7584a06c98fe50a/79_0_1833_1467/master/1833.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=760c82cdf09f2aaf0c8e1202bbc322a4",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Qatar coach Lopetegui falls before Asian Cup with Martinez lined up",
-      "link": "https://www.aljazeera.com/sports/2026/12/11/qatar-coach-lopetegui-falls-ahead-of-asian-cup-with-martinez-lined-up?traffic_source=rss",
-      "summary": "Qatar coach Julen Lopetegui leaves before postponed Asian Cup with Roberto Martinez set to be hired",
-      "date": "Fri, 11 Dec 2026 20:06:26 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Tyson Fury vs Anthony Joshua LIVE: Heavyweight boxing bout",
-      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
-      "summary": "Follow updates with live build-up and analysis ahead of our text commentary stream covering the all-British fight.",
-      "date": "Fri, 11 Dec 2026 20:01:36 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Burnham promises ‘profound’ change for struggling families in 10-year plan",
-      "link": "https://www.theguardian.com/politics/2026/dec/11/burnham-promises-tangible-benefits-for-struggling-families-10-year-plan",
-      "summary": "Exclusive: Prime minister vows people will feel ‘tangible’ economic benefits of plan before next general election • Read the full interview with Andy Burnham here on Saturday morning Andy Burnham has promise...",
-      "date": "Fri, 11 Dec 2026 20:00:20 GMT",
-      "image": "https://i.guim.co.uk/img/media/8ee21d29ae77803e59bf51560b01ae9d27f4ebea/692_813_6184_4947/master/6184.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1e4723c13abdd83fd601436da2d3e19e",
+      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
+      "summary": "Governor Wes Moore declared emergency as state shut down unemployment insurance portal in response to attacks Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of...",
+      "date": "Fri, 11 Dec 2026 21:17:05 GMT",
+      "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1955b0903febf713bde9fe2360d671f",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -395,60 +375,90 @@
       "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
       "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A feder...",
-      "date": "Fri, 11 Dec 2026 19:57:08 GMT",
+      "date": "Fri, 11 Dec 2026 21:14:30 GMT",
       "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66baa3398af86ccc3b2ad118ff089bc0",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Manchester City vs Chelsea: Premier League – teams, prediction, lineups",
-      "link": "https://www.aljazeera.com/sports/2026/12/11/manchester-city-vs-chelsea-premier-league-teams-prediction-lineups?traffic_source=rss",
-      "summary": "Manchester City entertain Chelsea in the Premier League on Saturday with both sides hoping to stay in title race.",
-      "date": "Fri, 11 Dec 2026 19:49:18 +0000",
+      "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
+      "date": "Fri, 11 Dec 2026 21:09:39 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Why India’s Modi visit to Canada is dividing the diaspora",
+      "link": "https://www.aljazeera.com/news/2026/12/11/why-indias-modi-visit-to-canada-is-dividing-the-diaspora?traffic_source=rss",
+      "summary": "As India's prime minister arrives in Canada, some communities have embraced his visit while others have objected.",
+      "date": "Fri, 11 Dec 2026 20:58:33 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "Ryanair data breach exposes details of half a million passengers",
-      "link": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
-      "summary": "Incident involving names, booking references and contact details occurred in systems of payment platform Apexx Private details of 500,000 Ryanair passengers have been subject to a data breach suffered by one...",
-      "date": "Fri, 11 Dec 2026 19:46:29 GMT",
-      "image": "https://i.guim.co.uk/img/media/1cbcf18e5620f4b771f2413a34a73cff8e7c6398/7_0_4320_3456/master/4320.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bfeb368a6be2daebc85d8337369b94e4",
+      "title": "Andy Burnham had 54 meetings with Manchester City officials, records show",
+      "link": "https://www.theguardian.com/politics/2026/dec/11/andy-burnham-meetings-manchester-city-officials-records-show",
+      "summary": "Details of events prime minister attended while Greater Manchester mayor disclosed amid scandal over club’s finances Andy Burnham had 54 meetings and engagements linked to Manchester City during his eight ye...",
+      "date": "Fri, 11 Dec 2026 20:58:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/5b68776fcac2fe47004f94d146159b4869daf3d3/529_0_4200_3360/master/4200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6a27a681e489c34bdf1c3c2fe7da1206",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "US Dems make last-minute push to stop Iran war funding in shutdown standoff",
-      "link": "https://www.aljazeera.com/news/2026/12/11/us-dems-make-last-minute-push-to-stop-iran-war-funding-in-shutdown-standoff?traffic_source=rss",
-      "summary": "With government shutdown looming, Congress appears poised to pass stopgap funding bill without Iran war constraints.",
-      "date": "Fri, 11 Dec 2026 19:44:03 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US lawmakers probe $300m TikTok settlement used to fund Trump’s DC projects",
-      "link": "https://www.aljazeera.com/news/2026/12/11/us-lawmakers-probe-300m-tiktok-settlement-used-to-fund-trumps-dc-projects?traffic_source=rss",
-      "summary": "Democrats decry 'corrupt scheme' as White House maintains use of settlement funds 'vetted' and legal.",
-      "date": "Fri, 11 Dec 2026 19:43:48 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "World’s oldest person Ethel Caterham dies at 117 in Surrey",
-      "link": "https://www.theguardian.com/society/2026/dec/11/worlds-oldest-person-ethel-caterham-dies-at-117-in-surrey",
-      "summary": "Great-grandmother had been the last Edwardian and credited longevity to staying positive and showing moderation Ethel Caterham, the world’s oldest person and the oldest ever person in UK history, has died at...",
-      "date": "Fri, 11 Dec 2026 19:42:33 GMT",
-      "image": "https://i.guim.co.uk/img/media/e46d8515849d52c86f8298bb36e14fc583dafd3f/352_22_2961_2368/master/2961.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c8ca340afee8c006aabacb6d83f77d1a",
+      "title": "No 10 publishes Man City dossier outlining Burnham’s meetings with club – as it happened",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/11/no-10-publishes-man-city-dossier-outlining-burnhams-meetings-with-club-latest-updates",
+      "summary": "Downing St releases details of 54 events which covered the period when he was mayor of Greater Manchester Full report: Andy Burnham had 54 meetings with Manchester City officials, records show Burnham ordere...",
+      "date": "Fri, 11 Dec 2026 20:54:06 GMT",
+      "image": "https://i.guim.co.uk/img/media/fcaa6ce646c72efbd655182f0fa10630e8b8673e/844_0_4273_3419/master/4273.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=13f0035d69762f0a5869be883ad7c997",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal?traffic_source=rss",
+      "summary": "Netflix is paying| FIFA between $3.5-$4bn for the World Cup broadcast rights, according to sources cited by US media.",
+      "date": "Fri, 11 Dec 2026 20:36:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Police responding to shooting at Milwaukee Islamic centre in US",
+      "link": "https://www.aljazeera.com/news/2026/12/11/police-responding-to-reported-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
+      "summary": "Associated press reports two dead in attack at Islamic Dawa Center in Wisconsin.",
+      "date": "Fri, 11 Dec 2026 20:32:00 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Can Gadi Eisenkot deliver political change in Israel?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/11/can-gadi-eisenkot-deliver-political-change-in-israel?traffic_source=rss",
+      "summary": "New Israeli prime minister is leading a politically disparate coalition government.",
+      "date": "Fri, 11 Dec 2026 20:31:19 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "UK PM Burnham details 54 Man City events after criticism of links to club",
+      "link": "https://www.aljazeera.com/sports/2026/12/11/uk-pm-burnham-details-54-man-city-events-after-criticism-of-links-to-club?traffic_source=rss",
+      "summary": "Andy Burnham details 54 events with Manchester City figures after criticism of support for Premier League club's owners.",
+      "date": "Fri, 11 Dec 2026 20:23:05 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -457,16 +467,6 @@
       "summary": "The authorities are doubling down on a military call-up - targeting school dropouts and those in their 70s.",
       "date": "Fri, 11 Dec 2026 18:56:18 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d004/live/4f6cacb0-f535-11f1-a11e-7d1d67700488.png",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Zelensky condemns 'insane' Russian strike on bus as Trump and Putin discuss 'Christmas ceasefire'",
-      "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
-      "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
-      "date": "Fri, 11 Dec 2026 18:47:24 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
