@@ -240,6 +240,123 @@
       100% { transform: translateX(-100%); }
     }
 
+    /* Market & Exchange Rate Strip */
+    .market-bar {
+      background: #ffffff;
+      border-bottom: 1px solid var(--border-color);
+      font-size: 12.5px;
+      padding: 8px 0;
+    }
+
+    .market-bar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 18px;
+    }
+
+    .market-group {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px 14px;
+    }
+
+    .market-badge {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: var(--brand-dark);
+      color: #ffffff;
+      white-space: nowrap;
+    }
+
+    .market-badge.fx-badge {
+      background: #334155;
+    }
+
+    .cse-status-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #475569;
+      border: 1px solid #cbd5e1;
+      white-space: nowrap;
+    }
+
+    .cse-status-pill.is-open {
+      background: #ecfdf5;
+      color: #047857;
+      border-color: #a7f3d0;
+    }
+
+    .market-item {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 5px;
+      white-space: nowrap;
+    }
+
+    .market-name {
+      font-weight: 700;
+      color: var(--brand-dark);
+    }
+
+    .market-val {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .market-chg {
+      font-size: 11.5px;
+      font-weight: 700;
+    }
+
+    .market-chg.up { color: #059669; }
+    .market-chg.down { color: #dc2626; }
+    .market-chg.flat { color: var(--text-muted); }
+
+    .fx-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px 12px;
+      align-items: center;
+    }
+
+    .fx-chip {
+      display: inline-flex;
+      align-items: baseline;
+      gap: 4px;
+      background: #f4f7fc;
+      border: 1px solid var(--border-color);
+      border-radius: 4px;
+      padding: 2px 7px;
+      white-space: nowrap;
+    }
+
+    .fx-pair {
+      font-weight: 700;
+      color: var(--brand-dark);
+      font-size: 11.5px;
+    }
+
+    .fx-rate {
+      font-weight: 700;
+      color: var(--text-main);
+    }
+
+    .market-subnote {
+      font-size: 11px;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+
     /* Main Grid */
     .main-layout {
       display: grid;
@@ -694,6 +811,36 @@
     </div>
   </div>
 
+  <!-- CSE Live Ticker & Exchange Rates -->
+  <section class="market-bar" aria-label="Colombo Stock Exchange and Exchange Rates">
+    <div class="container market-bar-inner">
+      <div class="market-group" id="cse-ticker-group">
+        <span class="market-badge">CSE</span>
+        <span class="cse-status-pill" id="cse-status">Loading...</span>
+        <span class="market-item" id="cse-aspi">
+          <span class="market-name">ASPI</span>
+          <span class="market-val">--</span>
+        </span>
+        <span class="market-item" id="cse-snp">
+          <span class="market-name">S&amp;P SL20</span>
+          <span class="market-val">--</span>
+        </span>
+        <span class="market-item" id="cse-turnover" style="display:none;">
+          <span class="market-name">Turnover</span>
+          <span class="market-val">--</span>
+        </span>
+      </div>
+
+      <div class="market-group">
+        <span class="market-badge fx-badge">LKR FX</span>
+        <div class="fx-list" id="fx-list">
+          <span class="market-subnote">Loading exchange rates...</span>
+        </div>
+        <span class="market-subnote" id="fx-source-note"></span>
+      </div>
+    </div>
+  </section>
+
   <!-- Main Content & Sidebar -->
   <div class="container main-layout">
     <aside class="sidebar">
@@ -739,10 +886,10 @@
         <ul class="nav-list" id="source-filters">
           <li><button type="button" class="active" data-source="all">All News</button></li>
           <li><button type="button" data-source="lankapress.com">Lankapress Reports</button></li>
-          <li><a href="./si.html">සිංහල (Sinhala Edition) &rarr;</a></li>
           <li><button type="button" data-source="sri-lanka">Sri Lanka Wire</button></li>
           <li><button type="button" data-source="monetabrief.com">MonetaBrief</button></li>
           <li><button type="button" data-source="international">World Breaking News</button></li>
+          <li><a href="./si.html">සිංහල (Sinhala Edition) &rarr;</a></li>
           <li><a href="https://www.worldheritagesite.org/countries/country101.html" target="_blank" rel="noopener noreferrer">Sri Lanka World Heritage</a></li>
           <li><a href="mailto:editor@lankapress.com">Email the Editor</a></li>
         </ul>
@@ -1004,7 +1151,94 @@
       tickerContent.innerHTML = `<span class="breaking-lead">Breaking:</span> ${top}`;
     }
 
-    // 4. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
+    // 4. CSE Live Ticker & LKR Exchange Rates
+    function formatIndexEl(elId, label, indexData) {
+      const el = document.getElementById(elId);
+      if (!el || !indexData || typeof indexData.value !== 'number') return;
+      const val = Number(indexData.value).toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+      const chg = Number(indexData.change || 0);
+      const pct = Number(indexData.percentage || 0);
+      const cls = chg > 0 ? 'up' : (chg < 0 ? 'down' : 'flat');
+      const arrow = chg > 0 ? '▲' : (chg < 0 ? '▼' : '•');
+      const sign = chg > 0 ? '+' : '';
+      el.innerHTML = `
+        <span class="market-name">${escapeHtml(label)}</span>
+        <span class="market-val">${escapeHtml(val)}</span>
+        <span class="market-chg ${cls}">${arrow} ${sign}${chg.toFixed(2)} (${sign}${pct.toFixed(2)}%)</span>
+      `;
+    }
+
+    function formatTurnover(val) {
+      const n = Number(val);
+      if (!Number.isFinite(n) || n <= 0) return '';
+      if (n >= 1e9) return `Rs. ${(n / 1e9).toFixed(2)}B`;
+      if (n >= 1e6) return `Rs. ${(n / 1e6).toFixed(1)}M`;
+      return `Rs. ${n.toLocaleString()}`;
+    }
+
+    function renderFxRates(fx) {
+      const fxListEl = document.getElementById('fx-list');
+      const fxNoteEl = document.getElementById('fx-source-note');
+      if (!fx || !fx.rates) return;
+
+      const order = ['USD', 'EUR', 'GBP', 'AUD', 'CAD', 'SGD', 'INR'];
+      const chips = order
+        .filter((c) => Number.isFinite(Number(fx.rates[c])))
+        .map((c) => `<span class="fx-chip"><span class="fx-pair">${escapeHtml(c)}/LKR</span> <span class="fx-rate">${Number(fx.rates[c]).toFixed(2)}</span></span>`);
+
+      if (chips.length) {
+        fxListEl.innerHTML = chips.join('');
+        fxNoteEl.textContent = fx.source ? `(${fx.source})` : '';
+      }
+    }
+
+    async function loadMarkets() {
+      const statusEl = document.getElementById('cse-status');
+      const turnoverEl = document.getElementById('cse-turnover');
+
+      try {
+        const res = await fetch('./markets.json?t=' + Date.now(), { cache: 'no-store' });
+        if (res.ok) {
+          const data = await res.json();
+          if (data.cse) {
+            const st = String(data.cse.status || 'Market Closed');
+            statusEl.textContent = st;
+            statusEl.classList.toggle('is-open', /open/i.test(st));
+            formatIndexEl('cse-aspi', 'ASPI', data.cse.aspi);
+            formatIndexEl('cse-snp', 'S&P SL20', data.cse.snp);
+            const tText = formatTurnover(data.cse.turnover);
+            if (tText) {
+              turnoverEl.style.display = 'inline-flex';
+              turnoverEl.innerHTML = `<span class="market-name">Turnover</span> <span class="market-val">${escapeHtml(tText)}</span>`;
+            }
+          } else {
+            statusEl.textContent = 'Unavailable';
+          }
+          if (data.fx) {
+            renderFxRates(data.fx);
+            return;
+          }
+        }
+      } catch {}
+
+      // Browser fallback for LKR exchange rates if markets.json has not been generated yet
+      try {
+        const fxRes = await fetch('https://open.er-api.com/v6/latest/USD');
+        if (fxRes.ok) {
+          const fxData = await fxRes.json();
+          if (fxData.result === 'success' && fxData.rates && fxData.rates.LKR) {
+            const usdToLkr = Number(fxData.rates.LKR);
+            const rates = { USD: usdToLkr };
+            ['EUR', 'GBP', 'AUD', 'CAD', 'SGD', 'INR'].forEach((c) => {
+              if (fxData.rates[c]) rates[c] = usdToLkr / Number(fxData.rates[c]);
+            });
+            renderFxRates({ source: 'Live Mid-Rate', rates });
+          }
+        }
+      } catch {}
+    }
+
+    // 5. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
     const RSS_FEEDS = [
       {
         url: 'https://economynext.com/feed/',
@@ -1180,9 +1414,12 @@
       }
     }
 
-    // 5. Events & Auto-Refresh every 15 minutes while page is open
+    // 6. Events & Auto-Refresh
     searchInput.addEventListener('input', renderArticles);
-    refreshBtn.addEventListener('click', loadNews);
+    refreshBtn.addEventListener('click', () => {
+      loadNews();
+      loadMarkets();
+    });
 
     filterButtons.forEach((btn) => {
       btn.addEventListener('click', () => {
@@ -1193,8 +1430,12 @@
       });
     });
 
+    loadMarkets();
     loadNews();
-    setInterval(loadNews, 15 * 60 * 1000);
+    setInterval(() => {
+      loadMarkets();
+      loadNews();
+    }, 15 * 60 * 1000);
   </script>
   <script>
     function showXFallbackIfBlocked() {
