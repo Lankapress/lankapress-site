@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:13:18.751Z",
+  "updatedAt": "2026-12-12T06:14:27.938Z",
   "articles": [
     {
       "title": "ජාතික ජල සම්පාදන හා ජලාපවහන මණ්ඩලය දිවයින පුරා පානීය ජලයේ ආරක්ෂාව තහවුරු කරයි",
@@ -33,17 +33,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "1282701a8bf953f7"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව 2026 වසරේ මේ දක්වා සංචාරකයින් මිලියන 2.15කට අධික ප්‍රමාණයක් සාදරයෙන් පිළිගනී - Newsfirst.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1JWUzhhZURnZVhvY0ktdXpIb25teXdHVmFYcnlHNVE2Q0ZXQTlFczU3VC1PaXdROVBIOW50Y2EwMmsxVUswNk9mSWVrcUdfaFNLREE0VS1BcGl5Z1Q2VW0yV1lIRS1OXzBrOVEtRWE3aU8wWWJZemY4SXR2a05ZNUhyYm5tTkVMQjFzR1BUVFVHLVFUZnI5NXJtOUg?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Sat, 12 Dec 2026 05:51:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "498fe5b8f5b63d9b"
     },
     {
       "title": "මැලේසියානු කාන්තාවකගේ 'චොකලට් සහ කෝපි' ශ්‍රී ලංකා ගුවන්තොටුපළේදී රුපියල් මිලියන 280ක මත්ද්‍රව්‍ය බවට අනාවරණය වේ",
@@ -121,6 +110,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "651ab49565d5859a"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ විදෙස්ගත ශ්‍රමිකයන්ගේ ප්‍රේෂණ ඓතිහාසික ඇමෙරිකානු ඩොලර් බිලියන 9 ක සීමාවට ළඟා වෙයි - Newswire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVI4cmZOZlQwZDgzemQ2b193aDZlcmNNMGxYZXFRMV9MSmNYM1BmYndBRGQ0ZVVqU3ROM3hya2VMYVFSVGZJNmlYTjFOalYzazZzeUxDQWhaUWYwQ2ZqMVdvYmdDLVp6WEZNZmpKaFJCYjh0OVNHRVlKZWo0Q2czcHFGcXlyekRJX2tYbzlBSDgxYWFGTUVCMWpEYzhVQUpoaG9iQ2FOMEw1ZUNIS0E?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Sat, 12 Dec 2026 03:30:52 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "d88528076dc4ad36"
     },
     {
       "title": "ශ්‍රී ලංකාවේ ස්ටාට්අප් ව්‍යාපාර අසාර්ථක වන්නේ තාක්ෂණික කුසලතා අඩුකම නිසා නොව නායකත්වයේ හිඩැස් නිසාය: කතුවරයා",
@@ -277,6 +277,17 @@
       "_hash": "ac740df2471a0252"
     },
     {
+      "title": "කානි සුළි කුණාටුවේ බලපෑම අඩුවීමත් සමඟ දකුණු වෙරළ තීරයේ ධීවර කටයුතු සඳහා පනවා තිබಿದ್ದ සීමා ඉවත් කෙේ - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95OFg2SnNwTTc5UzlqMlZrdTlYWTRiSHR1elJ1QkVpLW1LT20zaGhDa1ZaV1pCRC10bVFyVjM5aE1QdkpRWElj?oc=5",
+      "summary": "අද දෙරණ වෙත ලැබුණු නවතම වාර්තාව.",
+      "date": "Thu, 10 Dec 2026 09:35:59 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "29d7f5e2d50d85b8"
+    },
+    {
       "title": "ශ්‍රී ලංකා ගුවන් තොටුපළ පර්යන්ත පිරිවැය ප්‍රසම්පාදන ප්‍රමාදයන් මධ්‍යයේ බිලියන ගණනකින් ඉහළට - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
       "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
@@ -308,17 +319,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "0b1197bb839e2167"
-    },
-    {
-      "title": "කොව්සල්යා නරේන්ද්‍රන් දිවුරුම් දීමත් සමඟ පාර්ලිමේන්තුවේ කාන්තා නියෝජනය 23 දක්වා ඉහළට - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdTB0TmMyMnpfUGtOaDlwN2VYOW54UjZBY2E4NGM2MGxieVhCbmwwbW8wcWFKZUY3UEdjaUR2NUFzeDd0eThv?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාවක්.",
-      "date": "Wed, 09 Dec 2026 08:07:31 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "8d1e62c0608d92a2"
     },
     {
       "title": "අර්චුනා ඉවත් වීමත් සමඟ ශ්‍රී ලංකා පාර්ලිමේන්තුවට ඉහළම කාන්තා නියෝජනයක් - monetabrief.com",

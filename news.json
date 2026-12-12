@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T06:13:18.751Z",
+  "updatedAt": "2026-12-12T06:14:27.938Z",
   "articles": [
     {
       "title": "NWSDB assures public of safety of drinking water nationwide",
@@ -29,16 +29,6 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/932201093_4705420293067941_1173717159565092076_n.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Welcomes Over 2.15 Million Tourists So Far in 2026 - Newsfirst.",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON1JWUzhhZURnZVhvY0ktdXpIb25teXdHVmFYcnlHNVE2Q0ZXQTlFczU3VC1PaXdROVBIOW50Y2EwMmsxVUswNk9mSWVrcUdfaFNLREE0VS1BcGl5Z1Q2VW0yV1lIRS1OXzBrOVEtRWE3aU8wWWJZemY4SXR2a05ZNUhyYm5tTkVMQjFzR1BUVFVHLVFUZnI5NXJtOUg?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Sat, 12 Dec 2026 05:51:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -106,6 +96,16 @@
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNdmlXRFZjVVNtbF81WXZncl9zTTdjb3RTS1VTbkZVcTJPQ204c3AxWk1xSmdPTGtaUVpLWk8ycmw5MXY4VGlxZXBaQ2tyS0tHTjF2MkFYWFpQTnBYN2FIVF9PVVdMQ2FSVFg4OHIzNldoblN2eldEZU14aFhKRElBUlRQZEVURTVuaWppelZ0eFJhbTd4NkRsZEpualVwRHhkSE4ta0h2dnlxejQ1REVqdDcyeGtaMnE0aE0yWnNkbG1uT3VzV0RjRkF2MGpzemZwZF9GSU1JNW1VT0NQNGfSAeMBQVVfeXFMTWJtS3oxam4xeU5vcWJuZHlxb3A5aGVwLU1qRDliYWx3ZWNzeWttQzV1enRQRF9vVkVDZkluRU9JMkUzbUs4RG5Lc2VjcllPSTQtQjI5OWUwOUFwcW85dndQVHdjTk9QZm1vaktMbEJwTDF4VmRmaVBjZk8td1dDRUM5R0FlYm5pU0wyX3VLWnBzd09kOGNlbTNjdExzQzduMC1fTXV0SXNvdnpkT3FpVkllMFpxX3NZM25IVl9EZEVxaE5sVnJyazZaLVhULVh6LWJLOXVpNGJNbExQQU5PM1FEOFk?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Sat, 12 Dec 2026 03:35:47 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s workers’ remittances close in on historic US$9 billion milestone - Newswire",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNVI4cmZOZlQwZDgzemQ2b193aDZlcmNNMGxYZXFRMV9MSmNYM1BmYndBRGQ0ZVVqU3ROM3hya2VMYVFSVGZJNmlYTjFOalYzazZzeUxDQWhaUWYwQ2ZqMVdvYmdDLVp6WEZNZmpKaFJCYjh0OVNHRVlKZWo0Q2czcHFGcXlyekRJX2tYbzlBSDgxYWFGTUVCMWpEYzhVQUpoaG9iQ2FOMEw1ZUNIS0E?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Sat, 12 Dec 2026 03:30:52 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -252,6 +252,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Fishing restrictions lifted along southern coast following reduced impact of Cyclone Kaani - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE95OFg2SnNwTTc5UzlqMlZrdTlYWTRiSHR1elJ1QkVpLW1LT20zaGhDa1ZaV1pCRC10bVFyVjM5aE1QdkpRWElj?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Thu, 10 Dec 2026 09:35:59 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Sri Lanka Airport Terminal Cost Rise By Billions Amid Procurement Delay - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -276,16 +286,6 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FdDMzbW5WeENzeDhCUVZ5Ri1lbUpvR3h2bjk4eUE3QmJCcy1zZHdnLTdzYVdiSVVBNVlCUTZGR01sT2p0UWdr?oc=5",
       "summary": "Latest report from Ada Derana.",
       "date": "Wed, 09 Dec 2026 08:21:29 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Women's representation in parliament rises to 23 after Kowsalya Narenthiran takes oath - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5EdTB0TmMyMnpfUGtOaDlwN2VYOW54UjZBY2E4NGM2MGxieVhCbmwwbW8wcWFKZUY3UEdjaUR2NUFzeDd0eThv?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Wed, 09 Dec 2026 08:07:31 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
