@@ -58,11 +58,7 @@
       --accent-red: #c81e1e;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
@@ -72,99 +68,25 @@
       font-size: 15px;
     }
 
-    a {
-      color: var(--link-blue);
-      text-decoration: none;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    .container {
-      max-width: 1260px;
-      margin: 0 auto;
-      padding: 0 16px;
-    }
+    a { color: var(--link-blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container { max-width: 1260px; margin: 0 auto; padding: 0 16px; }
 
     /* Top Bar */
-    .top-bar {
-      background-color: var(--brand-dark);
-      color: #ffffff;
-      font-size: 13px;
-      padding: 8px 0;
-    }
-
-    .top-bar .container {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .top-bar-links {
-      display: flex;
-      gap: 16px;
-      align-items: center;
-    }
-
-    .top-bar-links a {
-      color: #dbeafe;
-      font-weight: 600;
-    }
-
-    .top-bar-links a:hover {
-      color: #ffffff;
-    }
-
-    .lang-switch-btn {
-      background: rgba(255, 255, 255, 0.16);
-      padding: 2px 10px;
-      border-radius: 999px;
-      color: #ffffff !important;
-    }
+    .top-bar { background-color: var(--brand-dark); color: #ffffff; font-size: 13px; padding: 8px 0; }
+    .top-bar .container { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .top-bar-links { display: flex; gap: 16px; align-items: center; }
+    .top-bar-links a { color: #dbeafe; font-weight: 600; }
+    .top-bar-links a:hover { color: #ffffff; }
+    .lang-switch-btn { background: rgba(255, 255, 255, 0.16); padding: 2px 10px; border-radius: 999px; color: #ffffff !important; }
 
     /* Masthead Image Header */
-    .masthead {
-      background: #ffffff;
-      border-bottom: 3px solid var(--brand-primary);
-      padding: 12px 0;
-    }
-
-    .masthead-inner {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .brand-block {
-      display: flex;
-      flex-direction: column;
-      align-items: flex-start;
-      gap: 4px;
-    }
-
-    .header-banner-link {
-      display: inline-block;
-    }
-
-    .header-banner {
-      display: block;
-      width: auto;
-      max-width: 100%;
-      height: auto;
-      max-height: 85px;
-    }
-
-    .masthead-tagline {
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
-
+    .masthead { background: #ffffff; border-bottom: 3px solid var(--brand-primary); padding: 12px 0; }
+    .masthead-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .brand-block { display: flex; flex-direction: column; align-items: flex-start; gap: 4px; }
+    .header-banner-link { display: inline-block; }
+    .header-banner { display: block; width: auto; max-width: 100%; height: auto; max-height: 85px; }
+    .masthead-tagline { font-size: 13px; font-weight: 600; color: var(--text-muted); }
     .masthead-lang-btn {
       background: var(--brand-dark);
       color: #ffffff !important;
@@ -175,11 +97,7 @@
       text-decoration: none;
       white-space: nowrap;
     }
-
-    .masthead-lang-btn:hover {
-      background: var(--brand-primary);
-      text-decoration: none;
-    }
+    .masthead-lang-btn:hover { background: var(--brand-primary); text-decoration: none; }
 
     .refresh-btn {
       background: var(--brand-primary);
@@ -192,541 +110,124 @@
       cursor: pointer;
       white-space: nowrap;
     }
-
-    .refresh-btn:hover {
-      background: var(--brand-dark);
-    }
+    .refresh-btn:hover { background: var(--brand-dark); }
 
     /* Breaking News Ticker */
-    .ticker-wrap {
-      background: #eef3fb;
-      border-bottom: 1px solid var(--border-color);
-      overflow: hidden;
-      display: flex;
-      align-items: center;
-    }
-
-    .ticker-label {
-      background: var(--accent-red);
-      color: #ffffff;
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      padding: 8px 14px;
-      white-space: nowrap;
-      z-index: 2;
-    }
-
-    .ticker-track {
-      flex: 1;
-      overflow: hidden;
-      white-space: nowrap;
-      padding: 6px 0;
-    }
-
-    .ticker-content {
-      display: inline-block;
-      padding-left: 100%;
-      animation: ticker-scroll 38s linear infinite;
-      font-size: 14px;
-      font-weight: 600;
-    }
-
-    .ticker-wrap:hover .ticker-content {
-      animation-play-state: paused;
-    }
-
-    .ticker-content .breaking-lead {
-      color: var(--accent-red);
-      margin-right: 8px;
-    }
-
-    @keyframes ticker-scroll {
-      0% { transform: translateX(0); }
-      100% { transform: translateX(-100%); }
-    }
+    .ticker-wrap { background: #eef3fb; border-bottom: 1px solid var(--border-color); overflow: hidden; display: flex; align-items: center; }
+    .ticker-label { background: var(--accent-red); color: #ffffff; font-size: 12px; font-weight: 700; text-transform: uppercase; padding: 8px 14px; white-space: nowrap; z-index: 2; }
+    .ticker-track { flex: 1; overflow: hidden; white-space: nowrap; padding: 6px 0; }
+    .ticker-content { display: inline-block; padding-left: 100%; animation: ticker-scroll 38s linear infinite; font-size: 14px; font-weight: 600; }
+    .ticker-wrap:hover .ticker-content { animation-play-state: paused; }
+    .ticker-content .breaking-lead { color: var(--accent-red); margin-right: 8px; }
+    @keyframes ticker-scroll { 0% { transform: translateX(0); } 100% { transform: translateX(-100%); } }
 
     /* Market & Exchange Rate Strip */
-    .market-bar {
-      background: #ffffff;
-      border-bottom: 1px solid var(--border-color);
-      font-size: 12.5px;
-      padding: 8px 0;
-    }
-
-    .market-bar-inner {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px 18px;
-    }
-
-    .market-group {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 8px 14px;
-    }
-
-    .market-badge {
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      padding: 2px 8px;
-      border-radius: 4px;
-      background: var(--brand-dark);
-      color: #ffffff;
-      white-space: nowrap;
-    }
-
-    .market-badge.fx-badge {
-      background: #334155;
-    }
-
-    .cse-status-pill {
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 8px;
-      border-radius: 999px;
-      background: #f1f5f9;
-      color: #475569;
-      border: 1px solid #cbd5e1;
-      white-space: nowrap;
-    }
-
-    .cse-status-pill.is-open {
-      background: #ecfdf5;
-      color: #047857;
-      border-color: #a7f3d0;
-    }
-
-    .market-item {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 5px;
-      white-space: nowrap;
-    }
-
-    .market-name {
-      font-weight: 700;
-      color: var(--brand-dark);
-    }
-
-    .market-val {
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .market-chg {
-      font-size: 11.5px;
-      font-weight: 700;
-    }
-
+    .market-bar { background: #ffffff; border-bottom: 1px solid var(--border-color); font-size: 12.5px; padding: 8px 0; }
+    .market-bar-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 18px; }
+    .market-group { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
+    .market-badge { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; padding: 2px 8px; border-radius: 4px; background: var(--brand-dark); color: #ffffff; white-space: nowrap; }
+    .market-badge.fx-badge { background: #334155; }
+    .cse-status-pill { font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px; background: #f1f5f9; color: #475569; border: 1px solid #cbd5e1; white-space: nowrap; }
+    .cse-status-pill.is-open { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
+    .market-item { display: inline-flex; align-items: baseline; gap: 5px; white-space: nowrap; }
+    .market-name { font-weight: 700; color: var(--brand-dark); }
+    .market-val { font-weight: 700; color: var(--text-main); }
+    .market-chg { font-size: 11.5px; font-weight: 700; }
     .market-chg.up { color: #059669; }
     .market-chg.down { color: #dc2626; }
     .market-chg.flat { color: var(--text-muted); }
-
-    .fx-list {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px 12px;
-      align-items: center;
-    }
-
-    .fx-chip {
-      display: inline-flex;
-      align-items: baseline;
-      gap: 4px;
-      background: #f4f7fc;
-      border: 1px solid var(--border-color);
-      border-radius: 4px;
-      padding: 2px 7px;
-      white-space: nowrap;
-    }
-
-    .fx-pair {
-      font-weight: 700;
-      color: var(--brand-dark);
-      font-size: 11.5px;
-    }
-
-    .fx-rate {
-      font-weight: 700;
-      color: var(--text-main);
-    }
-
-    .market-subnote {
-      font-size: 11px;
-      color: var(--text-muted);
-      white-space: nowrap;
-    }
+    .fx-list { display: flex; flex-wrap: wrap; gap: 6px 12px; align-items: center; }
+    .fx-chip { display: inline-flex; align-items: baseline; gap: 4px; background: #f4f7fc; border: 1px solid var(--border-color); border-radius: 4px; padding: 2px 7px; white-space: nowrap; }
+    .fx-pair { font-weight: 700; color: var(--brand-dark); font-size: 11.5px; }
+    .fx-rate { font-weight: 700; color: var(--text-main); }
+    .market-subnote { font-size: 11px; color: var(--text-muted); white-space: nowrap; }
 
     /* Main Grid */
-    .main-layout {
-      display: grid;
-      grid-template-columns: 215px 1fr;
-      gap: 22px;
-      padding: 24px 0 48px;
-      align-items: start;
-    }
+    .main-layout { display: grid; grid-template-columns: 215px 1fr; gap: 22px; padding: 24px 0 48px; align-items: start; }
 
     /* Sidebar */
-    .sidebar {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-      position: sticky;
-      top: 16px;
+    .sidebar { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 16px; }
+    .sidebar-box { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 6px; overflow: hidden; }
+    .sidebar-title { background: var(--brand-dark); color: #ffffff; font-size: 13px; font-weight: 700; padding: 10px 14px; text-transform: uppercase; letter-spacing: 0.4px; }
+    .nav-list { list-style: none; }
+    .nav-list li + li { border-top: 1px solid #eef2f7; }
+    .nav-list a, .nav-list button {
+      display: block; width: 100%; text-align: left; background: none; border: none;
+      padding: 10px 14px; font-size: 14px; font-weight: 600; color: var(--brand-dark);
+      cursor: pointer; font-family: inherit;
     }
-
-    .sidebar-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      overflow: hidden;
-    }
-
-    .sidebar-title {
-      background: var(--brand-dark);
-      color: #ffffff;
-      font-size: 13px;
-      font-weight: 700;
-      padding: 10px 14px;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-    }
-
-    .nav-list {
-      list-style: none;
-    }
-
-    .nav-list li + li {
-      border-top: 1px solid #eef2f7;
-    }
-
-    .nav-list a,
-    .nav-list button {
-      display: block;
-      width: 100%;
-      text-align: left;
-      background: none;
-      border: none;
-      padding: 10px 14px;
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--brand-dark);
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .nav-list a:hover,
-    .nav-list button:hover,
-    .nav-list button.active {
-      background: #f0f5fc;
-      text-decoration: none;
-      color: var(--link-blue);
-    }
-
-    .search-box {
-      padding: 12px;
-    }
-
-    .search-box input {
-      width: 100%;
-      padding: 8px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 4px;
-      font-size: 14px;
-    }
+    .nav-list a:hover, .nav-list button:hover, .nav-list button.active { background: #f0f5fc; text-decoration: none; color: var(--link-blue); }
+    .search-box { padding: 12px; }
+    .search-box input { width: 100%; padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 4px; font-size: 14px; }
 
     /* Top Status Bar in Main */
-    .news-controls {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
+    .news-controls { display: flex; justify-content: space-between; align-items: center; margin-bottom: 16px; flex-wrap: wrap; gap: 8px; }
+    .news-controls h2 { font-size: 18px; color: var(--brand-dark); border-left: 4px solid var(--brand-primary); padding-left: 10px; }
+    .news-controls-right { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .status-badge { font-size: 12px; color: var(--text-muted); background: #eef3fb; border: 1px solid var(--border-color); padding: 4px 10px; border-radius: 999px; }
 
-    .news-controls h2 {
-      font-size: 18px;
-      color: var(--brand-dark);
-      border-left: 4px solid var(--brand-primary);
-      padding-left: 10px;
-    }
-
-    .news-controls-right {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
-    }
-
-    .status-badge {
-      font-size: 12px;
-      color: var(--text-muted);
-      background: #eef3fb;
-      border: 1px solid var(--border-color);
-      padding: 4px 10px;
-      border-radius: 999px;
-    }
-
-    /* Side-by-Side Split Layout: Left = Original, Right = Live Wire */
-    .split-news-layout {
-      display: grid;
-      grid-template-columns: 1.15fr 1fr;
-      gap: 20px;
-      align-items: start;
-    }
-
-    .split-news-layout.single-col {
-      grid-template-columns: 1fr;
-    }
-
-    .news-column.is-hidden,
-    .wire-section.is-hidden {
-      display: none;
-    }
-
-    .wire-section + .wire-section {
-      margin-top: 24px;
-    }
+    /* Split Layout */
+    .split-news-layout { display: grid; grid-template-columns: 1.15fr 1fr; gap: 20px; align-items: start; }
+    .split-news-layout.single-col { grid-template-columns: 1fr; }
+    .news-column.is-hidden, .wire-section.is-hidden { display: none; }
+    .wire-section + .wire-section { margin-top: 24px; }
 
     .column-heading {
-      font-size: 15px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.4px;
-      color: var(--brand-dark);
-      padding: 8px 12px;
-      background: #eef3fb;
-      border: 1px solid var(--border-color);
-      border-left: 4px solid var(--brand-dark);
-      border-radius: 6px;
-      margin-bottom: 14px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
+      font-size: 15px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px;
+      color: var(--brand-dark); padding: 8px 12px; background: #eef3fb;
+      border: 1px solid var(--border-color); border-left: 4px solid var(--brand-dark);
+      border-radius: 6px; margin-bottom: 14px; display: flex; justify-content: space-between; align-items: center;
     }
+    .column-heading.wire-heading { border-left-color: var(--brand-primary); }
+    .column-heading.world-heading { border-left-color: var(--accent-red); }
+    .column-count { font-size: 11px; font-weight: 700; color: var(--text-muted); background: #ffffff; border: 1px solid var(--border-color); padding: 2px 8px; border-radius: 999px; }
 
-    .column-heading.wire-heading {
-      border-left-color: var(--brand-primary);
-    }
+    .column-cards { display: flex; flex-direction: column; gap: 16px; }
+    .split-news-layout.single-col .column-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 
-    .column-heading.world-heading {
-      border-left-color: var(--accent-red);
-    }
+    .news-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 6px; overflow: hidden; display: flex; flex-direction: column; box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04); }
+    .news-card.is-exclusive { border-color: var(--brand-primary); }
+    .news-card-header { background: var(--brand-primary); color: #ffffff; padding: 10px 14px; font-size: 15px; font-weight: 700; line-height: 1.35; }
+    .news-card.is-exclusive .news-card-header { background: var(--brand-dark); }
+    .news-card.is-world .news-card-header { background: #2c4a70; }
+    .news-card-header a { color: #ffffff; }
 
-    .column-count {
-      font-size: 11px;
-      font-weight: 700;
-      color: var(--text-muted);
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      padding: 2px 8px;
-      border-radius: 999px;
-    }
+    .split-news-layout.single-col .news-card.is-lead { grid-column: 1 / -1; }
+    .news-card.is-lead .news-card-image { width: 100%; height: 300px; object-fit: cover; object-position: center top; background: #e5ecf6; display: block; }
+    .split-news-layout.single-col .news-card.is-lead .news-card-image { height: 360px; }
+    .news-card.is-lead .news-card-header { padding: 13px 16px; font-size: 18px; }
+    .news-card.is-lead .news-card-body { padding: 14px 16px; font-size: 14.5px; }
 
-    .column-cards {
-      display: flex;
-      flex-direction: column;
-      gap: 16px;
-    }
+    .news-card-body { padding: 12px 14px; font-size: 14px; display: flex; flex-direction: column; flex: 1; }
+    .news-meta { font-size: 11.5px; font-weight: 700; color: var(--brand-light); margin-bottom: 6px; text-transform: uppercase; }
+    .news-card.is-exclusive .news-meta, .news-card.is-world .news-meta { color: var(--accent-red); }
+    .news-card-body p { margin-bottom: 10px; color: var(--text-main); }
 
-    .split-news-layout.single-col .column-cards {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 18px;
-    }
+    .news-card-content-row { display: flex; gap: 12px; align-items: flex-start; margin-bottom: 10px; }
+    .news-card-thumb { width: 84px; height: 84px; object-fit: cover; object-position: center top; border-radius: 5px; background: #e5ecf6; border: 1px solid var(--border-color); flex-shrink: 0; display: block; }
+    .news-card-content-row p { margin-bottom: 0; flex: 1; }
+    .read-more { margin-top: auto; font-size: 13px; font-weight: 700; align-self: flex-start; }
 
-    .news-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
-    }
+    .loading-box { grid-column: 1 / -1; background: #ffffff; border: 1px solid var(--border-color); border-radius: 6px; padding: 24px; text-align: center; color: var(--text-muted); font-size: 14px; }
+    .site-footer { background: var(--brand-dark); color: #dbeafe; padding: 24px 0; font-size: 13px; text-align: center; }
+    .site-footer a { color: #ffffff; font-weight: 600; }
 
-    .news-card.is-exclusive {
-      border-color: var(--brand-primary);
-    }
-
-    .news-card-header {
-      background: var(--brand-primary);
-      color: #ffffff;
-      padding: 10px 14px;
-      font-size: 15px;
-      font-weight: 700;
-      line-height: 1.35;
-    }
-
-    .news-card.is-exclusive .news-card-header {
-      background: var(--brand-dark);
-    }
-
-    .news-card.is-world .news-card-header {
-      background: #2c4a70;
-    }
-
-    .news-card-header a {
-      color: #ffffff;
-    }
-
-    /* Lead Story */
-    .split-news-layout.single-col .news-card.is-lead {
-      grid-column: 1 / -1;
-    }
-
-    .news-card.is-lead .news-card-image {
-      width: 100%;
-      height: 300px;
-      object-fit: cover;
-      object-position: center top;
-      background: #e5ecf6;
-      display: block;
-    }
-
-    .split-news-layout.single-col .news-card.is-lead .news-card-image {
-      height: 360px;
-    }
-
-    .news-card.is-lead .news-card-header {
-      padding: 13px 16px;
-      font-size: 18px;
-    }
-
-    .news-card.is-lead .news-card-body {
-      padding: 14px 16px;
-      font-size: 14.5px;
-    }
-
-    /* Compact Card Body + Thumbnails */
-    .news-card-body {
-      padding: 12px 14px;
-      font-size: 14px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .news-meta {
-      font-size: 11.5px;
-      font-weight: 700;
-      color: var(--brand-light);
-      margin-bottom: 6px;
-      text-transform: uppercase;
-    }
-
-    .news-card.is-exclusive .news-meta,
-    .news-card.is-world .news-meta {
-      color: var(--accent-red);
-    }
-
-    .news-card-body p {
-      margin-bottom: 10px;
-      color: var(--text-main);
-    }
-
-    .news-card-content-row {
-      display: flex;
-      gap: 12px;
-      align-items: flex-start;
-      margin-bottom: 10px;
-    }
-
-    .news-card-thumb {
-      width: 84px;
-      height: 84px;
-      object-fit: cover;
-      object-position: center top;
-      border-radius: 5px;
-      background: #e5ecf6;
-      border: 1px solid var(--border-color);
-      flex-shrink: 0;
-      display: block;
-    }
-
-    .news-card-content-row p {
-      margin-bottom: 0;
-      flex: 1;
-    }
-
-    .read-more {
-      margin-top: auto;
-      font-size: 13px;
-      font-weight: 700;
-      align-self: flex-start;
-    }
-
-    .loading-box {
-      grid-column: 1 / -1;
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      border-radius: 6px;
-      padding: 24px;
-      text-align: center;
-      color: var(--text-muted);
-      font-size: 14px;
-    }
-
-    /* Footer */
-    .site-footer {
-      background: var(--brand-dark);
-      color: #dbeafe;
-      padding: 24px 0;
-      font-size: 13px;
-      text-align: center;
-    }
-
-    .site-footer a {
-      color: #ffffff;
-      font-weight: 600;
-    }
-
-    @media (max-width: 980px) {
-      .split-news-layout {
-        grid-template-columns: 1fr;
-      }
-    }
-
+    @media (max-width: 980px) { .split-news-layout { grid-template-columns: 1fr; } }
     @media (max-width: 780px) {
-      .main-layout {
-        grid-template-columns: 1fr;
-      }
-      .sidebar {
-        position: static;
-      }
-      .split-news-layout.single-col .column-cards {
-        grid-template-columns: 1fr;
-      }
+      .main-layout { grid-template-columns: 1fr; }
+      .sidebar { position: static; }
+      .split-news-layout.single-col .column-cards { grid-template-columns: 1fr; }
     }
-
     @media (max-width: 600px) {
-      .news-card.is-lead .news-card-image,
-      .split-news-layout.single-col .news-card.is-lead .news-card-image {
-        height: 240px;
-      }
-      .news-card.is-lead .news-card-header {
-        font-size: 16.5px;
-      }
-      .news-card-thumb {
-        width: 72px;
-        height: 72px;
-      }
-      .header-banner {
-        max-height: 60px;
-      }
+      .news-card.is-lead .news-card-image, .split-news-layout.single-col .news-card.is-lead .news-card-image { height: 240px; }
+      .news-card.is-lead .news-card-header { font-size: 16.5px; }
+      .news-card-thumb { width: 72px; height: 72px; }
+      .header-banner { max-height: 60px; }
     }
   </style>
 </head>
 <body>
 
-  <!-- Top Utility Bar -->
   <div class="top-bar">
     <div class="container">
       <div id="live-clock">Loading date &amp; time...</div>
@@ -737,7 +238,6 @@
     </div>
   </div>
 
-  <!-- Masthead -->
   <header class="masthead">
     <div class="container masthead-inner">
       <div class="brand-block">
@@ -750,7 +250,6 @@
     </div>
   </header>
 
-  <!-- Breaking News Ticker -->
   <div class="ticker-wrap" aria-label="Breaking News">
     <div class="ticker-label">Latest</div>
     <div class="ticker-track">
@@ -790,7 +289,6 @@
     </div>
   </section>
 
-  <!-- Main Content & Sidebar -->
   <div class="container main-layout">
     <aside class="sidebar">
       <div class="sidebar-box">
@@ -825,7 +323,6 @@
       </div>
 
       <div class="split-news-layout" id="split-news-layout">
-        <!-- Left Column: Original Lankapress Articles -->
         <section class="news-column" id="original-column" aria-label="Lankapress Original Reports">
           <div class="column-heading">
             <span>Lankapress Reports</span>
@@ -836,7 +333,6 @@
           </div>
         </section>
 
-        <!-- Right Column: Sri Lanka Wire + Breaking International -->
         <div class="news-column" id="wire-column">
           <section class="wire-section" id="sl-wire-section" aria-label="Sri Lanka Live Wire">
             <div class="column-heading wire-heading">
@@ -869,24 +365,17 @@
   </footer>
 
   <script>
-    // 1. Live Clock
     function updateClock() {
       const now = new Date();
       document.getElementById('live-clock').textContent = now.toLocaleString(undefined, {
-        weekday: 'short',
-        year: 'numeric',
-        month: 'short',
-        day: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit',
-        second: '2-digit'
+        weekday: 'short', year: 'numeric', month: 'short', day: 'numeric',
+        hour: '2-digit', minute: '2-digit', second: '2-digit'
       });
     }
     updateClock();
     setInterval(updateClock, 1000);
     document.getElementById('footer-year').textContent = new Date().getFullYear();
 
-    // 2. Elements & Helpers
     const splitLayout = document.getElementById('split-news-layout');
     const originalColumn = document.getElementById('original-column');
     const wireColumn = document.getElementById('wire-column');
@@ -950,11 +439,7 @@
       const d = new Date(dateStr);
       if (isNaN(d.getTime())) return dateStr;
       return d.toLocaleString(undefined, {
-        month: 'short',
-        day: 'numeric',
-        year: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit'
+        month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit'
       });
     }
 
@@ -1003,15 +488,9 @@
       const summary = (item.summary || '').toLowerCase();
       const source = (item.source || '').toLowerCase();
       const label = (item.sourceLabel || '').toLowerCase();
-      return (
-        title.includes(query) ||
-        summary.includes(query) ||
-        source.includes(query) ||
-        label.includes(query)
-      );
+      return title.includes(query) || summary.includes(query) || source.includes(query) || label.includes(query);
     }
 
-    // 3. Render Left (Original) and Right (Sri Lanka Wire + Breaking International)
     function renderArticles() {
       const query = searchInput.value.trim().toLowerCase();
 
@@ -1037,9 +516,7 @@
         const filteredSl = wireArticles.filter((item) => {
           const isSl = (item.category || 'sri-lanka') === 'sri-lanka';
           if (!isSl) return false;
-          if (activeSource === 'monetabrief.com' && !(item.source || '').includes('monetabrief.com')) {
-            return false;
-          }
+          if (activeSource === 'monetabrief.com' && !(item.source || '').includes('monetabrief.com')) return false;
           return matchesSearch(item, query);
         });
         const shownSl = activeSource === 'all' ? filteredSl.slice(0, 8) : filteredSl;
@@ -1050,9 +527,7 @@
       }
 
       if (showWorld) {
-        const filteredWorld = wireArticles.filter(
-          (item) => item.category === 'international' && matchesSearch(item, query)
-        );
+        const filteredWorld = wireArticles.filter((item) => item.category === 'international' && matchesSearch(item, query));
         const shownWorld = activeSource === 'all' ? filteredWorld.slice(0, 6) : filteredWorld;
         worldWireCount.textContent = shownWorld.length;
         worldWireGrid.innerHTML = shownWorld.length
@@ -1070,7 +545,7 @@
       tickerContent.innerHTML = `<span class="breaking-lead">Breaking:</span> ${top}`;
     }
 
-    // 4. CSE Live Ticker & LKR Exchange Rates
+    // CSE Live Ticker & LKR Exchange Rates
     function formatIndexEl(elId, label, indexData) {
       const el = document.getElementById(elId);
       if (!el || !indexData || typeof indexData.value !== 'number') return;
@@ -1099,12 +574,10 @@
       const fxListEl = document.getElementById('fx-list');
       const fxNoteEl = document.getElementById('fx-source-note');
       if (!fx || !fx.rates) return;
-
       const order = ['USD', 'EUR', 'GBP', 'AUD', 'CAD', 'SGD', 'INR'];
       const chips = order
         .filter((c) => Number.isFinite(Number(fx.rates[c])))
         .map((c) => `<span class="fx-chip"><span class="fx-pair">${escapeHtml(c)}/LKR</span> <span class="fx-rate">${Number(fx.rates[c]).toFixed(2)}</span></span>`);
-
       if (chips.length) {
         fxListEl.innerHTML = chips.join('');
         fxNoteEl.textContent = fx.source ? `(${fx.source})` : '';
@@ -1140,7 +613,6 @@
         }
       } catch {}
 
-      // Browser fallback for LKR exchange rates if markets.json has not been generated yet
       try {
         const fxRes = await fetch('https://open.er-api.com/v6/latest/USD');
         if (fxRes.ok) {
@@ -1157,50 +629,14 @@
       } catch {}
     }
 
-    // 5. Load Custom News (my-news.json) + Auto Feeds (news.json or browser RSS fallback)
     const RSS_FEEDS = [
-      {
-        url: 'https://economynext.com/feed/',
-        source: 'economynext.com',
-        label: 'EconomyNext',
-        category: 'sri-lanka'
-      },
-      {
-        url: 'https://www.newswire.lk/category/news/feed/',
-        source: 'newswire.lk',
-        label: 'Newswire',
-        category: 'sri-lanka'
-      },
-      {
-        url: 'https://news.google.com/rss/search?q=site:adaderana.lk&hl=en-US&gl=US&ceid=US:en',
-        source: 'adaderana.lk',
-        label: 'Ada Derana',
-        category: 'sri-lanka'
-      },
-      {
-        url: 'https://news.google.com/rss/search?q=site:sundaytimes.lk&hl=en-US&gl=US&ceid=US:en',
-        source: 'sundaytimes.lk',
-        label: 'Sunday Times',
-        category: 'sri-lanka'
-      },
-      {
-        url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en',
-        source: 'monetabrief.com',
-        label: 'MonetaBrief',
-        category: 'sri-lanka'
-      },
-      {
-        url: 'https://feeds.bbci.co.uk/news/world/rss.xml',
-        source: 'bbc.com',
-        label: 'BBC World',
-        category: 'international'
-      },
-      {
-        url: 'https://www.aljazeera.com/xml/rss/all.xml',
-        source: 'aljazeera.com',
-        label: 'Al Jazeera',
-        category: 'international'
-      }
+      { url: 'https://economynext.com/feed/', source: 'economynext.com', label: 'EconomyNext', category: 'sri-lanka' },
+      { url: 'https://www.newswire.lk/category/news/feed/', source: 'newswire.lk', label: 'Newswire', category: 'sri-lanka' },
+      { url: 'https://news.google.com/rss/search?q=site:adaderana.lk&hl=en-US&gl=US&ceid=US:en', source: 'adaderana.lk', label: 'Ada Derana', category: 'sri-lanka' },
+      { url: 'https://news.google.com/rss/search?q=site:sundaytimes.lk&hl=en-US&gl=US&ceid=US:en', source: 'sundaytimes.lk', label: 'Sunday Times', category: 'sri-lanka' },
+      { url: 'https://news.google.com/rss/search?q=site:monetabrief.com&hl=en-US&gl=US&ceid=US:en', source: 'monetabrief.com', label: 'MonetaBrief', category: 'sri-lanka' },
+      { url: 'https://feeds.bbci.co.uk/news/world/rss.xml', source: 'bbc.com', label: 'BBC World', category: 'international' },
+      { url: 'https://www.aljazeera.com/xml/rss/all.xml', source: 'aljazeera.com', label: 'Al Jazeera', category: 'international' }
     ];
 
     async function fetchCustomNews() {
@@ -1210,7 +646,6 @@
         const list = await res.json();
         if (!Array.isArray(list)) return [];
         return list
-          return list
           .filter((item) => item && item.title && (!item.date || Number.isNaN(Date.parse(item.date)) || Date.parse(item.date) <= Date.now()))
           .map((item) => ({
             title: String(item.title),
@@ -1334,7 +769,6 @@
       }
     }
 
-    // 6. Events & Auto-Refresh
     searchInput.addEventListener('input', renderArticles);
     refreshBtn.addEventListener('click', () => {
       loadNews();
