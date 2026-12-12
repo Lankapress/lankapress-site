@@ -1210,7 +1210,8 @@
         const list = await res.json();
         if (!Array.isArray(list)) return [];
         return list
-          .filter((item) => item && item.title)
+          return list
+          .filter((item) => item && item.title && (!item.date || Number.isNaN(Date.parse(item.date)) || Date.parse(item.date) <= Date.now()))
           .map((item) => ({
             title: String(item.title),
             summary: String(item.summary || ''),
