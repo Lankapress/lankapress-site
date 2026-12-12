@@ -563,6 +563,44 @@
       cursor: pointer;
     }
 
+    /* Schedule Bar */
+    .schedule-area {
+      padding: 12px 20px;
+      background: #fbfcff;
+      border-bottom: 1px solid #e5ebf5;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .schedule-controls {
+      display: none;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .schedule-controls.open {
+      display: flex;
+    }
+
+    .schedule-controls input,
+    .schedule-controls select {
+      padding: 7px 10px;
+      border: 1px solid var(--border-color);
+      border-radius: 5px;
+      font-size: 13px;
+      font-family: inherit;
+      background: #ffffff;
+      color: var(--text-main);
+    }
+
+    .schedule-preview {
+      font-size: 12px;
+      color: var(--brand-dark);
+      font-weight: 600;
+    }
+
     .composer-footer {
       padding: 14px 20px;
       display: flex;
@@ -576,7 +614,7 @@
     .footer-checks {
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
+      gap: 14px 18px;
       align-items: center;
     }
 
@@ -584,7 +622,7 @@
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      font-size: 14px;
+      font-size: 13.5px;
       font-weight: 600;
       color: var(--text-main);
       cursor: pointer;
@@ -698,10 +736,10 @@
 
       <!-- Edit Published Story Bar -->
       <div class="edit-bar">
-        <span class="edit-bar-label">Edit Published:</span>
+        <span class="edit-bar-label">Edit / Scheduled:</span>
         <button type="button" class="tool-btn" id="load-stories-btn">Load Published Stories</button>
-        <select id="edit-story-select" disabled aria-label="Select published story to edit">
-          <option value="">-- Click "Load Published Stories" to edit an existing report --</option>
+        <select id="edit-story-select" disabled aria-label="Select story to edit">
+          <option value="">-- Click "Load Published Stories" to edit or reschedule --</option>
         </select>
         <button type="button" class="tool-btn" id="new-story-btn" style="display:none;">+ New Story</button>
       </div>
@@ -793,19 +831,39 @@
         <div class="preview-grid" id="preview-grid"></div>
       </div>
 
+      <!-- Schedule Publish Section -->
+      <div class="schedule-area">
+        <label class="pin-label">
+          <input type="checkbox" id="schedule-enable" />
+          Schedule publish for later
+        </label>
+        <div class="schedule-controls" id="schedule-controls">
+          <input type="datetime-local" id="schedule-datetime" aria-label="Scheduled date and time" />
+          <select id="schedule-tz" aria-label="Schedule timezone">
+            <option value="Asia/Colombo">Sri Lanka Time (IST)</option>
+            <option value="local">My Local Device Time</option>
+          </select>
+          <span class="schedule-preview" id="schedule-preview"></span>
+        </div>
+      </div>
+
       <div class="composer-footer">
         <div class="footer-checks">
           <label class="pin-label">
             <input type="checkbox" id="pin-story" />
-            Pin to top of news feed
+            Pin to top
           </label>
           <label class="pin-label">
             <input type="checkbox" id="most-read-story" />
             Feature in Most Read
           </label>
+          <label class="pin-label" id="republish-top-wrap" style="display:none;">
+            <input type="checkbox" id="republish-top" />
+            Republish on top of feed
+          </label>
           <label class="pin-label" id="update-timestamp-wrap" style="display:none;">
             <input type="checkbox" id="update-timestamp" checked />
-            Mark as Updated (add updated time)
+            Mark as Updated
           </label>
         </div>
 
@@ -862,8 +920,16 @@
     const embedCancelBtn = document.getElementById('embed-cancel-btn');
     const embedDrawerHint = document.getElementById('embed-drawer-hint');
 
+    const scheduleEnableInput = document.getElementById('schedule-enable');
+    const scheduleControls = document.getElementById('schedule-controls');
+    const scheduleDtInput = document.getElementById('schedule-datetime');
+    const scheduleTzSelect = document.getElementById('schedule-tz');
+    const schedulePreview = document.getElementById('schedule-preview');
+
     const pinInput = document.getElementById('pin-story');
     const mostReadInput = document.getElementById('most-read-story');
+    const republishTopWrap = document.getElementById('republish-top-wrap');
+    const republishTopInput = document.getElementById('republish-top');
     const updateTimestampWrap = document.getElementById('update-timestamp-wrap');
     const updateTimestampInput = document.getElementById('update-timestamp');
     const pictureInput = document.getElementById('picture-input');
@@ -875,7 +941,7 @@
     let existingImages = [];
     let existingVideos = [];
     let loadedStories = [];
-    let editingTarget = null; // { originalSlug, originalTitle, originalDate, originalViews }
+    let editingTarget = null;
     let isPreviewOpen = false;
     let slugManuallyEdited = false;
     let embedMode = null;
@@ -934,6 +1000,77 @@
       updateSlugPreview();
     });
 
+    function toIstDatetimeLocalValue(isoStr) {
+      const d = new Date(isoStr);
+      if (Number.isNaN(d.getTime())) return '';
+      const ist = new Date(d.getTime() + 330 * 60 * 1000);
+      const pad = (n) => String(n).padStart(2, '0');
+      return `${ist.getUTCFullYear()}-${pad(ist.getUTCMonth() + 1)}-${pad(ist.getUTCDate())}T${pad(ist.getUTCHours())}:${pad(ist.getUTCMinutes())}`;
+    }
+
+    function getScheduledDateObj() {
+      const raw = scheduleDtInput.value;
+      if (!raw) return null;
+      const d = scheduleTzSelect.value === 'Asia/Colombo'
+        ? new Date(`${raw}:00+05:30`)
+        : new Date(raw);
+      return Number.isNaN(d.getTime()) ? null : d;
+    }
+
+    function updateSubmitButtonLabel() {
+      const isSched = scheduleEnableInput.checked;
+      if (editingTarget) {
+        publishBtn.textContent = isSched ? 'Save Scheduled Story' : 'Save Story Update';
+      } else {
+        publishBtn.textContent = isSched ? 'Schedule Story' : 'Publish to Lankapress';
+      }
+    }
+
+    function updateScheduleUi() {
+      const enabled = scheduleEnableInput.checked;
+      scheduleControls.classList.toggle('open', enabled);
+
+      if (enabled && !scheduleDtInput.value) {
+        const defaultFuture = new Date(Date.now() + 60 * 60 * 1000);
+        scheduleTzSelect.value = 'Asia/Colombo';
+        scheduleDtInput.value = toIstDatetimeLocalValue(defaultFuture.toISOString());
+      }
+
+      if (enabled) {
+        const dt = getScheduledDateObj();
+        if (!dt) {
+          schedulePreview.textContent = 'Pick a date and time.';
+        } else {
+          const istText = dt.toLocaleString('en-US', {
+            month: 'short', day: 'numeric', year: 'numeric',
+            hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
+          }) + ' IST';
+          const localText = dt.toLocaleString('en-US', {
+            month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
+          });
+          if (dt.getTime() <= Date.now()) {
+            schedulePreview.textContent = `Time is in the past (${istText}) — will publish immediately.`;
+          } else {
+            schedulePreview.textContent = `Goes live: ${istText} (${localText} your time; builds every 30m)`;
+          }
+        }
+      } else {
+        schedulePreview.textContent = '';
+      }
+
+      if (editingTarget) {
+        republishTopWrap.style.display = enabled ? 'none' : 'inline-flex';
+        updateTimestampWrap.style.display = enabled ? 'none' : 'inline-flex';
+      }
+
+      updateSubmitButtonLabel();
+    }
+
+    scheduleEnableInput.addEventListener('change', updateScheduleUi);
+    scheduleDtInput.addEventListener('change', updateScheduleUi);
+    scheduleDtInput.addEventListener('input', updateScheduleUi);
+    scheduleTzSelect.addEventListener('change', updateScheduleUi);
+
     function showStatus(type, html) {
       statusMsg.className = 'status-msg ' + type;
       statusMsg.innerHTML = html;
@@ -969,10 +1106,15 @@
 
       composerHeader.classList.remove('editing-mode');
       composerTitle.textContent = 'New Original News Report';
-      publishBtn.textContent = 'Publish to Lankapress';
       newStoryBtn.style.display = 'none';
       editStorySelect.value = '';
+      republishTopWrap.style.display = 'none';
+      republishTopInput.checked = false;
       updateTimestampWrap.style.display = 'none';
+
+      scheduleEnableInput.checked = false;
+      scheduleDtInput.value = '';
+      updateScheduleUi();
 
       headerInput.value = '';
       slugInput.value = '';
@@ -996,11 +1138,16 @@
 
     function loadStoryIntoForm(item) {
       const itemSlug = toSlug(item.slug || item.title) || 'story';
+      const itemDateMs = Date.parse(item.date || '');
+      const isFutureScheduled = Number.isFinite(itemDateMs) && itemDateMs > Date.now();
+
       editingTarget = {
         originalSlug: itemSlug,
         originalTitle: String(item.title || ''),
         originalDate: item.date || new Date().toISOString(),
-        originalViews: item.views
+        originalPublishedAt: item.publishedAt || item.date || new Date().toISOString(),
+        originalViews: item.views,
+        wasScheduled: isFutureScheduled
       };
 
       const imgs = Array.isArray(item.images) && item.images.length
@@ -1024,17 +1171,31 @@
       pinInput.checked = Boolean(item.pinned);
       mostReadInput.checked = Boolean(item.mostRead);
 
+      if (isFutureScheduled) {
+        scheduleEnableInput.checked = true;
+        scheduleTzSelect.value = 'Asia/Colombo';
+        scheduleDtInput.value = toIstDatetimeLocalValue(item.date);
+        republishTopWrap.style.display = 'none';
+        republishTopInput.checked = false;
+        updateTimestampWrap.style.display = 'none';
+      } else {
+        scheduleEnableInput.checked = false;
+        scheduleDtInput.value = '';
+        republishTopWrap.style.display = 'inline-flex';
+        republishTopInput.checked = false;
+        updateTimestampWrap.style.display = 'inline-flex';
+        updateTimestampInput.checked = true;
+      }
+
       composerHeader.classList.add('editing-mode');
-      composerTitle.textContent = 'Editing Published Story';
-      publishBtn.textContent = 'Save Story Update';
+      composerTitle.textContent = isFutureScheduled ? 'Editing Scheduled Story' : 'Editing Published Story';
       newStoryBtn.style.display = 'inline-block';
-      updateTimestampWrap.style.display = 'inline-flex';
-      updateTimestampInput.checked = true;
 
       ensureWriteMode();
       closeEmbedDrawer();
       renderPreviews();
       updateSlugPreview();
+      updateScheduleUi();
       showStatus('info', `Loaded story for editing: <strong>${escapeHtml(item.title)}</strong>`);
     }
 
@@ -1087,16 +1248,19 @@
         loadedStories.forEach((story, index) => {
           const opt = document.createElement('option');
           opt.value = String(index);
+          const ms = Date.parse(story.date || '');
+          const isSched = Number.isFinite(ms) && ms > Date.now();
           const dateLabel = story.date
             ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Colombo' })
             : '';
-          const shortTitle = story.title.length > 72 ? story.title.slice(0, 69) + '...' : story.title;
-          opt.textContent = `${dateLabel ? `[${dateLabel}] ` : ''}${shortTitle}`;
+          const prefix = isSched ? `[Scheduled ${dateLabel}] ` : (dateLabel ? `[${dateLabel}] ` : '');
+          const shortTitle = story.title.length > 68 ? story.title.slice(0, 65) + '...' : story.title;
+          opt.textContent = `${prefix}${shortTitle}`;
           editStorySelect.appendChild(opt);
         });
 
         editStorySelect.disabled = loadedStories.length === 0;
-        showStatus('success', `Loaded ${loadedStories.length} published stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above to edit.`);
+        showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above to edit.`);
       } catch (err) {
         showStatus('error', 'Error loading stories: ' + err.message);
       } finally {
@@ -1448,7 +1612,6 @@
       previewGrid.innerHTML = '';
       let coverAssigned = false;
 
-      // 1. Existing saved images (in Edit mode)
       existingImages.forEach((imgPath, index) => {
         const item = document.createElement('div');
         item.className = 'preview-item';
@@ -1482,7 +1645,6 @@
         previewGrid.appendChild(item);
       });
 
-      // 2. Existing saved videos (in Edit mode)
       existingVideos.forEach((vidPath, index) => {
         const item = document.createElement('div');
         item.className = 'preview-item';
@@ -1512,7 +1674,6 @@
         previewGrid.appendChild(item);
       });
 
-      // 3. Newly attached files
       selectedFiles.forEach((file, index) => {
         const isVideo = file.type.startsWith('video/');
         const item = document.createElement('div');
@@ -1658,6 +1819,15 @@
         return;
       }
 
+      let scheduledDateObj = null;
+      if (scheduleEnableInput.checked) {
+        scheduledDateObj = getScheduledDateObj();
+        if (!scheduledDateObj) {
+          showStatus('error', 'Please choose a valid schedule date and time.');
+          return;
+        }
+      }
+
       if (rememberInput.checked) {
         localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
       } else {
@@ -1665,8 +1835,11 @@
       }
 
       const isEditing = Boolean(editingTarget);
+      const isRepublishTop = isEditing && !scheduleEnableInput.checked && republishTopInput.checked;
       publishBtn.disabled = true;
-      publishBtn.textContent = isEditing ? 'Saving Update...' : 'Publishing...';
+      publishBtn.textContent = scheduleEnableInput.checked
+        ? 'Scheduling...'
+        : (isEditing ? 'Saving Update...' : 'Publishing...');
 
       const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
 
@@ -1725,6 +1898,7 @@
         }
 
         // 3. Build article object
+        const nowIso = new Date().toISOString();
         const flatBody = body
           .replace(/^\[(?:image|embed):[^\]]+\]\s*$/gim, '')
           .replace(/\*\*(.+?)\*\*/g, '$1')
@@ -1736,19 +1910,49 @@
         const finalImages = [...existingImages, ...uploadedImages];
         const finalVideos = [...existingVideos, ...uploadedVideos];
 
+        let articleDate = nowIso;
+        let publishedAtField = {};
+        let updatedAtField = {};
+
+        if (scheduledDateObj) {
+          articleDate = scheduledDateObj.toISOString();
+        } else if (isEditing) {
+          if (editingTarget.wasScheduled) {
+            // Publishing a previously scheduled story immediately
+            articleDate = nowIso;
+          } else if (isRepublishTop) {
+            // Bump story to top of feed while preserving original first-published date
+            articleDate = nowIso;
+            publishedAtField = { publishedAt: editingTarget.originalPublishedAt };
+            updatedAtField = { updatedAt: nowIso };
+          } else {
+            articleDate = editingTarget.originalDate;
+            if (editingTarget.originalPublishedAt && editingTarget.originalPublishedAt !== editingTarget.originalDate) {
+              publishedAtField = { publishedAt: editingTarget.originalPublishedAt };
+            }
+            if (updateTimestampInput.checked) {
+              updatedAtField = { updatedAt: nowIso };
+            }
+          }
+        }
+
+        const isFutureSchedule = Date.parse(articleDate) > Date.now();
+
         const articlePayload = {
           title,
           slug,
           summary,
           fullText: body,
-          date: isEditing ? editingTarget.originalDate : new Date().toISOString(),
+          date: articleDate,
+          ...publishedAtField,
+          ...updatedAtField,
           image: finalImages[0] || '',
           images: finalImages,
           videos: finalVideos,
           pinned: pinInput.checked,
           mostRead: mostReadInput.checked,
           sourceLabel: 'Lankapress',
-          ...(isEditing && updateTimestampInput.checked ? { updatedAt: new Date().toISOString() } : {}),
+          ...(isFutureSchedule ? { scheduled: true } : {}),
           ...(isEditing && editingTarget.originalViews !== undefined ? { views: editingTarget.originalViews } : {}),
           ...(seoTitle ? { seoTitle } : {}),
           ...(seoDescription ? { seoDescription } : {}),
@@ -1763,19 +1967,22 @@
             return itemSlug === editingTarget.originalSlug || item.title === editingTarget.originalTitle;
           });
 
-          if (matchIndex >= 0) {
+          if (matchIndex >= 0 && !isRepublishTop && !editingTarget.wasScheduled) {
             updatedList = [...existingList];
             updatedList[matchIndex] = articlePayload;
           } else {
-            updatedList = [articlePayload, ...existingList];
+            const withoutMatch = matchIndex >= 0
+              ? existingList.filter((_, idx) => idx !== matchIndex)
+              : existingList;
+            updatedList = [articlePayload, ...withoutMatch];
           }
         } else {
           updatedList = [articlePayload, ...existingList];
         }
 
-        const commitMsg = isEditing
-          ? `Update news: ${title.slice(0, 60)}`
-          : `Publish news: ${title.slice(0, 60)}`;
+        const commitMsg = isFutureSchedule
+          ? `Schedule news: ${title.slice(0, 60)}`
+          : (isEditing ? `Update news: ${title.slice(0, 60)}` : `Publish news: ${title.slice(0, 60)}`);
 
         const jsonPayload = {
           message: commitMsg,
@@ -1798,15 +2005,26 @@
         resetToNewStoryMode(true);
         settingsPanel.classList.add('hidden');
 
-        showStatus(
-          'success',
-          `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} GitHub Pages usually rebuilds within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
-        );
+        if (isFutureSchedule) {
+          const istText = new Date(articleDate).toLocaleString('en-US', {
+            month: 'short', day: 'numeric', year: 'numeric',
+            hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
+          }) + ' IST';
+          showStatus(
+            'success',
+            `Story scheduled for <strong>${escapeHtml(istText)}</strong>! It stays hidden until then and goes live automatically on the next 30-minute build after that time.`
+          );
+        } else {
+          showStatus(
+            'success',
+            `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} GitHub Pages usually rebuilds within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
+          );
+        }
       } catch (err) {
         showStatus('error', 'Error: ' + err.message);
       } finally {
         publishBtn.disabled = false;
-        publishBtn.textContent = editingTarget ? 'Save Story Update' : 'Publish to Lankapress';
+        updateSubmitButtonLabel();
       }
     });
   </script>
