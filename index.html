@@ -49,7 +49,6 @@
       --text-muted: #556070;
       --border-color: #d6dfed;
       --accent-red: #c81e1e;
-      --x-dark: #0f1419;
     }
 
     * {
@@ -360,7 +359,7 @@
     /* Main Grid */
     .main-layout {
       display: grid;
-      grid-template-columns: 250px 1fr;
+      grid-template-columns: 215px 1fr;
       gap: 22px;
       padding: 24px 0 48px;
       align-items: start;
@@ -371,13 +370,8 @@
       display: flex;
       flex-direction: column;
       gap: 16px;
-    }
-
-    @media (min-width: 781px) and (min-height: 900px) {
-      .sidebar {
-        position: sticky;
-        top: 16px;
-      }
+      position: sticky;
+      top: 16px;
     }
 
     .sidebar-box {
@@ -395,61 +389,6 @@
       padding: 10px 14px;
       text-transform: uppercase;
       letter-spacing: 0.4px;
-    }
-
-    .sidebar-title.sidebar-x-title {
-      background: var(--x-dark);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .sidebar-title.sidebar-x-title a {
-      color: #dbeafe;
-      font-size: 11px;
-      font-weight: 600;
-      text-transform: none;
-      letter-spacing: 0;
-      white-space: nowrap;
-    }
-
-    .sidebar-x-body {
-      padding: 8px;
-      background: #ffffff;
-    }
-
-    .sidebar-x-embed {
-      min-height: 0;
-    }
-
-    .sidebar-x-fallback {
-      padding: 10px;
-      background: #f8fafd;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13px;
-      color: var(--text-main);
-    }
-
-    .sidebar-x-fallback strong {
-      display: block;
-      color: var(--brand-dark);
-      margin-bottom: 4px;
-    }
-
-    .sidebar-x-fallback p {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-bottom: 8px;
-    }
-
-    .sidebar-x-footer {
-      margin-top: 8px;
-      padding-top: 8px;
-      border-top: 1px solid #eef2f7;
-      font-size: 12.5px;
-      font-weight: 700;
     }
 
     .nav-list {
@@ -752,6 +691,9 @@
       .main-layout {
         grid-template-columns: 1fr;
       }
+      .sidebar {
+        position: static;
+      }
       .split-news-layout.single-col .column-cards {
         grid-template-columns: 1fr;
       }
@@ -844,36 +786,6 @@
   <!-- Main Content & Sidebar -->
   <div class="container main-layout">
     <aside class="sidebar">
-      <!-- @rangaba on X (Just Above Search Bar) -->
-      <section class="sidebar-box" aria-label="Posts by @rangaba on X">
-        <div class="sidebar-title sidebar-x-title">
-          <span>@rangaba on X</span>
-          <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">Profile &rarr;</a>
-        </div>
-        <div class="sidebar-x-body">
-          <div class="sidebar-x-embed" id="x-timeline-mount">
-            <a
-              class="twitter-timeline"
-              data-width="234"
-              data-height="340"
-              data-theme="light"
-              data-dnt="true"
-              href="https://twitter.com/rangaba"
-            >
-              Loading posts by @rangaba...
-            </a>
-          </div>
-          <div class="sidebar-x-fallback" id="x-fallback-card" style="display: none;">
-            <strong>Ranga Sirilal (@rangaba)</strong>
-            <p>Live X timeline is restricted for logged-out browsers or blocked by tracking protection.</p>
-            <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">Read @rangaba&rsquo;s latest posts on X &rarr;</a>
-          </div>
-          <div class="sidebar-x-footer">
-            <a href="https://x.com/rangaba" target="_blank" rel="noopener noreferrer">View @rangaba on X &rarr;</a>
-          </div>
-        </div>
-      </section>
-
       <div class="sidebar-box">
         <div class="sidebar-title">Search Headlines</div>
         <div class="search-box">
@@ -1437,19 +1349,5 @@
       loadNews();
     }, 15 * 60 * 1000);
   </script>
-  <script>
-    function showXFallbackIfBlocked() {
-      const mount = document.getElementById('x-timeline-mount');
-      const fallback = document.getElementById('x-fallback-card');
-      if (!mount || !fallback) return;
-      const rendered = mount.querySelector('iframe.twitter-timeline, iframe[id^="twitter-widget"]');
-      if (!rendered || rendered.offsetHeight < 40) {
-        mount.style.display = 'none';
-        fallback.style.display = 'block';
-      }
-    }
-    setTimeout(showXFallbackIfBlocked, 4000);
-  </script>
-  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8" onerror="showXFallbackIfBlocked()"></script>
 </body>
 </html>
