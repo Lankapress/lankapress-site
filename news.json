@@ -1,26 +1,6 @@
 {
-  "updatedAt": "2026-12-12T00:05:12.359Z",
+  "updatedAt": "2026-12-12T01:47:31.743Z",
   "articles": [
-    {
-      "title": "Immigration system exposed in cyber security breach",
-      "link": "http://island.lk/immigration-system-exposed-in-cyber-security-breach/",
-      "summary": "A vulnerability in a Sri Lankan immigration system may have left sensitive travel and personal information accessible to attackers, including details contained in thousands of repatriation and deportation ap...",
-      "date": "Sat, 12 Dec 2026 00:00:19 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "President orders duty-free release of Quran consignment detained at Colombo Port for over two years",
-      "link": "http://island.lk/president-orders-duty-free-release-of-quran-consignment-detained-at-colombo-port-for-over-two-years/",
-      "summary": "By Ifham Nizam A consignment of Holy Quran copies, donated to Sri Lankan Muslims by Saudi Arabia, has been released, free of customs duties and other charges, following a special directive by President Anura...",
-      "date": "Sat, 12 Dec 2026 00:00:02 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
     {
       "title": "Environmental losses triggered by Cyclone Ditwah placed at Rs 65 bn",
       "link": "http://island.lk/environmental-losses-triggered-by-cyclone-ditwah-placed-at-rs-65-bn/",
@@ -47,6 +27,26 @@
       "summary": "7TH CBL MUNCHEE MCA CHALLENGERS LEAGUE 50 OVER CRICKET TOURNAMENT Unbeaten George Steuart Health will meet Dialog Axiata in the final of the CBL Munchee MCA Challengers League 50-over Cricket Tournament at t...",
       "date": "Fri, 11 Dec 2026 23:45:09 +0000",
       "image": "http://island.lk/wp-content/uploads/2026/12/DI-P08-12-12-YPR_DI-P10-10-02-R-pdc.jpg",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Microfinance debt linked to family break-ups, suicides",
+      "link": "http://island.lk/microfinance-debt-linked-to-family-break-ups-suicides/",
+      "summary": "Families have broken up, abandoned their homes, and suffered severe psychological distress, with some borrowers taking their own lives, as low-income households become trapped in high-interest microfinance d...",
+      "date": "Fri, 11 Dec 2026 23:45:04 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "US backs Lanka’s digital leap with $15m",
+      "link": "http://island.lk/us-backs-lankas-digital-leap-with-15m/",
+      "summary": "US Ambassador Eric Meyer on Wednesday announced a $15 million initiative in collaboration with Sri Lanka’s Ministry of Digital Economy and GovTech to modernise the government’s cloud infrastructure, strength...",
+      "date": "Fri, 11 Dec 2026 23:45:01 +0000",
+      "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka"
@@ -352,20 +352,90 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Why some Sikhs say Modi isn’t welcome in Canada",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
-      "summary": "Indian PM Narendra Modi is visiting Canada, but activists say he’s not welcome after the 2023 killing of a Sikh leader.",
-      "date": "Fri, 11 Dec 2026 23:49:15 +0000",
+      "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+      "link": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "summary": "The 19-year-old suspect, who was fatally shot by an armed individual, wore body armour with a swastika on it.",
+      "date": "Sat, 12 Dec 2026 01:25:30 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/74f1/live/53fd1ac0-f5b8-11f1-a0b3-dd947cb09e37.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang",
+      "link": "https://www.theguardian.com/us-news/2026/dec/11/girl-custody-jacky-jie-cai-liang-attack",
+      "summary": "She stands accused for jumping a turnstile to board the train without paying, menacing and attempted assault The 15-year-old girl at the center of a confrontation that led to the fatal beating of a Chinese c...",
+      "date": "Sat, 12 Dec 2026 01:03:36 GMT",
+      "image": "https://i.guim.co.uk/img/media/189b4da76ce829692a8162cfc69768b04cb50f8e/669_0_6667_5337/master/6667.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ecc87317b613ade2b63e814db0b388cf",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
+      "summary": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A f...",
+      "date": "Sat, 12 Dec 2026 00:55:20 GMT",
+      "image": "https://i.guim.co.uk/img/media/152b267de63dc765bfdc82fce9a3a82b732a38c3/331_0_2500_2001/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bd16c2518688d432323927215def698",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Police: Milwaukee shooting a ‘targeted attack on Muslim community’",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/12/police-milwaukee-shooting-a-targeted-attack-on-muslim?traffic_source=rss",
+      "summary": "A gunman killed one person at a mosque in Milwaukee in what police described as a targeted attack on Muslims.",
+      "date": "Sat, 12 Dec 2026 00:12:08 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "Scene inside mosque moments after Milwaukee shooter stopped",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/aje-onl-nf_moments-after-milwaukee-shooter-taken-down-_3-111226?traffic_source=rss",
-      "summary": "Video from inside the Milwaukee Islamic Dawah Center shows the moments after a gunman was taken down.",
-      "date": "Fri, 11 Dec 2026 23:38:40 +0000",
+      "title": "The key questions about Andy Burnham’s meetings with Manchester City officials",
+      "link": "https://www.theguardian.com/politics/2026/dec/12/the-key-questions-about-andy-burnhams-meetings-with-manchester-city-officials",
+      "summary": "The prime minister had more than 5o encounters, including with the club’s chair, and public interest is mounting about what was discussed Andy Burnham has released a long-awaited list of his meetings and eng...",
+      "date": "Sat, 12 Dec 2026 00:01:12 GMT",
+      "image": "https://i.guim.co.uk/img/media/c337bf640cb67ec1c96c0a482fa7cba9c94bb4ab/45_16_2217_1774/master/2217.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=066dbce0255876975bd8afedad3941e8",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Somali military helicopter crash kills 13",
+      "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
+      "summary": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
+      "date": "Sat, 12 Dec 2026 00:00:40 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
+      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
+      "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
+      "date": "Sat, 12 Dec 2026 00:00:00 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Tyson Fury vs Anthony Joshua LIVE: WBA Heavyweight boxing fight",
+      "link": "https://www.aljazeera.com/sports/liveblog/2026/12/11/tyson-fury-vs-anthony-joshua-live-heavyweight-boxing-bout?traffic_source=rss",
+      "summary": "Follow updates with live commentary stream of the undercards and main cards at the all-British fight.",
+      "date": "Fri, 11 Dec 2026 23:51:36 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Why some Sikhs say Modi isn’t welcome in Canada",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/why-some-sikhs-say-modi-isnt-welcome-in-canada?traffic_source=rss",
+      "summary": "Indian PM Narendra Modi is visiting Canada, but activists say he’s not welcome after the 2023 killing of a Sikh leader.",
+      "date": "Fri, 11 Dec 2026 23:49:15 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -392,46 +462,6 @@
       "category": "international"
     },
     {
-      "title": "Milwaukee Islamic center shooting: one person killed and shooter also dead after ‘targeted attack on the Muslim community’ – as it happened",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/milwaukee-shooting-islamic-center-updates",
-      "summary": "This live blog is now closed. Our full report on the shooting can be read here: One person dead and another injured after shooting at Milwaukee Islamic Da’wa Center The Council on American-Islamic Relations ...",
-      "date": "Fri, 11 Dec 2026 23:12:29 GMT",
-      "image": "https://i.guim.co.uk/img/media/4eb92fa0525ec9a775168e79ed519d0a43d07587/60_0_3360_2688/master/3360.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ae47bc028dd17e4ed4f47d70a7b9a110",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "At least one killed in shooting at Milwaukee Islamic centre",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/11/at-least-one-killed-in-shooting-at-milwaukee-islamic-centre?traffic_source=rss",
-      "summary": "At least one person has been killed in a shooting at the Islamic Dawah Center in Milwaukee, Wisconsin.",
-      "date": "Fri, 11 Dec 2026 23:04:02 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Senate advances short-term funding bill to avert shutdown; Trump and Putin discuss Ukraine ceasefire – US politics live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "summary": "Senate takes key step towards passing bill, with final vote expected later today; Trump says Russian president agreed to ‘holiday ceasefire’ in war with Ukraine Sign up for the Breaking News US email A feder...",
-      "date": "Fri, 11 Dec 2026 23:00:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/799becb610bfadfac7aa385b024cd612648bc3a7/503_0_5010_4010/master/5010.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66baa3398af86ccc3b2ad118ff089bc0",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Maryland declares state of emergency as cyber-attacks affect government websites across US",
-      "link": "https://www.theguardian.com/us-news/2026/dec/11/maryland-ai-emergency-wes-moore",
-      "summary": "Governor Wes Moore declares emergency as state shut down unemployment insurance portal Maryland ’s governor, Wes Moore, declared a state of emergency on Friday in response to a wave of cyber-attacks that hav...",
-      "date": "Fri, 11 Dec 2026 22:48:21 GMT",
-      "image": "https://i.guim.co.uk/img/media/7fa9f0d670721e0a02f94741471ea13e6cf0bad1/1733_54_5897_4718/master/5897.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d1955b0903febf713bde9fe2360d671f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
       "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
       "summary": "At least 25 are killed in strikes on buses in one city, after three senior Ukrainian military figures die in a car explosion in Kyiv",
@@ -439,36 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f7e4/live/56e2c9a0-f578-11f1-bfbb-f7af3aca34ba.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
-      "summary": "Putin and Zelensky held separate calls with Trump to discuss a planned prisoner swap and ceasefire proposals.",
-      "date": "Fri, 11 Dec 2026 22:08:16 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1695/live/1d56ed30-f59e-11f1-9963-4b3a7197140e.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Outside Modi rally in Canada, Sikh protesters demand accountability",
-      "link": "https://www.aljazeera.com/news/2026/12/11/outside-modi-rally-in-canada-sikh-protesters-demand-accountability?traffic_source=rss",
-      "summary": "As the Indian leader's supporters welcome renewed ties, Sikh activists claim Canada is prioritising trade over safety.",
-      "date": "Fri, 11 Dec 2026 21:57:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Putin and Zelenskyy support proposal for Russia-Ukraine holiday ceasefire",
-      "link": "https://www.aljazeera.com/news/2026/12/11/putin-and-zelenskyy-support-proposal-for-russia-ukraine-holiday-ceasefire?traffic_source=rss",
-      "summary": "US President Trump says temporary ceasefires to be held over the New Year and Orthodox Christmas holidays.",
-      "date": "Fri, 11 Dec 2026 21:26:44 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
