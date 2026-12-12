@@ -47,6 +47,12 @@ function makeSlug(item) {
   return base || 'story';
 }
 
+function isPublished(item) {
+  if (!item || !item.date) return true;
+  const ts = Date.parse(item.date);
+  return Number.isNaN(ts) || ts <= Date.now();
+}
+
 function isUnsafeUri(path) {
   return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
 }
@@ -476,7 +482,7 @@ function formatBodyHtml(text) {
 
 function getMostReadStories(allItems, currentSlug, limit = 5) {
   const candidates = allItems
-    .filter((item) => item && item.title)
+    .filter((item) => item && item.title && isPublished(item))
     .map((item) => ({ item, slug: makeSlug(item) }))
     .filter((entry) => entry.slug !== currentSlug);
 
@@ -508,8 +514,9 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const seoDescription = cleanText(item.seoDescription || rawSummary);
   const keywords = getKeywords(item);
 
-  const isoDate = toIsoDate(item.date);
-  const dateText = formatDate(item.date);
+  const publishDateRaw = item.publishedAt || item.date;
+  const isoDate = toIsoDate(publishDateRaw);
+  const dateText = formatDate(publishDateRaw);
   const isoModified = item.updatedAt ? toIsoDate(item.updatedAt) : isoDate;
   const updatedText = item.updatedAt ? formatDate(item.updatedAt) : '';
 
@@ -762,7 +769,7 @@ async function run() {
     mkdirSync('articles-si', { recursive: true });
 
     for (const item of originalRaw) {
-      if (!item || !item.title) continue;
+      if (!item || !item.title || !isPublished(item)) continue;
       const slug = makeSlug(item);
       const sourceHash = hashText(
         JSON.stringify([
@@ -808,6 +815,7 @@ async function run() {
           images: item.images,
           videos: item.videos,
           date: item.date,
+          publishedAt: item.publishedAt,
           updatedAt: item.updatedAt
         };
       }
