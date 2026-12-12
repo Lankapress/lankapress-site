@@ -71,7 +71,7 @@ function renderEmbedHtml(rawUrl, flags) {
   }
 
   // 4. X / Twitter post
-  const xMatch = url.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
+  const xMatch = url.match(/^https?:\/\/(?:www\.|m\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
   if (xMatch) {
     flags.hasTwitter = true;
     const twitterUrl = `https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`;
@@ -182,6 +182,12 @@ function makeSlug(item) {
   return base || 'story';
 }
 
+function isPublished(item) {
+  if (!item || !item.date) return true;
+  const ts = Date.parse(item.date);
+  return Number.isNaN(ts) || ts <= Date.now();
+}
+
 function toIsoDate(dateStr) {
   if (!dateStr) return new Date().toISOString();
   const d = new Date(dateStr);
@@ -218,7 +224,7 @@ function isVideoPath(path) {
 
 function getMostReadStories(allItems, currentSlug, limit = 5) {
   const candidates = allItems
-    .filter((item) => item && item.title)
+    .filter((item) => item && item.title && isPublished(item))
     .map((item) => ({ item, slug: makeSlug(item) }))
     .filter((entry) => entry.slug !== currentSlug);
 
@@ -254,8 +260,9 @@ function renderArticleHtml(item, slug, allItems) {
 
   const rawSourceLabel = cleanText(item.sourceLabel || 'Lankapress');
   const sourceLabel = /^lankapress\s+exclusive$/i.test(rawSourceLabel) ? 'Lankapress' : rawSourceLabel;
-  const isoDate = toIsoDate(item.date);
-  const dateText = formatDate(item.date);
+  const publishDateRaw = item.publishedAt || item.date;
+  const isoDate = toIsoDate(publishDateRaw);
+  const dateText = formatDate(publishDateRaw);
   const isoModified = item.updatedAt ? toIsoDate(item.updatedAt) : isoDate;
   const updatedText = item.updatedAt ? formatDate(item.updatedAt) : '';
 
@@ -746,7 +753,7 @@ function run() {
     mkdirSync('articles', { recursive: true });
 
     for (const item of list) {
-      if (!item || !item.title) continue;
+      if (!item || !item.title || !isPublished(item)) continue;
       const slug = makeSlug(item);
       const outPath = `articles/${slug}.html`;
       writeFileSync(outPath, renderArticleHtml(item, slug, list), 'utf8');
