@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-12T02:14:19.932Z",
+  "updatedAt": "2026-12-12T02:26:54.483Z",
   "articles": [
+    {
+      "title": "සයිබර් ආරක්‍ෂාව උල්ලංඝණය කිරීමේදී හෙළිදරව් වූ ආගමන පද්ධතිය",
+      "link": "http://island.lk/immigration-system-exposed-in-cyber-security-breach/",
+      "summary": "ශ්‍රී ලංකා සංක්‍රමණ පද්ධතියක ඇති අවදානමක් හේතුවෙන් දහස් ගණන් නැවත මෙරටට ගෙන්වා ගැනීම සහ පිටුවහල් කිරීම පිළිබඳ තොරතුරු ඇතුළුව, ප්‍රහාරකයන්ට ප්‍රවේශ විය හැකි සංවේදී සංචාර සහ පුද්ගලික තොරතුරු ඉතිරි කර තිබිය හැක.",
+      "date": "Sat, 12 Dec 2026 00:00:19 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "9ce444e6326e84d6"
+    },
+    {
+      "title": "වසර දෙකකට අධික කාලයක් කොළඹ වරායේ රඳවාගෙන සිටි කුර්ආන් තොගය තීරුබදු රහිතව නිදහස් කිරීමට ජනපති නියෝග කරයි",
+      "link": "http://island.lk/president-orders-duty-free-release-of-quran-consignment-detained-at-colombo-port-for-over-two-years/",
+      "summary": "ඉෆ්හාම් නිසාම් විසින් සෞදි අරාබිය විසින් ශ්‍රී ලාංකික මුස්ලිම්වරුන් වෙත පරිත්‍යාග කරන ලද ශුද්ධ වූ අල් කුර්ආන් පිටපත් තොගයක් රේගු බදු සහ අනෙකුත් ගාස්තු වලින් නිදහස් කර, ජනාධිපති අනුරගේ විශේෂ නියෝගයකට අනුව...",
+      "date": "Sat, 12 Dec 2026 00:00:02 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "6444b490f4d985ae"
+    },
     {
       "title": "දිට්වා සුළි කුණාටුවෙන් ඇති වූ පාරිසරික පාඩුව රුපියල් බිලියන 65 කි",
       "link": "http://island.lk/environmental-losses-triggered-by-cyclone-ditwah-placed-at-rs-65-bn/",
@@ -33,28 +55,6 @@
       "sourceLabel": "The Island",
       "category": "sri-lanka",
       "_hash": "c7f9160844a618d8"
-    },
-    {
-      "title": "ක්ෂුද්‍ර මූල්‍ය ණය පවුල් බිඳවැටීම්, සියදිවි නසාගැනීම් වලට සම්බන්ධයි",
-      "link": "http://island.lk/microfinance-debt-linked-to-family-break-ups-suicides/",
-      "summary": "අඩු ආදායම්ලාභී කුටුම්භයන් ඉහළ පොලී ක්ෂුද්‍ර මූල්‍යකරණයට කොටු වීම නිසා සමහර ණය ගැතියන් සිය දිවි නසා ගැනීමත් සමඟ පවුල් කැඩී ගොස්, තම නිවෙස් අතහැර දමා, දැඩි මානසික පීඩාවන්ට ගොදුරු වී ඇත.",
-      "date": "Fri, 11 Dec 2026 23:45:04 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "7d8f1ee964ead553"
-    },
-    {
-      "title": "ඩොලර් මිලියන 15කින් ලංකාවේ ඩිජිටල් පිම්මට එක්සත් ජනපදය සහාය දෙයි",
-      "link": "http://island.lk/us-backs-lankas-digital-leap-with-15m/",
-      "summary": "එක්සත් ජනපද තානාපති එරික් මේයර් බදාදා ප්‍රකාශයට පත් කළේ රජයේ වලාකුළු යටිතල පහසුකම්, ශක්තිය නවීකරණය කිරීම සඳහා ශ්‍රී ලංකාවේ ඩිජිටල් ආර්ථික අමාත්‍යාංශය සහ GovTech සමඟ සහයෝගයෙන් ඩොලර් මිලියන 15 ක මුලපිරීමක්...",
-      "date": "Fri, 11 Dec 2026 23:45:01 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "fcb6ec8841061939"
     },
     {
       "title": "සුළි කුණාටුවෙන් විපතට පත් ප්‍රජාවන්හි සහභාගීත්ව ප්‍රවේශය තුළින් ආපදා අපද්‍රව්‍ය ඉවත් කිරීම සහ ප්‍රජා පහසුකම් පුනරුත්ථාපනය කිරීම - එක්සත් ජාතීන්ගේ සංවර්ධන වැඩසටහන",
@@ -266,28 +266,6 @@
       "_hash": "ac740df2471a0252"
     },
     {
-      "title": "ශ්‍රී ලංකාව 2027 අගභාගයේදී ජංගම දුරකථන අතේ ගෙන යා හැකි බව අපේක්ෂා කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFFHWHh2dklLVHhQUXFNTHdhZldaY3hLdkhzZ2EyR0xzc05WNHlxRXMxcEdBbnV4Q25vZll5NEljOU9GcnlKS1M0WmxPX3dLb1Z0SjZybFRLRmNUQXc5U090NW1kNnJUejZ2OGFveW12cDFhbDh2OGI3bkRPd2ljR1Z3NVAxTnNiaGZJOTZ2VlFsXzQ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 10 Dec 2026 08:02:32 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "29f963c68441cc09"
-    },
-    {
-      "title": "ශ්‍රී ලංකා මහ බැංකුව 2026 මුදල් කඩා වැටීමේදී සමාන්තර විනිමය අනුපාතවලට හසු විය - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU5GQy1fSGtRVUpRelJaTmhsdzk0dExSVjlzdTkzSXBWZDRPU1N4Yk5mTXBpR2JBU05mcTZiVmJ3NWE0LTktSTBSLXJyZjdHYjN6SWRwZFBuQzNhY3BxcEdvTzdrb3otNTJlWTB4cU1uWmFfbmt4Ty1zYmRsQmt6M0EtWDVaYTJOVFpHQ0lzZENCZVMtd3VybW0wZnlVOEJEMi1VUHNDcGQ2enNyWmJreTFWcFNIdmQwRDlJ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 10 Dec 2026 04:38:46 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "9ac9c7f8bbeae2b2"
-    },
-    {
       "title": "ප්‍රසම්පාදන ප්‍රමාදය මධ්‍යයේ ශ්‍රී ලංකා ගුවන් තොටුපළ පර්යන්තයේ පිරිවැය බිලියන ගණනකින් ඉහළ යයි - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
       "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
@@ -310,6 +288,17 @@
       "_hash": "4abca8fc4d49f136"
     },
     {
+      "title": "එක්සත් ජනපදය ශ්‍රී ලංකා රජයේ ක්ලවුඩ් සඳහා ඩොලර් මිලියන 15 ක ප්‍රදානයක් ලබා දෙයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWxHZ19FWnoyRExjTnlyOVhTZlF2Q0RFZ0tUR2NySnotb0pYX1p3TFRLZHNpQ2wycW5iNi0yWjZfNHpMTVpObWRtQ3FxNUlOV2ZFdzRhWkZJNmx3bzNRU1pJajRXTFd3bjREbTVPLVloeU5XcnhhaEFuM09YdkR4aTUxNXJTU09oRGFJ?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Wed, 09 Dec 2026 08:42:24 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "1c69c4728c7ccb2a"
+    },
+    {
       "title": "යටත් විජිතවාදය පිළිබඳ එක්සත් ජාතීන්ගේ යෝජනාවට ඡන්දය දීමෙන් ශ්‍රී ලංකාව වැළකී සිටියි - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FdDMzbW5WeENzeDhCUVZ5Ri1lbUpvR3h2bjk4eUE3QmJCcy1zZHdnLTdzYVdiSVVBNVlCUTZGR01sT2p0UWdr?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
@@ -330,6 +319,17 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "8d1e62c0608d92a2"
+    },
+    {
+      "title": "අර්චුනා ඉල්ලා අස්වීම නිසා ශ්‍රී ලංකා පාර්ලිමේන්තුවට ඉහළම කාන්තා නියෝජනය ලැබේ - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSk53TVRfR0c3MXFiZWZPUlVBS2lhM3VNNU1GQzdlcWNfR3VFX2U3RWVUcHl6eWpxV0hPSUh1ZTROd2xOTDZSczA5N3VSSjdvWlFqNm9YTGw4ZWwyVExQRjdpaHFHalp6SG9MaGRCVDV6dklXU1VURHFweXU5UHdpb2tNTGdhM25RZXFGN1NQUkdDQXZxRU1kSFF3cjdyVUhTanJSZVY3THZzN1k?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Wed, 09 Dec 2026 07:19:25 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "065eb7c28479f71f"
     },
     {
       "title": "මුද්‍රණ සංස්කරණය - The Sunday Times, Sri Lanka - The Sunday Times, Sri Lanka",
@@ -387,6 +387,17 @@
       "_hash": "26c2141681418814"
     },
     {
+      "title": "Ryanair විසින් පාරිභෝගිකයින් 500,000කට බලපාන දත්ත කඩකිරීම තහවුරු කරයි",
+      "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+      "summary": "වෙනත් ව්‍යාපාර සමාන සයිබර් ප්‍රහාර සිදුවීම් වාර්තා කරන බැවින් අයර්ලන්ත ගුවන් සේවය කිසිදු ගෙවීමේ විස්තර හෙළිදරව් කර නැතැයි කියා සිටී.",
+      "date": "Sat, 12 Dec 2026 02:05:27 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "501f406f2b4c0ce6"
+    },
+    {
       "title": "එක්සත් ජනපද සෙනෙට් සභාව රජය වසා දැමීම වැළැක්වීම සඳහා කෙටි කාලීන පියවරක් සම්මත කරයි",
       "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
       "summary": "මෙම සතිය මුලදී සභාව එය අනුමත කිරීමෙන් පසු මාර්තු වන තෙක් රජයේ මෙහෙයුම් අඛණ්ඩව පවත්වාගෙන යන පනත් කෙටුම්පත ද්විපාර්ශ්වික ඡන්ද 82-14 කින් සෙනෙට් සභාව සම්මත විය",
@@ -398,15 +409,15 @@
       "_hash": "f238c27ebc135b7c"
     },
     {
-      "title": "මාර්ක් කෙලී පවසන්නේ ඔහු ජනාධිපති අපේක්ෂකත්වය ගැන සලකා බලන බවත් ඔහුගේ බිරිඳ ගැබී ගිෆෝර්ඩ්ස් 'මේ ගැන අදහස් දක්වන' බවත් - එක්සත් ජනපද දේශපාලනය සජීවීව",
+      "title": "ආන්ඩුව වසා දැමීම වැලැක්වීම සඳහා සෙනෙට් සභාව කෙටි කාලීන වියදම් පනත සම්මත කරයි - එක්සත් ජනපද දේශපාලනය සජීවීව",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "summary": "ඇරිසෝනාහි ඩිමොක්‍රටික් සෙනෙට් සභික ට්‍රම්ප්ගේ ඉරාන යුද්ධයේ දැඩි විවේචකයෙකු වූ අතර ව්‍යවස්ථා විරෝධී නියෝග ප්‍රතික්ෂේප කරන ලෙස සොල්දාදුවන්ට පැවසීමෙන් පසු පීට් හෙග්සෙත්ගේ කෝපයට මුහුණ දී ඇත.",
-      "date": "Sat, 12 Dec 2026 00:55:20 GMT",
-      "image": "https://i.guim.co.uk/img/media/152b267de63dc765bfdc82fce9a3a82b732a38c3/331_0_2500_2001/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bd16c2518688d432323927215def698",
+      "summary": "එක්සත් ජනපද නීති සම්පාදකයින් සිකුරාදා රාත්‍රියේ 82-14 ලෙස ඡන්දය ප්‍රකාශ කර ඇති අතර, මාර්තු 19 වනදා දක්වා රජයේ මෙහෙයුම් අඛණ්ඩව පවත්වාගෙන යාමට අරමුදල් සපයන කෙටි කාලීන වියදම් පනතක් අනුමත කිරීමට එක්සත් ජනපද විද්‍යුත් තැපෑලෙන් ලියාපදිංචි වන්න.",
+      "date": "Sat, 12 Dec 2026 01:58:02 GMT",
+      "image": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=005fdcee22253f557616170452d5e41c",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "c61fd9f2a173992b"
+      "_hash": "b90c3a8daad8c99c"
     },
     {
       "title": "සිවිල් අයිතිවාසිකම් ක්‍රියාකාරිකයෙකු සහ ෆ්‍රීඩම් රයිඩර් රොබට් සිංගල්ටන් වයස අවුරුදු 90 දී මිය ගියේය",
@@ -495,17 +506,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "96a4bca2b07f6c16"
-    },
-    {
-      "title": "ඉරාන යුද්ධය සජීවීව: යේමනයේ සටන් උත්සන්න වන විට හූති මිසයිල රියාද් ඉලක්ක කරයි",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-      "summary": "යේමනයේ සටන් නැඟී එන අතර වටලනු ලැබූ ටයිස් වෙත පීඩනය දැඩි වෙමින් තිබියදී රියාද් අසල හූති බැලස්ටික් මිසයිල බිම හෙළයි.",
-      "date": "Sat, 12 Dec 2026 00:00:00 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "e2c08cde77503f9f"
     },
     {
       "title": "යුක්රේනයේ ප්‍රහාරවලින් 29 දෙනෙකු මිය ගිය අතර සෙලෙන්ස්කි බස් රථයකට රුසියානු 'උමතු' වැඩ වර්ජනය හෙළා දකී",

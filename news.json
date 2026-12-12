@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-12T02:14:19.932Z",
+  "updatedAt": "2026-12-12T02:26:54.483Z",
   "articles": [
+    {
+      "title": "Immigration system exposed in cyber security breach",
+      "link": "http://island.lk/immigration-system-exposed-in-cyber-security-breach/",
+      "summary": "A vulnerability in a Sri Lankan immigration system may have left sensitive travel and personal information accessible to attackers, including details contained in thousands of repatriation and deportation ap...",
+      "date": "Sat, 12 Dec 2026 00:00:19 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "President orders duty-free release of Quran consignment detained at Colombo Port for over two years",
+      "link": "http://island.lk/president-orders-duty-free-release-of-quran-consignment-detained-at-colombo-port-for-over-two-years/",
+      "summary": "By Ifham Nizam A consignment of Holy Quran copies, donated to Sri Lankan Muslims by Saudi Arabia, has been released, free of customs duties and other charges, following a special directive by President Anura...",
+      "date": "Sat, 12 Dec 2026 00:00:02 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
     {
       "title": "Environmental losses triggered by Cyclone Ditwah placed at Rs 65 bn",
       "link": "http://island.lk/environmental-losses-triggered-by-cyclone-ditwah-placed-at-rs-65-bn/",
@@ -27,26 +47,6 @@
       "summary": "7TH CBL MUNCHEE MCA CHALLENGERS LEAGUE 50 OVER CRICKET TOURNAMENT Unbeaten George Steuart Health will meet Dialog Axiata in the final of the CBL Munchee MCA Challengers League 50-over Cricket Tournament at t...",
       "date": "Fri, 11 Dec 2026 23:45:09 +0000",
       "image": "http://island.lk/wp-content/uploads/2026/12/DI-P08-12-12-YPR_DI-P10-10-02-R-pdc.jpg",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Microfinance debt linked to family break-ups, suicides",
-      "link": "http://island.lk/microfinance-debt-linked-to-family-break-ups-suicides/",
-      "summary": "Families have broken up, abandoned their homes, and suffered severe psychological distress, with some borrowers taking their own lives, as low-income households become trapped in high-interest microfinance d...",
-      "date": "Fri, 11 Dec 2026 23:45:04 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "US backs Lanka’s digital leap with $15m",
-      "link": "http://island.lk/us-backs-lankas-digital-leap-with-15m/",
-      "summary": "US Ambassador Eric Meyer on Wednesday announced a $15 million initiative in collaboration with Sri Lanka’s Ministry of Digital Economy and GovTech to modernise the government’s cloud infrastructure, strength...",
-      "date": "Fri, 11 Dec 2026 23:45:01 +0000",
-      "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka"
@@ -242,26 +242,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka Expects Mobile Number Portability in Late 2027 - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMFFHWHh2dklLVHhQUXFNTHdhZldaY3hLdkhzZ2EyR0xzc05WNHlxRXMxcEdBbnV4Q25vZll5NEljOU9GcnlKS1M0WmxPX3dLb1Z0SjZybFRLRmNUQXc5U090NW1kNnJUejZ2OGFveW12cDFhbDh2OGI3bkRPd2ljR1Z3NVAxTnNiaGZJOTZ2VlFsXzQ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Thu, 10 Dec 2026 08:02:32 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Central Bank Caught Out in Parallel Exchange Rates in 2026 Currency Collapse - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYU5GQy1fSGtRVUpRelJaTmhsdzk0dExSVjlzdTkzSXBWZDRPU1N4Yk5mTXBpR2JBU05mcTZiVmJ3NWE0LTktSTBSLXJyZjdHYjN6SWRwZFBuQzNhY3BxcEdvTzdrb3otNTJlWTB4cU1uWmFfbmt4Ty1zYmRsQmt6M0EtWDVaYTJOVFpHQ0lzZENCZVMtd3VybW0wZnlVOEJEMi1VUHNDcGQ2enNyWmJreTFWcFNIdmQwRDlJ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Thu, 10 Dec 2026 04:38:46 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka Airport Terminal Cost Rise By Billions Amid Procurement Delay - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPTGQ3UmNTYzZONk5FcXdxQmVPNTdZNVN4UTJmWDJVVmFsanBIQkFpMTFvcTN2MmN5MWZVY1FsbklFN29LVmhRLVRoM3I5Rl9RTGM3QjRGRlpNNHByTkE1WURhOFBwNWx5SU9PZ0xmb2NBTWx1b2ozS1pCYTlZSXhBYWo2VUlKYU1HcUpXUzQ4WU1tdTFpdW1RZFoyVjRPdXZ5U3pmWkpJWQ?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -276,6 +256,16 @@
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNZDI1TEV6SFg2OFRycXlobUloMlZieW9kVjNmT1RZLUMwb3U2SGZpZ0NDaHl6RzFvXzJHcTJMVnNlTG5WNk16S3NuaDBHWXJOWXY5X0UySFRFVi1ha3gtSHlEdlBSSFJBLTQxZVNHYmVkTTk0azdaalZieWdLcVlVSEY5VXNqY2VNczFXSUNkVVQ?oc=5",
       "summary": "Latest report from MonetaBrief.",
       "date": "Thu, 10 Dec 2026 00:47:45 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "US Gives $15Mn Grant for Sri Lanka Government Cloud - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYWxHZ19FWnoyRExjTnlyOVhTZlF2Q0RFZ0tUR2NySnotb0pYX1p3TFRLZHNpQ2wycW5iNi0yWjZfNHpMTVpObWRtQ3FxNUlOV2ZFdzRhWkZJNmx3bzNRU1pJajRXTFd3bjREbTVPLVloeU5XcnhhaEFuM09YdkR4aTUxNXJTU09oRGFJ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Wed, 09 Dec 2026 08:42:24 GMT",
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
@@ -299,6 +289,16 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Parliament Gets Highest Female Representation as Archchuna Quits - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSk53TVRfR0c3MXFiZWZPUlVBS2lhM3VNNU1GQzdlcWNfR3VFX2U3RWVUcHl6eWpxV0hPSUh1ZTROd2xOTDZSczA5N3VSSjdvWlFqNm9YTGw4ZWwyVExQRjdpaHFHalp6SG9MaGRCVDV6dklXU1VURHFweXU5UHdpb2tNTGdhM25RZXFGN1NQUkdDQXZxRU1kSFF3cjdyVUhTanJSZVY3THZzN1k?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Wed, 09 Dec 2026 07:19:25 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -352,6 +352,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Ryanair confirms data breach affecting 500,000 customers",
+      "link": "https://www.aljazeera.com/news/2026/12/12/ryanair-confirms-data-breach-affecting-500000-customers?traffic_source=rss",
+      "summary": "Irish airline claims no payment details exposed, as other businesses report similar cyberattack incidents.",
+      "date": "Sat, 12 Dec 2026 02:05:27 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "US Senate passes short-term measure to avoid government shutdown",
       "link": "https://www.theguardian.com/us-news/2026/dec/11/us-senate-passes-bill-avoid-government-shutdown",
       "summary": "Bill continuing government operations until March passed Senate by a bipartisan 82-14 vote after House approved it earlier this week The US government narrowly dodged a shutdown on Friday, after the Senate p...",
@@ -362,11 +372,11 @@
       "category": "international"
     },
     {
-      "title": "Mark Kelly says he is considering presidential run and his wife, Gabby Giffords, ‘gets a say in this’ – US politics live",
+      "title": "Senate passes short-term spending bill to avert government shutdown – US politics live",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/11/senate-shutdown-bill-funding-donald-trump-latest-news-updates",
-      "summary": "Democratic senator from Arizona has been a staunch critic of Trump’s Iran war and faced ire of Pete Hegseth after telling soldiers to refuse unconstitutional orders Sign up for the Breaking News US email A f...",
+      "summary": "US lawmakers voted 82-14 on Friday night to approve a short-term spending bill that funds continuing government operations until 19 March Sign up for the Breaking News US email A federal appeals court has bl...",
       "date": "Sat, 12 Dec 2026 01:58:02 GMT",
-      "image": "https://i.guim.co.uk/img/media/152b267de63dc765bfdc82fce9a3a82b732a38c3/331_0_2500_2001/master/2500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0bd16c2518688d432323927215def698",
+      "image": "https://i.guim.co.uk/img/media/16a8413977cac8d83457d9d79af027f63c217c73/226_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=005fdcee22253f557616170452d5e41c",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -446,16 +456,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/12/somali-military-helicopter-crash-kills-13?traffic_source=rss",
       "summary": "Defence Ministry says aircraft crashed returning to Mogadishu from Baidoa, where military is fighting rebel forces.",
       "date": "Sat, 12 Dec 2026 00:00:40 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Iran war live: Houthi missiles target Riyadh as Yemen fighting escalates",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/12/iran-war-live-houthi-missiles-target-riyadh-as-yemen-fighting-escalates?traffic_source=rss",
-      "summary": "Houthi ballistic missiles are downed near Riyadh while fighting rises in Yemen and pressure tightens on besieged Taiz.",
-      "date": "Sat, 12 Dec 2026 00:00:00 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
