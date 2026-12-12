@@ -1,0 +1,58 @@
+{
+  "updatedAt": "2026-12-12T05:55:29.836Z",
+  "cse": {
+    "status": "Market Closed",
+    "aspi": {
+      "value": 20967.19,
+      "change": 96.17,
+      "percentage": 0.46078246295581143
+    },
+    "snp": {
+      "value": 6030.66,
+      "change": 23.7,
+      "percentage": 0.39
+    },
+    "turnover": 2036586476.8,
+    "shareVolume": 85438469,
+    "topGainers": [
+      {
+        "symbol": "SING",
+        "price": 186.25,
+        "changePercentage": 14.088820826952526
+      },
+      {
+        "symbol": "MULL",
+        "price": 4.9,
+        "changePercentage": 8.88888888888889
+      },
+      {
+        "symbol": "CPRT",
+        "price": 32.1,
+        "changePercentage": 8.445945945945946
+      },
+      {
+        "symbol": "SDF",
+        "price": 37.1,
+        "changePercentage": 8.16326530612245
+      },
+      {
+        "symbol": "ACME",
+        "price": 4.4,
+        "changePercentage": 7.317073170731708
+      }
+    ]
+  },
+  "fx": {
+    "source": "CBSL Indicative",
+    "date": "2026-12-11",
+    "rates": {
+      "USD": 333,
+      "EUR": 358.84,
+      "GBP": 429.94,
+      "AUD": 216.12,
+      "CAD": 231.14,
+      "SGD": 256.52,
+      "INR": 3.59
+    }
+  }
+}
