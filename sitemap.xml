@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-12T02:26:53.109Z</lastmod>
+    <lastmod>2026-12-12T02:31:53.236Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-scraps-blanket-mandatory-tin-rule-for-adults-narrows-registration-to-1.html</loc>
+    <lastmod>2026-12-12T02:31:37.560Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-central-bank-tightens-liquidity-as-net-forex-purchases-top-2-07-billio.html</loc>
