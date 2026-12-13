@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-13T15:58:01.586Z</lastmod>
+    <lastmod>2026-12-13T16:20:39.858Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/chinese-operated-hambantota-port-expands-container-capacity-in-indian-ocean-push.html</loc>
+    <lastmod>2026-12-13T16:20:24.564Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/rain-continues-in-parts-of-sri-lanka-as-cyclone-kaani-weakens-after-maldives-lan.html</loc>
