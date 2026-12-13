@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T18:03:10.136Z",
+  "updatedAt": "2026-12-13T18:03:58.115Z",
   "articles": [
     {
       "title": "'ලකුණු 400ක් ගන්න තිබුණා': ශ්‍රී ලංකාව හමුවේ ලැබූ අන්ත පරාජයෙන් ඉන්දියාවට පාර වැරදුනේ කොතැනදැයි ශුබ්මන් ගිල් හෙළි කරයි - ද ටයිම්ස් ඔෆ් ඉන්දියා",
@@ -211,17 +211,6 @@
       "_hash": "1f8e472b5ce01261"
     },
     {
-      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයෙන් ජාතික සුපර් ලීගය (NSL) සදහටම අත්හැර දමයි - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlRXei1tc2hZUi14Rm54c21oQ3ZMdDZnQWJwQWhoejN5MGJXZ3B0SEpZdnhzeFd0eFdGZkZwVnRiQXE5aDdNWUVMOEIyeTRVb2ktcFc0cTB6Y2lIZGtSa0psNHBzdGhsWVA3amFObW9yTElUM0VQb18zclpYRGdfMQ?oc=5",
-      "summary": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනය විසින් ජාතික සුපර් ලීගය (NSL) තරගාවලිය සදහටම අත්හැර දමන ලදී & & The Sunday Times, Sri Lanka",
-      "date": "Sun, 13 Dec 2026 02:22:47 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "c5fab699068a81e4"
-    },
-    {
       "title": "ආරම්භ කර ඇනහිට ඇත: බිලියන ගණන් වියදම් කරමින් කොතැනකවත් නොයන ව්‍යාපෘති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVRybTBPNzMwNkM5U2JlUmxReGlwV0RpdF93NVl2OENnUU12OHJJaWxEblJEUDVfeVI4WWw2NmlUclc2aGtiOWZrc19jU18wejRyYkFCdUJyMnp4aVdlUGpfbFB0MXZKU0lMUkZaNkdYLXFzeE1kMk9MOEhWYlNoLXA1VVJ3R1ZhWEpnU3ZhVnc1WVl0YlNaYjB2X1ZkM0hPcDVqbmIwRXlSZEpCZC1tekNqNnk3djFp?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
@@ -242,6 +231,17 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "4aebfd69275ef1fe"
+    },
+    {
+      "title": "දූෂණය මැඩලීම: විපක්ෂයට ලොග් තිබුණත් ආණ්ඩුවේ ඇත්තේ රොඩු කැබැල්ලකි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQbFNtcXJSaWJtUy1jWFhjSTJmMGhLdWt0aXRpLUdPU3FVbm5vWnNhYlh4TEJRZzdkNExQX3E1Zk1CdXhyczZsVGExeE9FVmgwZ1ZkamwzMWhmcFJCRzJQb2VYTzQwZXNyamlSdnlzZUNDbDhDSC1VeUxtQ2RwNzFVNWthZmJ6aFlrMHpXOEFtWVloS181dzYzMzEtd0lldTh5T3FTOGRRSjdGUHFrYWNiY0Z1X0duNE5nMGF4T3BTeTY?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් පුවත්පතේ නවතම වාර්තාව.",
+      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "e7bf9ec53d017242"
     },
     {
       "title": "මධ්‍යම, ඌව, දකුණ, උතුරු සහ නැගෙනහිර පළාත්වලත් අනුරාධපුර සහ පොළොන්නරුව දිස්ත්‍රික්කවලත් වැසි",
