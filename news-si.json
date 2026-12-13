@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T04:33:45.911Z",
+  "updatedAt": "2026-12-13T04:43:38.964Z",
   "articles": [
     {
       "title": "පානීය ජලය WHO මාර්ගෝපදේශ සහ දේශීය ප්‍රමිතීන්ට අනුකූල බව ජල මණ්ඩලය පවසයි",
@@ -387,6 +387,28 @@
       "_hash": "26c2141681418814"
     },
     {
+      "title": "ලුසියානා කොංග්‍රස් වරණයේදී ඩිමොක්‍රටික් අභියෝග පරදවමින් රිපබ්ලිකන් පක්ෂයට ජය",
+      "link": "https://www.theguardian.com/us-news/2026/dec/13/louisiana-house-midterm-runoff-elections",
+      "summary": "නොවැම්බර් මාසයේ පැවති ඡන්ද විමසීමේදී කිසිදු අපේක්ෂකයෙකුට 50% කට වැඩි ඡන්ද ප්‍රතිශතයක් ලබා ගැනීමට නොහැකි වීම හේතුවෙන් මධ්‍යවාර ඡන්ද විමසීම් දෙකක් අවිනිශ්චිතව පැවතුනි. ලුසියානා හි පැවති කොංග්‍රස් අතිරේක ඡන්ද විමසීම් දෙකකදී රිපබ්ලිකන් අපේක්ෂකයෝ ඩිමොක්‍රටික් අභියෝග පරදවමින් ජයග්‍රහණය තහවුරු කර ගත්හ...",
+      "date": "Sun, 13 Dec 2026 04:22:09 GMT",
+      "image": "https://i.guim.co.uk/img/media/cb5bf15ecaa1ba698ae9c59d4082b4f7e5af9e53/0_0_4606_3685/master/4606.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=73d71730f08af28dcb4c6c455c05484d",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "21baed1adea676c4"
+    },
+    {
+      "title": "ගිරවාකාර කල්ලි සමග සටන් උග්‍රවීම නිසා හයිටිය අගනුවර ආසන්න නගරයකින් දහස් ගණනක් ඉවත් කරයි",
+      "link": "https://www.aljazeera.com/news/2026/12/13/haiti-evacuates-thousands-from-city-near-capital-as-forces-battle-gangs?traffic_source=rss",
+      "summary": "නගරය පාලනය කරන කල්ලි පලවා හැරීම සඳහා එල් සැල්වදෝරයේ හමුදා කාරෙෆූර් වෙත පැමිණ දින කිහිපයකට පසු මෙම දැවැන්ත ජන පලායාම ආරම්භ විය.",
+      "date": "Sun, 13 Dec 2026 04:18:59 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "3270a19b0efb9f6f"
+    },
+    {
       "title": "‘අවසාන වශයෙන්, සැබෑ පාර්මි එකක්’: කිසිදු ගුවන් ගමනකින් තොරව ලොව වටා ගිය ඕස්ට්‍රේලියානුවාගේ වසර 12 ක ඇפתරනීය සාමාන්‍ය සංචාරය",
       "link": "https://www.theguardian.com/australia-news/2026/dec/13/finally-a-real-parmi-12-year-adventure-that-took-australian-around-the-world-without-flying",
       "summary": "වයස අවුරුදු 39 ක් වන ටයිරල් ඩැලිට්, 2014 දී රුවල් නැවකින් ඕස්ට්‍රේලියාවෙන් පිටත්ව ගොස් ඇති අතර, ගුවන් ගමන් වලින් තොරව පෘථිවිය වටා සංචාරය කළ පළමු පුද්ගලයා බවට පත්ව ඇත. ඕස්ට්‍රේලියානු ජාතිකයෙකු ගුවන් ගමන් වලින් තොරව ලොව වටා සංචාරය කළ...",
@@ -396,6 +418,17 @@
       "sourceLabel": "The Guardian",
       "category": "international",
       "_hash": "97b3e62a3868e8b2"
+    },
+    {
+      "title": "Anthony Albanese AI ව්‍යාපාරික නායකයින්ට පවසන්නේ ඔවුන් සයිබර් ප්‍රහාර සඳහා විසඳුමක් විය යුතු බවත්, 'වේගවත් නොවේ'",
+      "link": "https://www.theguardian.com/world/2026/dec/13/anthony-albanese-tells-ai-business-leaders-they-must-be-a-solution-to-cyber-attacks-not-an-accelerant",
+      "summary": "එක්සත් ජනපද ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් විසින් ඔහුගේ ෆ්ලොරිඩා දේපල දෙකක් හරහා පවත්වන G20 සඳහා අග්‍රාමාත්‍යවරයා මියාමි වෙත ගොඩබසිනු ඇත ඇන්තනි ඇල්බනීස් තාක්‍ෂණ ප්‍රධානීන්ට ඔවුන්ගේ සමාගම් “විසඳුමක් විය යුතු බව පවසනු ඇත, වේගවත් කිරීමක් නොවේ...",
+      "date": "Sun, 13 Dec 2026 03:46:04 GMT",
+      "image": "https://i.guim.co.uk/img/media/49f20f385b96657653a6e56c9f3cac85e9e2b8e8/173_0_6495_5196/master/6495.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fe7452e71949f63a20827cd3f742142f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "e8c3af6003da9594"
     },
     {
       "title": "මිල්වෞකි මස්ජිදයට වෙඩි තැබීම 'භයානක සිදුවීමක්' යැයි ට්‍රම්ප් පවසයි",
@@ -464,17 +497,6 @@
       "_hash": "7e6c9ac821d87111"
     },
     {
-      "title": "නත්තල් සීයා 1,000කට ආසන්න සංඛ්‍යාවක් පුණ්‍යායතන සඳහා ලන්ඩන් වීදි අත්පත් කර ගනී",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/13/aje-onl-nf_nearly-1000-santas-take-over-london-121226?traffic_source=rss",
-      "summary": "සැන්ටා ක්ලවුස් ලෙස සැරසුණු 1000කට ආසන්න පිරිසක් උත්සව පුණ්‍ය චාරිකාවක් සඳහා මධ්‍යම ලන්ඩනයේ වීදිවලට ​​පැමිණියහ.",
-      "date": "Sun, 13 Dec 2026 01:44:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "48ed90eff46d956a"
-    },
-    {
       "title": "සර්බියානු පුපුරණ ද්‍රව්‍ය කම්හලක සිදුවූ දැවැන්ත පිපිරීමකින් පුද්ගලයන් 11 දෙනෙකුවත් මරුට",
       "link": "https://www.theguardian.com/world/2026/dec/12/huge-blast-at-serbian-explosives-factory-injures-hundreds-and-rips-through-industrial-area",
       "summary": "බෙල්ග්‍රේඩ් අසල කාර්මික ප්‍රදේශයේ නිවාස කඩාවැටී 1700කට වැඩි පිරිසක් තුවාල",
@@ -484,28 +506,6 @@
       "sourceLabel": "The Guardian",
       "category": "international",
       "_hash": "6efaffe248c14d63"
-    },
-    {
-      "title": "ඔස්ට්‍රේලියාව පුරා එක පසුපස එකක් ලෙස ඇති වන උණුසුම් කාලගුණ තත්ත්වයන් හේතුවෙන් ‘අප්‍රಾಣික හා ජීවිතක්ෂයට පත්විය හැකි’ අවදානම් පිළිබඳ අනතුරු ඇඟවීම් කරයි",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/13/back-to-back-australia-wide-heatwaves-prompt-warnings-of-dangerous-and-life-threatening-conditions",
-      "summary": "2026 වසර මෙලොව මෙතෙක් වාර්තා වූ උණුසුම්ම වසර දෙකෙන් එකක් වනු ඇතැයි පුරෝකථනය කර ඇති පසුබිමක, ප්‍රධාන භූමියේ සෑම ප්‍රාන්තයක් සහ ප්‍රදේශයක් සඳහාම දැඩි උණුසුම් කාලගුණ අනතුරු ඇඟවීම් නිකුත් කර ඇත. අපගේ ක්ෂණික ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ ලබාගත හැකි යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් ලබා ගන්න...",
-      "date": "Sun, 13 Dec 2026 01:13:28 GMT",
-      "image": "https://i.guim.co.uk/img/media/49a342801990dad753997f6f0bd419bd7b290c84/32_0_1350_1080/master/1350.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7c6fabc9119f46cd59700643b30cf48",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "11210e915956e23d"
-    },
-    {
-      "title": "වර්ධනය වන ආර්ථික අසමානතාවය එක්සත් ජනපද සමාජවාදයට තුඩු දෙනු ඇති බවට JD Vance ප්‍රධාන විධායක නිලධාරීන්ට අනතුරු අඟවයි",
-      "link": "https://www.theguardian.com/us-news/2026/dec/12/jd-vance-ai-worker-benefits",
-      "summary": "Florida හි G20 සමුළුවට පෙර එක්සත් ජනපද උප සභාපති IBM, Anthropic සහ JP Morgan Chase හි විධායකයින් අමතමින් JD Vance සෙනසුරාදා ආයතනික විධායකයින්ගෙන් ඉල්ලා සිටියේ වැඩ ලබා දීමෙන් “සෞභාග්‍යය බෙදා ගැනීමට”...",
-      "date": "Sun, 13 Dec 2026 01:07:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/f3d038243ef1229d2824cce722f903303a4721f9/328_0_3250_2600/master/3250.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cf0980f9a16dde925908a48e34667730",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "aa581db8ddfa5f9e"
     },
     {
       "title": "පීතෘමූලික වීම කිසිවිටක මගේ අභිප්‍රාය නොවීය': 25 දී Kabhi Khushi Kabie Gham හි කරන් ජොහාර්",
