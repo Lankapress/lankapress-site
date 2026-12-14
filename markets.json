@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-14T08:04:41.733Z",
+  "updatedAt": "2026-12-14T10:37:09.182Z",
   "cse": {
-    "status": "Regular Trading",
+    "status": "Market Closed",
     "aspi": {
-      "value": 21020.06,
-      "change": 52.87,
-      "percentage": 0.2521558682875483
+      "value": 20980.79,
+      "change": 13.6,
+      "percentage": 0.06486324586174876
     },
     "snp": {
-      "value": 6072.28,
-      "change": 41.62,
-      "percentage": 0.6901400510060258
+      "value": 6067.51,
+      "change": 36.85,
+      "percentage": 0.61
     },
-    "turnover": 1032683330.25,
-    "shareVolume": 63943741,
+    "turnover": 1369248277.9,
+    "shareVolume": 86008037,
     "topGainers": [
       {
         "symbol": "SEMB.X0000",
@@ -21,24 +21,24 @@
         "changePercentage": 50
       },
       {
-        "symbol": "HUNT",
-        "price": 1398.5,
-        "changePercentage": 12.306765709696847
-      },
-      {
         "symbol": "OFEQ",
-        "price": 494,
-        "changePercentage": 11.701526286037309
+        "price": 493,
+        "changePercentage": 11.475409836065573
       },
       {
-        "symbol": "CABO",
-        "price": 244,
-        "changePercentage": 8.928571428571429
+        "symbol": "LGL",
+        "price": 42.7,
+        "changePercentage": 6.75
       },
       {
         "symbol": "CITW",
         "price": 1.6,
         "changePercentage": 6.666666666666667
+      },
+      {
+        "symbol": "TESS",
+        "price": 1.8,
+        "changePercentage": 5.882352941176471
       }
     ]
   },
