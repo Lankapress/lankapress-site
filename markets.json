@@ -1,28 +1,58 @@
 {
-  "updatedAt": "2026-12-14T03:56:01.926Z",
+  "updatedAt": "2026-12-14T04:01:20.649Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
       "value": 20967.19,
       "change": 0,
       "percentage": 0
     },
-    "snp": null,
+    "snp": {
+      "value": 6030.66,
+      "change": 0,
+      "percentage": 0
+    },
     "turnover": null,
     "shareVolume": null,
-    "topGainers": []
+    "topGainers": [
+      {
+        "symbol": "CABO",
+        "price": 244,
+        "changePercentage": 8.928571428571429
+      },
+      {
+        "symbol": "CITW",
+        "price": 1.6,
+        "changePercentage": 6.666666666666667
+      },
+      {
+        "symbol": "COLO",
+        "price": 32.1,
+        "changePercentage": 3.5483870967741935
+      },
+      {
+        "symbol": "ACME",
+        "price": 4.5,
+        "changePercentage": 2.272727272727273
+      },
+      {
+        "symbol": "KHC",
+        "price": 11.4,
+        "changePercentage": 1.7857142857142858
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-11",
+    "date": "2026-12-14",
     "rates": {
-      "USD": 333,
-      "EUR": 358.84,
-      "GBP": 429.94,
-      "AUD": 216.12,
-      "CAD": 231.14,
-      "SGD": 256.52,
-      "INR": 3.59
+      "USD": 332.9,
+      "EUR": 358.93,
+      "GBP": 429.87,
+      "AUD": 216.92,
+      "CAD": 231.36,
+      "SGD": 256.67,
+      "INR": 3.6
     }
   }
 }
