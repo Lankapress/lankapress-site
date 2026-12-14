@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-14T05:59:13.299Z</lastmod>
+    <lastmod>2026-12-14T06:31:38.870Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/natwar-singh-s-2014-revelations-on-ipkf-deployment-resurface-after-rahul-gandhi.html</loc>
+    <lastmod>2026-12-14T06:31:23.643Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/meta-platforms-hit-by-widespread-outage-across-sri-lanka-india-and-global-market.html</loc>
