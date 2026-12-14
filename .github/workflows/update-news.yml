@@ -55,7 +55,12 @@ jobs:
             echo "No updates to commit."
           else
             git commit -m "Update news and article pages [skip ci]"
-            git push
+            if git pull --rebase origin main; then
+              git push
+            else
+              git rebase --abort || true
+              echo "Skipped push because remote main has newer changes."
+            fi
           fi
 
       - name: Setup Pages
