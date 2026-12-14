@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-14T05:41:37.469Z",
+  "updatedAt": "2026-12-14T05:59:22.657Z",
   "articles": [
+    {
+      "title": "ඉන්දියාව සමඟ කෘත්‍රිම බුද්ධි හවුල්කාරීත්වය ගැඹුරු කිරීමට ගූගල් අවධානය",
+      "link": "https://www.newswire.lk/2026/12/14/google-looks-to-deepen-ai-partnership-with-india/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි - ගූගල් සහ ඇල්ෆබෙට් ප්‍රධාන විධායක නිලධාරী සੁੰදර් පිਚායි ඉන්දියානු අග්‍රාමාත්‍ය නරේන්ද්‍ර මෝදි හමුවිය. තවදුරටත් කියවන්න - ඉන්දියාව සමඟ කෘත්‍රිම බුද්ධි හවුල්කාරීත්වය ගැඹුරු කිරීමට ගූගල් අවධානය...",
+      "date": "Mon, 14 Dec 2026 05:54:22 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Sundar-Pichai-Modi.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "62f4a742151e9c02"
+    },
     {
       "title": "අද ඩොලර් අනුපාතිකය: ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට සාපේක්ෂව මඳක් ඉහළ යයි",
       "link": "https://www.newswire.lk/2026/12/14/dollar-rate-today-sri-lankan-rupee-appreciates-slightly-against-usd-8/",
@@ -24,39 +35,6 @@
       "_hash": "8b27b19844b4d2eb"
     },
     {
-      "title": "ශ්‍රී ලංකා එක්දින තරඟාවලියේදී දැඩි උපක්‍රමයක් ගැන ඔස්ට්‍රේලියානුවන්ගේ අවධානය - ICC",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOSE1JR0FRN1BzTDlpOGF0NjVmNXI4eDFjMUg2OTlWS1dpWGxMaGVPMGxIa1VYLUFxMWY4TkZSY3VydDMxeVlJc0hScTdaaDR2MG1qYXFOdTdBLU9tNW4zNWVPd3BTVDlOcllUWlRVa2VjWUhaLWNOR3oxYkw1eHFQd3BaMzRadVh1ekg2MlpSVUZhX2x6eTZ1bWMzSVp0VENKODBvbnR5b3JNcTI4UlNRTTNHS2RhdFQxeDFRUDRtNA?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 05:22:23 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "8f56808622995210"
-    },
-    {
-      "title": "ඔස්ට්‍රේලියාව සහ ශ්‍රී ලංකා එක්දින තරගාවලිය: ඔබ දැනගත යුතු සියල්ල - cricket.com.au",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmFTSW1TMGJjLWgySTJwQm1HWVQ5N3NPb1FDZmtHc1RSUFhtU3R2M0Z0V0M3Y05yTFFIcXgtUnlQUDlUSmQzMUVQUUcyMUtKeUtUTEgySmNJQXdVRmZEZEh6WF94eThobU8tV1c2TDZldzlwVXhCNXhSNERyZDM3VWQ1WmI1YzEtVTlrX1hxSjhmalZqRGU0c3lXVWR0M0Y2ZXBiYlA2UlZfdE9kLTd1Mi1hNFlIbVVIa3diVWtB?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 05:20:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "98071cab3eee92d7"
-    },
-    {
-      "title": "වසර 16කට පසු රෝහිත් ශර්මා සහ විරාත් කෝලිගේ ශ්‍රී ලංකාවට එරෙහි සුපිරි වාර්තා බිඳ වැටේ - ද ටයිම්ස් ඔෆ් ඉන්දියා",
-      "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxNMzk2TnlRWTRWWm1jRVdOUG1yWEFkT0lfNVdMVFp6UWdISkx4eTZDTDc3c0Y5VEhaa3pFZWdmVzlQSllMc2pzOFNOa3QxVmd3NUVjeks3N2o2NFd0UEVzZVc4Umx5SEtYdEhrTEozQnZGa01wOFJ5eE9vaDV0ZUdkek1kSWVJS3o4MjM0eTJ4UVJ5RlJmWThkclQ5TjR2RkhwUk0xYVZrWm9GaW55d2tfbzZRVjF5SGxYNmJQSEMyZXI2SzN2MmpzbnFUc1kzOWNGTDRzQmpva0VtQ0JkS004NnFWVWU3SE5xaDJ6aWROQ2ZodzRFbXBPZzJXcnpiR2ZyVlMwSFMtd3NId1Y1OE41OUxfMnAxVmxNZ0dR0gGgAkFVX3lxTE16Z0dJNnRyQWJZY1hxOEl6dUI1bXM2b3NzejcwNVpmZUVzb2JhaDA5endRbnVjWUczd29WM1A4OGgtYjdUNmU1ci1QUlNQZnNER2JFSUhRSzVsdkpxZlUwdkladkIxOXVoNkZkOFVKVnV4Y3pRZDQxS21sOEhIbGtqam1UNDlSREhXbFhwNFNMbXJxckEwM1liaEJEelVrME5YUHlHRlF4VFlFVGtPUkx2NGtYd19TM200Rm1nUW5DQzFPc3F4NHBwM05ZUUc0YTRBYjJkNXp0YzNFMDJOa3pxZXE4M1hvUlRHZVJmNUZuZE5ZSzJ6OW9lWWVRM1Q5RHA2ZTBrbDdXM09qX2xvRkRmZGh6eWJOcjNtSWtUdUh1Sg?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 05:19:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "aac2d9ff9ce08bff"
-    },
-    {
       "title": "කුවේට් ගුවන් ঘাঁටියේ ඇමෙරිකානු ඩ්‍රෝන සන්නිවේදන මධ්‍යස්ථානය විනාශ කළ බව ඉරානය පවසයි",
       "link": "https://www.newswire.lk/2026/12/14/iran-says-it-destroyed-us-drone-communications-center-at-kuwaiti-air-base/",
       "summary": "අලි අල් සලම් හි පිහිටි ඇමෙරිකානු ඩ්‍රෝන සන්නිවේදන මධ්‍යස්ථානයක් තමන් විසින් විනාශ කරනු ලැබූ බව ඉරාන ඉස්ලාමීය විප්ලවීය ආරක්ෂක බළකාය (IRGC) සඳුදා ප්‍රකාශ කළේය. Continue Reading The post Iran says it destroyed US drone communications center ...",
@@ -77,39 +55,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "e112ab1d80b5199a"
-    },
-    {
-      "title": "මෙටා සමාගම ලොව පුරා අඩපණ වේ, ශ්‍රී ලංකා පරිශීලකයින්ටත් බලපෑම්",
-      "link": "https://www.newswire.lk/2026/12/14/meta-outage-reported-worldwide-sri-lankan-users-also-affected/",
-      "summary": "නිව්වයර් කර්තෘ මණ්ඩලය විසින් සමාජ මාධ්‍ය දැවැන්තයා වන මෙටා හි සේවාවන් ලොව පුරා පුළුල් ලෙස අඩපණ වී ඇති බවක් පෙනෙන්නට තිබෙන අතර, රටවල් කිහිපයක පරිශීලකයින්ට... වැඩිදුර කියවන්න මෙටා අඩපණ වීම ලොව පුරා වාර්තා වේ, ශ්‍රී ලංකා...",
-      "date": "Mon, 14 Dec 2026 05:02:12 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Meta.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "36a3eb9c71a01ca1"
-    },
-    {
-      "title": "රෝහිත් - විරාට්ගේ ලකුණු 230ක සබඳතාව මැද ඉන්දියාවේ විශ්වාස කළ නොහැකි එක්දින තරග 20ක අපරාජිත ගමනට අවසන් තිත - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxOM1B6eTBvdXdMWlVUNm1XdmFSSW5rOXFyZWNGZ3ZMMnZ3RGlOMWxYbmtZNU1MNXQ5SW94SVdQZXhoT1NaYjJhTjVHczd5ZnNqQTFFTzVrZWNTS05Rc2RfbkJXUEptdzF1TlZzM2ozUVRXcXhuRTdkSklYdUpQSmhOQTZuMW45VE1MZ3hkcElPLUpkaURZRXprQnlEbVZpdFAtcHhuUlQwY0tNUHVpcUkxMjROVjBCUlF1cmNLTTBLSXpIeEZ1NWNCMmxhb1pUbEtLWGNhYjA1LUthUHZfaUh3RGxKQmFaSmtKT09lNGJUMlE2Y2l2c0xXREl0WXQ0Z1BRZWlSSjRxS3Z6dGkxeXk4MlpfYjNXVTFBTGgtU3hRa9IBpAJBVV95cUxNa1RtMVVZTHJmZUtVWkZlS051ZWZuN3FJQlZwMWhBOGV3VnEwcWRsR05TUGFHd2o3OWs1UVl3UkVFRHludHljZ1dJOEIwckFMQk9DeGtZVWlXSVhFZmxZTFFjQVNDRnB1LUZzWVlma3kwWGJkeUhPZldDNEhfdHZsZmR0M0RKeEVIWXltQU0yTVR2b1BkMlZ0TkxnS0lJWER4T3VGM1hsTnhabm9mcllzSXJISWdDbEVBVEwyN0s4aWc0aGRUR29FSXF2QmYxUWVXMzlpR0NodU5Ta241S3Fxc3lNOHl3ODhxdDktN1I3NWtBTU9LYmVzZVRSVUUxNm80bzhValFPTVVOa25wX19kNGwtWFNwaERxdmNkS2xxQjh1alZl?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 04:25:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "a92ac704bf590a87"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවට එරෙහිව විරාට් කෝලි ලබාගත් ශතකය ගැන අනුෂ්කා ශර්මා සහ මුළු රටම දැක්වූ සංවේදී ප්‍රතිචාර... - Moneycontrol.com",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxORWszS05IalJxd3ZMOGk2UHdxeFhnNDlkbmFndEdPODBVN0Y3ZEFyNnJhRkVUcVh3N3lURUtvMllhWEt6V0g4UUV2MmJCbEg4QWlna3BpSnh1Szg3UkxsSDBaMndjSzBFUFhzdUpYazJqVXB6OFFOSVpyYnhxQlh5V21OSW4yZ0x4OHEzaDhMRVc4bk1VLXJuVm4tZks2QWdQWlQzckROMGVhdEtHdXFxRXctM21Lak84QzRIdTdMeDBXYTdTLWFNUks0c3o3VU9SaG9XbTFIWXFjSV90UzdKdW9HZFBKcWhVdU9PZ0xNY3BOSnlkemF3STRTZU94d9IBgwJBVV95cUxOeFRrNnZYVGZjLVZ5WjA1MXN1RGFjVHZreE9NZHpyUzJ1cjJySGlPMGZzMEZMMlY2RmdmYS0tWUotdGlJMkpmaFpmNktPSGc0OUd2V2hfNS1xOGtvald2anAyVUxpR3A0bUR4emR2TDBJNXZTM1pYdVRIWjlqdWR4Yl9ocEVPRVRpeFJ5dnZKQmtlOC1MT2I0SXFiSmtCRGRWeFppazlRUEVyUDgyZWkwOWtNWFZtVXByUW1yaUlxWVIzSjY2ZVh0RHJYazNjeFZGX0FHcWJrYlJLMlZQR0taSjdKR0lNbFpfQV9waVFlbG40Ul9qN0tnSUFaQlJ3dzRDbG0w?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 04:22:30 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "d741ee8270ea64a2"
     },
     {
       "title": "ඌව සහ නැගෙනහිර පළාත්වලත් මාතලේ, පොළොන්නරුව සහ මුලතිව් දිස්ත්‍රික්කවලත් විටින් විට වැසි ඇති වේ.",
@@ -167,235 +112,48 @@
       "_hash": "9acbf93a46c6186c"
     },
     {
-      "title": "ශ්‍රී ලංකා ඉතිහාසයේ පුරවැසිභාවය ලබා දී ඇත්තේ ශ්‍රී ලංකා සම්භවයක් නොමැති විදේශිකයන් හතර දෙනෙකුට පමණි - දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9aZWVqbl9GUU9KTVVqNWZvekRObnhWdk8tMFlHZkZlYkV1QmR1VzRDbEVBbGZEZEVSNFIxdndoaEYzTmRKd2pj?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sun, 13 Dec 2026 13:35:59 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "3edb064df575ec55"
-    },
-    {
-      "title": "සමාගම් ලියාපදිංචි කිරීමේ ප්‍රමාදයන් සහ හිමිකාරීත්ව පරීක්ෂාවන් ශ්‍රී ලංකාවේ ව්‍යාපාරවලට දැඩි බලපෑමක්: රවි",
-      "link": "https://economynext.com/company-registration-delays-ownership-checks-hurting-sri-lanka-business-ravi-292956/",
-      "summary": "\"අප විසින් මේ රටේ ව්‍යාපාරික අංශය සම්පූර්ණයෙන්ම අකර්මන්්‍ය නොකළ යුතුයි,\" යැයි කරුණානායක මහතා පැවසීය.",
-      "date": "Sun, 13 Dec 2026 07:30:02 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "2aaf8d6a30981444"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව විසින් 2029, 2032, 2034 සහ 2038 භාණ්ඩාගාර බැඳුම්කර රුපියල් බිලියන 205ක් අලෙවි කරයි",
-      "link": "https://economynext.com/sri-lanka-sells-rs205bn-in-2029-2032-2034-and-2038-bonds-292996/",
-      "summary": "2038 මැයි 01 දිනැති බැඳුම්කරය (LKB01238E012) සඳහා වන කිසිදු ලංසුවක් රාජ්‍ය ආර්ථික කළමනාකරණ දෙපාර්තමේන්තුව (PDMO) විසින් පිළිගනු ලැබ නැත.",
-      "date": "Sun, 13 Dec 2026 05:30:31 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "a12c9c21d81246aa"
-    },
-    {
-      "title": "වත්මන් වේගය අනුව ශ්‍රී ලංකාව සංවර්ධිත රටක් වීමට 2055 දක්වා කල් ගතවනු ඇත: හර්ෂ",
-      "link": "https://economynext.com/sri-lanka-will-take-until-2055-to-reach-developed-status-at-current-pace-harsha-292964/",
-      "summary": "මෑත කාලීන ආර්ථික වර්ධන සංඛ්‍යා ලේඛන සැබෑ නිෂ්පාදනයට වඩා බදු මගින් අධික ලෙස ඉහළ නංවා ඇත.",
-      "date": "Sun, 13 Dec 2026 04:45:45 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "f4432d22dc32ee22"
-    },
-    {
-      "title": "ජනශක්ති සමාගම අමානා තකාෆුල්හි 25.44% ක කොටස් හිමිකාරීත්වයක් මිලදී ගනී; මුළු කොටස් හිමිකාරීත්වය 28% දක්වා ඉහළ නංවයි",
-      "link": "https://economynext.com/janashakthi-buys-25-44-pct-stake-in-amana-takaful-raises-holding-to-28-pct-293006/",
-      "summary": "අමානා තකාෆුල් සමාගමේ සාමාන්‍ය ඡන්ද ප්‍රකාශ කළ හැකි කොටස් මිලියන 76.19 ක් දෙසැම්බර් 10 වන දින එක් කොටසක් රුපියල් 29 බැගින් මිලදී ගත් බව ජනශක්ති සමාගම පවසයි.",
-      "date": "Sun, 13 Dec 2026 04:44:00 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "f94a80a6a5295b99"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ විදෙස්ගත ශ්‍රමිකයන්ගේ ප්‍රේෂණ වර්ධනය 2026 නොවැම්බර් මාසයේදී දැඩි ලෙස මන්දගාමී වේ - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQ3hBX3U0eWZ2QWVVLUc1ekdkdnJCWUxwUWotRzhobE9EVTRpcUNmSTN5N252anVKNFZtYWU2VmRHb2xLODZzcThyd1Z5U3BGYW9HaTlHZ0lDUzFfeEp1NnMzQm0tNF8taEVMeEExU3NzbVJHcjlFWXA4QkJsZmlyTXRha0xyMUVpTTNTRXVxdVBtUlNPT1NNS0JubWRSUGZL?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) හි නවතම වාර්තාව.",
-      "date": "Sun, 13 Dec 2026 03:52:56 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "74a36743d560849b"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ සම්පත් බැංකුව පුද්ගලික බැංකු සේවා ජාලය රත්නපුර දක්වා පුළුල් කරයි",
-      "link": "https://economynext.com/sri-lankas-sampath-bank-expands-private-banking-footprint-to-ratnapura-292932/",
-      "summary": "කොළඹින් පිටත ධන කළමනාකරණ සහ සබඳතා බැංකු සේවා පුළුල් කිරීම.",
-      "date": "Sun, 13 Dec 2026 02:30:20 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "c535c411d0de7eb9"
-    },
-    {
-      "title": "14 හැවිරිදි දැරියකට යළි ජීවිතය ලබාදුන් හද උණුකම්වන මොහොත - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRjZwTzR0bFo5V2g3eWdta3JrSksxWmNOZjdEZEw3V1gtYmJyc2ZkXzBBa3JBdDB3bTlWdWZ0cWNEcTJTXzBoeUtyZWoxM25JVklDU1VIbmNPTjVWdnZBRldJRDU1cXk4MS1oN1kwU1BsR3Z3UEJxVjI2TzZhTVFTbkhxLS1td2RFNzM2V1NOVTRyUXU1RmpudGFVU2ZMdmgteDlicTlmYUVxZjlTTFFLMg?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් පුවත්පතේ නවතම වාර්තාවක්.",
-      "date": "Sun, 13 Dec 2026 02:22:47 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "a435cc81aaae8320"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව ප්‍රධාන ජාත්‍යන්තර IODA ඔප්ටිමිස්ට් ශූරතාවලියකට සූදානම් වේ - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2dKeGZBTGY4U2dFNGxUX0swMk5OSUpHNDh2Zm50ZlZaLVJKRG16bXpNMlAwZU9RbG5ESjFPV2NFR0x3aUxNRTdiVk1QNHA4Yld6eFBhZ0RGblVWWEFYTDQzdkJiZzBzdDFBMk1RZ2dwQ1VBN05Kd2E2aTN3dkxJM3BmNlR6VHRnSklQVmU1Y3RRcjB5NlBDOUZfSk5pTzFKWWFsclM1Z1owYkNwSTN1UTRtNVBmRGZ5amNPOFVCQQ?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
-      "date": "Sun, 13 Dec 2026 02:22:47 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "1f8e472b5ce01261"
-    },
-    {
-      "title": "නමක ඇත්තේ කුමක්ද? එය ජනාධිපතිවරයාගේ - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව හා සමාන වූ විට බොහෝ දේ",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOQ1FDcV9POVVQbXBZdnBSOVg3cXhVWHR2LVp4ZmJsdG5TSUdwNUE5N0JiVS1VQUNLREdWRkRScFRmVzV3cEUwVWs0Zk12OGY0VGZieEFYY3FXbGc5aVBKRVV4Y1Q0TFlCTC1neGFJbnAxSm80TWZBd29oYnZtcFk1NHdqV29fX2g4TG90RkpTTEVuVTNZNl9YTUMwLTNiUmRuWjdrN0x4aFp0bVh1dW1tNXkwZw?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
-      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "7954a1b2a3eb07bd"
-    },
-    {
-      "title": "ആരംഭించి අතරමග නතර කළ කෝටි ගණනක් අපතੇ යන ව්‍යාපෘති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVRybTBPNzMwNkM5U2JlUmxReGlwV0RpdF93NVl2OENnUU12OHJJaWxEblJEUDVfeVI4WWw2NmlUclc2aGtiOWZrc19jU18wejRyYkFCdUJyMnp4aVdlUGpfbFB0MXZKU0lMUkZaNkdYLXFzeE1kMk9MOEhWYlNoLXA1VVJ3R1ZhWEpnU3ZhVnc1WVl0YlNaYjB2X1ZkM0hPcDVqbmIwRXlSZEpCZC1tekNqNnk3djFp?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
-      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "d8d714809031833f"
-    },
-    {
-      "title": "නාය යෑමෙන් විපතට පත් ගම්මානයේ ගලවා ගැනීමට හමුදාව - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXM4eHB3aHBqaEJWVXZ4cEpEUkFMbFBjTjEybF83WGZWcjVMX0JPNTR3YWFTY0F1YXI4bmZzMXg1MU1Vb3JUUzI5QjhjcU16MzBfMWNLQXpIWXBTZ0R2WmZuekZIVVVVUnNxWUtfaVRlbHpKQWZ2VUJsWktuZXpDdnRYQUVrZ3RRSmdDbTBncTZOcGxTUFNLTlpn?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
-      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "4aebfd69275ef1fe"
-    },
-    {
-      "title": "මහවැලි ගඟේ ජල ගැලීම් ආරක්ෂක බැම්මක් බිඳ වැටේ; පදිංචිකරුවන් ඉවත් කෙරේ - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UM0xRYWFpTVlQU2JWdFVpbnJ3WlRZSE80Nkd6ZHk0eV9GT0xHNmdFbG5BYXlYc1ZlSTNmeG04V2ltSjVPazFn?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවයි.",
-      "date": "Sun, 13 Dec 2026 01:01:45 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "54e7dce03f82b584"
-    },
-    {
-      "title": "ඉල්ලුම අඩුවීම හේතුවෙන් MAS ආයතනය ශ්‍රී ලංකාවේ කර්මාන්තශාලා දෙකක් වසා දමයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTXRlWmVjTFF6UFZmd0pVanI1NkRnV1pVUEtTdUY1Yy1TZ0ZVT0hOMTBuQ3lldUo2S2ExakhVcXFvOEFZMG5aejV2aU5GakYzOWF3dkFjbmxlSVZrZ3hnbWxxVmt3aTNSZFFDY3VidWVWQlhWaHljVi1IQ19kRE9ub1VpTFlvNE8zWlM3Wl9BSHRwdw?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාවක්.",
-      "date": "Sun, 13 Dec 2026 00:41:48 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "3b9173ebda378008"
-    },
-    {
-      "title": "ශ්‍රී ලංකා පාසල් පද්ධතියේ රික්තක පුරප්පාඩු 500කට ආසන්නයි - අගමැති හරිනි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB3TnRONEZWTl9iWjZLbEJTSEdMS2VnbWZfQU0wVlVJdHRkak5xSzFzU1ZqLUJ4RVp5VDhONG5aUWhqa3U0UWxV?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 12 Dec 2026 14:07:44 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "545c97972a21e101"
-    },
-    {
-      "title": "ණය ආපසු අයකර ගැනීම සඳහා වෙන්දේසි කිරීමට ශ්‍රී ලංකාවේ ගල්කිස්ස හෝටලය ලැයිස්තුගත කර ඇත - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHFvLTFNQzJ4M3NxcHFKUDlFR3lMRGZQVTJwM0IzSlRMVUk2d3g5MDBWbHZrZDd4YXJqTi1hUWRjaV9DQTloVVgxbUtxTmNNT3lZOExBYnZKQkJHSUJoTTBIWTdTOVd0Y2RUQy1Dd0ROeEZYaUdINzU4SkJ3LXRYYzFPM1I2eTFTRDNjSkFuQlpGbHZPVmlUUUszUF8?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Fri, 11 Dec 2026 11:08:20 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "c8c5839d0aee1ea2"
-    },
-    {
-      "title": "POGOs Cybercrime Compounds ශ්‍රී ලංකාවේ Posh කාර්යාල වෙත මාරු කර ඇත: නීති සම්පාදක - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQb3d6TnplUXNwYTRFM3NCdFZjdy1zRURMX1AzUXhnR1dUUUpGZkc0M0pXRm5jMUV5akN5cEtFV29NNWJpcGY5U2R0VzEyQTNyaHRYOE9sM29IbHVxYU5XeEFkc3RVM2hRZVNKWTV5ejdzZ3hlcGprcU1zZWhhWWhUMFJ2V1NaZ01paVN6SGN2Y0RCWmpvem0wSjFkMHVMN2Q2R2FUbVpFMGdmeHc?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Fri, 11 Dec 2026 02:11:49 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "789498fe9acbe3ae"
-    },
-    {
-      "title": "Kaani සුළි කුණාටුව ශ්‍රී ලංකාවෙන් පිටවීමෙන් පසු කිලෝමීටර් 130 ක සුළං සහිත මාලදිවයිනට ඉතා ඉහළ මුහුදක් - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSEpqdEZfQmpmdkxmZVNHbE1Pc0pRTno0Y28taGVzdGJHaUxuaVhhTGZiZWlwa0gxVHRWaHYzOS0zX09DbDkxajdlcGRYNGI3dGt3Vm9KVzh5R2dLbjZiM0VWLXNNOHBkVWc2Yjh1SnlCXzk5bnN0bFd3WnhjMXgyOGY4d240X0Z6UzFyc1VwSmhTa0F0Y1JfVUxLSkItUXYzU1hseHR3a01HZHR6MTZGdkVOMXlFOVhTSXc?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 10 Dec 2026 11:59:02 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "ac740df2471a0252"
-    },
-    {
-      "title": "औෂවේදවාදය පිළිබඳ එක්සත් ජාතීන්ගේ යෝජනා සම්මතයේ ඡන්ද විමසීමෙන් ශ්‍රී ලංකාව වැළකී සිටියි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5FdDMzbW5WeENzeDhCUVZ5Ri1lbUpvR3h2bjk4eUE3QmJCcy1zZHdnLTdzYVdiSVVBNVlCUTZGR01sT2p0UWdr?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Wed, 09 Dec 2026 08:21:29 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "0b1197bb839e2167"
-    },
-    {
-      "title": "ආහාර සුරක්ෂිතතාව නංවාලීම සඳහා අනුරාධපුරයේදී පළතුරු ඉදීමේ කුටියක් විවෘත කෙරේ - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE4tbUFDQW1mQlV2dzRFUlJtS1lZME4wX3EzZ3RyX200c1c4d0I2Zm9xQ01wNGxTTE55UkFDcUpDeC1oaHhLb3lR?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Mon, 16 Nov 2026 08:00:00 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "cfede9fbc9699fbe"
-    },
-    {
-      "title": "බොන්ඩි සංවත්සරයේ නවතම තොරතුරු: ‘අපට සාමාන්‍ය තත්ත්වයට ආපසු යා නොහැකි’ බව මිනිස් පවසයි; යුද විරෝධී සහ යුදෙව් විරෝධී රාජකීය කොමිසමේ ප්‍රතිඵල ‘වේගයෙන්’ ලබා දෙන බව මාර්ල්ස් ප්‍රතිඥා දෙයි",
+      "title": "බොන්ඩි සංවත්සරයේ නවතම තොරතුරු: බොන්ඩි ජාතික අস্মරණීය සේවයේදී 'අපෙන් උදුරාගත් වටිනා ජීවිත' වෙනුවෙන් ශෝකජනක පිරිසක් එක්වෙති",
       "link": "https://www.theguardian.com/australia-news/live/2026/dec/14/bondi-beach-terror-attack-one-year-anniversary-ntwnfb",
-      "summary": "ගිය වසරේ සිදුවූ සමූහ ඝාතනයෙන් මියගිය පුද්ගලයින් ಸ್මරණය කිරීම සඳහා සිඩ්නි නගරයේ සැමරුම් උත්සව පවත්වනු ලැබේ. නවතම තොරතුරු සඳහා දිගටම රැඳී සිටින්න. මුහුදු රළ බේරා ගැනීමේ භටයින් ‘ධෛර්යය යනු කුමක්දැයි’ පෙන්වූ බව ආණ්ඩුකාර ජනරාල්වරයා ප්‍රකාශ කරයි...",
-      "date": "Mon, 14 Dec 2026 05:34:31 GMT",
-      "image": "https://i.guim.co.uk/img/media/d71e670fa5271bfa256015ea51de3553bf0a9d3c/595_5_1902_1523/master/1902.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6091ec097a1a6d816a94fae588d40614",
+      "summary": "ගිය වසරේ සිදුවූ සමූه ඝාතනයෙන් මියගිය අය ಸ್මරණය කිරීම සඳහා සිඩ්නි නගරයේ වැඩසටහන් පවත්වනු ලැබේ. යාවත්කාලීන කිරීම් අනුගමනය කරන්න - කිමිදුම් මුදාගැනීමේ භටයින් 'ධෛර්යය යනු කුමක්දැයි' පෙන්වූ බව ආණ්ඩුකාර ජනරාල්වරයා පවසයි...",
+      "date": "Mon, 14 Dec 2026 05:46:58 GMT",
+      "image": "https://i.guim.co.uk/img/media/786f686f81121f63e68068345a1f12b407f7517a/613_0_4558_3647/master/4558.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ac38f6385b1555fde8927a94c7575ea4",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "e814ca0b8fa78a6d"
+      "_hash": "bc3e0fd9d8137f32"
+    },
+    {
+      "title": "කුවේට් ගුවන් හමුදා කඳවුරට ඩ්‍රෝන ප්‍රහාරයක් එල්ල කළ බවට ඉරානයෙන් ප්‍රකාශයක්",
+      "link": "https://www.aljazeera.com/news/2026/12/14/iran-claims-drone-attack-on-kuwaiti-airbase?traffic_source=rss",
+      "summary": "කුවේට්හි අලි අල් සාලම් ගුවන් හමුදා කඳවුර ඇමරිකානු ඩ්‍රෝන යානා මෙහෙයවීම සඳහා භාවිත කරන බව ඉරාන විප්ලවීය ආරක්ෂක බළකාය (IRGC) පවසයි.",
+      "date": "Mon, 14 Dec 2026 05:35:32 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "50c5c434bac5c83f"
+    },
+    {
+      "title": "ඇමරිකාවේ මුස්ලිම් විරෝධී වෛරය සාමාන්‍යකරණය වූයේ කෙසේද?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/14/how-anti-muslim-hatred-was-made-respectable-in-the-us?traffic_source=rss",
+      "summary": "ඇමරිකානු මුස්ලිම්වරුන්ට එරෙහිව එල්ල වන ප්‍රචණ්ඩත්වය, මුස්ලිම් විරෝධී වෛරය සාමාන්‍යකරණය වීමෙන් බැහැර කළ නොහැකිය.",
+      "date": "Mon, 14 Dec 2026 05:32:24 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "9d4fd3c513ee6585"
+    },
+    {
+      "title": "G20 මයාමි සමුළුව: සහභාගී වන්නේ කාද, නොපැමිණෙන්නේ කාද සහ න්‍යාය පත්‍රයේ ඇත්තේ කුමක්ද?",
+      "link": "https://www.aljazeera.com/news/2026/12/14/g20-miami-summit-whos-attending-whos-not-and-whats-on-the-agenda?traffic_source=rss",
+      "summary": "විම외ය ලක් වූ රටවල් සහ ජාත්‍යන්තර ආයතන සම්බන්ධ මතභේද මධ්‍යයේ ට්‍රම්ප් විසින් ලෝක නායකයන් පිළිගනු ලබයි.",
+      "date": "Mon, 14 Dec 2026 05:31:51 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "a094b2f03a36d30c"
     },
     {
       "title": "వాయువ్య චීනයට බලපෑ භූමිකම්පාවෙන් මියගිය සංඛ්‍යාව ඉහළට",
@@ -409,15 +167,15 @@
       "_hash": "3ca1eb7295786332"
     },
     {
-      "title": "‘අපේ පැවැත්ම සමග සූදුවක්’: ඇල්බනීස්, OpenAI සහ Anthropic ප්‍රධානීන් හමුවෙද්දී කඩිනම් AI පාලනයක් ඉල්ලා හරිතයන්ගෙන් බලපෑම්",
+      "title": "‘අපේ පැවැත්ම සමග සූදුවක්’: ඇල්බනීස් ඔපන්ඒඅයි සහ ඇන්ත්‍රොපික් ප්‍රධානීන් හමුවන විට හදිසි කෘත්‍රිම බුද්ධි පාලනයක් ඉල්ලා හරිතයන්ගෙන් ඉල්ලීමක්",
       "link": "https://www.theguardian.com/australia-news/2026/dec/14/artificial-intelligence-david-shoebridge-albanese-cyber-attacks-hacks",
-      "summary": "විශේෂයි: ඩේවිඩ් ෂූබ්‍රිජ් ලේබර් පක්ෂයේ යෝජිත ප්‍රකාශන හිමිකම් ප්‍රතිසංස්කරණ ප්‍රතික්ෂේප කරයි. එය කෘත්‍රිම බුද්ධි සැලසුම් අඩාල කිරීමට හේතු විය හැක. අපගේ දේශපාලන දෛනික විද්‍යුත් තැපෑල, නොමිලේ ලබාගත හැකි යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් ලබාගන්න. ලේබර් ආණ්ඩුව...",
+      "summary": "විශේෂයි: ලේබර් පක්ෂයේ යෝජිත ප්‍රකාශන හිමිකම් ප්‍රතිසංස්කරණ ඩේවිඩ් ෂූබ්‍රිජ් විසින් ප්‍රතික්ෂේප කරනු ලබන අතර, එයින් ඔවුන්ගේ කෘත්‍රිම බුද්ධි සැලසුම් අඩාල වීමට ඉඩ ඇත. අපගේ දෛනික දේශපාලන විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් ලබා ගන්න. ලේබර් ආණ්ඩුව...",
       "date": "Mon, 14 Dec 2026 05:10:05 GMT",
       "image": "https://i.guim.co.uk/img/media/863258d7460bf1f312c0b664e482ea8e3d774314/259_0_2953_2363/master/2953.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c251eb41ed4400e499b2432317f5a407",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "8ff552d19e2a1801"
+      "_hash": "337ce2b25ce6585f"
     },
     {
       "title": "ගල්ෆ් රාජ්‍යයන් සමඟ ගනුදෙනු කිරීමේදී මානව හිමිකම් ගැන පසුකාලීනව නොසිතිය යුතු බව යුරෝපා සංගමය පවසයි",
@@ -462,39 +220,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "c4dda7ea949959b9"
-    },
-    {
-      "title": "AI සයිබර් ප්‍රහාර උග්‍රවීමත් සමඟ මානව අධීක්ෂණය අත්‍යවශ්‍ය බව ඔස්ට්‍රේලියානු අගමැති ඇල්බනීස් ඉල් සිටියි",
-      "link": "https://www.aljazeera.com/news/2026/12/14/australias-albanese-calls-for-human-oversight-as-ai-cyberattacks-escalate?traffic_source=rss",
-      "summary": "හැකර් ප්‍රහාර රැල්ලක් හේතුවෙන් මිලියන සංඛ්‍යාත පිරිසකගේ දත්ත අනාවරණය වීමත් සමඟ ඔස්ට්‍රේලියාව 'සයිබර් πολවර්කාරී තත්ත්වයකට' මුහුණ දී සිටින බව විපක්ෂය පවසයි.",
-      "date": "Mon, 14 Dec 2026 03:41:08 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "32463c49ad89007b"
-    },
-    {
-      "title": "වයඹ දිග චීනයේ භූමිකම්පාවෙන් අවම වශයෙන් 39 දෙනෙක් මිය ගියහ",
-      "link": "https://www.aljazeera.com/news/2026/12/14/earthquake-in-northwest-china-kills-at-least-39?traffic_source=rss",
-      "summary": "ගන්සු හි භූමිකම්පාවෙන් පළාතේ 37 ක් සහ අසල්වැසි ප්‍රදේශයේ නින්ග්ෂියා හි තවත් දෙදෙනෙකු මිය ගිය බව රාජ්‍ය මාධ්‍ය වාර්තා කරයි.",
-      "date": "Mon, 14 Dec 2026 03:02:15 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "5e69cb29fdf58680"
-    },
-    {
-      "title": "අන්ඩර්-17 ලෝක කුසලාන ජයග්‍රහණයත් සමඟ ඉතාලි පාපන්දු ක්‍රීඩාවට නව උදාවකී",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/14/new-dawn-for-italian-football-after-under-17-world-cup-win?traffic_source=rss",
-      "summary": "අවසන් මහා තරගයේදී ස්පාඤ්ඤය ලකුණු 3-1ක් ලෙස පරාජය කරමින් ඉතාලිය ප්‍රථම වතාවට FIFA අන්ඩර්-17 ලෝක කුසලානය දිනා ගත්තේය.",
-      "date": "Mon, 14 Dec 2026 02:52:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ca3b293d72698cb7"
     },
     {
       "title": "නරඹන්න: Bondi surf lifesavers වෙඩි තැබීමේ පළමු සංවත්සරය පිළිබිඹු කරයි",
