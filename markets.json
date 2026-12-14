@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-14T04:01:20.649Z",
+  "updatedAt": "2026-12-14T05:36:50.715Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20967.19,
-      "change": 0,
-      "percentage": 0
+      "value": 21026.18,
+      "change": 58.99,
+      "percentage": 0.28134432892533523
     },
     "snp": {
-      "value": 6030.66,
-      "change": 0,
-      "percentage": 0
+      "value": 6069.23,
+      "change": 38.57,
+      "percentage": 0.639565155389294
     },
-    "turnover": null,
-    "shareVolume": null,
+    "turnover": 379591035.2,
+    "shareVolume": 31830739,
     "topGainers": [
+      {
+        "symbol": "SEMB.X0000",
+        "price": 0.3,
+        "changePercentage": 50
+      },
+      {
+        "symbol": "OFEQ",
+        "price": 500,
+        "changePercentage": 13.058224985867723
+      },
+      {
+        "symbol": "HUNT",
+        "price": 1398.5,
+        "changePercentage": 12.306765709696847
+      },
       {
         "symbol": "CABO",
         "price": 244,
         "changePercentage": 8.928571428571429
       },
       {
-        "symbol": "CITW",
-        "price": 1.6,
-        "changePercentage": 6.666666666666667
-      },
-      {
-        "symbol": "COLO",
-        "price": 32.1,
-        "changePercentage": 3.5483870967741935
-      },
-      {
-        "symbol": "ACME",
-        "price": 4.5,
-        "changePercentage": 2.272727272727273
-      },
-      {
-        "symbol": "KHC",
-        "price": 11.4,
-        "changePercentage": 1.7857142857142858
+        "symbol": "MSL",
+        "price": 210,
+        "changePercentage": 8.24742268041237
       }
     ]
   },
