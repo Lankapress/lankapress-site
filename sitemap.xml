@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-14T14:50:49.210Z</lastmod>
+    <lastmod>2026-12-14T15:42:13.311Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-parliament-passes-2027-budget-with-99-vote-majority.html</loc>
+    <lastmod>2026-12-14T15:41:53.371Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/kusal-mendis-seeks-ipl-auction-return-despite-1-5-million-peshawar-zalmi-deal.html</loc>
