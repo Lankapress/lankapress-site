@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-14T03:31:57.676Z</lastmod>
+    <lastmod>2026-12-14T03:55:59.733Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-public-sector-protests-hit-final-day-of-2027-budget-debate-amid-union.html</loc>
+    <lastmod>2026-12-14T03:55:41.355Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-tax-authority-says-dec-14-income-tax-filing-deadline-stands-with-no.html</loc>
