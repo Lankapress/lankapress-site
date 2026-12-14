@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-14T07:13:04.492Z",
+  "updatedAt": "2026-12-14T08:04:41.733Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20998.28,
-      "change": 31.09,
-      "percentage": 0.148279287782483
+      "value": 21020.06,
+      "change": 52.87,
+      "percentage": 0.2521558682875483
     },
     "snp": {
-      "value": 6066.06,
-      "change": 35.4,
-      "percentage": 0.5870004278138711
+      "value": 6072.28,
+      "change": 41.62,
+      "percentage": 0.6901400510060258
     },
-    "turnover": 933188347,
-    "shareVolume": 59664830,
+    "turnover": 1032683330.25,
+    "shareVolume": 63943741,
     "topGainers": [
       {
         "symbol": "SEMB.X0000",
