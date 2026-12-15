@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-15T20:26:57.126Z",
+  "updatedAt": "2026-12-15T20:42:58.235Z",
   "articles": [
     {
-      "title": "ශ්‍රී ලංකා පන්දු යවන්නන් පිනි හැසිරවීමට සූදානම්: Ryan van Niekerk - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1hjZXRuU0tnaHJoZGVFTDEzWk80VnBia2NvNlFxV1JaYnZNRDdkZ1daazNfeFpDd09VeUs4ajU0ODNFUE9wTkpaMllIMUVvVTBWenlDeE9nSEI1c1hLblQxcjhZWTNRd1RBN2hTNTNmT3VoTDhlTm1YMXJHS19JY3ZNRWZwcG5sbEktYm9Qc0pZVXh6UXBtanRyRXcxZUU2RW5vcFluTEx5dlB1U0ZvVVNFNWJKVFpYWFRoRVlB0gHEAUFVX3lxTE85ZE9uekFIbjNTcm1yRGkxcVI1cU42MExUUjQtck9lQUpvY2RXRDcxdFZuRkJSZkhkVDRhUGg3Nm1BMTJlSGllQmdpSC1xRmlRU2E1MFZzU3BLU0RTZjFhdm94ZzN3N1FHY2NSYkhna2FrdGNjY0ZfVlNQMUJ5ZTVkUVhmS1RkUHNITzlQLUlfNFE4QnlaNU0xaFNKVVNPM2pIZmVNWDhfNWdvUUQ3aDlNX2FiWGRaMEFfZnBWejM5N2w5eDc?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "title": "තුෂාර අභියෝගය භාර ගැනීමට ශ්‍රී ලංකා පන්දු යවන්නන් සූදානම්: රයන් වන් නීකර්ක් - ද හින්දු",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZ1hjZXRuU0tnaHJoZGVFTDEzWk80VnBia2NvNlFxV1JaYnZNRDdkZ1daazNfeFpDd09VeUs4ajU0ODNFUE9wTkpaMllIMUVvVTBWenlDeE9nSEI1c1hLblQxcjhZWTNRd1RBN2hTNTNmT3VoTDhlTm1YMXJHS19JY3ZNRWZwcG5sbEktYm9Qc0pZVXh6UXBtanRyRXcxZUU2RW5vcFluTEx5dlB1U0ZvVVNFNWJKVFpYWFRoRVlB?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවකි.",
       "date": "Tue, 15 Dec 2026 20:15:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "10ca53cb888f76e7"
+      "_hash": "8dfdf3817dee763e"
     },
     {
       "title": "මැග්‍රත්ගේ දක්ෂතා හමුවේ ඕස්ට්‍රේලියාව හමුවේ ශ්‍රී ලංකාවට පරාජයක් - ඕස් අරාබ් මීඩියා",
@@ -387,6 +387,17 @@
       "_hash": "54e7dce03f82b584"
     },
     {
+      "title": "ට්‍රම්ප් ලෝක නායකයින්ට පවසන්නේ G20 හි දෙවන දිනය බලශක්ති සහ AI - සජීවීව අවධානය යොමු කරන බැවින් එක්සත් ජනපදය AI 'අධික රෙගුලාසි' ප්‍රතික්ෂේප කරන බවයි",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
+      "summary": "යුක්රේන යුද්ධය සම්බන්ධයෙන් යුරෝපීය නායකයින් ව්ලැඩිමීර් පුටින්ට බැණ වැදුණු පළමු දිනට පසුව එක්සත් ජනපද ජනාධිපති සහ ලෝක නායකයන් ෆ්ලොරිඩාවේ දී හමුවෙයි.",
+      "date": "Tue, 15 Dec 2026 18:46:09 GMT",
+      "image": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bbdb43ddb806cfbf836986058247d762",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "b5ddda8d57e84b32"
+    },
+    {
       "title": "פוטין නැවත පැමිණේ, සෙලෙන්ස්කි ඉවතට: G20 සමුළුව සමඟ රුසියාවේ හුදකලා වීම අවසන් වේද?",
       "link": "https://www.aljazeera.com/news/2026/12/15/putin-in-zelenskyy-out-is-russias-isolation-ending-at-the-g20?traffic_source=rss",
       "summary": "යුරෝපීය රටවල අඛණ්ඩ විරුද්ධත්වය නොතකා, මොස්කව් සමඟ යළි සබඳතා අලුත් කිරීමට වොשיංටනය පියවර ගැනීම පුටින්ගේ G20 සමුළුව ඇමතීම හරහා මනාව කැපී පෙනේ.",
@@ -440,17 +451,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "128966917c0c26be"
-    },
-    {
-      "title": "ට්‍රම්ප් ලෝක නායකයින්ට පවසන්නේ G20 හි දෙවන දිනය බලශක්ති සහ AI - සජීවීව අවධානය යොමු කරන බැවින් එක්සත් ජනපදය AI 'අධික රෙගුලාසි' ප්‍රතික්ෂේප කරන බවයි",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/15/donald-trump-g20-energy-ai-fisa-bbc-china-latest-news-updates",
-      "summary": "යුක්රේන යුද්ධය සම්බන්ධයෙන් යුරෝපීය නායකයින් ව්ලැඩිමීර් පුටින්ට බැණ වැදුණු පළමු දිනට පසුව එක්සත් ජනපද ජනාධිපති සහ ලෝක නායකයන් ෆ්ලොරිඩාවේ දී හමුවෙයි.",
-      "date": "Tue, 15 Dec 2026 18:46:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/cb55937d868bee643213509b6850d982087bca4b/377_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=bbdb43ddb806cfbf836986058247d762",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "b5ddda8d57e84b32"
     },
     {
       "title": "අගনගරයේ බටහිර ඉවුරේ වැბ් මෙහෙයුමක් අතරතුර ඊශ්‍රායල හමුදා විසින් පලස්තීන ජාතිකයෙකු ඝාතනය කරයි",
