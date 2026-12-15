@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-15T08:36:43.924Z",
+  "updatedAt": "2026-12-15T10:38:52.717Z",
   "cse": {
-    "status": "Regular Trading",
+    "status": "Market Closed",
     "aspi": {
-      "value": 20974.64,
-      "change": -6.15,
-      "percentage": -0.029312528269907854
+      "value": 20991.77,
+      "change": 10.98,
+      "percentage": 0.052333587057494024
     },
     "snp": {
-      "value": 6066.49,
-      "change": -1.02,
-      "percentage": -0.016810849920313276
+      "value": 6066.81,
+      "change": -0.7,
+      "percentage": -0.01
     },
-    "turnover": 1467991603.65,
-    "shareVolume": 86625150,
+    "turnover": 1614289112.6,
+    "shareVolume": 91717256,
     "topGainers": [
       {
         "symbol": "MDL",
@@ -31,13 +31,13 @@
         "changePercentage": 11.11111111111111
       },
       {
-        "symbol": "LCBF",
-        "price": 5.5,
+        "symbol": "RHL.X0000",
+        "price": 25.3,
         "changePercentage": 10
       },
       {
-        "symbol": "SHL",
-        "price": 8.8,
+        "symbol": "LCBF",
+        "price": 5.5,
         "changePercentage": 10
       }
     ]
