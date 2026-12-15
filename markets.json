@@ -1,29 +1,24 @@
 {
-  "updatedAt": "2026-12-15T06:17:48.557Z",
+  "updatedAt": "2026-12-15T06:49:19.452Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20974.68,
-      "change": -6.11,
-      "percentage": -0.029121877679534468
+      "value": 20961.41,
+      "change": -19.38,
+      "percentage": -0.09237021103590475
     },
     "snp": {
-      "value": 6066.3,
-      "change": -1.21,
-      "percentage": -0.019942282748606925
+      "value": 6062.55,
+      "change": -4.96,
+      "percentage": -0.08174687804387631
     },
-    "turnover": 1032432122.45,
-    "shareVolume": 66135880,
+    "turnover": 1156315942.7,
+    "shareVolume": 69089612,
     "topGainers": [
       {
         "symbol": "MDL",
         "price": 23.1,
         "changePercentage": 24.864864864864863
-      },
-      {
-        "symbol": "SEMB",
-        "price": 1,
-        "changePercentage": 11.11111111111111
       },
       {
         "symbol": "SHAW",
@@ -39,6 +34,11 @@
         "symbol": "SHOT.X0000",
         "price": 13,
         "changePercentage": 8.333333333333334
+      },
+      {
+        "symbol": "LPRT",
+        "price": 655,
+        "changePercentage": 8.264462809917354
       }
     ]
   },
