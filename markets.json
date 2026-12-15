@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-15T02:12:56.165Z",
+  "updatedAt": "2026-12-15T04:03:06.086Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20980.79,
-      "change": 13.6,
-      "percentage": 0.06486324586174876
+      "value": 21002.59,
+      "change": 21.8,
+      "percentage": 0.1039045717534945
     },
     "snp": {
-      "value": 6067.51,
-      "change": 36.85,
-      "percentage": 0.61
+      "value": 6078.86,
+      "change": 11.35,
+      "percentage": 0.18706190842701537
     },
-    "turnover": 1369248277.9,
-    "shareVolume": 86008037,
+    "turnover": 5480983.05,
+    "shareVolume": 222616,
     "topGainers": [
       {
-        "symbol": "SEMB.X0000",
-        "price": 0.3,
-        "changePercentage": 50
+        "symbol": "MDL",
+        "price": 23.1,
+        "changePercentage": 24.864864864864863
       },
       {
-        "symbol": "OFEQ",
-        "price": 493,
-        "changePercentage": 11.475409836065573
+        "symbol": "SHAW",
+        "price": 276,
+        "changePercentage": 9.306930693069306
       },
       {
-        "symbol": "LGL",
-        "price": 42.7,
-        "changePercentage": 6.75
+        "symbol": "CRL",
+        "price": 3.4,
+        "changePercentage": 6.25
       },
       {
-        "symbol": "CITW",
-        "price": 1.6,
-        "changePercentage": 6.666666666666667
+        "symbol": "LHL",
+        "price": 66.8,
+        "changePercentage": 5.863708399366086
       },
       {
-        "symbol": "TESS",
-        "price": 1.8,
-        "changePercentage": 5.882352941176471
+        "symbol": "AINS",
+        "price": 25.7,
+        "changePercentage": 4.8979591836734695
       }
     ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "rates": {
-      "USD": 332.9,
-      "EUR": 358.93,
-      "GBP": 429.87,
-      "AUD": 216.92,
-      "CAD": 231.36,
-      "SGD": 256.67,
-      "INR": 3.6
+      "USD": 332.92,
+      "EUR": 357.53,
+      "GBP": 427.57,
+      "AUD": 214.7,
+      "CAD": 230.75,
+      "SGD": 256.11,
+      "INR": 3.61
     }
   }
 }
