@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-15T04:03:06.086Z",
+  "updatedAt": "2026-12-15T06:13:33.300Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 21002.59,
-      "change": 21.8,
-      "percentage": 0.1039045717534945
+      "value": 20977.86,
+      "change": -2.93,
+      "percentage": -0.013965155744850409
     },
     "snp": {
-      "value": 6078.86,
-      "change": 11.35,
-      "percentage": 0.18706190842701537
+      "value": 6066.71,
+      "change": -0.8,
+      "percentage": -0.01318498032965747
     },
-    "turnover": 5480983.05,
-    "shareVolume": 222616,
+    "turnover": 1028082754.85,
+    "shareVolume": 65879780,
     "topGainers": [
       {
         "symbol": "MDL",
@@ -21,24 +21,24 @@
         "changePercentage": 24.864864864864863
       },
       {
+        "symbol": "SEMB",
+        "price": 1,
+        "changePercentage": 11.11111111111111
+      },
+      {
         "symbol": "SHAW",
-        "price": 276,
-        "changePercentage": 9.306930693069306
+        "price": 275.25,
+        "changePercentage": 9.009900990099009
       },
       {
-        "symbol": "CRL",
-        "price": 3.4,
-        "changePercentage": 6.25
+        "symbol": "CABO",
+        "price": 243,
+        "changePercentage": 8.482142857142858
       },
       {
-        "symbol": "LHL",
-        "price": 66.8,
-        "changePercentage": 5.863708399366086
-      },
-      {
-        "symbol": "AINS",
-        "price": 25.7,
-        "changePercentage": 4.8979591836734695
+        "symbol": "SHOT.X0000",
+        "price": 13,
+        "changePercentage": 8.333333333333334
       }
     ]
   },
