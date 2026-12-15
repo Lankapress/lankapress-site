@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-15T07:49:10.135Z</lastmod>
+    <lastmod>2026-12-15T08:36:39.571Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/namal-rajapaksa-remanded-until-dec-29-on-101st-day-in-jail-as-krrish-airbus-graf.html</loc>
+    <lastmod>2026-12-15T07:48:58.157Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/solar-projects-threaten-elephant-habitats-and-worsen-human-elephant-conflict-in.html</loc>
