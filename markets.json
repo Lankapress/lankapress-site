@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-15T06:49:19.452Z",
+  "updatedAt": "2026-12-15T07:31:52.548Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20961.41,
-      "change": -19.38,
-      "percentage": -0.09237021103590475
+      "value": 20986.43,
+      "change": 5.64,
+      "percentage": 0.026881733242647202
     },
     "snp": {
-      "value": 6062.55,
-      "change": -4.96,
-      "percentage": -0.08174687804387631
+      "value": 6069.85,
+      "change": 2.34,
+      "percentage": 0.0385660674642481
     },
-    "turnover": 1156315942.7,
-    "shareVolume": 69089612,
+    "turnover": 1317046135.35,
+    "shareVolume": 78113449,
     "topGainers": [
       {
         "symbol": "MDL",
@@ -21,24 +21,24 @@
         "changePercentage": 24.864864864864863
       },
       {
-        "symbol": "SHAW",
-        "price": 275.25,
-        "changePercentage": 9.009900990099009
+        "symbol": "SEMB",
+        "price": 1,
+        "changePercentage": 11.11111111111111
       },
       {
-        "symbol": "CABO",
-        "price": 243,
-        "changePercentage": 8.482142857142858
+        "symbol": "SCAP",
+        "price": 10.7,
+        "changePercentage": 10.309278350515465
       },
       {
-        "symbol": "SHOT.X0000",
-        "price": 13,
-        "changePercentage": 8.333333333333334
+        "symbol": "SHL",
+        "price": 8.8,
+        "changePercentage": 10
       },
       {
-        "symbol": "LPRT",
-        "price": 655,
-        "changePercentage": 8.264462809917354
+        "symbol": "LCBF",
+        "price": 5.5,
+        "changePercentage": 10
       }
     ]
   },
