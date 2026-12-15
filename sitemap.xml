@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-15T16:02:33.879Z</lastmod>
+    <lastmod>2026-12-15T16:20:25.942Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-hasaranga-signs-with-quetta-gladiators-for-maiden-psl-stint-pathiran.html</loc>
+    <lastmod>2026-12-15T16:19:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/srilankan-airlines-rs-528-billion-losses-weigh-on-treasury-as-carrier-unveils-re.html</loc>
