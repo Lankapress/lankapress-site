@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T15:20:08.239Z",
+  "updatedAt": "2026-12-15T15:25:51.896Z",
   "articles": [
     {
       "title": "Congress MP, BJP ally from TN protest against Sri Lanka President as Republic Day chief guest - India Today",
@@ -332,18 +332,18 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Started and stalled: Projects that go nowhere at a cost of billions - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVRybTBPNzMwNkM5U2JlUmxReGlwV0RpdF93NVl2OENnUU12OHJJaWxEblJEUDVfeVI4WWw2NmlUclc2aGtiOWZrc19jU18wejRyYkFCdUJyMnp4aVdlUGpfbFB0MXZKU0lMUkZaNkdYLXFzeE1kMk9MOEhWYlNoLXA1VVJ3R1ZhWEpnU3ZhVnc1WVl0YlNaYjB2X1ZkM0hPcDVqbmIwRXlSZEpCZC1tekNqNnk3djFp?oc=5",
-      "summary": "Latest report from Sunday Times.",
-      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
+      "title": "SLC scrap NSL for good - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRlRXei1tc2hZUi14Rm54c21oQ3ZMdDZnQWJwQWhoejN5MGJXZ3B0SEpZdnhzeFd0eFdGZkZwVnRiQXE5aDdNWUVMOEIyeTRVb2ktcFc0cTB6Y2lIZGtSa0psNHBzdGhsWVA3amFObW9yTElUM0VQb18zclpYRGdfMQ?oc=5",
+      "summary": "SLC scrap NSL for good & & The Sunday Times, Sri Lanka",
+      "date": "Sun, 13 Dec 2026 02:22:47 GMT",
       "image": "",
       "source": "sundaytimes.lk",
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
     },
     {
-      "title": "Army to the rescue in landslide-hit village - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOOXM4eHB3aHBqaEJWVXZ4cEpEUkFMbFBjTjEybF83WGZWcjVMX0JPNTR3YWFTY0F1YXI4bmZzMXg1MU1Vb3JUUzI5QjhjcU16MzBfMWNLQXpIWXBTZ0R2WmZuekZIVVVVUnNxWUtfaVRlbHpKQWZ2VUJsWktuZXpDdnRYQUVrZ3RRSmdDbTBncTZOcGxTUFNLTlpn?oc=5",
+      "title": "Started and stalled: Projects that go nowhere at a cost of billions - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQRVRybTBPNzMwNkM5U2JlUmxReGlwV0RpdF93NVl2OENnUU12OHJJaWxEblJEUDVfeVI4WWw2NmlUclc2aGtiOWZrc19jU18wejRyYkFCdUJyMnp4aVdlUGpfbFB0MXZKU0lMUkZaNkdYLXFzeE1kMk9MOEhWYlNoLXA1VVJ3R1ZhWEpnU3ZhVnc1WVl0YlNaYjB2X1ZkM0hPcDVqbmIwRXlSZEpCZC1tekNqNnk3djFp?oc=5",
       "summary": "Latest report from Sunday Times.",
       "date": "Sun, 13 Dec 2026 02:14:46 GMT",
       "image": "",
@@ -389,6 +389,16 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1bd/live/c2a01060-f809-11f1-906d-7944bd3fb881.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Gaza’s conjoined newborn twins need urgent evacuation",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/gazas-conjoined-newborn-twins-need-urgent-evacuation?traffic_source=rss",
+      "summary": "Newborn conjoined twins in Gaza need urgent evacuation for complex surgery unavailable in the territory.",
+      "date": "Tue, 15 Dec 2026 15:02:43 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -459,16 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/252a/live/9dd78ac0-f88a-11f1-8c6e-a14b8e065084.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/15/brazil-indigenous-chief-and-guardian-of-the-amazon-dies?traffic_source=rss",
-      "summary": "Brazil Indigenous chief and ‘Guardian of the Amazon’ dies",
-      "date": "Tue, 15 Dec 2026 13:59:00 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
