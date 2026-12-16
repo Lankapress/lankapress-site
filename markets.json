@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-16T07:51:57.380Z",
+  "updatedAt": "2026-12-16T08:09:23.493Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20993.84,
-      "change": 2.07,
-      "percentage": 0.009861007432912993
+      "value": 20997.24,
+      "change": 5.47,
+      "percentage": 0.026057831235765255
     },
     "snp": {
-      "value": 6066.07,
-      "change": -0.74,
-      "percentage": -0.012197514014778772
+      "value": 6065.81,
+      "change": -1,
+      "percentage": -0.01648312704699834
     },
-    "turnover": 1790372935.9,
-    "shareVolume": 48100063,
+    "turnover": 1840749358.45,
+    "shareVolume": 50313501,
     "topGainers": [
       {
         "symbol": "MDL",
-        "price": 25.7,
-        "changePercentage": 11.255411255411255
+        "price": 25.6,
+        "changePercentage": 10.822510822510823
       },
       {
         "symbol": "BERU",
