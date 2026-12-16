@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-16T16:30:06.473Z</lastmod>
+    <lastmod>2026-12-16T16:54:29.984Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/india-level-odi-series-with-96-run-victory-over-sri-lanka-in-bengaluru.html</loc>
+    <lastmod>2026-12-16T16:54:06.947Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/three-workers-rescued-after-wind-turbine-collapses-in.html</loc>
