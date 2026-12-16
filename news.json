@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-16T21:31:43.857Z",
+  "updatedAt": "2026-12-16T22:28:37.168Z",
   "articles": [
+    {
+      "title": "Sri Lanka Showcases its MICE Tourism Potential at Meet Global MICE Congress 2026 in Moscow - Island.lk",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRy1JM3hUMWtleVNqVzFFMkd3bTMzbmowQmVQQUVsTjBHd3FMRlIybkRQZ045THFIVFlfWlQ4T25RS2p0VXFIX3JZQlYwcmk0YU52WkNMWVlzY3lSVnlENU82UUxRRkg1Z0hGbTZDU2tQNTVselpaRkRSbGNtWjRCYjhLaXVkMTlmY1Nfd0pEaDl5N1NRU3QwMWctTkdnbXV0MldDcVZuQ0REakZ5eEE?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Wed, 16 Dec 2026 21:00:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rohit Sharma’s 179 helps India beat Sri Lanka by 96 runs to level ODI series - San Francisco Chronicle",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOYlpYVjNxR0g0bDh5WlIzMkFRc1RsaU5SQUwtbm96UktsRWZQdnotdzlDeHhOXzg4RndHWlNKTVphMjRNQXFydVRRWXdXbVByVDg0ZWk4ZU5VdWxWWDdqOG9QUWtUeUVTSlVfQ0tndFBaWFBldnltRVpnZkVJSVg0UkxQcTRqMUtJbDQzMDEzRkdDU3Q0bDJpekZSTXg5N2h3?oc=5",
@@ -19,16 +29,6 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261217_020153_Gallery.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "US Hamilton Reserve Bank claims US$ 370 Mn from Sri Lanka - Ceylon Daily News",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNUIzVXh1V2RuRTRyZUpuRFZCVFVvTk5WNHZmZ25mTERnTGtOWUFvNXZDdDI3VFRZalU3V1czRzdHalN5TG4xTERsQlFXOXJleEc3NlpUU1B5aEdvZllLZmlkcXFReTBkZ1V3NFRqTlJqdWZEV2MzRUxReE9pbjlnRTVfVWpXZloxWml5SUw0UmtwcWdqUkhGMmlzbTNOeDU3WGxVUTJB?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Wed, 16 Dec 2026 19:54:49 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -72,10 +72,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka Crypto Rules Coming by Mid-2027, Tokenized Stocks First - Cryptonews.net",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1lZVFYUm5wbnZtVmJydnJEVWdEREdYY25OX3dlRUttWndfRHhFVE1iN19UbldJRy0tVjQ1Y184Tm0zV1I3Q19lZEpyRjFKeXdCTTgybGJB?oc=5",
+      "title": "'Top order needs to bat longer': Kusal Mendis reflects on Sri Lanka's batting collapse after Bengaluru ODI defeat - ANI News",
+      "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOTmwxVkFMMDFqWjNUQXc5aERwTlFoTTlxbm5kRVJGUmJmYWYtemRrSERJMVhGenR2d1pPeWxONmE0QjB2b1R2bGdlR0hfYWFTVm9xdlZQbzhZTDFQMU8wQnZqeWktWVg3cVo4ZHhYaXlwaFBDc1lXNkhNdy10djdkWTJFcjhhQUYyaXVFSU1WUlNUY1Y4YWxaTzUwYS11OEZTTkpmSVNwczFkaEdLSEhUNHpmMTAyUGFvRGRKOFhhdHh6SlYwam9WRzZiLWRVcS0xY0RCczlXb0RUSWo4RU91TmN2N3hvbFprZTNOd0lXOGhhZXBCZ2dMa3ZCZw?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Wed, 16 Dec 2026 18:54:15 GMT",
+      "date": "Wed, 16 Dec 2026 19:00:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -302,13 +302,73 @@
       "category": "sri-lanka"
     },
     {
-      "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
+      "title": "Latvian security guard jailed for spying for Russia",
+      "link": "https://www.bbc.co.uk/news/articles/cmg46747990qo?at_medium=RSS&at_campaign=rss",
+      "summary": "Igors Andrejevs is jailed for eight years for gathering information on Ukraine supporters and border defences.",
+      "date": "Wed, 16 Dec 2026 22:15:30 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5278/live/b9e8a270-f98a-11f1-b462-6bbda1ac84cb.png",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Australian cyber-attacks: Labor tells Australians to ‘shop normally’ and says it is not urging UK-style stockpile of food and esssentials",
+      "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
+      "summary": "A wave of cyber-attacks has targeted more than 30 Australian organisations, government departments and agencies in recent weeks Parliamentary inquiry weighing up Australia’s preparedness in face of crises Li...",
+      "date": "Wed, 16 Dec 2026 22:04:16 GMT",
+      "image": "https://i.guim.co.uk/img/media/0660632697ba201a27cafc7d122c67d016cce957/538_0_6073_4861/master/6073.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dbfe2cd899d17879c01654a2c057ad09",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
+      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the ...",
+      "date": "Wed, 16 Dec 2026 21:51:57 GMT",
+      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7dca20b90666623014f52b101aa73ebb",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "US Supreme Court to review E Jean Carroll judgement against Trump",
       "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
       "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-      "date": "Wed, 16 Dec 2026 21:25:11 GMT",
+      "date": "Wed, 16 Dec 2026 21:50:42 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f3c/live/131b85e0-f965-11f1-86f1-6bc2a33d8627.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Google agrees to $1bn settlement over AI use in schools",
+      "link": "https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss",
+      "summary": "US regulator hails deal as a victory for parental control over how children interact with new technologies.",
+      "date": "Wed, 16 Dec 2026 21:48:39 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "UN faces leadership vacuum as security council deadlock exposes divisions",
+      "link": "https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures",
+      "summary": "Failure to agree on secretary general will probably mean caretaker appointed for only second time in history The UN will probably be forced to appoint an interim caretaker secretary general for the first tim...",
+      "date": "Wed, 16 Dec 2026 21:41:46 GMT",
+      "image": "https://i.guim.co.uk/img/media/e1c5efa5524bab53adc6e4c0a33d79530291308b/0_0_2313_1850/master/2313.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=86f9ccfcd86c6f6e56eb550eb0e89226",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault",
+      "link": "https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas",
+      "summary": "Wilber Rafael Garces Perez, 28, is charged with simple assault on a federal officer during a traffic stop and shooting A Venezuelan delivery driver who was shot in his car by a US Immigration and Customs Enf...",
+      "date": "Wed, 16 Dec 2026 21:33:08 GMT",
+      "image": "https://i.guim.co.uk/img/media/0d947182d1cb5fa75cd26114a209e4a57cfbabc1/1032_684_4146_3316/master/4146.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3ed3e695cf456eb99e2c5ddbbdd927ed",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
@@ -342,16 +402,6 @@
       "category": "international"
     },
     {
-      "title": "US justice department accuses major banks of ‘debanking’ Trump and businesses aligned with president – live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "summary": "US prosecutor Jeanine Pirro claims Trump and his related businesses were denied banking due to ‘lawful beliefs, lawful speech,’ and ‘lawful associations’ Sign up for the Breaking News US email Also from the ...",
-      "date": "Wed, 16 Dec 2026 20:57:44 GMT",
-      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7dca20b90666623014f52b101aa73ebb",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Israel world’s second-worst jailer of journalists in 2026, CPJ says",
       "link": "https://www.aljazeera.com/news/2026/12/16/israel-worlds-second-worst-jailer-of-journalists-in-2026-cpj-says?traffic_source=rss",
       "summary": "Committee to Protect Journalist says 37 journalists, all of them Palestinians, were in Israeli custody in 2026.",
@@ -369,56 +419,6 @@
       "image": "https://i.guim.co.uk/img/media/de93b78dcfb8e15a2ad2cbee5df1b816711bba86/1194_0_6201_4961/master/6201.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50152c74bfe52d3aae9746e2544c3988",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-      "date": "Wed, 16 Dec 2026 20:46:34 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Alaska says no criminality in same-name US Senate race investigation",
-      "link": "https://www.aljazeera.com/news/2026/12/16/alaska-says-no-criminality-in-same-name-us-senate-race-investigation?traffic_source=rss",
-      "summary": "Critics accuse Democrats of recruiting candidate with same name as Republican; officials say no evidence laws broken.",
-      "date": "Wed, 16 Dec 2026 20:35:55 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Sebastian Stan to star in Volodymyr Zelenskyy biopic",
-      "link": "https://www.theguardian.com/film/2026/dec/16/sebastian-stan-volodymyr-zelenskyy-biopic",
-      "summary": "Actor will reunite with I, Tonya director Craig Gillespie for fourth time to portray Ukrainian president Volodymyr Zelenskyy is getting the Hollywood biopic treatment, with Sebastian Stan will star in an upc...",
-      "date": "Wed, 16 Dec 2026 20:21:28 GMT",
-      "image": "https://i.guim.co.uk/img/media/e86add1a22f807700a59f3f2d15beea5bdf12eb0/0_0_1500_1200/master/1500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e73315c46c6d84623ecc04aab6fa4795",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Israel ‘inadvertently’ kills four UN peacekeepers in strike in southern Syria",
-      "link": "https://www.theguardian.com/world/2026/dec/16/israel-kills-two-un-peacekeepers-southern-syria",
-      "summary": "New Israeli PM orders investigation as Syrian government condemns ‘blatant attack’ on UN site The Israeli military has killed four Nepalese peacekeepers and wounded 10 other UN staff after it “inadvertently”...",
-      "date": "Wed, 16 Dec 2026 20:19:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/186a6d99225e05ef302212335d6f963b5290187c/150_0_5144_4115/master/5144.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a4558526fb536b89f1b2de6bbbaeb29e",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Israeli strike kills four UN peacekeepers in Syria: What we know",
-      "link": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
-      "summary": "The deadly strike comes ahead of a UN Security Council vote on UNDOF’s mandate and poses a test for Israel’s government.",
-      "date": "Wed, 16 Dec 2026 20:08:52 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
