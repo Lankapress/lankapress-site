@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-16T07:25:09.894Z",
+  "updatedAt": "2026-12-16T07:41:58.828Z",
   "articles": [
+    {
+      "title": "BizWatch Introduces Sri Lanka’s First ‘Talking Biz Magazine’ Concept to Transform Business Storytelling - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mNzhhdmFPZFB6aDBQcjJkUmlxb2FaR0t5MEstamliWll2czNBU0NmMjFUYXA5ZDhGZ1NN?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Wed, 16 Dec 2026 07:33:18 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Advisory issued for severe lightning - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOWTJVejhEdU9LWnNFbk1ZSW1hNlhYRkVNU181cC1vaWxWQVFxZFNKcEVES1F1cml2MlhqTXVaQXhmN1ZnT2RR?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Wed, 16 Dec 2026 07:24:07 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
     {
       "title": "Why Matheesha Pathirana will receive only INR 18 crore despite record INR 28 crore IPL deal",
       "link": "https://www.newswire.lk/2026/12/16/why-matheesha-pathirana-will-receive-only-inr-18-crore-despite-record-inr-28-crore-ipl-deal/",
@@ -9,16 +29,6 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261216_125214_X.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "IPL 2027 Auction: Sri Lanka's Matheesha Pathirana Becomes Most Expensive Player in IPL History; Sold To MI For Rs 28 Crore - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zUXhHcG03VlNucVUzWnZZaW83eURNQ2VuWVVSeVNHajdMblpfWC1iNEQ3MXBLeGFkS19KeHF0TWRRLTBrYm1qRjdneUxsX2U2M0I4?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Wed, 16 Dec 2026 07:19:48 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -112,16 +122,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka Loses Sovereign Bond Case, Hamilton Reserve Bank Claims $370Mn - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb01aWFMwcUlkNDRDWUFwRkdhNlFPY24tTDVJMmZ3REptQi1lck4wWXg2aGlQWUFzN1pYY1h4bnhlVmFZWlcxS0FDWkMxZkdvb3gxTmhGa1UtYlZqOHAyTzIwaGFvNE1zT2J4T2FuUDZ3dWpWaXVfV1ROLWVBY25tNW9UWkJwa2E3SFhpcWRwMGliQlZ6Y1Rqb2ZNbTlCMFRCaEFTVVU1VQ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Wed, 16 Dec 2026 04:02:21 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Lagos holds pet carnival in bid for Guinness World Record",
       "link": "http://island.lk/lagos-holds-pet-carnival-in-bid-for-guinness-world-record/",
       "summary": "Nigerians paraded dogs, cats, birds, horses and even snakes at a festival celebrating their love for animals, while attempting to set a Guinness World Record for Africa’s largest gathering of pets. The annua...",
@@ -152,6 +152,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "HumanOS – People, The Core Operating System",
+      "link": "https://economynext.com/humanos-people-the-core-operating-system-293164/",
+      "summary": "The role of HR is being reshaped by changing workforce expectations, evolving business needs and rapid advances in technology. For organisations, the opportunity is not simply to digitalise HR, but to rethin...",
+      "date": "Wed, 16 Dec 2026 02:06:17 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
       "title": "NPP urged to safeguard Israeli job opportunities and engage new govt.",
       "link": "http://island.lk/npp-urged-to-safeguard-israeli-job-opportunities-and-engage-new-govt/",
       "summary": "By Shamindra Ferdinando Head of Israeli approved business venture the Construction and Skills Training International Bureau (CSTI Bureau Pvt. Ltd.,) Saman Priyantha Wijewickrema says a cohesive strategy is n...",
@@ -172,13 +182,43 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka Opposition MP Granted Bail in Airbus Case, But Remains in Prison - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFNkc1d3UTF3ajdxUGtGZXl3YXFQYUpneVlpUVlKR29WQ25zV09fR2x3ODNnRDJEVUdzLU5qaHNsM1NOMXY4NXlXcTJ0a0ZnMFdQUmx4Y2ZQeDZsX0o4dXpsLThUV01FdS1xcnJ1UVBaWG94czBJM2xJRHpES3laSmlucWwwOUZJaXk0Zlh1WVZ5YXFfeWZfbFlKWmRfMjJ0VVl0VEhicEZoUGM?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Tue, 15 Dec 2026 14:36:20 GMT",
+      "title": "Sri Lanka to revise state land lease, grant rules to cut delays to speed up investments",
+      "link": "https://economynext.com/sri-lanka-to-revise-state-land-lease-grant-rules-to-cut-delays-to-speed-up-investments-293085/",
+      "summary": "ECONOMYNEXT – Sri Lanka’s Cabinet of Ministers has approved plans to update rules on long-term state land leases and middle-class land grants, aiming to speed up processes and attract investors, a cabinet do...",
+      "date": "Tue, 15 Dec 2026 14:13:41 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka cabinet approves $98mn ADB loan for digital economy",
+      "link": "https://economynext.com/sri-lanka-cabinet-approves-98mn-adb-loan-for-digital-economy-293079/",
+      "summary": "ECONOMYNEXT – Sri Lanka’s Cabinet of Ministers approved a US$98 million loan agreement with the Asian Development Bank (ADB) to fund the Digital Economic Development Program, the Cabinet Spokesman said. The ...",
+      "date": "Tue, 15 Dec 2026 14:09:56 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka 2026 Q3 GDP growth slows to 3-yr low of 2.6-pct",
+      "link": "https://economynext.com/sri-lanka-2026-q3-gdp-growth-slows-to-3-yr-low-of-2-6-pct-293093/",
+      "summary": "ECONOMYNEXT – Sri Lanka’s Gross Domestic Product (GDP) growth slowed to a three-year low of 2.6 percent in the third quarter of 2026 compared to 5.3 percent the same period a year earlier and 4.2 percent in ...",
+      "date": "Tue, 15 Dec 2026 14:03:04 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka awards expressway lighting contracts to DIMO",
+      "link": "https://economynext.com/sri-lanka-awards-expressway-lighting-contracts-to-dimo-293081/",
+      "summary": "ECONOMYNEXT – Sri Lanka’s Cabinet of Ministers has approved awarding two contract packages to Diesel and Motor Engineering PLC (DIMO) to restore and upgrade road lighting on the Colombo-Katunayake Expressway...",
+      "date": "Tue, 15 Dec 2026 13:40:10 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -209,46 +249,6 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "MP Namal Rajapaksa granted bail in Airbus aircraft case - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oNDd0b1hSRVNIY0FjclVZWWY2eEEyT3dIN2YwQTgyb1R5bVFVUU5SNkpRMy05ZElCNVNKenVMdHg5VjhQRWww?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Tue, 15 Dec 2026 09:10:02 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Parliament Passes Budget for 2027 Third Reading - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmZUMVVhT0k3SmtOYTlEbDcyemZ6M29VUFZpVVVQR1pPVHROZWNrVkZhcEdubTFnZ2tOMDVEbTd5Q1FBZkNYbEZHNlYwWm91UHJxbG5FcGdJM2FBLTJrTkU4NmRRWDRHOEdqSzZ0QTFPQURzMVMxNzE1clloek1jQkpGS0tUN3hBRU9YbXlPb3FIcHhT?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 14 Dec 2026 13:47:27 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Stocks Close Marginally Up - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oMUFiNjgwUHZoUkhRYi14eDVmSXdFUHgxbHV6Mlp6TGYzVjNWc01DcS1mMjdZeG1WdEpSWUNXOHQ2d0gtZDFVX3BsMDNFOXhqRkJieGJodGVRNlhOS0RubncyZFp4YVJOVDFSS3d3UXBvSDBRYW0tbw?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 14 Dec 2026 13:47:24 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Individual Income Tax Payers Filing On Time Rise Sharply: Deputy Minister - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVRDSlNqSE81ckxBR01GQkxidkwxV2xnZWVtOTFubzJQNnhPYXNwTVhaQ2dXbnc5NTRVX0V5a2VfRGdtNEJ0dFdCNGstWFNySGpvUXhCQUZWNzltX0ZFaW9EVnp0RXNsZjhmOHF2b1dqWElVLWxKRjN3Y093ZTNFajhDbzRENzRGSXBDWFlXTkNOYTNOeUxJQWg2WW1HTUt0dlc0eVdhbzJydWNzLVhqSzZRcU9tZw?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 14 Dec 2026 07:56:08 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -302,13 +302,23 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Should AI be shaped by faith?",
-      "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-      "summary": "Should AI be shaped by faith?",
-      "date": "Wed, 16 Dec 2026 07:12:22 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
+      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
+      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout:...",
+      "date": "Wed, 16 Dec 2026 07:24:19 GMT",
+      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=75bb73f363fd9cb78a3ba7267f4cf54d",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Burnham unsure if UK should rejoin EU given unpredictable change in Europe",
+      "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "summary": "Prime minister says Europe could look very different by end of 2027 after several ‘big elections’ take place Andy Burnham has admitted for the first time that he is unsure if the UK should rejoin the EU, say...",
+      "date": "Wed, 16 Dec 2026 07:12:46 GMT",
+      "image": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=21f0defffa756345b159c9e6b549bc33",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
@@ -342,16 +352,6 @@
       "category": "international"
     },
     {
-      "title": "MPs ‘deeply disturbed’ UK’s has no plan for food supply disruptions",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-      "summary": "Warning comes as climate breakdown and cyber-attacks pose serious and growing risks to food security MPs say they are “deeply disturbed” to learn the UK government has no plan to deal with severe disruptions...",
-      "date": "Wed, 16 Dec 2026 07:00:31 GMT",
-      "image": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18a8845e9288a590dbf588dbfdea1861",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "India coal mine blast death toll rises to 18",
       "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
       "summary": "Rescue efforts have been slowed by toxic gases, heat and debris, as hope fades for survivors.",
@@ -359,16 +359,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Woolworths says online shopping won’t return until 2027 after cyber-attacks",
-      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "summary": "In a statement to the ASX, the supermarket giant says customers won’t be able to order online until next year and suggests DoorDash as alternative Australia cyber-attacks: what we know so far Reader callout:...",
-      "date": "Wed, 16 Dec 2026 06:41:19 GMT",
-      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=75bb73f363fd9cb78a3ba7267f4cf54d",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
@@ -409,6 +399,16 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c68/live/891c5390-f8da-11f1-8709-8773894d26e4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Death toll from India’s mine blast rises to at least 18",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "summary": "Rescuers have retrieved another seven bodies from a mine in India where the death toll from an explosion has killed 18.",
+      "date": "Wed, 16 Dec 2026 05:52:18 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {

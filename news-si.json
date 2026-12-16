@@ -1,6 +1,28 @@
 {
-  "updatedAt": "2026-12-16T07:25:09.894Z",
+  "updatedAt": "2026-12-16T07:41:58.828Z",
   "articles": [
+    {
+      "title": "BizWatch ව්‍යාපාර කතන්දර කීමේ පරිවර්තනය සඳහා ශ්‍රී ලංකාවේ ප්‍රථම ‘Talking Biz Magazine’ සංකල්පය හඳුන්වා දෙයි - Howl.Link",
+      "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1mNzhhdmFPZFB6aDBQcjJkUmlxb2FaR0t5MEstamliWll2czNBU0NmMjFUYXA5ZDhGZ1NN?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Wed, 16 Dec 2026 07:33:18 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "cc87802b3e5c3178"
+    },
+    {
+      "title": "ප්‍රබල අකුණු සඳහා උපදෙස් නිකුත් කෙරේ - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBOWTJVejhEdU9LWnNFbk1ZSW1hNlhYRkVNU181cC1vaWxWQVFxZFNKcEVES1F1cml2MlhqTXVaQXhmN1ZnT2RR?oc=5",
+      "summary": "නවතම වාර්තාව අද දෙරණ.",
+      "date": "Wed, 16 Dec 2026 07:24:07 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "ebeb33c6b7204526"
+    },
     {
       "title": "ඉන්දීය රුපියල් කෝටි 28ක වාර්තාගත IPL ගනුදෙනුව තිබියදීත් මතීෂ පතිරණට ඉන්දීය රුපියල් කෝටි 18ක් පමණක් ලැබෙන්නේ ඇයි?",
       "link": "https://www.newswire.lk/2026/12/16/why-matheesha-pathirana-will-receive-only-inr-18-crore-despite-record-inr-28-crore-ipl-deal/",
@@ -11,17 +33,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "87a76e04d54aa319"
-    },
-    {
-      "title": "IPL 2027 වෙන්දේසිය: ශ්‍රී ලංකාවේ මතීෂ පතිරණ IPL ඉතිහාසයේ මිල අධිකම ක්‍රීඩකයා වෙයි; රුපියල් කෝටි 28 කට MI වෙත විකුණන ලදී - شبكة تواصل الإخبارية",
-      "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE0zUXhHcG03VlNucVUzWnZZaW83eURNQ2VuWVVSeVNHajdMblpfWC1iNEQ3MXBLeGFkS19KeHF0TWRRLTBrYm1qRjdneUxsX2U2M0I4?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 16 Dec 2026 07:19:48 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "9d528fe42559a737"
     },
     {
       "title": "මීගලෑව ප්‍රදේශයේ දැඩි අවදානම් සහිත වන අලි තිදෙනෙකු ආරක්ෂා කිරීම පිළිබඳව ‘හස්ති සේනා’ මෙහෙයුම අවධානය යොමු කරයි",
@@ -123,17 +134,6 @@
       "_hash": "da29d21dbdb18c1b"
     },
     {
-      "title": "ශ්‍රී ලංකාවට ස්වෛරී බැඳුම්කර නඩුව අහිමි වෙයි, හැමිල්ටන් රිසර්ව් බැංකුව ඩොලර් මිලියන 370ක් හිමිකම් කියයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb01aWFMwcUlkNDRDWUFwRkdhNlFPY24tTDVJMmZ3REptQi1lck4wWXg2aGlQWUFzN1pYY1h4bnhlVmFZWlcxS0FDWkMxZkdvb3gxTmhGa1UtYlZqOHAyTzIwaGFvNE1zT2J4T2FuUDZ3dWpWaXVfV1ROLWVBY25tNW9UWkJwa2E3SFhpcWRwMGliQlZ6Y1Rqb2ZNbTlCMFRCaEFTVVU1VQ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 16 Dec 2026 04:02:21 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "9e0224d6feea7802"
-    },
-    {
       "title": "ලාගෝස් ගිනස් ලෝක වාර්තාවට ලංසුව සුරතල් සැණකෙළියක් පවත්වයි",
       "link": "http://island.lk/lagos-holds-pet-carnival-in-bid-for-guinness-world-record/",
       "summary": "නයිජීරියානුවන් බල්ලන්, බළලුන්, කුරුල්ලන්, අශ්වයන් සහ සර්පයන් පවා උත්සවයකදී සතුන්ට ඇති ආදරය සමරමින්, අප්‍රිකාවේ විශාලතම සුරතල් සතුන් රැස් කිරීම සඳහා ගිනස් ලෝක වාර්තාවක් තැබීමට උත්සාහ කළහ. වාර්ෂිකව...",
@@ -167,6 +167,17 @@
       "_hash": "fcbe0dc0af0130aa"
     },
     {
+      "title": "HumanOS – මිනිසුන්, මූලික මෙහෙයුම් පද්ධතිය",
+      "link": "https://economynext.com/humanos-people-the-core-operating-system-293164/",
+      "summary": "ශ්‍රම බලකායේ අපේක්ෂාවන් වෙනස් කිරීම, ව්‍යාපාරික අවශ්‍යතා පරිණාමය කිරීම සහ තාක්‍ෂණයේ වේගවත් දියුණුව මගින් HR හි කාර්යභාරය නැවත සකස් වෙමින් පවතී. සංවිධාන සඳහා, අවස්ථාව හුදෙක් මානව සම්පත් ඩිජිටල්කරණය කිරීම නොව, නැවත නැවත සකස් කිරීම ...",
+      "date": "Wed, 16 Dec 2026 02:06:17 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "8fb7bc8e49d212b6"
+    },
+    {
       "title": "ඊශ්‍රායල රැකියා අවස්ථා ආරක්ෂා කරගනිමින් නව රජය සමඟ කටයුතු කරන ලෙස NPP එකට බලපෑම්",
       "link": "http://island.lk/npp-urged-to-safeguard-israeli-job-opportunities-and-engage-new-govt/",
       "summary": "ශමින්ද්‍ර ප්‍රනාන්දු විසිනි. ඊශ්‍රායලයේ අනුමැතිය ලත් 'Construction and Skills Training International Bureau' (CSTI Bureau Pvt. Ltd.) ව්‍යාපාරික ආයතනයේ ප්‍රධානී සමන් ප්‍රියන්ත විජේවික්‍රම පවසන්නේ, ස්ථාවර සහ එකඟතාවයකින් යුත් උපායමාර්ගයක් අත්‍යවශ්‍ය බවයි...",
@@ -189,15 +200,48 @@
       "_hash": "393e0195a36881a2"
     },
     {
-      "title": "ශ්‍රී ලංකා විපක්ෂ මන්ත්‍රී එයාර්බස් නඩුවේදී ඇප ලබා දී ඇත, නමුත් බන්ධනාගාරයේ - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcFNkc1d3UTF3ajdxUGtGZXl3YXFQYUpneVlpUVlKR29WQ25zV09fR2x3ODNnRDJEVUdzLU5qaHNsM1NOMXY4NXlXcTJ0a0ZnMFdQUmx4Y2ZQeDZsX0o4dXpsLThUV01FdS1xcnJ1UVBaWG94czBJM2xJRHpES3laSmlucWwwOUZJaXk0Zlh1WVZ5YXFfeWZfbFlKWmRfMjJ0VVl0VEhicEZoUGM?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 15 Dec 2026 14:36:20 GMT",
+      "title": "ශ්‍රී ලංකාව රජයේ ඉඩම් බදු ප්‍රතිශෝධනය කිරීමට, ආයෝජන වේගවත් කිරීම සඳහා ප්‍රමාදයන් කපා හැරීමට නීති රීති ප්‍රදානය කිරීමට",
+      "link": "https://economynext.com/sri-lanka-to-revise-state-land-lease-grant-rules-to-cut-delays-to-speed-up-investments-293085/",
+      "summary": "ECONOMYNEXT - ක්‍රියාවලීන් වේගවත් කිරීම සහ ආයෝජකයින් ආකර්ශනය කර ගැනීම ඉලක්ක කර ගනිමින් දීර්ඝ කාලීන රාජ්‍ය ඉඩම් බදු සහ මධ්‍යම පාන්තික ඉඩම් ප්‍රදාන පිළිබඳ නීති රීති යාවත්කාලීන කිරීමට ශ්‍රී ලංකාවේ අමාත්‍ය මණ්ඩලය විසින් සැලසුම් අනුමත කර ඇත.",
+      "date": "Tue, 15 Dec 2026 14:13:41 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
-      "_hash": "a09bb2c722e07ac5"
+      "_hash": "42b3dbc2c6cb57b2"
+    },
+    {
+      "title": "ඩිජිටල් ආර්ථිකය සඳහා ඩොලර් මිලියන 98 ක ADB ණයක් ලබා දීමට ශ්‍රී ලංකා කැබිනට් අනුමැතිය",
+      "link": "https://economynext.com/sri-lanka-cabinet-approves-98mn-adb-loan-for-digital-economy-293079/",
+      "summary": "ECONOMYNEXT - ඩිජිටල් ආර්ථික සංවර්ධන වැඩසටහන සඳහා අරමුදල් සැපයීම සඳහා ආසියානු සංවර්ධන බැංකුව (ADB) සමඟ ඇමරිකානු ඩොලර් මිලියන 98 ක ණය ගිවිසුමක් ශ්‍රී ලංකාවේ අමාත්‍ය මණ්ඩලය විසින් අනුමත කරන ලද බව කැබිනට් ප්‍රකාශක පැවසීය. මෙම ...",
+      "date": "Tue, 15 Dec 2026 14:09:56 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "07d8706605dceed7"
+    },
+    {
+      "title": "ශ්‍රී ලංකා 2026 Q3 GDP වර්ධනය වසර 3 ක අවම අගයක් වන 2.6-pct දක්වා අඩු වේ",
+      "link": "https://economynext.com/sri-lanka-2026-q3-gdp-growth-slows-to-3-yr-low-of-2-6-pct-293093/",
+      "summary": "ECONOMYNEXT - ශ්‍රී ලංකාවේ දළ දේශීය නිෂ්පාදිතයේ (GDP) වර්ධනය 2026 තුන්වන කාර්තුවේ දී සියයට 2.6 ක වසර තුනක අවම අගයක් දක්වා අඩු වී ඇති අතර එය වසරකට පෙර එම කාලය තුළ සියයට 5.3 ක් සහ සියයට 4.2 ...",
+      "date": "Tue, 15 Dec 2026 14:03:04 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "8917e6887a1a7e54"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව අධිවේගී මාර්ග ආලෝකකරණ කොන්ත්‍රාත්තු ඩීමෝ වෙත පිරිනමයි",
+      "link": "https://economynext.com/sri-lanka-awards-expressway-lighting-contracts-to-dimo-293081/",
+      "summary": "ECONOMYNEXT - කොළඹ-කටුනායක අධිවේගී මාර්ගයේ මාර්ග ආලෝකකරණය යථා තත්ත්වයට පත් කිරීම සහ වැඩිදියුණු කිරීම සඳහා ඩීසල් සහ මෝටර් ඉංජිනේරු පීඑල්සී (ඩීමෝ) වෙත කොන්ත්‍රාත් පැකේජ දෙකක් ප්‍රදානය කිරීමට ශ්‍රී ලංකා අමාත්‍ය මණ්ඩලය අනුමැතිය ලබා දී ඇත.",
+      "date": "Tue, 15 Dec 2026 13:40:10 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "a1cfdd0183e0d369"
     },
     {
       "title": "ශ්‍රී ලංකන් ගුවන් සේවයෙන් වසර පහක ප්‍රතිසංස්කරණ වැඩපිළිවෙළ යටතේ නව ගුවන් මාර්ග සහ යාත්‍රා පුළුල් කිරීමට සැලසුම් - අද දෙරණ",
@@ -231,50 +275,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "19f495f478b2be86"
-    },
-    {
-      "title": "Airbus ගුවන් යානා නඩුවෙන් පාර්ලිමේන්තු මන්ත්‍රී නාමල් රාජපක්ෂට ඇප - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9oNDd0b1hSRVNIY0FjclVZWWY2eEEyT3dIN2YwQTgyb1R5bVFVUU5SNkpRMy05ZElCNVNKenVMdHg5VjhQRWww?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම පුවත.",
-      "date": "Tue, 15 Dec 2026 09:10:02 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "93e5aec594ee493e"
-    },
-    {
-      "title": "ශ්‍රී ලංකා පාර්ලිමේන්තුව විසින් 2027 අයවැය තෙවන වර කියවීම සම්මත කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYmZUMVVhT0k3SmtOYTlEbDcyemZ6M29VUFZpVVVQR1pPVHROZWNrVkZhcEdubTFnZ2tOMDVEbTd5Q1FBZkNYbEZHNlYwWm91UHJxbG5FcGdJM2FBLTJrTkU4NmRRWDRHOEdqSzZ0QTFPQURzMVMxNzE1clloek1jQkpGS0tUN3hBRU9YbXlPb3FIcHhT?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
-      "date": "Mon, 14 Dec 2026 13:47:27 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "6990f55b3377c17d"
-    },
-    {
-      "title": "ශ් රී ලංකා කොටස් වෙළඳපොළ සුළු වශයෙන් ඉහළ ගොස් වසා දමයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oMUFiNjgwUHZoUkhRYi14eDVmSXdFUHgxbHV6Mlp6TGYzVjNWc01DcS1mMjdZeG1WdEpSWUNXOHQ2d0gtZDFVX3BsMDNFOXhqRkJieGJodGVRNlhOS0RubncyZFp4YVJOVDFSS3d3UXBvSDBRYW0tbw?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Mon, 14 Dec 2026 13:47:24 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "087331fb80a1410c"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ තනි පුද්ගල ආදායම් බදු ගෙවන්නන් නියමිත වේලාවට ගොනු කිරීම තියුනු ලෙස ඉහළ යයි: නියෝජ්‍ය අමාත්‍ය - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWVRDSlNqSE81ckxBR01GQkxidkwxV2xnZWVtOTFubzJQNnhPYXNwTVhaQ2dXbnc5NTRVX0V5a2VfRGdtNEJ0dFdCNGstWFNySGpvUXhCQUZWNzltX0ZFaW9EVnp0RXNsZjhmOHF2b1dqWElVLWxKRjN3Y093ZTNFajhDbzRENzRGSXBDWFlXTkNOYTNOeUxJQWg2WW1HTUt0dlc0eVdhbzJydWNzLVhqSzZRcU9tZw?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Mon, 14 Dec 2026 07:56:08 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "e3713292d66a1af6"
     },
     {
       "title": "මුද්‍රිත සංස්කරණය - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
@@ -332,15 +332,26 @@
       "_hash": "fcba059383a5c08f"
     },
     {
-      "title": "AI ඇදහිල්ලෙන් හැඩගැසිය යුතුද?",
-      "link": "https://www.aljazeera.com/video/doha-debates/2026/12/16/should-ai-be-shaped-by-faith?traffic_source=rss",
-      "summary": "AI ඇදහිල්ලෙන් හැඩගැසිය යුතුද?",
-      "date": "Wed, 16 Dec 2026 07:12:22 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
+      "title": "Woolworths පවසන්නේ සයිබර් ප්‍රහාරවලින් පසු 2027 වන තෙක් අන්තර්ජාල සාප්පු සවාරි ආපසු නොඑන බවයි",
+      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
+      "summary": "ASX වෙත ප්‍රකාශයක් කරමින්, සුපිරි වෙළඳසැල් දැවැන්තයා පවසන්නේ පාරිභෝගිකයින්ට ලබන වසර දක්වා මාර්ගගතව ඇණවුම් කිරීමට නොහැකි වන අතර විකල්ප ඕස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර ලෙස DoorDash යෝජනා කරයි: අප මෙතෙක් දන්නා දේ Reader callout:...",
+      "date": "Wed, 16 Dec 2026 06:41:19 GMT",
+      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=75bb73f363fd9cb78a3ba7267f4cf54d",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "c391b180febcb507"
+      "_hash": "f4c719b32d19f7d8"
+    },
+    {
+      "title": "යුරෝපයේ අනපේක්ෂිත වෙනසක් හේතුවෙන් එක්සත් රාජධානිය නැවත යුරෝපා සංගමයට සම්බන්ධ විය යුතුදැයි බර්න්හැම්ට විශ්වාස නැත",
+      "link": "https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit",
+      "summary": "'විශාල මැතිවරණ' කිහිපයක් පැවැත්වීමෙන් පසු 2027 අවසානය වන විට යුරෝපය බෙහෙවින් වෙනස් විය හැකි බව අග්‍රාමාත්‍යවරයා පවසයි ඇන්ඩි බර්න්හැම් එක්සත් රාජධානිය නැවත යුරෝපා සංගමයට සම්බන්ධ විය යුතුදැයි තමාට විශ්වාස නැති බව ප්‍රථම වරට පිළිගෙන තිබේ.",
+      "date": "Wed, 16 Dec 2026 07:12:46 GMT",
+      "image": "https://i.guim.co.uk/img/media/bad66a75bc074a7c1fcf90ed9ec6b22133e86872/297_0_2914_2332/master/2914.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=21f0defffa756345b159c9e6b549bc33",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "e775a42cf771bf9f"
     },
     {
       "title": "ඉන්ධන හා බලශක්ති මිල ඉහළ යෑමේ පීඩනය නොතකා එක්සත් රාජධානියේ උද්ධමනය 3.6% ක මට්ටමක ස්ථාවරව පවතී",
@@ -376,17 +387,6 @@
       "_hash": "4908f4f77dad0d95"
     },
     {
-      "title": "පාර්ලිමේන්තු මන්ත්‍රීවරුන් 'දැඩි කැළඹීමට' එක්සත් රාජධානියේ ආහාර සැපයුම් කඩාකප්පල් කිරීම් සඳහා සැලැස්මක් නොමැත",
-      "link": "https://www.theguardian.com/environment/2026/dec/16/mp-deeply-disturbed-uk-no-plan-for-food-supply-disruptions",
-      "summary": "දේශගුණික බිඳවැටීම් සහ සයිබර් ප්‍රහාර හේතුවෙන් ආහාර සුරක්ෂිතතා මන්ත්‍රීවරුන්ට බරපතල සහ වැඩෙන අවදානම් මතුවන බැවින් අනතුරු ඇඟවීම පැමිණෙන්නේ දැඩි බාධා කිරීම් සමඟ කටයුතු කිරීමට එක්සත් රාජධානියේ රජයට කිසිදු සැලසුමක් නොමැති බව දැනගැනීමෙන් ඔවුන් “දැඩි කලබලයට පත්ව සිටින” බවයි.",
-      "date": "Wed, 16 Dec 2026 07:00:31 GMT",
-      "image": "https://i.guim.co.uk/img/media/6fe891da65afc988293acca601cda193a4f9e8ce/615_0_3744_2995/master/3744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=18a8845e9288a590dbf588dbfdea1861",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "e85daa4f797430cc"
-    },
-    {
       "title": "ඉන්දියාවේ ගල් අඟුරු පතලක පිපිරීමෙන් මියගිය සංඛ්‍යාව 18 දක්වා ඉහළට",
       "link": "https://www.aljazeera.com/news/2026/12/16/india-coal-mine-blast-death-toll-rises-to-18?traffic_source=rss",
       "summary": "දිවි ගලවා ගත් අය සඳහා බලාපොරොත්තු වියැකී යන බැවින්, විෂ වායු, තාපය සහ සුන්බුන් හේතුවෙන් මුදාගැනීමේ උත්සාහයන් මන්දගාමී වී ඇත.",
@@ -396,17 +396,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "a8cda886781a8d50"
-    },
-    {
-      "title": "Woolworths පවසන්නේ සයිබර් ප්‍රහාරවලින් පසු 2027 වන තෙක් අන්තර්ජාල සාප්පු සවාරි ආපසු නොඑන බවයි",
-      "link": "https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks",
-      "summary": "ASX වෙත ප්‍රකාශයක් කරමින්, සුපිරි වෙළඳසැල් දැවැන්තයා පවසන්නේ පාරිභෝගිකයින්ට ලබන වසර දක්වා මාර්ගගතව ඇණවුම් කිරීමට නොහැකි වන අතර විකල්ප ඕස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර ලෙස DoorDash යෝජනා කරයි: අප මෙතෙක් දන්නා දේ Reader callout:...",
-      "date": "Wed, 16 Dec 2026 06:41:19 GMT",
-      "image": "https://i.guim.co.uk/img/media/256c4dfcbe775b3d33b97e2f0120ad6bd311b898/361_0_5993_4796/master/5993.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=75bb73f363fd9cb78a3ba7267f4cf54d",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "f4c719b32d19f7d8"
     },
     {
       "title": "ඇල්බේනියානුවන් AI ආරක්ෂා කරන ලෙස ඉල්ලා සිටින බැවින් ඕස්ට්‍රේලියාව සයිබර් ප්‍රහාර රැල්ල විමර්ශනය කරයි",
@@ -451,6 +440,17 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "00342c98abe900a5"
+    },
+    {
+      "title": "ඉන්දියාවේ පතල් පිපිරීමෙන් මියගිය සංඛ්‍යාව අවම වශයෙන් 18 දක්වා ඉහළ යයි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/death-toll-from-indias-mine-blast-rises-to-at-least-18?traffic_source=rss",
+      "summary": "ඉන්දියාවේ පතලක සිදුවූ පිපිරීමකින් මියගිය සංඛ්‍යාව 18ක් වන අතර එහි තිබී තවත් මළ සිරුරු 7ක් බේරාගැනීමට සහන කණ්ඩායම් සමත්ව තිබේ.",
+      "date": "Wed, 16 Dec 2026 05:52:18 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "1633800d80216d15"
     },
     {
       "title": "ඩූම්ස්ඩේ සඳහා ඩූම්ස්ඩේ: විචාරකයින් මාර්වල්ගේ ඇවෙන්ජර්ස් නැවත එක්වීම",
