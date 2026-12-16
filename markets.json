@@ -1,28 +1,58 @@
 {
-  "updatedAt": "2026-12-16T03:36:09.145Z",
+  "updatedAt": "2026-12-16T04:39:08.753Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20991.77,
-      "change": 0,
-      "percentage": 0
+      "value": 21032.67,
+      "change": 40.9,
+      "percentage": 0.19483826280489924
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 6070.75,
+      "change": 3.94,
+      "percentage": 0.06494352056517345
+    },
+    "turnover": 167532185.4,
+    "shareVolume": 12141592,
+    "topGainers": [
+      {
+        "symbol": "MDL",
+        "price": 28,
+        "changePercentage": 21.21212121212121
+      },
+      {
+        "symbol": "CRL",
+        "price": 3.7,
+        "changePercentage": 8.823529411764707
+      },
+      {
+        "symbol": "LPRT",
+        "price": 654.75,
+        "changePercentage": 8.223140495867769
+      },
+      {
+        "symbol": "SHAW",
+        "price": 270,
+        "changePercentage": 6.930693069306931
+      },
+      {
+        "symbol": "UML",
+        "price": 22.8,
+        "changePercentage": 6.046511627906977
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "rates": {
-      "USD": 332.92,
-      "EUR": 357.53,
-      "GBP": 427.57,
-      "AUD": 214.7,
-      "CAD": 230.75,
-      "SGD": 256.11,
-      "INR": 3.61
+      "USD": 333.13,
+      "EUR": 357.91,
+      "GBP": 427.17,
+      "AUD": 213.87,
+      "CAD": 230.73,
+      "SGD": 256.02,
+      "INR": 3.62
     }
   }
 }
