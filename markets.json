@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-16T06:26:37.444Z",
+  "updatedAt": "2026-12-16T06:46:05.114Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 21034.83,
-      "change": 43.06,
-      "percentage": 0.20512800969141717
+      "value": 21013.53,
+      "change": 21.76,
+      "percentage": 0.10365967233825447
     },
     "snp": {
-      "value": 6073.95,
-      "change": 7.14,
-      "percentage": 0.11768952711556815
+      "value": 6065.39,
+      "change": -1.42,
+      "percentage": -0.023406040406737643
     },
-    "turnover": 506503233.85,
-    "shareVolume": 27939310,
+    "turnover": 1441232054.45,
+    "shareVolume": 41653498,
     "topGainers": [
       {
         "symbol": "ASPH",
@@ -22,23 +22,23 @@
       },
       {
         "symbol": "MDL",
-        "price": 26.9,
-        "changePercentage": 16.450216450216452
+        "price": 25.7,
+        "changePercentage": 11.255411255411255
       },
       {
         "symbol": "LGL.X0000",
-        "price": 35,
-        "changePercentage": 10.410094637223974
-      },
-      {
-        "symbol": "BERU",
-        "price": 2.3,
-        "changePercentage": 9.523809523809524
+        "price": 34.5,
+        "changePercentage": 8.832807570977918
       },
       {
         "symbol": "LPRT",
         "price": 653,
         "changePercentage": 7.933884297520661
+      },
+      {
+        "symbol": "NEH",
+        "price": 4800,
+        "changePercentage": 7.865168539325842
       }
     ]
   },
