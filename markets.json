@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-16T02:43:38.201Z",
+  "updatedAt": "2026-12-16T03:36:09.145Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Opening Auction Call",
     "aspi": {
       "value": 20991.77,
-      "change": 10.98,
-      "percentage": 0.052333587057494024
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 6066.81,
-      "change": -0.7,
-      "percentage": -0.01
-    },
-    "turnover": 1614289112.6,
-    "shareVolume": 91717256,
-    "topGainers": [
-      {
-        "symbol": "MDL",
-        "price": 23.1,
-        "changePercentage": 24.864864864864863
-      },
-      {
-        "symbol": "MULL",
-        "price": 5.8,
-        "changePercentage": 13.72549019607843
-      },
-      {
-        "symbol": "SEMB",
-        "price": 1,
-        "changePercentage": 11.11111111111111
-      },
-      {
-        "symbol": "RHL.X0000",
-        "price": 25.3,
-        "changePercentage": 10
-      },
-      {
-        "symbol": "LCBF",
-        "price": 5.5,
-        "changePercentage": 10
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
