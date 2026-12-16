@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-16T07:42:02.088Z",
+  "updatedAt": "2026-12-16T07:51:57.380Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20993.04,
-      "change": 1.27,
-      "percentage": 0.0060499900675359914
+      "value": 20993.84,
+      "change": 2.07,
+      "percentage": 0.009861007432912993
     },
     "snp": {
-      "value": 6067.3,
-      "change": 0.49,
-      "percentage": 0.008076732253029186
+      "value": 6066.07,
+      "change": -0.74,
+      "percentage": -0.012197514014778772
     },
-    "turnover": 1779551010.25,
-    "shareVolume": 47791733,
+    "turnover": 1790372935.9,
+    "shareVolume": 48100063,
     "topGainers": [
       {
         "symbol": "MDL",
@@ -26,6 +26,11 @@
         "changePercentage": 9.523809523809524
       },
       {
+        "symbol": "CRL",
+        "price": 3.7,
+        "changePercentage": 8.823529411764707
+      },
+      {
         "symbol": "LGL.X0000",
         "price": 34.4,
         "changePercentage": 8.517350157728707
@@ -34,11 +39,6 @@
         "symbol": "LPRT",
         "price": 653,
         "changePercentage": 7.933884297520661
-      },
-      {
-        "symbol": "NEH",
-        "price": 4800,
-        "changePercentage": 7.865168539325842
       }
     ]
   },
