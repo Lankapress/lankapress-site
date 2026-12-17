@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T07:52:24.586Z",
+  "updatedAt": "2026-12-17T08:43:56.181Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20903.41,
-      "change": -72.68,
-      "percentage": -0.3464897414151064
+      "value": 20912.22,
+      "change": -63.87,
+      "percentage": -0.30448954023366603
     },
     "snp": {
-      "value": 6050.4,
-      "change": -9.09,
-      "percentage": -0.1500126248248615
+      "value": 6051.1,
+      "change": -8.39,
+      "percentage": -0.13846049750061473
     },
-    "turnover": 597854031.6,
-    "shareVolume": 46544409,
+    "turnover": 8194858041.85,
+    "shareVolume": 261472137,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -27,18 +27,18 @@
       },
       {
         "symbol": "LCEY",
-        "price": 32.4,
-        "changePercentage": 8
-      },
-      {
-        "symbol": "PALM",
-        "price": 49.9,
-        "changePercentage": 7.543103448275862
+        "price": 32.3,
+        "changePercentage": 7.666666666666667
       },
       {
         "symbol": "HAPU",
         "price": 52.5,
         "changePercentage": 7.142857142857143
+      },
+      {
+        "symbol": "EMER",
+        "price": 10.9,
+        "changePercentage": 4.8076923076923075
       }
     ]
   },
