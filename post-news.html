@@ -13,13 +13,11 @@
       --text-main: #1f2937;
       --text-muted: #556070;
       --border-color: #d6dfed;
+      --danger-red: #b91c1c;
+      --warn-amber: #b45309;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
 
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
@@ -29,666 +27,132 @@
       padding-bottom: 48px;
     }
 
-    .top-bar {
-      background: var(--brand-dark);
-      color: #ffffff;
-      padding: 10px 16px;
-      font-size: 13px;
-    }
-
-    .top-bar-inner {
-      max-width: 820px;
-      margin: 0 auto;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .top-bar a {
-      color: #dbeafe;
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .top-bar a:hover {
-      text-decoration: underline;
-      color: #ffffff;
-    }
-
-    .container {
-      max-width: 820px;
-      margin: 24px auto 0;
-      padding: 0 16px;
-    }
-
-    .composer-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border-color);
-      border-radius: 8px;
-      box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08);
-      overflow: hidden;
-    }
-
-    .composer-header {
-      background: var(--brand-primary);
-      color: #ffffff;
-      padding: 14px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .composer-header.editing-mode {
-      background: var(--brand-dark);
-    }
-
-    .composer-header h1 {
-      font-size: 17px;
-      font-weight: 700;
-    }
-
-    .settings-toggle {
-      background: rgba(255, 255, 255, 0.2);
-      color: #ffffff;
-      border: none;
-      padding: 6px 12px;
-      border-radius: 5px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .settings-toggle:hover {
-      background: rgba(255, 255, 255, 0.3);
-    }
-
-    .github-settings {
-      background: #f4f7fc;
-      border-bottom: 1px solid var(--border-color);
-      padding: 14px 20px;
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 10px;
-    }
-
-    .github-settings.hidden {
-      display: none;
-    }
-
-    .gh-field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .gh-field.full {
-      grid-column: 1 / -1;
-    }
-
-    .gh-field label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-
-    .gh-field input {
-      padding: 7px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13px;
-      background: #ffffff;
-    }
-
-    .remember-row {
-      grid-column: 1 / -1;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .remember-row label {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-weight: 600;
-      color: var(--text-main);
-      cursor: pointer;
-    }
-
-    /* Edit Published Story Bar */
-    .edit-bar {
-      background: #eef3fb;
-      border-bottom: 1px solid var(--border-color);
-      padding: 10px 20px;
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .edit-bar-label {
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--brand-dark);
-      white-space: nowrap;
-    }
-
-    .edit-bar select {
-      flex: 1;
-      min-width: 220px;
-      padding: 6px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13px;
-      font-family: inherit;
-      background: #ffffff;
-      color: var(--text-main);
-    }
-
-    .email-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      padding: 13px 20px;
-      border-bottom: 1px solid #e5ebf5;
-    }
-
-    .email-row label {
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--text-muted);
-      min-width: 78px;
-    }
-
-    .email-row input {
-      flex: 1;
-      border: none;
-      outline: none;
-      font-size: 16px;
-      font-weight: 600;
-      font-family: inherit;
-      color: var(--text-main);
-      background: transparent;
-      padding: 4px 0;
-    }
-
-    .slug-row {
-      padding: 10px 20px;
-      border-bottom: 1px solid #e5ebf5;
-      background: #fbfcff;
-    }
-
-    .slug-input-wrap {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .slug-input-wrap label {
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--text-muted);
-      min-width: 78px;
-    }
-
-    .slug-input-wrap input {
-      flex: 1;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      padding: 6px 10px;
-      font-size: 13.5px;
-      font-family: monospace;
-      color: var(--brand-dark);
-      background: #ffffff;
-    }
-
-    .slug-preview {
-      margin-top: 5px;
-      margin-left: 90px;
-      font-size: 12px;
-      color: var(--text-muted);
-      word-break: break-all;
-    }
-
-    /* SEO Panel */
-    .seo-details {
-      border-bottom: 1px solid #e5ebf5;
-      background: #f8fafd;
-    }
-
-    .seo-details summary {
-      padding: 10px 20px;
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--brand-dark);
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
-
-    .seo-details summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .seo-details summary span.seo-hint {
-      font-weight: 500;
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .seo-grid {
-      padding: 4px 20px 14px;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-    }
-
-    .seo-field {
-      display: flex;
-      flex-direction: column;
-      gap: 4px;
-    }
-
-    .seo-field label {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--text-muted);
-    }
-
-    .seo-field input,
-    .seo-field textarea {
-      width: 100%;
-      padding: 7px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13.5px;
-      font-family: inherit;
-      background: #ffffff;
-    }
-
-    /* Formatting Toolbar */
-    .editor-toolbar {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 8px;
-      padding: 8px 20px;
-      background: #f4f7fc;
-      border-bottom: 1px solid #e5ebf5;
-    }
-
-    .toolbar-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .tool-btn {
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      color: var(--brand-dark);
-      padding: 5px 11px;
-      border-radius: 5px;
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      font-family: inherit;
-    }
-
-    .tool-btn:hover {
-      background: #e8effb;
-    }
-
-    .tool-btn.active {
-      background: var(--brand-dark);
-      color: #ffffff;
-      border-color: var(--brand-dark);
-    }
-
-    /* Inline Embed Drawer */
-    .embed-drawer {
-      display: none;
-      padding: 12px 20px;
-      background: #eef3fb;
-      border-bottom: 1px solid var(--border-color);
-      gap: 8px;
-      flex-direction: column;
-    }
-
-    .embed-drawer.open {
-      display: flex;
-    }
-
-    .embed-drawer-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      align-items: center;
-    }
-
-    .embed-drawer input {
-      flex: 1;
-      min-width: 200px;
-      padding: 7px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13px;
-      background: #ffffff;
-    }
-
-    .embed-drawer-hint {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .body-row {
-      padding: 16px 20px;
-      border-bottom: 1px solid #e5ebf5;
-    }
-
-    .body-row textarea {
-      width: 100%;
-      min-height: 290px;
-      border: none;
-      outline: none;
-      resize: vertical;
-      font-family: inherit;
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--text-main);
-    }
-
-    .body-preview {
-      display: none;
-      min-height: 290px;
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--text-main);
-    }
-
-    .body-preview.open {
-      display: block;
-    }
-
-    .body-preview p {
-      margin-bottom: 14px;
-    }
-
-    .body-preview ul {
-      margin: 0 0 14px 20px;
-      padding-left: 16px;
-      list-style-type: disc;
-    }
-
-    .body-preview li {
-      margin-bottom: 6px;
-    }
-
-    .body-preview strong {
-      font-weight: 700;
-      color: #111827;
-    }
-
-    .preview-embed-box {
-      margin: 14px 0;
-      padding: 10px;
-      border: 1px dashed var(--brand-primary);
-      border-radius: 6px;
-      background: #f8fafd;
-      font-size: 13px;
-      color: var(--brand-dark);
-    }
-
-    .preview-figure {
-      margin: 14px 0;
-    }
-
-    .preview-figure img {
-      max-width: 100%;
-      max-height: 320px;
-      border-radius: 6px;
-      display: block;
-    }
-
-    .preview-figure figcaption {
-      font-size: 12.5px;
-      color: var(--text-muted);
-      margin-top: 4px;
-    }
-
-    .attach-area {
-      padding: 16px 20px;
-      background: #f7f9fd;
-      border-bottom: 1px solid #e5ebf5;
-    }
-
-    .attach-controls {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    .attach-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      background: #ffffff;
-      border: 1px solid var(--border-color);
-      color: var(--brand-dark);
-      padding: 8px 14px;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 600;
-      cursor: pointer;
-    }
-
-    .attach-btn:hover {
-      background: #eef3fb;
-    }
-
-    .attach-hint {
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    #picture-input {
-      display: none;
-    }
-
-    .preview-grid {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-top: 14px;
-    }
-
-    .preview-item {
-      position: relative;
-      width: 118px;
-      height: 118px;
-      border-radius: 6px;
-      overflow: hidden;
-      border: 1px solid var(--border-color);
-      background: #ffffff;
-    }
-
-    .preview-item img,
-    .preview-item video {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    .cover-badge {
-      position: absolute;
-      left: 4px;
-      bottom: 4px;
-      background: rgba(0, 51, 102, 0.85);
-      color: #ffffff;
-      font-size: 10px;
-      font-weight: 700;
-      padding: 2px 6px;
-      border-radius: 4px;
-      max-width: calc(100% - 8px);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-    }
-
-    .remove-pic {
-      position: absolute;
-      top: 4px;
-      right: 4px;
-      width: 22px;
-      height: 22px;
-      border-radius: 50%;
-      border: none;
-      background: rgba(0, 0, 0, 0.72);
-      color: #ffffff;
-      font-size: 14px;
-      line-height: 1;
-      cursor: pointer;
-    }
-
-    /* Schedule Bar */
-    .schedule-area {
-      padding: 12px 20px;
-      background: #fbfcff;
-      border-bottom: 1px solid #e5ebf5;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .schedule-controls {
-      display: none;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .schedule-controls.open {
-      display: flex;
-    }
-
-    .schedule-controls input,
-    .schedule-controls select {
-      padding: 7px 10px;
-      border: 1px solid var(--border-color);
-      border-radius: 5px;
-      font-size: 13px;
-      font-family: inherit;
-      background: #ffffff;
-      color: var(--text-main);
-    }
-
-    .schedule-preview {
-      font-size: 12px;
-      color: var(--brand-dark);
-      font-weight: 600;
-    }
-
-    .composer-footer {
-      padding: 14px 20px;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      background: #ffffff;
-    }
-
-    .footer-checks {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 14px 18px;
-      align-items: center;
-    }
-
-    .pin-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-size: 13.5px;
-      font-weight: 600;
-      color: var(--text-main);
-      cursor: pointer;
-    }
-
-    .btn-primary {
-      background: var(--brand-dark);
-      color: #ffffff;
-      border: none;
-      padding: 10px 22px;
-      border-radius: 6px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-    }
-
-    .btn-primary:hover {
-      background: var(--brand-primary);
-    }
-
-    .btn-primary:disabled {
-      opacity: 0.6;
-      cursor: not-allowed;
-    }
-
-    .status-msg {
-      margin-top: 16px;
-      padding: 12px 16px;
-      border-radius: 6px;
-      font-size: 14px;
-      display: none;
-    }
-
-    .status-msg.info {
-      display: block;
-      background: #eef3fb;
-      border: 1px solid var(--border-color);
-      color: var(--brand-dark);
-    }
-
-    .status-msg.success {
-      display: block;
-      background: #ecfdf5;
-      border: 1px solid #a7f3d0;
-      color: #065f46;
-    }
-
-    .status-msg.error {
-      display: block;
-      background: #fef2f2;
-      border: 1px solid #fecaca;
-      color: #991b1b;
-    }
+    .top-bar { background: var(--brand-dark); color: #ffffff; padding: 10px 16px; font-size: 13px; }
+    .top-bar-inner { max-width: 820px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
+    .top-bar a { color: #dbeafe; text-decoration: none; font-weight: 600; }
+    .top-bar a:hover { text-decoration: underline; color: #ffffff; }
+
+    .container { max-width: 820px; margin: 24px auto 0; padding: 0 16px; }
+    .composer-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08); overflow: hidden; }
+
+    .composer-header { background: var(--brand-primary); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+    .composer-header.editing-mode { background: var(--brand-dark); }
+    .composer-header h1 { font-size: 17px; font-weight: 700; }
+
+    .settings-toggle { background: rgba(255, 255, 255, 0.2); color: #ffffff; border: none; padding: 6px 12px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .settings-toggle:hover { background: rgba(255, 255, 255, 0.3); }
+
+    .github-settings { background: #f4f7fc; border-bottom: 1px solid var(--border-color); padding: 14px 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .github-settings.hidden { display: none; }
+    .gh-field { display: flex; flex-direction: column; gap: 4px; }
+    .gh-field.full { grid-column: 1 / -1; }
+    .gh-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
+
+    .remember-row { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--text-muted); }
+    .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
+
+    .edit-bar { background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 10px 20px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .edit-bar-label { font-size: 12.5px; font-weight: 700; color: var(--brand-dark); white-space: nowrap; }
+    .edit-bar select { flex: 1; min-width: 220px; padding: 6px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
+
+    .withdrawn-banner { display: none; background: #fef3c7; border-bottom: 1px solid #fcd34d; color: #92400e; padding: 10px 20px; font-size: 13.5px; font-weight: 600; }
+    .withdrawn-banner.open { display: block; }
+
+    .email-row { display: flex; align-items: center; gap: 12px; padding: 13px 20px; border-bottom: 1px solid #e5ebf5; }
+    .email-row label { font-size: 14px; font-weight: 700; color: var(--text-muted); min-width: 78px; }
+    .email-row input { flex: 1; border: none; outline: none; font-size: 16px; font-weight: 600; font-family: inherit; color: var(--text-main); background: transparent; padding: 4px 0; }
+
+    .slug-row { padding: 10px 20px; border-bottom: 1px solid #e5ebf5; background: #fbfcff; }
+    .slug-input-wrap { display: flex; align-items: center; gap: 12px; }
+    .slug-input-wrap label { font-size: 13px; font-weight: 700; color: var(--text-muted); min-width: 78px; }
+    .slug-input-wrap input { flex: 1; border: 1px solid var(--border-color); border-radius: 5px; padding: 6px 10px; font-size: 13.5px; font-family: monospace; color: var(--brand-dark); background: #ffffff; }
+    .slug-preview { margin-top: 5px; margin-left: 90px; font-size: 12px; color: var(--text-muted); word-break: break-all; }
+
+    .seo-details { border-bottom: 1px solid #e5ebf5; background: #f8fafd; }
+    .seo-details summary { padding: 10px 20px; font-size: 13px; font-weight: 700; color: var(--brand-dark); cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; }
+    .seo-details summary::-webkit-details-marker { display: none; }
+    .seo-details summary span.seo-hint { font-weight: 500; font-size: 12px; color: var(--text-muted); }
+    .seo-grid { padding: 4px 20px 14px; display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .seo-field { display: flex; flex-direction: column; gap: 4px; }
+    .seo-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .seo-field input, .seo-field textarea { width: 100%; padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13.5px; font-family: inherit; background: #ffffff; }
+
+    .editor-toolbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; padding: 8px 20px; background: #f4f7fc; border-bottom: 1px solid #e5ebf5; }
+    .toolbar-group { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+    .tool-btn { background: #ffffff; border: 1px solid var(--border-color); color: var(--brand-dark); padding: 5px 11px; border-radius: 5px; font-size: 13px; font-weight: 600; cursor: pointer; font-family: inherit; }
+    .tool-btn:hover { background: #e8effb; }
+    .tool-btn.active { background: var(--brand-dark); color: #ffffff; border-color: var(--brand-dark); }
+
+    .embed-drawer { display: none; padding: 12px 20px; background: #eef3fb; border-bottom: 1px solid var(--border-color); gap: 8px; flex-direction: column; }
+    .embed-drawer.open { display: flex; }
+    .embed-drawer-row { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+    .embed-drawer input { flex: 1; min-width: 200px; padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
+    .embed-drawer-hint { font-size: 12px; color: var(--text-muted); }
+
+    .body-row { padding: 16px 20px; border-bottom: 1px solid #e5ebf5; }
+    .body-row textarea { width: 100%; min-height: 290px; border: none; outline: none; resize: vertical; font-family: inherit; font-size: 15px; line-height: 1.65; color: var(--text-main); }
+    .body-preview { display: none; min-height: 290px; font-size: 15px; line-height: 1.65; color: var(--text-main); }
+    .body-preview.open { display: block; }
+    .body-preview p { margin-bottom: 14px; }
+    .body-preview ul { margin: 0 0 14px 20px; padding-left: 16px; list-style-type: disc; }
+    .body-preview li { margin-bottom: 6px; }
+    .body-preview strong { font-weight: 700; color: #111827; }
+    .preview-embed-box { margin: 14px 0; padding: 10px; border: 1px dashed var(--brand-primary); border-radius: 6px; background: #f8fafd; font-size: 13px; color: var(--brand-dark); }
+    .preview-figure { margin: 14px 0; }
+    .preview-figure img { max-width: 100%; max-height: 320px; border-radius: 6px; display: block; }
+    .preview-figure figcaption { font-size: 12.5px; color: var(--text-muted); margin-top: 4px; }
+
+    .attach-area { padding: 16px 20px; background: #f7f9fd; border-bottom: 1px solid #e5ebf5; }
+    .attach-controls { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .attach-btn { display: inline-flex; align-items: center; gap: 6px; background: #ffffff; border: 1px solid var(--border-color); color: var(--brand-dark); padding: 8px 14px; border-radius: 6px; font-size: 14px; font-weight: 600; cursor: pointer; }
+    .attach-btn:hover { background: #eef3fb; }
+    .attach-hint { font-size: 12px; color: var(--text-muted); }
+    #picture-input { display: none; }
+    .preview-grid { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+    .preview-item { position: relative; width: 118px; height: 118px; border-radius: 6px; overflow: hidden; border: 1px solid var(--border-color); background: #ffffff; }
+    .preview-item img, .preview-item video { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .cover-badge { position: absolute; left: 4px; bottom: 4px; background: rgba(0, 51, 102, 0.85); color: #ffffff; font-size: 10px; font-weight: 700; padding: 2px 6px; border-radius: 4px; max-width: calc(100% - 8px); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .remove-pic { position: absolute; top: 4px; right: 4px; width: 22px; height: 22px; border-radius: 50%; border: none; background: rgba(0, 0, 0, 0.72); color: #ffffff; font-size: 14px; line-height: 1; cursor: pointer; }
+
+    .schedule-area { padding: 12px 20px; background: #fbfcff; border-bottom: 1px solid #e5ebf5; display: flex; flex-direction: column; gap: 10px; }
+    .schedule-controls { display: none; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .schedule-controls.open { display: flex; }
+    .schedule-controls input, .schedule-controls select { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
+    .schedule-preview { font-size: 12px; color: var(--brand-dark); font-weight: 600; }
+
+    /* Kill / Withdraw Panel */
+    .kill-details { display: none; border-bottom: 1px solid #fecaca; background: #fffafa; }
+    .kill-details.visible { display: block; }
+    .kill-details summary { padding: 10px 20px; font-size: 13px; font-weight: 700; color: var(--danger-red); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
+    .kill-details summary::-webkit-details-marker { display: none; }
+    .kill-body { padding: 4px 20px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .kill-body label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .kill-body textarea { width: 100%; padding: 8px 10px; border: 1px solid #fca5a5; border-radius: 5px; font-size: 13.5px; font-family: inherit; background: #ffffff; }
+    .kill-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
+    .btn-warn { background: var(--warn-amber); color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .btn-warn:hover { opacity: 0.9; }
+    .btn-danger { background: var(--danger-red); color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .btn-danger:hover { opacity: 0.9; }
+    .btn-restore { background: #059669; color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .btn-restore:hover { opacity: 0.9; }
+
+    .composer-footer { padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; background: #ffffff; }
+    .footer-checks { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; }
+    .pin-label { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--text-main); cursor: pointer; }
+    .btn-primary { background: var(--brand-dark); color: #ffffff; border: none; padding: 10px 22px; border-radius: 6px; font-size: 14px; font-weight: 700; cursor: pointer; }
+    .btn-primary:hover { background: var(--brand-primary); }
+    .btn-primary:disabled, .btn-warn:disabled, .btn-danger:disabled, .btn-restore:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .status-msg { margin-top: 16px; padding: 12px 16px; border-radius: 6px; font-size: 14px; display: none; }
+    .status-msg.info { display: block; background: #eef3fb; border: 1px solid var(--border-color); color: var(--brand-dark); }
+    .status-msg.success { display: block; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+    .status-msg.error { display: block; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
 
     @media (max-width: 600px) {
-      .github-settings {
-        grid-template-columns: 1fr;
-      }
-      .slug-input-wrap {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 6px;
-      }
-      .slug-preview {
-        margin-left: 0;
-      }
+      .github-settings { grid-template-columns: 1fr; }
+      .slug-input-wrap { flex-direction: column; align-items: stretch; gap: 6px; }
+      .slug-preview { margin-left: 0; }
     }
   </style>
 </head>
@@ -734,34 +198,26 @@
         </div>
       </div>
 
-      <!-- Edit Published Story Bar -->
       <div class="edit-bar">
-        <span class="edit-bar-label">Edit / Scheduled:</span>
+        <span class="edit-bar-label">Edit / Withdraw:</span>
         <button type="button" class="tool-btn" id="load-stories-btn">Load Published Stories</button>
         <select id="edit-story-select" disabled aria-label="Select story to edit">
-          <option value="">-- Click "Load Published Stories" to edit or reschedule --</option>
+          <option value="">-- Click "Load Published Stories" to edit, withdraw, or kill --</option>
         </select>
         <button type="button" class="tool-btn" id="new-story-btn" style="display:none;">+ New Story</button>
       </div>
 
+      <div class="withdrawn-banner" id="withdrawn-banner"></div>
+
       <div class="email-row">
         <label for="news-header">Header:</label>
-        <input
-          type="text"
-          id="news-header"
-          placeholder="Write news headline here..."
-          required
-        />
+        <input type="text" id="news-header" placeholder="Write news headline here..." required />
       </div>
 
       <div class="slug-row">
         <div class="slug-input-wrap">
           <label for="news-slug">URL Slug:</label>
-          <input
-            type="text"
-            id="news-slug"
-            placeholder="auto-generated-from-headline"
-          />
+          <input type="text" id="news-slug" placeholder="auto-generated-from-headline" />
         </div>
         <div class="slug-preview" id="slug-preview">URL: https://www.lankapress.com/articles/story.html</div>
       </div>
@@ -809,11 +265,7 @@
       </div>
 
       <div class="body-row">
-        <textarea
-          id="news-body"
-          placeholder="Write your original news report here... (Separate paragraphs with a blank line)"
-          required
-        ></textarea>
+        <textarea id="news-body" placeholder="Write your original news report here... (Separate paragraphs with a blank line)" required></textarea>
         <div class="body-preview" id="body-preview"></div>
       </div>
 
@@ -821,17 +273,11 @@
         <div class="attach-controls">
           <label class="attach-btn" for="picture-input">&#128206; Attach Pictures / Videos</label>
           <span class="attach-hint">Photos are auto-compressed (max 1200px). First picture is the cover image.</span>
-          <input
-            type="file"
-            id="picture-input"
-            accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm"
-            multiple
-          />
+          <input type="file" id="picture-input" accept="image/jpeg,image/png,image/webp,image/gif,video/mp4,video/webm" multiple />
         </div>
         <div class="preview-grid" id="preview-grid"></div>
       </div>
 
-      <!-- Schedule Publish Section -->
       <div class="schedule-area">
         <label class="pin-label">
           <input type="checkbox" id="schedule-enable" />
@@ -846,6 +292,23 @@
           <span class="schedule-preview" id="schedule-preview"></span>
         </div>
       </div>
+
+      <!-- Kill / Withdraw Story Controls (only shown when editing an existing story) -->
+      <details class="kill-details" id="kill-panel">
+        <summary>
+          <span>Withdraw or Kill This Story</span>
+          <span style="font-size:11.5px;font-weight:500;">Remove from homepage with or without a notice</span>
+        </summary>
+        <div class="kill-body">
+          <label for="withdrawal-note">Withdrawal / Editor&rsquo;s Note (used when withdrawing with a note):</label>
+          <textarea id="withdrawal-note" rows="2" placeholder="e.g. Editor's Note: This report has been withdrawn pending further verification."></textarea>
+          <div class="kill-actions">
+            <button type="button" class="btn-warn" id="btn-withdraw-note">Withdraw With Note (Keep URL)</button>
+            <button type="button" class="btn-danger" id="btn-kill-delete">Kill Without Note (Delete Permanently)</button>
+            <button type="button" class="btn-restore" id="btn-restore-story" style="display:none;">Restore Story to Live</button>
+          </div>
+        </div>
+      </details>
 
       <div class="composer-footer">
         <div class="footer-checks">
@@ -867,9 +330,7 @@
           </label>
         </div>
 
-        <button type="submit" class="btn-primary" id="publish-btn">
-          Publish to Lankapress
-        </button>
+        <button type="submit" class="btn-primary" id="publish-btn">Publish to Lankapress</button>
       </div>
     </form>
 
@@ -896,6 +357,7 @@
     const loadStoriesBtn = document.getElementById('load-stories-btn');
     const editStorySelect = document.getElementById('edit-story-select');
     const newStoryBtn = document.getElementById('new-story-btn');
+    const withdrawnBanner = document.getElementById('withdrawn-banner');
 
     const headerInput = document.getElementById('news-header');
     const slugInput = document.getElementById('news-slug');
@@ -926,6 +388,12 @@
     const scheduleTzSelect = document.getElementById('schedule-tz');
     const schedulePreview = document.getElementById('schedule-preview');
 
+    const killPanel = document.getElementById('kill-panel');
+    const withdrawalNoteInput = document.getElementById('withdrawal-note');
+    const btnWithdrawNote = document.getElementById('btn-withdraw-note');
+    const btnKillDelete = document.getElementById('btn-kill-delete');
+    const btnRestoreStory = document.getElementById('btn-restore-story');
+
     const pinInput = document.getElementById('pin-story');
     const mostReadInput = document.getElementById('most-read-story');
     const republishTopWrap = document.getElementById('republish-top-wrap');
@@ -946,7 +414,6 @@
     let slugManuallyEdited = false;
     let embedMode = null;
 
-    // Load saved GitHub settings if present
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved && saved.owner && saved.repo && saved.token) {
@@ -963,11 +430,7 @@
     });
 
     function toSlug(str) {
-      return String(str || '')
-        .toLowerCase()
-        .replace(/[^a-z0-9]+/g, '-')
-        .replace(/^-+|-+$/g, '')
-        .slice(0, 80);
+      return String(str || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
     }
 
     function updateSlugPreview() {
@@ -977,9 +440,7 @@
     }
 
     headerInput.addEventListener('input', () => {
-      if (!slugManuallyEdited && !editingTarget) {
-        slugInput.value = toSlug(headerInput.value);
-      }
+      if (!slugManuallyEdited && !editingTarget) slugInput.value = toSlug(headerInput.value);
       updateSlugPreview();
     });
 
@@ -1011,9 +472,7 @@
     function getScheduledDateObj() {
       const raw = scheduleDtInput.value;
       if (!raw) return null;
-      const d = scheduleTzSelect.value === 'Asia/Colombo'
-        ? new Date(`${raw}:00+05:30`)
-        : new Date(raw);
+      const d = scheduleTzSelect.value === 'Asia/Colombo' ? new Date(`${raw}:00+05:30`) : new Date(raw);
       return Number.isNaN(d.getTime()) ? null : d;
     }
 
@@ -1042,17 +501,12 @@
           schedulePreview.textContent = 'Pick a date and time.';
         } else {
           const istText = dt.toLocaleString('en-US', {
-            month: 'short', day: 'numeric', year: 'numeric',
-            hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
+            month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
           }) + ' IST';
-          const localText = dt.toLocaleString('en-US', {
-            month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit'
-          });
-          if (dt.getTime() <= Date.now()) {
-            schedulePreview.textContent = `Time is in the past (${istText}) — will publish immediately.`;
-          } else {
-            schedulePreview.textContent = `Goes live: ${istText} (${localText} your time; builds every 30m)`;
-          }
+          const localText = dt.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
+          schedulePreview.textContent = dt.getTime() <= Date.now()
+            ? `Time is in the past (${istText}) — will publish immediately.`
+            : `Goes live: ${istText} (${localText} your time; builds every 30m)`;
         }
       } else {
         schedulePreview.textContent = '';
@@ -1077,18 +531,11 @@
     }
 
     function escapeHtml(str) {
-      return String(str || '')
-        .replace(/&/g, '&amp;')
-        .replace(/</g, '&lt;')
-        .replace(/>/g, '&gt;')
-        .replace(/"/g, '&quot;')
-        .replace(/'/g, '&#39;');
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
     }
 
     function cleanInputText(str) {
-      return String(str || '')
-        .replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
-        .replace(/\r\n/g, '\n');
+      return String(str || '').replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ').replace(/\r\n/g, '\n');
     }
 
     function formatBytes(bytes) {
@@ -1111,6 +558,12 @@
       republishTopWrap.style.display = 'none';
       republishTopInput.checked = false;
       updateTimestampWrap.style.display = 'none';
+      killPanel.classList.remove('visible');
+      killPanel.open = false;
+      withdrawalNoteInput.value = '';
+      btnRestoreStory.style.display = 'none';
+      withdrawnBanner.classList.remove('open');
+      withdrawnBanner.innerHTML = '';
 
       scheduleEnableInput.checked = false;
       scheduleDtInput.value = '';
@@ -1140,6 +593,7 @@
       const itemSlug = toSlug(item.slug || item.title) || 'story';
       const itemDateMs = Date.parse(item.date || '');
       const isFutureScheduled = Number.isFinite(itemDateMs) && itemDateMs > Date.now();
+      const isWithdrawn = Boolean(item.withdrawn);
 
       editingTarget = {
         originalSlug: itemSlug,
@@ -1147,7 +601,10 @@
         originalDate: item.date || new Date().toISOString(),
         originalPublishedAt: item.publishedAt || item.date || new Date().toISOString(),
         originalViews: item.views,
-        wasScheduled: isFutureScheduled
+        wasScheduled: isFutureScheduled,
+        wasWithdrawn: isWithdrawn,
+        originalWithdrawalNote: item.withdrawalNote || '',
+        originalWithdrawnAt: item.withdrawnAt || ''
       };
 
       const imgs = Array.isArray(item.images) && item.images.length
@@ -1164,9 +621,7 @@
       slugManuallyEdited = true;
       seoTitleInput.value = item.seoTitle || '';
       seoDescInput.value = item.seoDescription || '';
-      seoKeywordsInput.value = Array.isArray(item.keywords)
-        ? item.keywords.join(', ')
-        : (item.keywords || '');
+      seoKeywordsInput.value = Array.isArray(item.keywords) ? item.keywords.join(', ') : (item.keywords || '');
       bodyInput.value = item.fullText || item.summary || '';
       pinInput.checked = Boolean(item.pinned);
       mostReadInput.checked = Boolean(item.mostRead);
@@ -1187,8 +642,23 @@
         updateTimestampInput.checked = true;
       }
 
+      killPanel.classList.add('visible');
+      withdrawalNoteInput.value = item.withdrawalNote || '';
+      btnRestoreStory.style.display = isWithdrawn ? 'inline-block' : 'none';
+      if (isWithdrawn) {
+        withdrawnBanner.innerHTML = `This story is currently <strong>WITHDRAWN</strong>. Notice shown on URL: &ldquo;${escapeHtml(item.withdrawalNote || 'Withdrawn by editor')}&rdquo;`;
+        withdrawnBanner.classList.add('open');
+        killPanel.open = true;
+      } else {
+        withdrawnBanner.classList.remove('open');
+        withdrawnBanner.innerHTML = '';
+        killPanel.open = false;
+      }
+
       composerHeader.classList.add('editing-mode');
-      composerTitle.textContent = isFutureScheduled ? 'Editing Scheduled Story' : 'Editing Published Story';
+      composerTitle.textContent = isWithdrawn
+        ? 'Editing Withdrawn Story'
+        : (isFutureScheduled ? 'Editing Scheduled Story' : 'Editing Published Story');
       newStoryBtn.style.display = 'inline-block';
 
       ensureWriteMode();
@@ -1210,6 +680,27 @@
       const item = loadedStories[Number(idx)];
       if (item) loadStoryIntoForm(item);
     });
+
+    function populateStoryDropdown(stories) {
+      loadedStories = Array.isArray(stories) ? stories.filter((x) => x && x.title) : [];
+      editStorySelect.innerHTML = '<option value="">-- Select a story to edit, withdraw, or kill --</option>';
+      loadedStories.forEach((story, index) => {
+        const opt = document.createElement('option');
+        opt.value = String(index);
+        const ms = Date.parse(story.date || '');
+        const isSched = Number.isFinite(ms) && ms > Date.now();
+        const dateLabel = story.date
+          ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Colombo' })
+          : '';
+        let prefix = dateLabel ? `[${dateLabel}] ` : '';
+        if (story.withdrawn) prefix = `[Withdrawn] `;
+        else if (isSched) prefix = `[Scheduled ${dateLabel}] `;
+        const shortTitle = story.title.length > 66 ? story.title.slice(0, 63) + '...' : story.title;
+        opt.textContent = `${prefix}${shortTitle}`;
+        editStorySelect.appendChild(opt);
+      });
+      editStorySelect.disabled = loadedStories.length === 0;
+    }
 
     loadStoriesBtn.addEventListener('click', async () => {
       const owner = ownerInput.value.trim();
@@ -1242,25 +733,8 @@
         }
 
         const parsed = JSON.parse(base64ToUtf8(data.content) || '[]');
-        loadedStories = Array.isArray(parsed) ? parsed.filter((x) => x && x.title) : [];
-
-        editStorySelect.innerHTML = '<option value="">-- Select a story to edit --</option>';
-        loadedStories.forEach((story, index) => {
-          const opt = document.createElement('option');
-          opt.value = String(index);
-          const ms = Date.parse(story.date || '');
-          const isSched = Number.isFinite(ms) && ms > Date.now();
-          const dateLabel = story.date
-            ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'Asia/Colombo' })
-            : '';
-          const prefix = isSched ? `[Scheduled ${dateLabel}] ` : (dateLabel ? `[${dateLabel}] ` : '');
-          const shortTitle = story.title.length > 68 ? story.title.slice(0, 65) + '...' : story.title;
-          opt.textContent = `${prefix}${shortTitle}`;
-          editStorySelect.appendChild(opt);
-        });
-
-        editStorySelect.disabled = loadedStories.length === 0;
-        showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above to edit.`);
+        populateStoryDropdown(parsed);
+        showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above.`);
       } catch (err) {
         showStatus('error', 'Error loading stories: ' + err.message);
       } finally {
@@ -1275,74 +749,45 @@
           resolve(file);
           return;
         }
-
         const objectUrl = URL.createObjectURL(file);
         const img = new Image();
-
         img.onload = () => {
           try {
             const origW = img.naturalWidth || img.width;
             const origH = img.naturalHeight || img.height;
             const needsResize = origW > MAX_IMAGE_DIM || origH > MAX_IMAGE_DIM;
-
             if (!needsResize && file.size <= SKIP_COMPRESS_BYTES) {
               URL.revokeObjectURL(objectUrl);
               resolve(file);
               return;
             }
-
             const scale = needsResize ? Math.min(MAX_IMAGE_DIM / origW, MAX_IMAGE_DIM / origH) : 1;
             const targetW = Math.max(1, Math.round(origW * scale));
             const targetH = Math.max(1, Math.round(origH * scale));
-
             const canvas = document.createElement('canvas');
             canvas.width = targetW;
             canvas.height = targetH;
-
             const ctx = canvas.getContext('2d');
-            if (!ctx) {
-              URL.revokeObjectURL(objectUrl);
-              resolve(file);
-              return;
-            }
-
+            if (!ctx) { URL.revokeObjectURL(objectUrl); resolve(file); return; }
             ctx.fillStyle = '#ffffff';
             ctx.fillRect(0, 0, targetW, targetH);
             ctx.drawImage(img, 0, 0, targetW, targetH);
-
-            canvas.toBlob(
-              (blob) => {
-                URL.revokeObjectURL(objectUrl);
-                if (!blob) {
-                  resolve(file);
-                  return;
-                }
-                if (blob.size < file.size || needsResize) {
-                  const baseName = file.name.replace(/\.[^.]+$/, '') || 'image';
-                  resolve(
-                    new File([blob], `${baseName}.jpg`, {
-                      type: 'image/jpeg',
-                      lastModified: Date.now()
-                    })
-                  );
-                } else {
-                  resolve(file);
-                }
-              },
-              'image/jpeg',
-              IMAGE_QUALITY
-            );
+            canvas.toBlob((blob) => {
+              URL.revokeObjectURL(objectUrl);
+              if (!blob) { resolve(file); return; }
+              if (blob.size < file.size || needsResize) {
+                const baseName = file.name.replace(/\.[^.]+$/, '') || 'image';
+                resolve(new File([blob], `${baseName}.jpg`, { type: 'image/jpeg', lastModified: Date.now() }));
+              } else {
+                resolve(file);
+              }
+            }, 'image/jpeg', IMAGE_QUALITY);
           } catch {
             URL.revokeObjectURL(objectUrl);
             resolve(file);
           }
         };
-
-        img.onerror = () => {
-          URL.revokeObjectURL(objectUrl);
-          resolve(file);
-        };
-
+        img.onerror = () => { URL.revokeObjectURL(objectUrl); resolve(file); };
         img.src = objectUrl;
       });
     }
@@ -1401,12 +846,7 @@
 
     btnUpdateNote.addEventListener('click', () => {
       ensureWriteMode();
-      const istDate = new Date().toLocaleDateString('en-US', {
-        month: 'short',
-        day: 'numeric',
-        year: 'numeric',
-        timeZone: 'Asia/Colombo'
-      });
+      const istDate = new Date().toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Colombo' });
       insertAtCursor(`**Update (${istDate}):** `, true);
     });
 
@@ -1416,10 +856,7 @@
 
     embedInsertBtn.addEventListener('click', () => {
       const extracted = extractUrlFromInput(embedUrlInput.value);
-      if (!extracted) {
-        alert('Please paste a valid https:// URL or embed code.');
-        return;
-      }
+      if (!extracted) { alert('Please paste a valid https:// URL or embed code.'); return; }
       if (embedMode === 'image') {
         const cap = embedCaptionInput.value.trim();
         insertAtCursor(cap ? `[image: ${extracted} | ${cap}]` : `[image: ${extracted}]`);
@@ -1433,47 +870,27 @@
       const lines = cleanInputText(text).split('\n');
       const blocks = [];
       let listItems = [];
-
-      const formatInline = (s) =>
-        escapeHtml(s.trim()).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-
-      const flushList = () => {
-        if (listItems.length) {
-          blocks.push(`<ul>${listItems.join('')}</ul>`);
-          listItems = [];
-        }
-      };
+      const formatInline = (s) => escapeHtml(s.trim()).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+      const flushList = () => { if (listItems.length) { blocks.push(`<ul>${listItems.join('')}</ul>`); listItems = []; } };
 
       for (const rawLine of lines) {
         const line = rawLine.replace(/[ \t]{2,}/g, ' ').trim();
-        if (!line) {
-          flushList();
-          continue;
-        }
-
+        if (!line) { flushList(); continue; }
         const imgMatch = line.match(/^\[image:\s*(https?:\/\/[^\]|\s]+)(?:\s*\|\s*([^\]]+))?\]$/i);
         if (imgMatch) {
           flushList();
-          const url = escapeHtml(imgMatch[1]);
-          const cap = imgMatch[2] ? `<figcaption>${escapeHtml(imgMatch[2].trim())}</figcaption>` : '';
-          blocks.push(`<figure class="preview-figure"><img src="${url}" alt="Inline image" />${cap}</figure>`);
+          blocks.push(`<figure class="preview-figure"><img src="${escapeHtml(imgMatch[1])}" alt="Inline image" />${imgMatch[2] ? `<figcaption>${escapeHtml(imgMatch[2].trim())}</figcaption>` : ''}</figure>`);
           continue;
         }
-
         const embedMatch = line.match(/^\[embed:\s*(https?:\/\/[^\]\s]+)\]$/i);
         if (embedMatch) {
           flushList();
           blocks.push(`<div class="preview-embed-box"><strong>Embedded Media:</strong> ${escapeHtml(embedMatch[1])}</div>`);
           continue;
         }
-
         const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
-        if (bulletMatch) {
-          listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
-        } else {
-          flushList();
-          blocks.push(`<p>${formatInline(line)}</p>`);
-        }
+        if (bulletMatch) listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
+        else { flushList(); blocks.push(`<p>${formatInline(line)}</p>`); }
       }
       flushList();
       return blocks.join('') || '<p style="color:#556070;">Nothing to preview yet.</p>';
@@ -1494,15 +911,12 @@
       const val = bodyInput.value;
       const start = bodyInput.selectionStart;
       const end = bodyInput.selectionEnd;
-
       if (start === end) {
-        const placeholder = '**bold text**';
-        bodyInput.value = val.slice(0, start) + placeholder + val.slice(end);
+        bodyInput.value = val.slice(0, start) + '**bold text**' + val.slice(end);
         bodyInput.focus();
         bodyInput.setSelectionRange(start + 2, start + 11);
         return;
       }
-
       const selected = val.slice(start, end);
       if (selected.startsWith('**') && selected.endsWith('**') && selected.length > 4) {
         const inner = selected.slice(2, -2);
@@ -1514,8 +928,7 @@
         bodyInput.focus();
         bodyInput.setSelectionRange(start - 2, end - 2);
       } else {
-        const wrapped = '**' + selected + '**';
-        bodyInput.value = val.slice(0, start) + wrapped + val.slice(end);
+        bodyInput.value = val.slice(0, start) + '**' + selected + '**' + val.slice(end);
         bodyInput.focus();
         bodyInput.setSelectionRange(start + 2, end + 2);
       }
@@ -1526,32 +939,23 @@
       const val = bodyInput.value;
       const start = bodyInput.selectionStart;
       const end = bodyInput.selectionEnd;
-
       const lineStart = val.lastIndexOf('\n', start - 1) + 1;
       let lineEnd = val.indexOf('\n', end);
       if (lineEnd === -1) lineEnd = val.length;
-
       const block = val.slice(lineStart, lineEnd);
       const lines = block.split('\n');
-
       if (lines.length === 1 && !lines[0].trim()) {
-        const updated = '- ';
-        bodyInput.value = val.slice(0, lineStart) + updated + val.slice(lineEnd);
+        bodyInput.value = val.slice(0, lineStart) + '- ' + val.slice(lineEnd);
         bodyInput.focus();
         bodyInput.setSelectionRange(lineStart + 2, lineStart + 2);
         return;
       }
-
       const nonEmpty = lines.filter((l) => l.trim().length > 0);
       const allBulleted = nonEmpty.length > 0 && nonEmpty.every((l) => /^\s*[-*•]\s+/.test(l));
-
       const transformed = lines.map((l) => {
         if (!l.trim()) return l;
-        return allBulleted
-          ? l.replace(/^\s*[-*•]\s+/, '')
-          : (/^\s*[-*•]\s+/.test(l) ? l : '- ' + l.trimStart());
+        return allBulleted ? l.replace(/^\s*[-*•]\s+/, '') : (/^\s*[-*•]\s+/.test(l) ? l : '- ' + l.trimStart());
       }).join('\n');
-
       bodyInput.value = val.slice(0, lineStart) + transformed + val.slice(lineEnd);
       bodyInput.focus();
       bodyInput.setSelectionRange(lineStart, lineStart + transformed.length);
@@ -1575,30 +979,22 @@
     });
 
     bodyInput.addEventListener('keydown', (e) => {
-      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'b') {
-        e.preventDefault();
-        toggleBold();
-        return;
-      }
-
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'b') { e.preventDefault(); toggleBold(); return; }
       if (e.key === 'Enter' && !e.shiftKey && !e.ctrlKey && !e.metaKey) {
         const start = bodyInput.selectionStart;
         const end = bodyInput.selectionEnd;
         if (start !== end) return;
-
         const val = bodyInput.value;
         const lineStart = val.lastIndexOf('\n', start - 1) + 1;
         const lineUpToCursor = val.slice(lineStart, start);
-
         if (/^\s*[-*•]\s+$/.test(lineUpToCursor)) {
           e.preventDefault();
           bodyInput.value = val.slice(0, lineStart) + val.slice(start);
           bodyInput.setSelectionRange(lineStart, lineStart);
         } else if (/^\s*[-*•]\s+\S/.test(lineUpToCursor)) {
           e.preventDefault();
-          const insert = '\n- ';
-          bodyInput.value = val.slice(0, start) + insert + val.slice(end);
-          bodyInput.setSelectionRange(start + insert.length, start + insert.length);
+          bodyInput.value = val.slice(0, start) + '\n- ' + val.slice(end);
+          bodyInput.setSelectionRange(start + 3, start + 3);
         }
       }
     });
@@ -1615,62 +1011,35 @@
       existingImages.forEach((imgPath, index) => {
         const item = document.createElement('div');
         item.className = 'preview-item';
-
         const img = document.createElement('img');
         img.src = resolveSavedMediaSrc(imgPath);
         img.alt = imgPath;
         item.appendChild(img);
-
         const badge = document.createElement('span');
         badge.className = 'cover-badge';
-        if (!coverAssigned) {
-          coverAssigned = true;
-          badge.textContent = 'Cover • Saved';
-        } else {
-          badge.textContent = 'Saved';
-        }
+        if (!coverAssigned) { coverAssigned = true; badge.textContent = 'Cover • Saved'; }
+        else badge.textContent = 'Saved';
         item.appendChild(badge);
-
         const removeBtn = document.createElement('button');
-        removeBtn.type = 'button';
-        removeBtn.className = 'remove-pic';
-        removeBtn.title = 'Remove saved image';
-        removeBtn.textContent = '×';
-        removeBtn.addEventListener('click', () => {
-          existingImages.splice(index, 1);
-          renderPreviews();
-        });
+        removeBtn.type = 'button'; removeBtn.className = 'remove-pic'; removeBtn.title = 'Remove saved image'; removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => { existingImages.splice(index, 1); renderPreviews(); });
         item.appendChild(removeBtn);
-
         previewGrid.appendChild(item);
       });
 
       existingVideos.forEach((vidPath, index) => {
         const item = document.createElement('div');
         item.className = 'preview-item';
-
         const video = document.createElement('video');
-        video.src = resolveSavedMediaSrc(vidPath);
-        video.muted = true;
-        video.playsInline = true;
+        video.src = resolveSavedMediaSrc(vidPath); video.muted = true; video.playsInline = true;
         item.appendChild(video);
-
         const badge = document.createElement('span');
-        badge.className = 'cover-badge';
-        badge.textContent = 'Video • Saved';
+        badge.className = 'cover-badge'; badge.textContent = 'Video • Saved';
         item.appendChild(badge);
-
         const removeBtn = document.createElement('button');
-        removeBtn.type = 'button';
-        removeBtn.className = 'remove-pic';
-        removeBtn.title = 'Remove saved video';
-        removeBtn.textContent = '×';
-        removeBtn.addEventListener('click', () => {
-          existingVideos.splice(index, 1);
-          renderPreviews();
-        });
+        removeBtn.type = 'button'; removeBtn.className = 'remove-pic'; removeBtn.title = 'Remove saved video'; removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => { existingVideos.splice(index, 1); renderPreviews(); });
         item.appendChild(removeBtn);
-
         previewGrid.appendChild(item);
       });
 
@@ -1678,50 +1047,31 @@
         const isVideo = file.type.startsWith('video/');
         const item = document.createElement('div');
         item.className = 'preview-item';
-
         if (isVideo) {
           const video = document.createElement('video');
-          video.src = URL.createObjectURL(file);
-          video.muted = true;
-          video.playsInline = true;
+          video.src = URL.createObjectURL(file); video.muted = true; video.playsInline = true;
           item.appendChild(video);
-
           const badge = document.createElement('span');
-          badge.className = 'cover-badge';
-          badge.textContent = `Video • ${formatBytes(file.size)}`;
+          badge.className = 'cover-badge'; badge.textContent = `Video • ${formatBytes(file.size)}`;
           item.appendChild(badge);
         } else {
           const reader = new FileReader();
           reader.onload = (e) => {
             const img = document.createElement('img');
-            img.src = e.target.result;
-            img.alt = file.name;
+            img.src = e.target.result; img.alt = file.name;
             item.insertBefore(img, item.firstChild);
           };
           reader.readAsDataURL(file);
-
           const badge = document.createElement('span');
           badge.className = 'cover-badge';
-          if (!coverAssigned) {
-            coverAssigned = true;
-            badge.textContent = `Cover • ${formatBytes(file.size)}`;
-          } else {
-            badge.textContent = formatBytes(file.size);
-          }
+          if (!coverAssigned) { coverAssigned = true; badge.textContent = `Cover • ${formatBytes(file.size)}`; }
+          else badge.textContent = formatBytes(file.size);
           item.appendChild(badge);
         }
-
         const removeBtn = document.createElement('button');
-        removeBtn.type = 'button';
-        removeBtn.className = 'remove-pic';
-        removeBtn.title = 'Remove file';
-        removeBtn.textContent = '×';
-        removeBtn.addEventListener('click', () => {
-          selectedFiles.splice(index, 1);
-          renderPreviews();
-        });
+        removeBtn.type = 'button'; removeBtn.className = 'remove-pic'; removeBtn.title = 'Remove file'; removeBtn.textContent = '×';
+        removeBtn.addEventListener('click', () => { selectedFiles.splice(index, 1); renderPreviews(); });
         item.appendChild(removeBtn);
-
         previewGrid.appendChild(item);
       });
     }
@@ -1730,7 +1080,6 @@
       const files = Array.from(pictureInput.files || []);
       pictureInput.value = '';
       if (!files.length) return;
-
       for (const f of files) {
         if (f.type.startsWith('video/')) {
           if (f.size > 20 * 1024 * 1024) {
@@ -1739,8 +1088,7 @@
           }
           selectedFiles.push(f);
         } else if (f.type.startsWith('image/')) {
-          const optimized = await compressImageFile(f);
-          selectedFiles.push(optimized);
+          selectedFiles.push(await compressImageFile(f));
         }
       }
       renderPreviews();
@@ -1750,16 +1098,12 @@
       const bytes = new TextEncoder().encode(str);
       let bin = '';
       const chunkSize = 0x8000;
-      for (let i = 0; i < bytes.length; i += chunkSize) {
-        bin += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
-      }
+      for (let i = 0; i < bytes.length; i += chunkSize) bin += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
       return btoa(bin);
     }
 
     function base64ToUtf8(b64) {
-      const clean = b64.replace(/\s/g, '');
-      const bin = atob(clean);
-      const bytes = Uint8Array.from(bin, (c) => c.charCodeAt(0));
+      const bytes = Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0));
       return new TextDecoder().decode(bytes);
     }
 
@@ -1790,6 +1134,204 @@
       return { res, data };
     }
 
+    async function deleteFileIfExists(baseApi, filePath, branch, token, commitMsg) {
+      const getRes = await githubRequest(`${baseApi}/${filePath}?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
+      if (getRes.res.status === 404 || !getRes.res.ok || !getRes.data?.sha) return;
+      await githubRequest(`${baseApi}/${filePath}`, token, {
+        method: 'DELETE',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ message: commitMsg, sha: getRes.data.sha, branch })
+      });
+    }
+
+    function setActionButtonsDisabled(disabled) {
+      publishBtn.disabled = disabled;
+      btnWithdrawNote.disabled = disabled;
+      btnKillDelete.disabled = disabled;
+      btnRestoreStory.disabled = disabled;
+    }
+
+    function findMatchIndex(list, target) {
+      return list.findIndex((item) => {
+        if (!item) return false;
+        const itemSlug = toSlug(item.slug || item.title);
+        return itemSlug === target.originalSlug || item.title === target.originalTitle;
+      });
+    }
+
+    // --- Kill / Withdraw / Restore Handlers ---
+
+    btnWithdrawNote.addEventListener('click', async () => {
+      if (!editingTarget) return;
+      const note = cleanInputText(withdrawalNoteInput.value).trim();
+      if (!note) {
+        alert('Please enter a Withdrawal / Editor\'s Note first (or click "Kill Without Note" to delete the story completely).');
+        withdrawalNoteInput.focus();
+        return;
+      }
+      if (!confirm('Withdraw this story from the homepage and display your withdrawal notice at its article URL?')) return;
+
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+      if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
+
+      setActionButtonsDisabled(true);
+      const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
+
+      try {
+        showStatus('info', 'Withdrawing story in my-news.json...');
+        const getRes = await githubRequest(`${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
+        if (!getRes.res.ok || !getRes.data?.content) throw new Error('Could not read my-news.json');
+
+        const existingList = JSON.parse(base64ToUtf8(getRes.data.content) || '[]');
+        const idx = findMatchIndex(existingList, editingTarget);
+        if (idx < 0) throw new Error('Story not found in my-news.json');
+
+        const updatedList = [...existingList];
+        updatedList[idx] = {
+          ...updatedList[idx],
+          withdrawn: true,
+          withdrawalNote: note,
+          withdrawnAt: new Date().toISOString(),
+          pinned: false,
+          mostRead: false
+        };
+
+        const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: `Withdraw story: ${editingTarget.originalTitle.slice(0, 55)}`,
+            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
+            sha: getRes.data.sha,
+            branch
+          })
+        });
+        if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to update my-news.json');
+
+        populateStoryDropdown(updatedList);
+        const slug = editingTarget.originalSlug;
+        resetToNewStoryMode(true);
+        showStatus(
+          'success',
+          `Story withdrawn! It is removed from the homepages and will show your note at <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>articles/${slug}.html &rarr;</strong></a> within ~30–60 seconds.`
+        );
+      } catch (err) {
+        showStatus('error', 'Error: ' + err.message);
+      } finally {
+        setActionButtonsDisabled(false);
+      }
+    });
+
+    btnKillDelete.addEventListener('click', async () => {
+      if (!editingTarget) return;
+      if (!confirm('Permanently KILL and DELETE this story without a note? This removes it from the homepage and deletes its English & Sinhala article pages.')) return;
+
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+      if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
+
+      setActionButtonsDisabled(true);
+      const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
+
+      try {
+        showStatus('info', 'Removing story from my-news.json...');
+        const getRes = await githubRequest(`${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
+        if (!getRes.res.ok || !getRes.data?.content) throw new Error('Could not read my-news.json');
+
+        const existingList = JSON.parse(base64ToUtf8(getRes.data.content) || '[]');
+        const idx = findMatchIndex(existingList, editingTarget);
+        const updatedList = idx >= 0 ? existingList.filter((_, i) => i !== idx) : existingList;
+
+        const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: `Kill story: ${editingTarget.originalTitle.slice(0, 55)}`,
+            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
+            sha: getRes.data.sha,
+            branch
+          })
+        });
+        if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to update my-news.json');
+
+        const slugsToDelete = Array.from(new Set([editingTarget.originalSlug, toSlug(slugInput.value)].filter(Boolean)));
+        for (const sl of slugsToDelete) {
+          showStatus('info', `Deleting article pages for ${sl}...`);
+          await deleteFileIfExists(baseApi, `articles/${sl}.html`, branch, token, `Delete killed article: ${sl}`);
+          await deleteFileIfExists(baseApi, `articles-si/${sl}.html`, branch, token, `Delete killed Sinhala article: ${sl}`);
+        }
+
+        populateStoryDropdown(updatedList);
+        resetToNewStoryMode(true);
+        showStatus('success', 'Story permanently killed and deleted from my-news.json and articles folders.');
+      } catch (err) {
+        showStatus('error', 'Error: ' + err.message);
+      } finally {
+        setActionButtonsDisabled(false);
+      }
+    });
+
+    btnRestoreStory.addEventListener('click', async () => {
+      if (!editingTarget) return;
+      if (!confirm('Restore this withdrawn story back to live?')) return;
+
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+      if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
+
+      setActionButtonsDisabled(true);
+      const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
+
+      try {
+        showStatus('info', 'Restoring story...');
+        const getRes = await githubRequest(`${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
+        if (!getRes.res.ok || !getRes.data?.content) throw new Error('Could not read my-news.json');
+
+        const existingList = JSON.parse(base64ToUtf8(getRes.data.content) || '[]');
+        const idx = findMatchIndex(existingList, editingTarget);
+        if (idx < 0) throw new Error('Story not found in my-news.json');
+
+        const restored = { ...existingList[idx] };
+        delete restored.withdrawn;
+        delete restored.withdrawalNote;
+        delete restored.withdrawnAt;
+        restored.updatedAt = new Date().toISOString();
+
+        const updatedList = [...existingList];
+        updatedList[idx] = restored;
+
+        const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            message: `Restore story: ${editingTarget.originalTitle.slice(0, 55)}`,
+            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
+            sha: getRes.data.sha,
+            branch
+          })
+        });
+        if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to restore story');
+
+        const slug = editingTarget.originalSlug;
+        populateStoryDropdown(updatedList);
+        resetToNewStoryMode(true);
+        showStatus('success', `Story restored! Rebuilding <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>articles/${slug}.html &rarr;</strong></a>.`);
+      } catch (err) {
+        showStatus('error', 'Error: ' + err.message);
+      } finally {
+        setActionButtonsDisabled(false);
+      }
+    });
+
+    // --- Main Publish / Update Submit ---
+
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
@@ -1803,55 +1345,34 @@
 
       const seoTitle = cleanInputText(seoTitleInput.value).trim();
       const seoDescription = cleanInputText(seoDescInput.value).trim();
-      const keywords = cleanInputText(seoKeywordsInput.value)
-        .split(',')
-        .map((k) => k.trim())
-        .filter(Boolean);
+      const keywords = cleanInputText(seoKeywordsInput.value).split(',').map((k) => k.trim()).filter(Boolean);
 
-      if (!owner || !repo || !token) {
-        settingsPanel.classList.remove('hidden');
-        showStatus('error', 'Please fill in your GitHub Username, Repository Name, and Token.');
-        return;
-      }
-
-      if (!title || !body) {
-        showStatus('error', 'Please enter both a Header and Body.');
-        return;
-      }
+      if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Please fill in your GitHub Username, Repository Name, and Token.'); return; }
+      if (!title || !body) { showStatus('error', 'Please enter both a Header and Body.'); return; }
 
       let scheduledDateObj = null;
       if (scheduleEnableInput.checked) {
         scheduledDateObj = getScheduledDateObj();
-        if (!scheduledDateObj) {
-          showStatus('error', 'Please choose a valid schedule date and time.');
-          return;
-        }
+        if (!scheduledDateObj) { showStatus('error', 'Please choose a valid schedule date and time.'); return; }
       }
 
-      if (rememberInput.checked) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
-      } else {
-        localStorage.removeItem(STORAGE_KEY);
-      }
+      if (rememberInput.checked) localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
+      else localStorage.removeItem(STORAGE_KEY);
 
       const isEditing = Boolean(editingTarget);
       const isRepublishTop = isEditing && !scheduleEnableInput.checked && republishTopInput.checked;
-      publishBtn.disabled = true;
-      publishBtn.textContent = scheduleEnableInput.checked
-        ? 'Scheduling...'
-        : (isEditing ? 'Saving Update...' : 'Publishing...');
+      setActionButtonsDisabled(true);
+      publishBtn.textContent = scheduleEnableInput.checked ? 'Scheduling...' : (isEditing ? 'Saving Update...' : 'Publishing...');
 
       const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
 
       try {
-        // 1. Upload any newly attached pictures & videos to uploads/
         const uploadedImages = [];
         const uploadedVideos = [];
 
         for (let i = 0; i < selectedFiles.length; i++) {
           const file = selectedFiles[i];
           showStatus('info', `Uploading media ${i + 1} of ${selectedFiles.length} (${formatBytes(file.size)})...`);
-
           const cleanName = file.name.toLowerCase().replace(/[^a-z0-9.\-_]+/g, '-');
           const uniqueName = `${Date.now()}-${Math.random().toString(36).slice(2, 6)}-${cleanName}`;
           const filePath = `uploads/${uniqueName}`;
@@ -1860,51 +1381,28 @@
           const { res, data } = await githubRequest(`${baseApi}/${filePath}`, token, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              message: `Upload news media: ${uniqueName}`,
-              content: base64Content,
-              branch
-            })
+            body: JSON.stringify({ message: `Upload news media: ${uniqueName}`, content: base64Content, branch })
           });
-
-          if (!res.ok) {
-            throw new Error(data.message || `Failed to upload ${file.name} (HTTP ${res.status})`);
-          }
-
-          if (file.type.startsWith('video/')) {
-            uploadedVideos.push(filePath);
-          } else {
-            uploadedImages.push(filePath);
-          }
+          if (!res.ok) throw new Error(data.message || `Failed to upload ${file.name} (HTTP ${res.status})`);
+          if (file.type.startsWith('video/')) uploadedVideos.push(filePath);
+          else uploadedImages.push(filePath);
         }
 
-        // 2. Fetch latest my-news.json
         showStatus('info', 'Updating my-news.json...');
-        const getRes = await githubRequest(
-          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`,
-          token
-        );
+        const getRes = await githubRequest(`${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
 
         let existingList = [];
         let existingSha = null;
-
         if (getRes.res.ok && getRes.data && getRes.data.content) {
           existingSha = getRes.data.sha;
-          const decoded = base64ToUtf8(getRes.data.content);
-          const parsed = JSON.parse(decoded || '[]');
+          const parsed = JSON.parse(base64ToUtf8(getRes.data.content) || '[]');
           if (Array.isArray(parsed)) existingList = parsed;
         } else if (getRes.res.status !== 404) {
           throw new Error((getRes.data && getRes.data.message) || 'Could not read my-news.json');
         }
 
-        // 3. Build article object
         const nowIso = new Date().toISOString();
-        const flatBody = body
-          .replace(/^\[(?:image|embed):[^\]]+\]\s*$/gim, '')
-          .replace(/\*\*(.+?)\*\*/g, '$1')
-          .replace(/^\s*[-*•]\s+/gm, '')
-          .replace(/\s+/g, ' ')
-          .trim();
+        const flatBody = body.replace(/^\[(?:image|embed):[^\]]+\]\s*$/gim, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/^\s*[-*•]\s+/gm, '').replace(/\s+/g, ' ').trim();
         const summary = flatBody.length > 220 ? flatBody.slice(0, 217) + '...' : flatBody;
 
         const finalImages = [...existingImages, ...uploadedImages];
@@ -1918,10 +1416,8 @@
           articleDate = scheduledDateObj.toISOString();
         } else if (isEditing) {
           if (editingTarget.wasScheduled) {
-            // Publishing a previously scheduled story immediately
             articleDate = nowIso;
           } else if (isRepublishTop) {
-            // Bump story to top of feed while preserving original first-published date
             articleDate = nowIso;
             publishedAtField = { publishedAt: editingTarget.originalPublishedAt };
             updatedAtField = { updatedAt: nowIso };
@@ -1930,14 +1426,11 @@
             if (editingTarget.originalPublishedAt && editingTarget.originalPublishedAt !== editingTarget.originalDate) {
               publishedAtField = { publishedAt: editingTarget.originalPublishedAt };
             }
-            if (updateTimestampInput.checked) {
-              updatedAtField = { updatedAt: nowIso };
-            }
+            if (updateTimestampInput.checked) updatedAtField = { updatedAt: nowIso };
           }
         }
 
         const isFutureSchedule = Date.parse(articleDate) > Date.now();
-
         const articlePayload = {
           title,
           slug,
@@ -1953,6 +1446,11 @@
           mostRead: mostReadInput.checked,
           sourceLabel: 'Lankapress',
           ...(isFutureSchedule ? { scheduled: true } : {}),
+          ...(isEditing && editingTarget.wasWithdrawn ? {
+            withdrawn: true,
+            withdrawalNote: editingTarget.originalWithdrawalNote,
+            withdrawnAt: editingTarget.originalWithdrawnAt
+          } : {}),
           ...(isEditing && editingTarget.originalViews !== undefined ? { views: editingTarget.originalViews } : {}),
           ...(seoTitle ? { seoTitle } : {}),
           ...(seoDescription ? { seoDescription } : {}),
@@ -1961,19 +1459,12 @@
 
         let updatedList;
         if (isEditing) {
-          const matchIndex = existingList.findIndex((item) => {
-            if (!item) return false;
-            const itemSlug = toSlug(item.slug || item.title);
-            return itemSlug === editingTarget.originalSlug || item.title === editingTarget.originalTitle;
-          });
-
+          const matchIndex = findMatchIndex(existingList, editingTarget);
           if (matchIndex >= 0 && !isRepublishTop && !editingTarget.wasScheduled) {
             updatedList = [...existingList];
             updatedList[matchIndex] = articlePayload;
           } else {
-            const withoutMatch = matchIndex >= 0
-              ? existingList.filter((_, idx) => idx !== matchIndex)
-              : existingList;
+            const withoutMatch = matchIndex >= 0 ? existingList.filter((_, idx) => idx !== matchIndex) : existingList;
             updatedList = [articlePayload, ...withoutMatch];
           }
         } else {
@@ -1984,11 +1475,7 @@
           ? `Schedule news: ${title.slice(0, 60)}`
           : (isEditing ? `Update news: ${title.slice(0, 60)}` : `Publish news: ${title.slice(0, 60)}`);
 
-        const jsonPayload = {
-          message: commitMsg,
-          content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
-          branch
-        };
+        const jsonPayload = { message: commitMsg, content: utf8ToBase64(JSON.stringify(updatedList, null, 2)), branch };
         if (existingSha) jsonPayload.sha = existingSha;
 
         const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
@@ -1996,34 +1483,27 @@
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(jsonPayload)
         });
+        if (!putRes.res.ok) throw new Error((putRes.data && putRes.data.message) || 'Failed to save my-news.json');
 
-        if (!putRes.res.ok) {
-          throw new Error((putRes.data && putRes.data.message) || 'Failed to save my-news.json');
-        }
-
-        loadedStories = updatedList.filter((x) => x && x.title);
+        populateStoryDropdown(updatedList);
         resetToNewStoryMode(true);
         settingsPanel.classList.add('hidden');
 
         if (isFutureSchedule) {
           const istText = new Date(articleDate).toLocaleString('en-US', {
-            month: 'short', day: 'numeric', year: 'numeric',
-            hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
+            month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
           }) + ' IST';
-          showStatus(
-            'success',
-            `Story scheduled for <strong>${escapeHtml(istText)}</strong>! It stays hidden until then and goes live automatically on the next 30-minute build after that time.`
-          );
+          showStatus('success', `Story scheduled for <strong>${escapeHtml(istText)}</strong>! It stays hidden until then.`);
         } else {
           showStatus(
             'success',
-            `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} GitHub Pages usually rebuilds within 30–60 seconds. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
+            `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} Rebuilds in ~30–60s. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
           );
         }
       } catch (err) {
         showStatus('error', 'Error: ' + err.message);
       } finally {
-        publishBtn.disabled = false;
+        setActionButtonsDisabled(false);
         updateSubmitButtonLabel();
       }
     });
