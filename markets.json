@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:25:03.592Z",
+  "updatedAt": "2026-12-17T04:38:47.580Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20977.74,
-      "change": 1.65,
-      "percentage": 0.007866098972687474
+      "value": 20985.26,
+      "change": 9.17,
+      "percentage": 0.04371644095729948
     },
     "snp": {
-      "value": 6073.29,
-      "change": 13.8,
-      "percentage": 0.22774193867800754
+      "value": 6066.66,
+      "change": 7.17,
+      "percentage": 0.1183267898783561
     },
-    "turnover": 36014923.75,
-    "shareVolume": 10560048,
+    "turnover": 61732462.65,
+    "shareVolume": 13765531,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -21,9 +21,9 @@
         "changePercentage": 200
       },
       {
-        "symbol": "SING",
-        "price": 185,
-        "changePercentage": 11.278195488721805
+        "symbol": "OFEQ",
+        "price": 510,
+        "changePercentage": 8.51063829787234
       },
       {
         "symbol": "PALM",
@@ -31,14 +31,14 @@
         "changePercentage": 7.543103448275862
       },
       {
-        "symbol": "LPRT",
-        "price": 650,
-        "changePercentage": 7.43801652892562
-      },
-      {
         "symbol": "CITW",
         "price": 1.6,
         "changePercentage": 6.666666666666667
+      },
+      {
+        "symbol": "MARA",
+        "price": 5.3,
+        "changePercentage": 6
       }
     ]
   },
