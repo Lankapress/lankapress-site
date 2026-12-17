@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:18:26.293Z",
+  "updatedAt": "2026-12-17T04:23:02.500Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20978.23,
-      "change": 2.14,
-      "percentage": 0.010202092000940117
+      "value": 20980.7,
+      "change": 4.61,
+      "percentage": 0.02197740379641773
     },
     "snp": {
-      "value": 6072.38,
-      "change": 12.89,
-      "percentage": 0.21272417315648676
+      "value": 6074.01,
+      "change": 14.52,
+      "percentage": 0.2396241267829471
     },
-    "turnover": 29504388.4,
-    "shareVolume": 7923606,
+    "turnover": 34221071.05,
+    "shareVolume": 10354581,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -21,14 +21,9 @@
         "changePercentage": 200
       },
       {
-        "symbol": "SEMB.X0000",
-        "price": 0.4,
-        "changePercentage": 33.333333333333336
-      },
-      {
         "symbol": "SING",
-        "price": 186.75,
-        "changePercentage": 12.330827067669173
+        "price": 185,
+        "changePercentage": 11.278195488721805
       },
       {
         "symbol": "PALM",
@@ -39,6 +34,11 @@
         "symbol": "LPRT",
         "price": 650,
         "changePercentage": 7.43801652892562
+      },
+      {
+        "symbol": "MARA",
+        "price": 5.3,
+        "changePercentage": 6
       }
     ]
   },
