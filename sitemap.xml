@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-17T18:04:55.917Z</lastmod>
+    <lastmod>2026-12-17T18:27:27.367Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-anti-graft-agency-arrests-state-officer-over-cyclone-relief-bribe.html</loc>
+    <lastmod>2026-12-17T18:27:10.476Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-signals-readiness-to-buy-russian-oil-as-tatarstan-pledges-500-jobs.html</loc>
