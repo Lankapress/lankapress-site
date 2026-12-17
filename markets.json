@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T08:43:56.181Z",
+  "updatedAt": "2026-12-17T09:41:03.788Z",
   "cse": {
-    "status": "Regular Trading",
+    "status": "Market Close (Statistics Being Finalized)",
     "aspi": {
-      "value": 20912.22,
-      "change": -63.87,
-      "percentage": -0.30448954023366603
+      "value": 20815.51,
+      "change": -160.58,
+      "percentage": -0.7655382866873665
     },
     "snp": {
-      "value": 6051.1,
-      "change": -8.39,
-      "percentage": -0.13846049750061473
+      "value": 6049.1,
+      "change": -10.39,
+      "percentage": -0.1714665755698912
     },
-    "turnover": 8194858041.85,
-    "shareVolume": 261472137,
+    "turnover": 8243320597.5,
+    "shareVolume": 263157313,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -21,24 +21,24 @@
         "changePercentage": 200
       },
       {
-        "symbol": "OFEQ",
-        "price": 510,
-        "changePercentage": 8.51063829787234
-      },
-      {
-        "symbol": "LCEY",
-        "price": 32.3,
-        "changePercentage": 7.666666666666667
+        "symbol": "PHAR",
+        "price": 239.5,
+        "changePercentage": 8.863636363636363
       },
       {
         "symbol": "HAPU",
-        "price": 52.5,
-        "changePercentage": 7.142857142857143
+        "price": 53.3,
+        "changePercentage": 8.775510204081632
       },
       {
-        "symbol": "EMER",
-        "price": 10.9,
-        "changePercentage": 4.8076923076923075
+        "symbol": "BOPL",
+        "price": 68.2,
+        "changePercentage": 4.761904761904762
+      },
+      {
+        "symbol": "TAJ",
+        "price": 24.1,
+        "changePercentage": 4.329004329004329
       }
     ]
   },
