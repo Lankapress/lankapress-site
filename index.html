@@ -582,7 +582,7 @@
       const btn = e.target.closest('.load-more-btn[data-more]');
       if (!btn) return;
       const target = btn.dataset.more;
-      if (target === 'original') originalLimit += 6;
+      if (target === 'original') originalLimit += 10;
       if (target === 'sl') slWireLimit += 6;
       if (target === 'world') worldWireLimit += 6;
       renderArticles();
@@ -698,7 +698,7 @@
         const list = await res.json();
         if (!Array.isArray(list)) return [];
         return list
-          .filter((item) => item && item.title && (!item.date || Number.isNaN(Date.parse(item.date)) || Date.parse(item.date) <= Date.now()))
+          .filter((item) => item && item.title && !item.withdrawn && (!item.date || Number.isNaN(Date.parse(item.date)) || Date.parse(item.date) <= Date.now()))
           .map((item) => ({
             title: String(item.title),
             summary: String(item.summary || ''),
