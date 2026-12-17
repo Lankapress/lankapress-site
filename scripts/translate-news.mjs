@@ -6,60 +6,35 @@ const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
 
 function escapeHtml(str) {
-  return String(str || '')
-    .replace(/&/g, '&amp;')
-    .replace(/</g, '&lt;')
-    .replace(/>/g, '&gt;')
-    .replace(/"/g, '&quot;')
-    .replace(/'/g, '&#39;');
+  return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
 }
 
 function cleanText(str) {
   return String(str || '')
     .replace(/&amp;nbsp;|&nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
-    .replace(/&rsquo;|&lsquo;/gi, "'")
-    .replace(/&rdquo;|&ldquo;/gi, '"')
-    .replace(/&mdash;/gi, '—')
-    .replace(/&ndash;/gi, '–')
-    .replace(/&hellip;/gi, '...')
-    .replace(/[ \t]{2,}/g, ' ')
-    .trim();
+    .replace(/&rsquo;|&lsquo;/gi, "'").replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&mdash;/gi, '—').replace(/&ndash;/gi, '–').replace(/&hellip;/gi, '...')
+    .replace(/[ \t]{2,}/g, ' ').trim();
 }
 
-function hasSinhala(str) {
-  return /[\u0D80-\u0DFF]/.test(String(str || ''));
-}
-
-function hashText(str) {
-  return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16);
-}
-
-function sleep(ms) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
+function hasSinhala(str) { return /[\u0D80-\u0DFF]/.test(String(str || '')); }
+function hashText(str) { return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16); }
+function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 
 function makeSlug(item) {
-  const base = String(item.slug || item.title || 'story')
-    .toLowerCase()
-    .replace(/[^a-z0-9]+/g, '-')
-    .replace(/^-+|-+$/g, '')
-    .slice(0, 80);
+  const base = String(item.slug || item.title || 'story').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
   return base || 'story';
 }
 
 function isPublished(item) {
-  if (!item || !item.date) return true;
+  if (!item || item.withdrawn) return false;
+  if (!item.date) return true;
   const ts = Date.parse(item.date);
   return Number.isNaN(ts) || ts <= Date.now();
 }
 
-function isUnsafeUri(path) {
-  return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
-}
-
-function isVideoPath(path) {
-  return /\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(String(path || ''));
-}
+function isUnsafeUri(path) { return /^(javascript|data|vbscript):/i.test(String(path || '').trim()); }
+function isVideoPath(path) { return /\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(String(path || '')); }
 
 function toRelativeFromArticles(path) {
   if (!path || isUnsafeUri(path)) return '';
@@ -83,35 +58,19 @@ function formatDate(dateStr) {
   if (!dateStr) return '';
   const d = new Date(dateStr);
   if (Number.isNaN(d.getTime())) return dateStr;
-  return d.toLocaleString('en-US', {
-    month: 'short',
-    day: 'numeric',
-    year: 'numeric',
-    hour: '2-digit',
-    minute: '2-digit',
-    timeZone: 'Asia/Colombo'
-  }) + ' IST';
+  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }) + ' IST';
 }
 
 function getKeywords(item) {
-  if (Array.isArray(item.keywords)) {
-    return item.keywords.map((k) => cleanText(k)).filter(Boolean);
-  }
-  if (typeof item.keywords === 'string') {
-    return item.keywords.split(',').map((k) => cleanText(k)).filter(Boolean);
-  }
+  if (Array.isArray(item.keywords)) return item.keywords.map((k) => cleanText(k)).filter(Boolean);
+  if (typeof item.keywords === 'string') return item.keywords.split(',').map((k) => cleanText(k)).filter(Boolean);
   return [];
 }
-
-// --- Multi-Provider Translation ---
 
 async function translateViaClients5(text) {
   const res = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=si', {
     method: 'POST',
-    headers: {
-      'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8',
-      'User-Agent': 'Mozilla/5.0'
-    },
+    headers: { 'Content-Type': 'application/x-www-form-urlencoded;charset=UTF-8', 'User-Agent': 'Mozilla/5.0' },
     body: new URLSearchParams({ q: text }).toString(),
     signal: AbortSignal.timeout(12000)
   });
@@ -122,17 +81,13 @@ async function translateViaClients5(text) {
     if (typeof first === 'string') return first.trim();
     if (Array.isArray(first) && typeof first[0] === 'string') return first[0].trim();
   }
-  if (data && Array.isArray(data.sentences)) {
-    return data.sentences.map((s) => s.trans || '').join('').trim();
-  }
+  if (data && Array.isArray(data.sentences)) return data.sentences.map((s) => s.trans || '').join('').trim();
   throw new Error('Unexpected clients5 response');
 }
 
 async function translateViaGtx(text) {
-  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(text)}`;
-  const res = await fetch(url, {
-    headers: { 'User-Agent': 'Mozilla/5.0' },
-    signal: AbortSignal.timeout(12000)
+  const res = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(text)}`, {
+    headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(12000)
   });
   if (!res.ok) throw new Error(`gtx HTTP ${res.status}`);
   const data = await res.json();
@@ -145,24 +100,17 @@ async function translateViaMyMemory(text) {
   const smallChunks = [];
   let buf = '';
   for (const s of sentences) {
-    if ((buf + s).length > 380 && buf) {
-      smallChunks.push(buf.trim());
-      buf = s;
-    } else {
-      buf += s;
-    }
+    if ((buf + s).length > 380 && buf) { smallChunks.push(buf.trim()); buf = s; }
+    else buf += s;
   }
   if (buf.trim()) smallChunks.push(buf.trim());
 
   const parts = [];
   for (const part of smallChunks) {
-    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(part.slice(0, 420))}&langpair=en|si&de=editor@lankapress.com`;
-    const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
+    const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(part.slice(0, 420))}&langpair=en|si&de=editor@lankapress.com`, { signal: AbortSignal.timeout(12000) });
     if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}`);
     const data = await res.json();
-    if (data?.responseStatus !== 200 || !data?.responseData?.translatedText) {
-      throw new Error(`MyMemory status ${data?.responseStatus}`);
-    }
+    if (data?.responseStatus !== 200 || !data?.responseData?.translatedText) throw new Error(`MyMemory status ${data?.responseStatus}`);
     parts.push(data.responseData.translatedText);
     await sleep(150);
   }
@@ -170,15 +118,12 @@ async function translateViaMyMemory(text) {
 }
 
 async function translateChunk(chunk) {
-  const providers = [translateViaClients5, translateViaGtx, translateViaMyMemory];
   let lastErr = null;
-  for (const fn of providers) {
+  for (const fn of [translateViaClients5, translateViaGtx, translateViaMyMemory]) {
     try {
       const out = await fn(chunk);
       if (out && hasSinhala(out)) return out;
-    } catch (err) {
-      lastErr = err;
-    }
+    } catch (err) { lastErr = err; }
   }
   throw lastErr || new Error('All free translation providers failed');
 }
@@ -191,14 +136,9 @@ async function translateText(text) {
   const paragraphs = input.split(/\n{2,}/);
   const chunks = [];
   let current = '';
-
   for (const p of paragraphs) {
-    if ((current + '\n\n' + p).length > 1100 && current) {
-      chunks.push(current);
-      current = p;
-    } else {
-      current = current ? `${current}\n\n${p}` : p;
-    }
+    if ((current + '\n\n' + p).length > 1100 && current) { chunks.push(current); current = p; }
+    else current = current ? `${current}\n\n${p}` : p;
   }
   if (current) chunks.push(current);
 
@@ -215,38 +155,23 @@ async function translateBodyPreservingEmbeds(bodyText) {
   const lines = String(bodyText || '').replace(/\r\n/g, '\n').split('\n');
   const segments = [];
   let textBuffer = [];
-
-  const isSpecialLine = (line) => {
+  const isSpecial = (line) => {
     const t = line.trim();
-    return (
-      /^\[(?:image|embed):[^\]]+\]$/i.test(t) ||
-      /^!\[[^\]]*\]\(https?:\/\/[^)\s]+\)$/.test(t) ||
-      /^https?:\/\/\S+$/i.test(t)
-    );
+    return /^\[(?:image|embed):[^\]]+\]$/i.test(t) || /^!\[[^\]]*\]\(https?:\/\/[^)\s]+\)$/.test(t) || /^https?:\/\/\S+$/i.test(t);
   };
 
   for (const line of lines) {
-    if (isSpecialLine(line)) {
-      if (textBuffer.length) {
-        segments.push({ type: 'text', value: textBuffer.join('\n') });
-        textBuffer = [];
-      }
+    if (isSpecial(line)) {
+      if (textBuffer.length) { segments.push({ type: 'text', value: textBuffer.join('\n') }); textBuffer = []; }
       segments.push({ type: 'raw', value: line.trim() });
-    } else {
-      textBuffer.push(line);
-    }
+    } else textBuffer.push(line);
   }
-  if (textBuffer.length) {
-    segments.push({ type: 'text', value: textBuffer.join('\n') });
-  }
+  if (textBuffer.length) segments.push({ type: 'text', value: textBuffer.join('\n') });
 
   const result = [];
   for (const seg of segments) {
-    if (seg.type === 'raw') {
-      result.push(seg.value);
-    } else if (seg.value.trim()) {
-      result.push(await translateText(seg.value));
-    }
+    if (seg.type === 'raw') result.push(seg.value);
+    else if (seg.value.trim()) result.push(await translateText(seg.value));
   }
   return result.join('\n\n');
 }
@@ -262,21 +187,13 @@ async function translateArticleWithGemini(payload) {
 
   const res = await fetch(url, {
     method: 'POST',
-    headers: {
-      'Content-Type': 'application/json',
-      'x-goog-api-key': GEMINI_API_KEY
-    },
-    body: JSON.stringify({
-      contents: [{ parts: [{ text: prompt }] }],
-      generationConfig: { responseMimeType: 'application/json' }
-    }),
+    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_API_KEY },
+    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
     signal: AbortSignal.timeout(25000)
   });
-
   if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
   const data = await res.json();
-  const raw = data?.candidates?.[0]?.content?.parts?.[0]?.text || '';
-  return JSON.parse(raw);
+  return JSON.parse(data?.candidates?.[0]?.content?.parts?.[0]?.text || '');
 }
 
 async function translateOriginalItem(item) {
@@ -297,11 +214,8 @@ async function translateOriginalItem(item) {
   if (GEMINI_API_KEY) {
     try {
       const translated = await translateArticleWithGemini({
-        title: cleanTitle,
-        summary: cleanSummary,
-        fullText: fullBody,
-        seoTitle: cleanText(item.seoTitle || cleanTitle),
-        seoDescription: cleanText(item.seoDescription || cleanSummary)
+        title: cleanTitle, summary: cleanSummary, fullText: fullBody,
+        seoTitle: cleanText(item.seoTitle || cleanTitle), seoDescription: cleanText(item.seoDescription || cleanSummary)
       });
       await sleep(250);
       if (hasSinhala(translated.title)) {
@@ -313,9 +227,7 @@ async function translateOriginalItem(item) {
           seoDescription: cleanText(translated.seoDescription || translated.summary || cleanSummary)
         };
       }
-    } catch (err) {
-      console.warn(`Gemini fallback for "${cleanTitle}":`, err.message);
-    }
+    } catch (err) { console.warn(`Gemini fallback for "${cleanTitle}":`, err.message); }
   }
 
   const titleSi = await translateText(cleanTitle);
@@ -323,9 +235,7 @@ async function translateOriginalItem(item) {
   const fullTextSi = fullBody ? await translateBodyPreservingEmbeds(fullBody) : summarySi;
 
   return {
-    title: titleSi,
-    summary: summarySi,
-    fullText: fullTextSi,
+    title: titleSi, summary: summarySi, fullText: fullTextSi,
     seoTitle: item.seoTitle ? await translateText(item.seoTitle) : titleSi,
     seoDescription: item.seoDescription ? await translateText(item.seoDescription) : summarySi
   };
@@ -337,81 +247,42 @@ async function translateWireItem(item) {
 
   if (GEMINI_API_KEY) {
     try {
-      const translated = await translateArticleWithGemini({
-        title: cleanTitle,
-        summary: cleanSummary
-      });
+      const translated = await translateArticleWithGemini({ title: cleanTitle, summary: cleanSummary });
       await sleep(200);
-      if (hasSinhala(translated.title)) {
-        return {
-          title: cleanText(translated.title),
-          summary: cleanText(translated.summary || cleanSummary)
-        };
-      }
-    } catch (err) {
-      console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message);
-    }
+      if (hasSinhala(translated.title)) return { title: cleanText(translated.title), summary: cleanText(translated.summary || cleanSummary) };
+    } catch (err) { console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message); }
   }
 
-  const titleSi = await translateText(cleanTitle);
-  const summarySi = cleanSummary ? await translateText(cleanSummary) : '';
-  return { title: titleSi, summary: summarySi };
+  return { title: await translateText(cleanTitle), summary: cleanSummary ? await translateText(cleanSummary) : '' };
 }
 
-// --- Sinhala Article Page Renderer ---
-
-function formatInline(str) {
-  const safe = escapeHtml(cleanText(str));
-  return safe.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
-}
+function formatInline(str) { return escapeHtml(cleanText(str)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
 
 function renderEmbedHtml(rawUrl, flags) {
   const url = String(rawUrl || '').trim();
   if (!/^https?:\/\//i.test(url) || isUnsafeUri(url)) return '';
 
-  const ytMatch = url.match(
-    /^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i
-  );
-  if (ytMatch) {
-    return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://www.youtube-nocookie.com/embed/${ytMatch[1]}`)}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
-  }
+  const ytMatch = url.match(/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i);
+  if (ytMatch) return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://www.youtube-nocookie.com/embed/${ytMatch[1]}`)}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
 
   const vimeoMatch = url.match(/^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)/i);
-  if (vimeoMatch) {
-    return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://player.vimeo.com/video/${vimeoMatch[1]}`)}" title="Vimeo video" loading="lazy" allowfullscreen></iframe></div>`;
-  }
+  if (vimeoMatch) return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://player.vimeo.com/video/${vimeoMatch[1]}`)}" title="Vimeo video" loading="lazy" allowfullscreen></iframe></div>`;
 
-  if (/\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(url)) {
-    return `<video class="article-video inline-video" controls preload="metadata"><source src="${escapeHtml(url)}" /></video>`;
-  }
+  if (/\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(url)) return `<video class="article-video inline-video" controls preload="metadata"><source src="${escapeHtml(url)}" /></video>`;
 
-  const xMatch = url.match(/^https?:\/\/(?:www\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
-  if (xMatch) {
-    flags.hasTwitter = true;
-    const twitterUrl = `https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`;
-    return `<div class="social-embed"><blockquote class="twitter-tweet" data-dnt="true"><a href="${escapeHtml(twitterUrl)}">X සටහන බලන්න</a></blockquote></div>`;
-  }
+  const xMatch = url.match(/^https?:\/\/(?:www\.|m\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
+  if (xMatch) { flags.hasTwitter = true; return `<div class="social-embed"><blockquote class="twitter-tweet" data-dnt="true"><a href="${escapeHtml(`https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`)}">X සටහන බලන්න</a></blockquote></div>`; }
 
   const igMatch = url.match(/^https?:\/\/(?:www\.)?instagram\.com\/(p|reel|tv)\/([A-Za-z0-9_-]+)/i);
-  if (igMatch) {
-    flags.hasInstagram = true;
-    const igUrl = `https://www.instagram.com/${igMatch[1].toLowerCase()}/${igMatch[2]}/`;
-    return `<div class="social-embed"><blockquote class="instagram-media" data-instgrm-permalink="${escapeHtml(igUrl)}" data-instgrm-version="14"><a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener noreferrer">Instagram සටහන බලන්න</a></blockquote></div>`;
-  }
+  if (igMatch) { flags.hasInstagram = true; const igUrl = `https://www.instagram.com/${igMatch[1].toLowerCase()}/${igMatch[2]}/`; return `<div class="social-embed"><blockquote class="instagram-media" data-instgrm-permalink="${escapeHtml(igUrl)}" data-instgrm-version="14"><a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener noreferrer">Instagram සටහන බලන්න</a></blockquote></div>`; }
 
   const ttMatch = url.match(/^https?:\/\/(?:www\.)?tiktok\.com\/@([^/]+)\/video\/(\d+)/i);
-  if (ttMatch) {
-    flags.hasTikTok = true;
-    const ttUrl = `https://www.tiktok.com/@${ttMatch[1]}/video/${ttMatch[2]}`;
-    return `<div class="social-embed"><blockquote class="tiktok-embed" cite="${escapeHtml(ttUrl)}" data-video-id="${escapeHtml(ttMatch[2])}"><section><a href="${escapeHtml(ttUrl)}" target="_blank" rel="noopener noreferrer">TikTok වීඩියෝව බලන්න</a></section></blockquote></div>`;
-  }
+  if (ttMatch) { flags.hasTikTok = true; const ttUrl = `https://www.tiktok.com/@${ttMatch[1]}/video/${ttMatch[2]}`; return `<div class="social-embed"><blockquote class="tiktok-embed" cite="${escapeHtml(ttUrl)}" data-video-id="${escapeHtml(ttMatch[2])}"><section><a href="${escapeHtml(ttUrl)}" target="_blank" rel="noopener noreferrer">TikTok වීඩියෝව බලන්න</a></section></blockquote></div>`; }
 
   if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:facebook\.com|fb\.watch)\//i.test(url)) {
     const isFbPlugin = /\/plugins\/(?:post|video)\.php/i.test(url);
     const isFbVideo = /\/(?:videos|watch|reel)\b|fb\.watch/i.test(url);
-    const pluginSrc = isFbPlugin
-      ? url
-      : `https://www.facebook.com/plugins/${isFbVideo ? 'video' : 'post'}.php?href=${encodeURIComponent(url)}&show_text=${isFbVideo ? 'false' : 'true'}&width=500`;
+    const pluginSrc = isFbPlugin ? url : `https://www.facebook.com/plugins/${isFbVideo ? 'video' : 'post'}.php?href=${encodeURIComponent(url)}&show_text=${isFbVideo ? 'false' : 'true'}&width=500`;
     return `<div class="${isFbVideo ? 'embed-responsive' : 'social-embed fb-embed'}"><iframe src="${escapeHtml(pluginSrc)}" title="Facebook post" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>`;
   }
 
@@ -423,20 +294,11 @@ function formatBodyHtml(text) {
   const blocks = [];
   let listItems = [];
   const flags = { hasTwitter: false, hasInstagram: false, hasTikTok: false };
-
-  const flushList = () => {
-    if (listItems.length) {
-      blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`);
-      listItems = [];
-    }
-  };
+  const flushList = () => { if (listItems.length) { blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`); listItems = []; } };
 
   for (const rawLine of lines) {
     const line = cleanText(rawLine);
-    if (!line) {
-      flushList();
-      continue;
-    }
+    if (!line) { flushList(); continue; }
 
     const imgShortcode = line.match(/^\[image:\s*(https?:\/\/[^\]|\s]+)(?:\s*\|\s*([^\]]+))?\]$/i);
     const mdImg = line.match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/);
@@ -444,36 +306,20 @@ function formatBodyHtml(text) {
       flushList();
       const src = imgShortcode ? imgShortcode[1] : mdImg[2];
       const caption = imgShortcode ? (imgShortcode[2] || '') : (mdImg[1] || '');
-      if (!isUnsafeUri(src)) {
-        blocks.push(
-          `<figure class="article-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Article image')}" loading="lazy" onerror="this.style.display='none'" />${caption ? `<figcaption>${escapeHtml(caption.trim())}</figcaption>` : ''}</figure>`
-        );
-      }
+      if (!isUnsafeUri(src)) blocks.push(`<figure class="article-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Article image')}" loading="lazy" onerror="this.style.display='none'" />${caption ? `<figcaption>${escapeHtml(caption.trim())}</figcaption>` : ''}</figure>`);
       continue;
     }
 
     const embedShortcode = line.match(/^\[embed:\s*(https?:\/\/[^\]\s]+)\]$/i);
-    if (embedShortcode) {
-      flushList();
-      const html = renderEmbedHtml(embedShortcode[1], flags);
-      if (html) blocks.push(html);
-      continue;
-    }
+    if (embedShortcode) { flushList(); const html = renderEmbedHtml(embedShortcode[1], flags); if (html) blocks.push(html); continue; }
 
     if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:youtube\.com|youtu\.be|vimeo\.com|x\.com|twitter\.com|instagram\.com|facebook\.com|fb\.watch|tiktok\.com)\/\S+$/i.test(line) || /^https?:\/\/\S+\.(?:mp4|webm|ogg)(?:\?\S*)?$/i.test(line)) {
-      flushList();
-      const html = renderEmbedHtml(line, flags);
-      if (html) blocks.push(html);
-      continue;
+      flushList(); const html = renderEmbedHtml(line, flags); if (html) blocks.push(html); continue;
     }
 
     const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
-    if (bulletMatch) {
-      listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
-    } else {
-      flushList();
-      blocks.push(`<p>${formatInline(line)}</p>`);
-    }
+    if (bulletMatch) listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
+    else { flushList(); blocks.push(`<p>${formatInline(line)}</p>`); }
   }
 
   flushList();
@@ -492,23 +338,57 @@ function getMostReadStories(allItems, currentSlug, limit = 5) {
     const mostReadDiff = (b.item.mostRead ? 1 : 0) - (a.item.mostRead ? 1 : 0);
     if (mostReadDiff !== 0) return mostReadDiff;
     const pinDiff = (b.item.pinned ? 1 : 0) - (a.item.pinned ? 1 : 0);
-    if (pinDiff !== 0) return pinDiff;
-    return (Date.parse(b.item.date) || 0) - (Date.parse(a.item.date) || 0);
+    return pinDiff !== 0 ? pinDiff : (Date.parse(b.item.date) || 0) - (Date.parse(a.item.date) || 0);
   });
 
   return candidates.slice(0, limit);
 }
 
+function renderWithdrawnSinhalaHtml(item, slug) {
+  const note = cleanText(item.withdrawalNote || 'මෙම පුවත සංස්කාරක මණ්ඩලය විසින් ඉවත් කර ඇත.');
+  const withdrawnDate = item.withdrawnAt ? formatDate(item.withdrawnAt) : '';
+  return `<!DOCTYPE html>
+<html lang="si">
+<head>
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>පුවත ඉවත් කර ඇත — Lankapress සිංහල</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    body{font-family:"Noto Sans Sinhala",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#fffff8;color:#1f2937;margin:0;padding:0;line-height:1.65}
+    .masthead{background:#fff;border-bottom:3px solid #5577cb;padding:12px 16px}
+    .masthead-inner{max-width:760px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;gap:12px}
+    .box{max-width:760px;margin:32px auto;padding:24px;background:#fff;border:1px solid #d6dfed;border-left:5px solid #b45309;border-radius:8px}
+    h1{color:#003366;font-size:1.35rem;margin-bottom:10px}
+    .meta{font-size:12px;color:#556070;margin-bottom:12px;font-weight:700}
+    a{color:#054bbb;font-weight:700;text-decoration:none}
+    .footer{background:#003366;color:#dbeafe;padding:20px;font-size:13px;text-align:center;margin-top:48px}
+    .footer a{color:#fff}
+  </style>
+</head>
+<body>
+  <header class="masthead"><div class="masthead-inner"><a href="../si.html"><img src="../w.svg" alt="Lankapress" style="max-height:60px" /></a><div><a href="../si.html">&larr; සිංහල පුවත් වෙත</a> &bull; <a href="../articles/${escapeHtml(slug)}.html">English</a></div></div></header>
+  <main class="box">
+    <div class="meta">සංස්කාරක සටහන${withdrawnDate ? ` &bull; ${escapeHtml(withdrawnDate)}` : ''}</div>
+    <h1>පුවත ඉවත් කර ඇත</h1>
+    <p>${escapeHtml(note)}</p>
+    <p style="margin-top:16px"><a href="../si.html">&larr; නවතම සිංහල පුවත් වෙත ආපසු යන්න</a></p>
+  </main>
+  <footer class="footer"><p><a href="../si.html">සිංහල පිටුව</a> &bull; <a href="../about.html">About</a> &bull; <a href="../contact.html">Contact</a> &bull; <a href="../privacy-policy.html">Privacy Policy</a> &bull; <a href="../terms.html">Terms</a></p></footer>
+</body>
+</html>`;
+}
+
 function renderSinhalaArticleHtml(item, slug, allItems) {
+  if (item.withdrawn) return renderWithdrawnSinhalaHtml(item, slug);
+
   const baseSite = SITE_URL.replace(/\/+$/, '');
   const pageUrl = `${baseSite}/articles-si/${slug}.html`;
   const enUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'ලංකාප්‍රෙස් වාර්තාව');
-  const rawSummary = cleanText(item.summary || '')
-    .replace(/\[(?:image|embed):[^\]]+\]/gi, '')
-    .replace(/\*\*(.+?)\*\*/g, '$1')
-    .replace(/\s+/g, ' ')
-    .trim();
+  const rawSummary = cleanText(item.summary || '').replace(/\[(?:image|embed):[^\]]+\]/gi, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\s+/g, ' ').trim();
 
   const seoTitle = cleanText(item.seoTitle || title);
   const seoDescription = cleanText(item.seoDescription || rawSummary);
@@ -523,46 +403,30 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const allImages = [];
   if (item.image && !isVideoPath(item.image)) allImages.push(item.image);
   if (Array.isArray(item.images)) {
-    for (const src of item.images) {
-      if (src && !isVideoPath(src) && !allImages.includes(src)) allImages.push(src);
-    }
+    for (const src of item.images) { if (src && !isVideoPath(src) && !allImages.includes(src)) allImages.push(src); }
   }
 
   const allVideos = [];
   if (item.image && isVideoPath(item.image)) allVideos.push(item.image);
   if (Array.isArray(item.videos)) {
-    for (const src of item.videos) {
-      if (src && !allVideos.includes(src)) allVideos.push(src);
-    }
+    for (const src of item.videos) { if (src && !allVideos.includes(src)) allVideos.push(src); }
   }
 
   const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${baseSite}/w.svg`;
   const absoluteImages = allImages.map((src) => toAbsoluteUrl(src)).filter(Boolean);
 
-  const imagesHtml = allImages
-    .map((src) => toRelativeFromArticles(src))
-    .filter(Boolean)
-    .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`)
-    .join('\n      ');
-
-  const videosHtml = allVideos
-    .map((src) => toRelativeFromArticles(src))
-    .filter(Boolean)
-    .map((src) => `<video class="article-video" controls preload="metadata"><source src="${escapeHtml(src)}" /></video>`)
-    .join('\n      ');
+  const imagesHtml = allImages.map((src) => toRelativeFromArticles(src)).filter(Boolean)
+    .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`).join('\n      ');
+  const videosHtml = allVideos.map((src) => toRelativeFromArticles(src)).filter(Boolean)
+    .map((src) => `<video class="article-video" controls preload="metadata"><source src="${escapeHtml(src)}" /></video>`).join('\n      ');
 
   const { html: bodyHtml, flags } = formatBodyHtml(item.fullText || item.summary || '');
   const encodedUrl = encodeURIComponent(pageUrl);
   const encodedTitle = encodeURIComponent(title);
 
   const newsSchema = {
-    '@context': 'https://schema.org',
-    '@type': 'NewsArticle',
-    inLanguage: 'si',
-    headline: seoTitle,
-    description: seoDescription,
-    datePublished: isoDate,
-    dateModified: isoModified,
+    '@context': 'https://schema.org', '@type': 'NewsArticle', inLanguage: 'si',
+    headline: seoTitle, description: seoDescription, datePublished: isoDate, dateModified: isoModified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     image: absoluteImages.length ? absoluteImages : [ogImage],
     ...(keywords.length ? { keywords: keywords.join(', ') } : {}),
@@ -571,15 +435,9 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   };
   const safeSchemaJson = JSON.stringify(newsSchema, null, 2).replace(/</g, '\\u003c');
 
-  const keywordsMetaHtml = keywords.length
-    ? `\n  <meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />`
-    : '';
-  const modifiedMetaHtml = item.updatedAt
-    ? `\n  <meta property="article:modified_time" content="${escapeHtml(isoModified)}" />`
-    : '';
-  const ogTagsHtml = keywords
-    .map((tag) => `\n  <meta property="article:tag" content="${escapeHtml(tag)}" />`)
-    .join('');
+  const keywordsMetaHtml = keywords.length ? `\n  <meta name="keywords" content="${escapeHtml(keywords.join(', '))}" />` : '';
+  const modifiedMetaHtml = item.updatedAt ? `\n  <meta property="article:modified_time" content="${escapeHtml(isoModified)}" />` : '';
+  const ogTagsHtml = keywords.map((tag) => `\n  <meta property="article:tag" content="${escapeHtml(tag)}" />`).join('');
 
   const mostReadEntries = getMostReadStories(allItems, slug, 5);
   const mostReadHtml = mostReadEntries.length
@@ -587,23 +445,16 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
       <section class="most-read-section" aria-label="වැඩිපුරම කියවූ පුවත්">
         <h2 class="most-read-heading">වැඩිපුරම කියවූ පුවත්</h2>
         <ol class="most-read-list">
-          ${mostReadEntries
-            .map(({ item: other, slug: otherSlug }, idx) => {
-              const thumbSrc = other.image && !isVideoPath(other.image)
-                ? toRelativeFromArticles(other.image)
-                : '';
-              const otherDate = formatDate(other.date);
-              return `
+          ${mostReadEntries.map(({ item: other, slug: otherSlug }, idx) => {
+            const thumbSrc = other.image && !isVideoPath(other.image) ? toRelativeFromArticles(other.image) : '';
+            const otherDate = formatDate(other.date);
+            return `
           <li class="most-read-item">
             <span class="most-read-rank">${idx + 1}</span>
             ${thumbSrc ? `<a href="./${escapeHtml(otherSlug)}.html" class="most-read-thumb-link"><img class="most-read-thumb" src="${escapeHtml(thumbSrc)}" alt="${escapeHtml(cleanText(other.title))}" loading="lazy" onerror="this.style.display='none'" /></a>` : ''}
-            <div class="most-read-info">
-              <a href="./${escapeHtml(otherSlug)}.html">${escapeHtml(cleanText(other.title))}</a>
-              ${otherDate ? `<div class="most-read-date">${escapeHtml(otherDate)}</div>` : ''}
-            </div>
+            <div class="most-read-info"><a href="./${escapeHtml(otherSlug)}.html">${escapeHtml(cleanText(other.title))}</a>${otherDate ? `<div class="most-read-date">${escapeHtml(otherDate)}</div>` : ''}</div>
           </li>`;
-            })
-            .join('')}
+          }).join('')}
         </ol>
       </section>`
     : '';
@@ -617,13 +468,8 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   return `<!DOCTYPE html>
 <html lang="si">
 <head>
-  <!-- Google tag -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(seoTitle)} — Lankapress සිංහල</title>
@@ -648,60 +494,57 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   ${safeSchemaJson}
   </script>
   <style>
-    :root { --bg-page: #fffff8; --brand-dark: #003366; --brand-primary: #5577cb; --link-blue: #054bbb; --text-main: #1f2937; --text-muted: #556070; --border-color: #d6dfed; }
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: "Noto Sans Sinhala", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif; background: var(--bg-page); color: var(--text-main); line-height: 1.7; font-size: 16px; }
-    a { color: var(--link-blue); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    .container { max-width: 820px; margin: 0 auto; padding: 0 16px; }
-    .masthead { background: #ffffff; border-bottom: 3px solid var(--brand-primary); padding: 12px 0; }
-    .masthead-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
-    .header-banner { display: block; max-height: 70px; width: auto; max-width: 100%; }
-    .nav-actions { display: flex; gap: 14px; align-items: center; flex-wrap: wrap; }
-    .back-link { font-size: 14px; font-weight: 700; color: var(--brand-dark); }
-    .lang-pill { background: var(--brand-dark); color: #ffffff; padding: 5px 11px; border-radius: 999px; font-size: 12.5px; font-weight: 700; }
-    .lang-pill:hover { background: var(--brand-primary); text-decoration: none; }
-    .article-card { background: #ffffff; border: 1px solid var(--border-color); border-radius: 8px; margin: 24px 0 48px; overflow: hidden; box-shadow: 0 1px 4px rgba(0,0,0,0.05); }
-    .article-header { background: var(--brand-dark); color: #ffffff; padding: 20px 24px; }
-    .article-meta { font-size: 12px; font-weight: 700; color: #ffcccc; margin-bottom: 8px; }
-    .article-header h1 { font-size: 1.55rem; line-height: 1.38; }
-    .article-image { width: 100%; max-height: 440px; object-fit: cover; object-position: center top; display: block; background: #e5ecf6; }
-    .article-video { width: 100%; max-height: 460px; display: block; background: #000000; }
-    .inline-video { margin: 18px 0; border-radius: 6px; }
-    .article-figure { margin: 18px 0; }
-    .article-figure img { width: 100%; max-height: 440px; object-fit: cover; object-position: center top; border-radius: 6px; display: block; background: #e5ecf6; }
-    .article-figure figcaption { font-size: 13px; color: var(--text-muted); margin-top: 6px; }
-    .embed-responsive { position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; margin: 18px 0; border-radius: 6px; background: #000000; }
-    .embed-responsive iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: 0; }
-    .social-embed { margin: 18px 0; display: flex; justify-content: center; }
-    .fb-embed iframe { width: 100%; max-width: 500px; min-height: 420px; border: none; overflow: hidden; }
-    .embed-link-card { margin: 16px 0; padding: 12px 14px; background: #f4f7fc; border: 1px solid var(--border-color); border-radius: 6px; font-weight: 600; word-break: break-all; }
-    .article-body { padding: 24px; }
-    .article-body p { margin-bottom: 16px; }
-    .article-body ul { margin: 0 0 16px 20px; padding-left: 16px; list-style-type: disc; }
-    .article-body li { margin-bottom: 8px; }
-    .article-body strong { font-weight: 700; color: #111827; }
-    .share-bar { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--border-color); display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
-    .share-label { font-size: 13px; font-weight: 700; color: var(--text-muted); }
-    .share-btn { display: inline-block; padding: 7px 12px; border-radius: 4px; font-size: 13px; font-weight: 700; color: #ffffff; border: none; cursor: pointer; font-family: inherit; }
-    .share-fb { background: #1877f2; }
-    .share-x { background: #111827; }
-    .share-wa { background: #16a34a; }
-    .share-copy { background: var(--brand-primary); }
-    .share-btn:hover { opacity: 0.9; text-decoration: none; }
-    .most-read-section { margin-top: 28px; padding-top: 20px; border-top: 2px solid var(--border-color); }
-    .most-read-heading { font-size: 16px; font-weight: 700; color: var(--brand-dark); border-left: 4px solid var(--brand-primary); padding-left: 10px; margin-bottom: 14px; }
-    .most-read-list { list-style: none; display: flex; flex-direction: column; gap: 12px; }
-    .most-read-item { display: flex; align-items: center; gap: 12px; padding: 10px 12px; background: #f8fafd; border: 1px solid var(--border-color); border-radius: 6px; }
-    .most-read-rank { width: 26px; height: 26px; border-radius: 50%; background: var(--brand-dark); color: #ffffff; font-size: 13px; font-weight: 700; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
-    .most-read-thumb-link { flex-shrink: 0; }
-    .most-read-thumb { width: 56px; height: 56px; object-fit: cover; object-position: center top; border-radius: 4px; display: block; background: #e5ecf6; }
-    .most-read-info { flex: 1; min-width: 0; }
-    .most-read-info a { font-size: 14.5px; font-weight: 700; color: var(--brand-dark); line-height: 1.4; display: block; }
-    .most-read-date { font-size: 11.5px; color: var(--text-muted); margin-top: 3px; }
-    .site-footer { background: var(--brand-dark); color: #dbeafe; padding: 20px 0; font-size: 13px; text-align: center; }
-    .site-footer a { color: #ffffff; font-weight: 600; }
-    @media (max-width: 600px) { .article-header h1 { font-size: 1.25rem; } .article-body { padding: 18px; } }
+    :root { --bg-page:#fffff8; --brand-dark:#003366; --brand-primary:#5577cb; --link-blue:#054bbb; --text-main:#1f2937; --text-muted:#556070; --border-color:#d6dfed; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:"Noto Sans Sinhala",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; background:var(--bg-page); color:var(--text-main); line-height:1.7; font-size:16px; }
+    a { color:var(--link-blue); text-decoration:none; }
+    a:hover { text-decoration:underline; }
+    .container { max-width:820px; margin:0 auto; padding:0 16px; }
+    .masthead { background:#fff; border-bottom:3px solid var(--brand-primary); padding:12px 0; }
+    .masthead-inner { display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:12px; }
+    .header-banner { display:block; max-height:70px; width:auto; max-width:100%; }
+    .nav-actions { display:flex; gap:14px; align-items:center; flex-wrap:wrap; }
+    .back-link { font-size:14px; font-weight:700; color:var(--brand-dark); }
+    .lang-pill { background:var(--brand-dark); color:#fff; padding:5px 11px; border-radius:999px; font-size:12.5px; font-weight:700; }
+    .lang-pill:hover { background:var(--brand-primary); text-decoration:none; }
+    .article-card { background:#fff; border:1px solid var(--border-color); border-radius:8px; margin:24px 0 48px; overflow:hidden; box-shadow:0 1px 4px rgba(0,0,0,0.05); }
+    .article-header { background:var(--brand-dark); color:#fff; padding:20px 24px; }
+    .article-meta { font-size:12px; font-weight:700; color:#ffcccc; margin-bottom:8px; }
+    .article-header h1 { font-size:1.55rem; line-height:1.38; }
+    .article-image { width:100%; max-height:440px; object-fit:cover; object-position:center top; display:block; background:#e5ecf6; }
+    .article-video { width:100%; max-height:460px; display:block; background:#000; }
+    .inline-video { margin:18px 0; border-radius:6px; }
+    .article-figure { margin:18px 0; }
+    .article-figure img { width:100%; max-height:440px; object-fit:cover; object-position:center top; border-radius:6px; display:block; background:#e5ecf6; }
+    .article-figure figcaption { font-size:13px; color:var(--text-muted); margin-top:6px; }
+    .embed-responsive { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; margin:18px 0; border-radius:6px; background:#000; }
+    .embed-responsive iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    .social-embed { margin:18px 0; display:flex; justify-content:center; }
+    .fb-embed iframe { width:100%; max-width:500px; min-height:420px; border:none; overflow:hidden; }
+    .embed-link-card { margin:16px 0; padding:12px 14px; background:#f4f7fc; border:1px solid var(--border-color); border-radius:6px; font-weight:600; word-break:break-all; }
+    .article-body { padding:24px; }
+    .article-body p { margin-bottom:16px; }
+    .article-body ul { margin:0 0 16px 20px; padding-left:16px; list-style-type:disc; }
+    .article-body li { margin-bottom:8px; }
+    .article-body strong { font-weight:700; color:#111827; }
+    .share-bar { margin-top:24px; padding-top:16px; border-top:1px solid var(--border-color); display:flex; flex-wrap:wrap; align-items:center; gap:10px; }
+    .share-label { font-size:13px; font-weight:700; color:var(--text-muted); }
+    .share-btn { display:inline-block; padding:7px 12px; border-radius:4px; font-size:13px; font-weight:700; color:#fff; border:none; cursor:pointer; font-family:inherit; }
+    .share-fb { background:#1877f2; } .share-x { background:#111827; } .share-wa { background:#16a34a; } .share-copy { background:var(--brand-primary); }
+    .share-btn:hover { opacity:0.9; text-decoration:none; }
+    .most-read-section { margin-top:28px; padding-top:20px; border-top:2px solid var(--border-color); }
+    .most-read-heading { font-size:16px; font-weight:700; color:var(--brand-dark); border-left:4px solid var(--brand-primary); padding-left:10px; margin-bottom:14px; }
+    .most-read-list { list-style:none; display:flex; flex-direction:column; gap:12px; }
+    .most-read-item { display:flex; align-items:center; gap:12px; padding:10px 12px; background:#f8fafd; border:1px solid var(--border-color); border-radius:6px; }
+    .most-read-rank { width:26px; height:26px; border-radius:50%; background:var(--brand-dark); color:#fff; font-size:13px; font-weight:700; display:inline-flex; align-items:center; justify-content:center; flex-shrink:0; }
+    .most-read-thumb-link { flex-shrink:0; }
+    .most-read-thumb { width:56px; height:56px; object-fit:cover; object-position:center top; border-radius:4px; display:block; background:#e5ecf6; }
+    .most-read-info { flex:1; min-width:0; }
+    .most-read-info a { font-size:14.5px; font-weight:700; color:var(--brand-dark); line-height:1.4; display:block; }
+    .most-read-date { font-size:11.5px; color:var(--text-muted); margin-top:3px; }
+    .site-footer { background:var(--brand-dark); color:#dbeafe; padding:20px 0; font-size:13px; text-align:center; }
+    .site-footer a { color:#fff; font-weight:600; }
+    @media (max-width:600px) { .article-header h1{font-size:1.25rem} .article-body{padding:18px} }
   </style>
 </head>
 <body>
@@ -737,23 +580,18 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   </main>
   <footer class="site-footer">
     <div class="container">
-      <p style="margin-bottom:8px;"><a href="../">Home</a> &bull; <a href="../about.html">About</a> &bull; <a href="../contact.html">Contact</a> &bull; <a href="../advertise.html">Advertise</a> &bull; <a href="../privacy-policy.html">Privacy Policy</a> &bull; <a href="../terms.html">Terms</a></p>
+      <p style="margin-bottom:8px;"><a href="../si.html">සිංහල පිටුව</a> &bull; <a href="../about.html">About</a> &bull; <a href="../contact.html">Contact</a> &bull; <a href="../advertise.html">Advertise</a> &bull; <a href="../privacy-policy.html">Privacy Policy</a> &bull; <a href="../terms.html">Terms</a></p>
       <p>&copy; ${new Date().getFullYear()} Lankapress.com &bull; <a href="mailto:editor@lankapress.com">editor@lankapress.com</a></p>
     </div>
   </footer>
   ${embedScriptsHtml}
 </body>
-</html>
-`;
+</html>`;
 }
 
 function readJsonSafe(path, fallback) {
   if (!existsSync(path)) return fallback;
-  try {
-    return JSON.parse(readFileSync(path, 'utf8'));
-  } catch {
-    return fallback;
-  }
+  try { return JSON.parse(readFileSync(path, 'utf8')); } catch { return fallback; }
 }
 
 async function run() {
@@ -761,7 +599,7 @@ async function run() {
   const prevOriginalSi = readJsonSafe('my-news-si.json', []);
   const prevOriginalMap = new Map(
     (Array.isArray(prevOriginalSi) ? prevOriginalSi : [])
-      .filter((item) => item && item._hash && hasSinhala(item.title))
+      .filter((item) => item && item._hash && (item.withdrawn ? hasSinhala(item.withdrawalNote) : hasSinhala(item.title)))
       .map((item) => [item._hash, item])
   );
 
@@ -770,35 +608,36 @@ async function run() {
     mkdirSync('articles-si', { recursive: true });
 
     for (const item of originalRaw) {
-      if (!item || !item.title || !isPublished(item)) continue;
+      if (!item || !item.title) continue;
+      if (!item.withdrawn && !isPublished(item)) continue;
       const slug = makeSlug(item);
-      const sourceHash = hashText(
-        JSON.stringify([
-          item.title,
-          item.summary,
-          item.fullText,
-          item.seoTitle,
-          item.seoDescription,
-          item.titleSi,
-          item.summarySi,
-          item.fullTextSi
-        ])
-      );
 
+      if (item.withdrawn) {
+        const wHash = hashText(JSON.stringify(['withdrawn', item.withdrawalNote, item.withdrawnAt]));
+        let wSi = prevOriginalMap.get(wHash);
+        if (!wSi) {
+          let noteSi = 'මෙම පුවත සංස්කාරක මණ්ඩලය විසින් ඉවත් කර ඇත.';
+          if (item.withdrawalNote) {
+            try { noteSi = await translateText(cleanText(item.withdrawalNote)); } catch {}
+          }
+          wSi = {
+            ...item, slug, withdrawn: true, withdrawalNote: noteSi,
+            _hash: hasSinhala(noteSi) ? wHash : ''
+          };
+        }
+        translatedOriginals.push(wSi);
+        continue;
+      }
+
+      const sourceHash = hashText(JSON.stringify([item.title, item.summary, item.fullText, item.seoTitle, item.seoDescription, item.titleSi, item.summarySi, item.fullTextSi]));
       let siFields = prevOriginalMap.get(sourceHash);
       if (!siFields) {
         try {
           console.log(`Translating original report: ${slug}`);
           const translated = await translateOriginalItem(item);
           siFields = {
-            ...item,
-            slug,
-            title: translated.title,
-            summary: translated.summary,
-            fullText: translated.fullText,
-            seoTitle: translated.seoTitle,
-            seoDescription: translated.seoDescription,
-            sourceLabel: 'ලංකාප්‍රෙස්',
+            ...item, slug, title: translated.title, summary: translated.summary, fullText: translated.fullText,
+            seoTitle: translated.seoTitle, seoDescription: translated.seoDescription, sourceLabel: 'ලංකාප්‍රෙස්',
             _hash: hasSinhala(translated.title) ? sourceHash : ''
           };
         } catch (err) {
@@ -808,16 +647,9 @@ async function run() {
       } else {
         siFields = {
           ...siFields,
-          pinned: Boolean(item.pinned),
-          mostRead: Boolean(item.mostRead),
-          views: item.views,
-          keywords: item.keywords,
-          image: item.image,
-          images: item.images,
-          videos: item.videos,
-          date: item.date,
-          publishedAt: item.publishedAt,
-          updatedAt: item.updatedAt
+          pinned: Boolean(item.pinned), mostRead: Boolean(item.mostRead), views: item.views,
+          keywords: item.keywords, image: item.image, images: item.images, videos: item.videos,
+          date: item.date, publishedAt: item.publishedAt, updatedAt: item.updatedAt
         };
       }
 
@@ -826,11 +658,7 @@ async function run() {
 
     for (const siItem of translatedOriginals) {
       const slug = makeSlug(siItem);
-      writeFileSync(
-        `articles-si/${slug}.html`,
-        renderSinhalaArticleHtml(siItem, slug, translatedOriginals),
-        'utf8'
-      );
+      writeFileSync(`articles-si/${slug}.html`, renderSinhalaArticleHtml(siItem, slug, translatedOriginals), 'utf8');
     }
   }
 
@@ -840,8 +668,7 @@ async function run() {
   const prevWireSi = readJsonSafe('news-si.json', { articles: [] });
   const prevWireMap = new Map(
     (Array.isArray(prevWireSi.articles) ? prevWireSi.articles : [])
-      .filter((a) => a && a._hash && hasSinhala(a.title))
-      .map((a) => [a._hash, a])
+      .filter((a) => a && a._hash && hasSinhala(a.title)).map((a) => [a._hash, a])
   );
 
   const translatedWire = [];
@@ -849,41 +676,19 @@ async function run() {
     if (!item || !item.title) continue;
     const wireHash = hashText(`${item.link}|${item.title}|${item.summary || ''}`);
     const cached = prevWireMap.get(wireHash);
-
-    if (cached) {
-      translatedWire.push(cached);
-      continue;
-    }
+    if (cached) { translatedWire.push(cached); continue; }
 
     try {
       const tr = await translateWireItem(item);
-      translatedWire.push({
-        ...item,
-        title: tr.title,
-        summary: tr.summary,
-        _hash: hasSinhala(tr.title) ? wireHash : ''
-      });
+      translatedWire.push({ ...item, title: tr.title, summary: tr.summary, _hash: hasSinhala(tr.title) ? wireHash : '' });
     } catch (err) {
       console.warn(`Wire translation fallback for "${item.title}": ${err.message}`);
       translatedWire.push({ ...item, _hash: '' });
     }
   }
 
-  writeFileSync(
-    'news-si.json',
-    JSON.stringify(
-      {
-        updatedAt: wireRaw.updatedAt || new Date().toISOString(),
-        articles: translatedWire
-      },
-      null,
-      2
-    )
-  );
-
-  console.log(
-    `Sinhala build complete: ${translatedOriginals.length} original(s), ${translatedWire.length} wire story(ies).`
-  );
+  writeFileSync('news-si.json', JSON.stringify({ updatedAt: wireRaw.updatedAt || new Date().toISOString(), articles: translatedWire }, null, 2));
+  console.log(`Sinhala build complete: ${translatedOriginals.length} original(s), ${translatedWire.length} wire story(ies).`);
 }
 
 run();
