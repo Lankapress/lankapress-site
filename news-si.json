@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17T17:28:26.879Z",
+  "updatedAt": "2026-12-17T17:34:17.239Z",
   "articles": [
     {
       "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර එක්දින ක්‍රිකට් තරගාවලිය සම කිරීමට ගිල්ගේ ප්‍රවේගකාරී ශතකය හේතු වෙයි - INDIA New England News",
@@ -167,17 +167,6 @@
       "_hash": "60f2030ec5a6baa6"
     },
     {
-      "title": "රුසියානු විදේශ අමාත්‍ය ලැව්රොව් සහ ශ්‍රී ලංකා විදේශ අමාත්‍ය විජිත හේරත් අතර මොස්කව්හිදී සාකච්ඡා - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wSGloM2l2dkhCeVBXc3ZuU0hyZmVJelRFNHVVbEJRcnJsTDNFdkN6cVJQdE9KeGxYN2RITG0zTFl4TWFEblln?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාව.",
-      "date": "Thu, 17 Dec 2026 11:51:12 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "e0d65857aa727ec0"
-    },
-    {
       "title": "ශ්‍රී ලංකා කොටස් වෙළඳපොළ පහළට; ප්‍රධාන දර්ශකය සියයට 0.77කින් පහත වැටේ",
       "link": "https://economynext.com/sri-lanka-stocks-close-down-key-index-drops-0-77-pct-293283/",
       "summary": "ඉකොනොමික්ස් නෙස්ට් - නිල දත්ත වලට අනුව ශ්‍රී ලංකා කොළඹ කොටස් වෙළඳපොළ බ්‍රහස්පතින්දා දිනයේ පහළ ගිය අතර, ප්‍රමිතිය සනිටුහන් කරන සියලු කොටස් මිල දර්ශකය (ASPI) සියයට 0.77 කින් පහත වැටුණි. ASPI දර්ශකය ලකුණු 160.58 කින් පහළ යමින් 20,... හිදී අවසන් විය.",
@@ -187,6 +176,17 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "ea8584c3d1fb5e08"
+    },
+    {
+      "title": "රුසියානු විදේශ අමාත්‍ය ලැව්රොව් සහ ශ්‍රී ලංකා විදේශ අමාත්‍ය විජිත හේරත් අතර මොස්කව්හිදී සාකච්ඡා - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wSGloM2l2dkhCeVBXc3ZuU0hyZmVJelRFNHVVbEJRcnJsTDNFdkN6cVJQdE9KeGxYN2RITG0zTFl4TWFEblln?oc=5",
+      "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාව.",
+      "date": "Thu, 17 Dec 2026 11:51:12 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "e0d65857aa727ec0"
     },
     {
       "title": "ප්‍රධාන ජලාශ 32 ක් සහ මධ්‍යම ප්‍රමාණයේ ජලාශ 29 කට අධික ප්‍රමාණයක් තවදුරටත් වාන් දමයි – වාරිමාර්ග දෙපාර්තමේන්තුව - Ada Derana",
@@ -211,6 +211,17 @@
       "_hash": "d518059b9c8fc8d9"
     },
     {
+      "title": "ශ්‍රී ලංකාව පොල් සඳහා කැප වූ අපනයන කලාපයක් කෙරෙහි අවධානය යොමු කරයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEhNdFVmcnFfZ0JBeDNhR3F6MWtwSlVpdkJ5SS1fUUdOX1hDa3J4eWpwaW1OSC15TWtHNWFsNW9jaGlvRWRFcHBhOGFTUWlrSlZPampwZE5kRUcxb0llZ2xUVHlhLVV0a1dPem9FNzBlOEMxVzVpOG5US1diXzlkMDRLTnZVU2xfTDRF?oc=5",
+      "summary": "MonetaBrief වෙතින් නවම වාර්තාව.",
+      "date": "Wed, 16 Dec 2026 13:44:34 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "aa0778d677c5674f"
+    },
+    {
       "title": "හැමිල්ටන් රිසර්ව් බැංකුවේ එක්සත් ජනපද අධිකරණ තීන්දුව සම්බන්ධයෙන් ශ්‍රී ලංකාව නීති උපදෙස් ලබා ගනී",
       "link": "https://economynext.com/sri-lanka-opts-for-legal-advice-on-hamilton-reserve-banks-u-s-court-judgement-293250/",
       "summary": "ECONOMYNEXT - ශ්‍රී ලංකාවට එරෙහි හැමිල්ටන් රිසර්ව් බැංකුවේ නඩුව සම්බන්ධයෙන් අධිකරණ තීන්දුවක් සම්බන්ධයෙන් ශ්‍රී ලංකාව නීති උපදෙස් ලබා ගන්නා බව නියෝජ්‍ය මුදල් අමාත්‍යවරයා පැවසීය, නව ...",
@@ -220,17 +231,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "688988551fc087de"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව භාණ්ඩාගාර බිල්පත් වෙන්දේසියෙන් 42%ක් ස්ථාවර අනුපාතික යටතේ අලෙවි කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUNJRHFaUnU3NlVvSmQ0OEVkZXN2eEh3RzdXVTJ5Y1Noak9WNGFmY05leHp4YlQtVFhuZ0ttUk9XU0RoV2hKSzZrVDNDRks3S3BSYUpfaFVSUVY5eFBLWDd6MzdWMGRNNV9aN3RNV0QyenhvT0NUM01GakxQUFFidlhxQVpkOGxrMWxETXVxUXU?oc=5",
-      "summary": "මොනෙටිබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවියේ නවතම වාර්තාවක්.",
-      "date": "Wed, 16 Dec 2026 12:51:27 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "68b0028a6b6e9fcd"
     },
     {
       "title": "විදේශිකයෝ අඛණ්ඩව අටවන සතියටත් ශ්‍රී ලංකා රුපියල් බැඳුම්කරවලින් ඉවත් වෙති",
