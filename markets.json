@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-17T06:46:35.057Z",
+  "updatedAt": "2026-12-17T07:52:24.586Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20921.42,
-      "change": -54.67,
-      "percentage": -0.260630079295045
+      "value": 20903.41,
+      "change": -72.68,
+      "percentage": -0.3464897414151064
     },
     "snp": {
-      "value": 6053.88,
-      "change": -5.61,
-      "percentage": -0.09258204898432046
+      "value": 6050.4,
+      "change": -9.09,
+      "percentage": -0.1500126248248615
     },
-    "turnover": 466352439.8,
-    "shareVolume": 40944740,
+    "turnover": 597854031.6,
+    "shareVolume": 46544409,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
         "price": 0.3,
         "changePercentage": 200
-      },
-      {
-        "symbol": "KAHA",
-        "price": 13.6,
-        "changePercentage": 8.8
-      },
-      {
-        "symbol": "HAPU",
-        "price": 53.3,
-        "changePercentage": 8.775510204081632
       },
       {
         "symbol": "OFEQ",
@@ -39,6 +29,16 @@
         "symbol": "LCEY",
         "price": 32.4,
         "changePercentage": 8
+      },
+      {
+        "symbol": "PALM",
+        "price": 49.9,
+        "changePercentage": 7.543103448275862
+      },
+      {
+        "symbol": "HAPU",
+        "price": 52.5,
+        "changePercentage": 7.142857142857143
       }
     ]
   },
