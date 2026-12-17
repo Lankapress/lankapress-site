@@ -1,60 +1,104 @@
 {
-  "updatedAt": "2026-12-17T02:39:55.967Z",
+  "updatedAt": "2026-12-17T03:34:15.621Z",
   "articles": [
     {
-      "title": "නිවස තුළ එල්.ටී.ටී.ඊ. ප්‍රවර්ධනය කිරීම: ආචාර ධර්ම සහ වරප්‍රසාද කමිටුව මේ වසරේ කෞසල්‍යාවේදී රැස්වීමට ඉඩක් නැත",
-      "link": "http://island.lk/promoting-ltte-in-house-ethics-and-privileges-committee-unlikely-to-meet-on-kowsalya-this-year/",
-      "summary": "ශාමින්ද්‍ර ෆර්ඩිනැන්ඩෝ විසින් පාර්ලිමේන්තු මන්ත්‍රී කෞසල්යා නරෙන්දිරන්ට එල්ල වී ඇති චෝදනා විභාග කිරීම සඳහා ආචාර ධර්ම සහ වරප්‍රසාද පිළිබඳ පාර්ලිමේන්තු කාරක සභාව දෙසැම්බර් නිවාඩුව තුළ රැස්වීමට ඉඩක් නැත.",
-      "date": "Wed, 16 Dec 2026 23:05:25 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
+      "title": "ශ්‍රී ලංකා මහ බැංකු නිලධාරීන් 60 දෙනෙකු ඉන්දියාවේදී විශේෂ පුහුණුවක් ලබයි",
+      "link": "https://www.newswire.lk/2026/12/17/60-sri-lankan-central-bank-officials-undergo-specialised-training-in-india/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් සකස් කරන ලදී ශ්‍රී ලංකා මහ බැංකුවේ (CBSL) නිලධාරීන් 60 දෙනෙකුගෙන් යුත් පිරිසක් විශේෂ පුහුණුවක් ලබා ඇත දිගටම කියවන්න The post 60 Sri Lankan Central Bank officials undergo specialised ...",
+      "date": "Thu, 17 Dec 2026 03:23:51 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/India-cbsl-training.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "4179f1ed1dd2ca57"
+      "_hash": "a5210784e717a6c9"
     },
     {
-      "title": "ශ්‍රී ලංකාවට එරෙහිව ඇමරිකානු ඩොලර් මිලියන 370ක අධිකරණ ජයක් ලැබූ බව ඇමරිකානු බැංකුවක් නිවේදනය කරයි",
-      "link": "http://island.lk/us-bank-announces-us370m-court-victory-against-sri-lanka/",
-      "summary": "ශාන්ත කිට්ස් සහ නෙවිස් හි නෙවිස් නුවර ප්‍රධාන කාර්යාලය පිහිටුවා ඇති හැමිල්ටන් රිසර්ව් බැංකුව (HRB), නිව්යෝක් දකුණු දිස්ත්‍රික් ඇමරිකානු දිස්ත්‍රික් අධිකරණයෙන් (SDNY) ශ්‍රී ලංකාවට එරෙහිව සාරාංශගත තීන්දුවක් ලබාගත් බව නිවේදනය කර ඇත...",
-      "date": "Wed, 16 Dec 2026 23:03:23 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
+      "title": "වැල්ලම්පිටියේදී නීතිවිරෝධී ලෙස ආනයනය කරන ලද සිගරට් 912,000ක් සමඟ 48 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට",
+      "link": "https://www.newswire.lk/2026/12/17/912000-illegally-imported-cigarettes-seized-in-wellampitiya-48-year-old-arrested/",
+      "summary": "নিউවයර් කර්තෘ මණ්ඩලය විසින් වැල්ලම්පිටිය ප්‍රදේශයේ සිදු කරන ලද වැටලීමකදී නීතිවිරෝධී ලෙස ආනයනය කරන ලද සිගරට් 912,000ක් සමඟ 48 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට ගෙන ඇත...",
+      "date": "Thu, 17 Dec 2026 03:13:28 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Cigarette-arrest.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "bcf15e3a54118491"
+      "_hash": "4ee9debd609e48b2"
     },
     {
-      "title": "නව ත්‍රස්ත විරෝධී පනත යුරෝපා සංගමයේ තානාපතිවරයා සමඟ හර්ෂණගේ සාකච්ඡාවල මුල් තැනට",
-      "link": "http://island.lk/new-anti-terrorism-law-dominates-harshanas-meet-with-eu-ambassador/",
-      "summary": "යෝජිත රාජ්‍ය ආරක්ෂාව ත්‍රස්තවාදයෙන් ආරක්ෂා කිරීමේ පනත් කෙටුම්පත, අධිකරණ සහ ජාතික ඒකාබද්ධතා අමාත්‍ය නීතිඥ හර්ෂණ නානායක්කාර සහ ශ්‍රී ලංකාවේ යුරෝපා සංගමයේ තානාපතිවරයා අතර පැවති සාකච්ඡාවල ප්‍රධාන මාතෘකාව බවට පත්විය...",
-      "date": "Wed, 16 Dec 2026 23:02:05 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
+      "title": "හොරණදී අයිස් මත්ද්‍රව්‍ය කිලෝ 9ක් සමඟ පුද්ගලයෙක් අත්අඩංගුවට",
+      "link": "https://www.newswire.lk/2026/12/17/man-arrested-with-9-kg-of-ice-narcotics-in-horana/",
+      "summary": "නිව්වයර් ඒඩිමෝනියල් විසිනි - අයිස් මත්ද්‍රව්‍ය කිලෝ 9ක් සහ කොකೇන් ග්‍රෑම් 55ක් සමඟ 32 හැවිරිදි පුද්ගලයෙක් අත්අඩංගුවට ගෙන තිබේ Continue Reading The post Man arrested with 9 kg of ICE narcotics in Horana appeared first on News...",
+      "date": "Thu, 17 Dec 2026 03:08:26 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Arrest-PNB.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "580e63c22e5cd2de"
+      "_hash": "89af3e0f7166984a"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ යුධ අපරාධ චෝදනා සම්බන්ධයෙන් විදේශීය වගවීමේ ප්‍රයත්නවලට එක්සත් ජාතීන්ගේ සංවිධානයෙන් සහය",
-      "link": "http://island.lk/un-aids-foreign-accountability-efforts-over-alleged-sl-war-crimes/",
-      "summary": "… සහය ඉල්ලා සිටින රටවල් හඳුනා ගැනීමට හෝ බෙදාගත් ද්‍රව්‍ය හෙළි කිරීමට ප්‍රතික්ෂේප කරයි. ශ්‍රී ලංකාවේ යුධ අපරාධ චෝදනා සම්බන්ධයෙන් විදේශීය බලධාරීන්ගෙන් ලැබුණු නිල ඉල්ලීම් සඳහා ප්‍රතිචාර දැක්වූ බව එක්සත් ජාතීන්ගේ මානව හිමිකම් කාර්යාලය (OHCHR) තහවුරු කර තිබේ...",
-      "date": "Wed, 16 Dec 2026 23:01:03 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
+      "title": "කාලගුණ עדכון: ශ්‍රී ලංකාවේ ප්‍රදේශ කිහිපයක වැසි තත්ත්වය තීව්‍ර වේ",
+      "link": "https://www.newswire.lk/2026/12/17/weather-update-rainfall-to-intensify-in-several-parts-of-sri-lanka/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් - කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසන්නේ නැගෙනහිර සහ ඌව පළාත්වල මෙන්ම Continue Reading The post Weather update: Rainfall to intensify in several parts ...\"",
+      "date": "Thu, 17 Dec 2026 03:02:52 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/11/rain-2.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "cc098d6f88ebb034"
+      "_hash": "5bed1598bd094de0"
     },
     {
-      "title": "අඛණ්ඩතාවයකින් තොරව පරිවර්තනයක් නැත: ඒකීයභාවය සහ ජාතික ආරක්ෂාව තහවුරු කිරීම සඳහා දූෂණය පරාජය කිරීම",
-      "link": "http://island.lk/no-transformation-without-integrity-defeating-corruption-to-secure-unity-and-national-security/",
-      "summary": "විශ්‍රාමික ජ්‍යෙෂ්ඨ පොලිස් අධිකාරී සහ රාජ්‍ය බුද්ධි සේවයේ ත්‍රස්ත මර්දන අංශයේ හිටපු ප්‍රධානී මහීල් දෝල් විසිනි. මගේ පෙර ලිපියෙන්, “මහජනතාවගේ සහ...",
-      "date": "Wed, 16 Dec 2026 23:00:33 +0000",
+      "title": "මහ ලේකම්වරයා තෝරාගැනීම සම්බන්ධයෙන් එක්සත් ජාතීන්ගේ ආරක්ෂක කවුන්සිලය එකඟතාවකට පැමිණීමට අසමත් වෙයි",
+      "link": "http://island.lk/security-council-fails-to-break-deadlock-over-next-un-secretary-general/",
+      "summary": "එක්සත් ජාතීන්ගේ මහ ලේකම් ඇන්ටونیෝ ගුටරෙස් මහතාගේ ධුර කාලය දෙසැම්බර් 31 වන දින අවසන් වීමට පෙර, ඔහු වෙනුවෙන් පත් කළ යුතු මීළඟ මහ ලේකම්වරයා සම්බන්ධයෙන් එකඟතාවකට පැමිණීමට එක්සත් ජාතීන්ගේ ආරක්ෂක කවුන්සිලය යدවරක්ද අසමත් වී ඇති අතර...",
+      "date": "Thu, 17 Dec 2026 02:58:21 +0000",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b231d85-1797463429.jpg?w=770&resize=770%2C513&quality=80",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "d518059b9c8fc8d9"
+    },
+    {
+      "title": "රාජ්‍ය වෙබ් අඩවි කළමනාකරණය සහ ප්‍රමිතිකරණය පිළිබඳ විශේෂ සාකච්ඡාවක්",
+      "link": "http://island.lk/special-discussion-on-the-management-and-standardisation-of-government-websites/",
+      "summary": "රාජ්‍ය වෙබ් අඩවි කළමනාකරණය සහ ප්‍රමිතිකරණය පිළිබඳ විශේෂ දැනුවත් කිරීමේ සාකච්ඡාවක් අଙ୍ගහරුවාදා උදෑසන (15) උපායමාර්ගික ව්‍යවසාය කළමනාකරණ නියෝජිතායතනයේ (SEMA) ශ්‍රවණාගාරයේදී පැවැත්විණි...",
+      "date": "Thu, 17 Dec 2026 02:47:24 +0000",
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka",
-      "_hash": "499fac57d58ca126"
+      "_hash": "2d14aabec3ccd33b"
+    },
+    {
+      "title": "ජාතික නවෝත්පාදන දර්ශක රාමුව (SLINDEX) එළිදක්වයි",
+      "link": "http://island.lk/national-innovation-index-framework-slindex-launched/",
+      "summary": "සාක්ෂි මත පදනම් වූ සංවර්ධනයක් ප්‍රවර්ධනය කිරීමේ අරමුණින් ශ්‍රී ලංකාවේ ජාතික නවෝත්පාදන දර්ශක රාමුව හෙවත් ශ්‍රී ලංකා නවෝත්පාදන දර්ශකය (SLINDEX) අඟහරුවාදා (15) කොළඹ ෂැංග්‍රි-ලා හෝටලයේදී එළිදක්වන ලදී...",
+      "date": "Thu, 17 Dec 2026 02:42:42 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "42468beab930c602"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවට 2027 සඳහා රුසියාවේ ටාටාර්ස්තාන්හි නව රැකියා අවස්ථා 500ක්",
+      "link": "http://island.lk/sri-lanka-secures-500-new-employment-opportunities-in-tatarstan-russia-for-2027/",
+      "summary": "විදේශ කටයුතු, විදේශ රැකියා සහ සංචාරක අමාත්‍ය විජිත හේරත් මහතා, ටාටාර්ස්තාන් ජනරජයේ කම්කරු, රැකියා සහ සමාජ ආරක්ෂණ අමාත්‍ය එල්මිරා සරිපෝවා මහත්මිය හමුවිය...",
+      "date": "Thu, 17 Dec 2026 02:35:53 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "9ad69e27423ccd09"
+    },
+    {
+      "title": "අධ්‍යාපනයේ අවසාන පරමාර්ථය විය යුත්තේ සැබෑ ලෝකයේ අභියෝගවලට මුහුණ දිය හැකි දැනුමැති, දක්ෂ, වගකිවයුතු සහ දයානුකම්පිත පුද්ගලයන් බිහිකිරීමයි - අගමැති",
+      "link": "http://island.lk/the-ultimate-objective-of-education-must-be-to-produce-knowledgeable-skilled-responsible-and-compassionate-individuals-capable-of-addressing-real-world-challenges-prime-minister/",
+      "summary": "අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය මහත්මිය දෙසැම්බර් 15 වැනි දින බණ්ඩාරනායක අනුස්මරණ ජාත්‍යන්තර සම්මන්ත්‍රණ ශාලාවේ (BMICH) පැවති ශ්‍රී ලංකා සාගර විශ්වවිද්‍යාලයේ 7 වැනි මහා උපාධි ප්‍රදානෝත්සවයට සහභාගී වූවාය.",
+      "date": "Thu, 17 Dec 2026 02:24:50 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "9aa6486bc0b2346e"
     },
     {
       "title": "වාර්තාගත IPL වෙන්දේසියකට පෙර මතීෂ පතිරණ මුම්බායි ඉන්ඩියන්ස් කඳවුරේ ඕවර 15ක් බෝල කර ඇත",
@@ -68,125 +112,81 @@
       "_hash": "3be79f7d3977c6f7"
     },
     {
-      "title": "මෙට්‍රෝ බස් මෘදුකාංග චෝදනා සම්බන්ධයෙන් නියෝජ්‍ය අමාත්‍යවරයා සමගි ජන බලවේගයේ මන්ත්‍රීවරයාට එරෙහිව නඩු පැවරීමට සූදානම් - මන්ත්‍රීවරයාගෙන් අභියෝගයක්",
-      "link": "https://www.newswire.lk/2026/12/17/deputy-minister-to-sue-sjb-mp-over-metro-bus-software-allegations-mp-challenges-him-to-go-ahead/",
-      "summary": "තමාට එරෙහිව එල්ල වී ඇති මූල්‍ය අක්‍රಮිකතා සහ හිතවාදී වාසි ලබා දීමේ චෝදනා ඩිජිටල් ආර්ථික නියෝජ්‍ය අමාත්‍ය එරංග වීරරත්න තරයේ ප්‍රතික්ෂේප කරයි. තවදුරටත් කියවන්න - මෙට්‍රෝ බස් මෘදුකාංග චෝදනා සම්බන්ධයෙන් නියෝජ්‍ය අමාත්‍යවරයා...",
-      "date": "Wed, 16 Dec 2026 19:37:54 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261217_010524_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "46ea89cd5df5880c"
+      "title": "සයිබර් ප්‍රහාර හේතුවෙන් වුල්වර්ත් (Woolworths) සමාගමේ වෙළඳපල වටිනාකම ඩොලර් බිලියන 7 කට වඩා පහත වැටේ; ප්‍රධාන විධායක නිලධාරී අමණ්ඩා බාර්ඩ්වෙල් 'පාස්කු ඉරිදාට බොහෝ පෙර' ඔන්ලයින් සාප්පු සවාරි යථා තත්ත්වයට පත් වනු ඇතැයි අපේක්ෂා කරයි",
+      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
+      "summary": "සයිබර් ප්‍රහාරයෙන් පසු පද්ධති යථා තත්ත්වයට පත් කිරීමට සති කිහිපයක් ගතවනු ඇතැයි අමණ්ඩා බාර්ඩ්වෙල් පවසයි. අපගේ ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි ඇප් එක හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් එක ලබා ගන්න. සයිබර් ප්‍රහාර හේතුවෙන් වුල්වර්ත් සමාගමේ වෙළඳපල වටිනාකම ඩොලර් බිලියන 7 කට අධික ප්‍රමාණයකින් අහිමි වී ඇත...",
+      "date": "Thu, 17 Dec 2026 01:52:18 GMT",
+      "image": "https://i.guim.co.uk/img/media/8c254adf3f2a476bb71ff22e0713a905a3458aa0/824_0_5713_4570/master/5713.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=926d390a77ff0753efb920f99e48ea77",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "c114a3e9157d3e6d"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ පළමු විදුලි දුම්රිය 2029 වන විට රු. බිලියන 600ක ව්‍යාපෘතියක්",
-      "link": "https://www.newswire.lk/2026/12/17/sri-lanka-targets-first-electric-train-by-2029-under-rs-600-billion-project/",
-      "summary": "ශ්‍රී ලංකාව රු. 2027 දී බිලියන 600 ක දුම්රිය විදුලි ව්‍යාපෘතියක්, Continue Reading The post ශ්‍රී ලංකාවේ පළමු විදුලි දුම්රිය 2029 වන විට රු. බිල් 600...",
-      "date": "Wed, 16 Dec 2026 19:05:55 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261217_003338_YouTube.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "8ec1fec59316627f"
+      "title": "ඔස්ට්‍රේලියානු සයිබර් ප්‍රහාර: දත්ත මංකොල්ලයන් රැල්ල පිළිබඳ මේ දක්වා දන්නා කරුණු",
+      "link": "https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update",
+      "summary": "හැක් කර ඇත්තේ කාගේ සහ කුමන දත්ත ද? Woolworths සහ Bunnings ඇතුළු ව්‍යාපාරික ආයතන මෙන්ම රාජ්‍ය ආයතන කිහිපයක්ද ඉලක්ක කර ගනිමින් සිදුව ඇති මෙම දත්ත උල්ලංඝනය කිරීම් සම්බන්ධයෙන් මේ දක්වා අපි දන්නා සියලුම තොරතුරු...",
+      "date": "Thu, 17 Dec 2026 03:07:49 GMT",
+      "image": "https://i.guim.co.uk/img/media/6b961e4f8c3531e975953297286215ec3918a213/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e19d07c550889f09a9c5abea2ef61a46",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "44dd2f2cd87e8434"
     },
     {
-      "title": "බ්‍රිතාන්‍ය වනජීවී රක්ෂිතයකදී දුර්ලභ ශ්‍රී ලංකා දිවි පැටවුන් දෙදෙනෙකු බිහිවේ",
-      "link": "https://www.newswire.lk/2026/12/17/two-rare-sri-lankan-leopard-cubs-born-at-uk-wildlife-reserve/",
-      "summary": "එක්සත් රාජධානියේ කෙන්ට් හි පෝට් ලයිම්ප් රක්ෂිතයේදී දුර්ලභ ශ්‍රී ලංකා දිවි පැටවුන් දෙදෙනෙකු බිහි වී ඇති අතර, එය...",
-      "date": "Wed, 16 Dec 2026 18:34:04 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Port-Lympne-Announces-Arrival-of-Rare-Sri-Lankan-Leopard-Cubs.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "9b03e7fdb3c578cd"
-    },
-    {
-      "title": "‘ලක්ෂපති’ එදිරිව ‘ජීවිතයට කෝටියක්’: EAP ආයතනයේ ඉල්ලීම අධිකරණය විසින් ප්‍රතික්ෂේප කරයි",
-      "link": "https://www.newswire.lk/2026/12/16/lakshapathi-vs-jeewitheta-kotiyak-court-rejects-eaps-application/",
-      "summary": "සෝනි පික්චර්ස් ආයතනය වැළැක්වීම සඳහා ඊ.ඒ.පී. බ්‍රෝඩ්කාස්ටිං සමාගම (EAP Broadcasting Company Ltd.) විසින් ඉදිරිපත් කරන ලද ඉල්ලීමක් කොළඹ වාණිජ මහාධිකරණය විසින් නිෂ්প্রභ කර ඇත Continue Reading The post ‘Lakshapathi’ vs ‘Jeewitheta Kotiyak’: Court r...",
-      "date": "Wed, 16 Dec 2026 17:36:32 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261216_230330_Chrome.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "d10136ac9b0f9e10"
-    },
-    {
-      "title": "හැමිල්ටන් රිසර්ව් බැංකුවේ අමෙරිකානු අධිකරණ තීන්දුව සම්බන්ධයෙන් නීති උපදෙස් ලබා ගැනීමට ශ්‍රී ලංකාව තීරණය කරයි",
-      "link": "https://economynext.com/sri-lanka-opts-for-legal-advice-on-hamilton-reserve-banks-u-s-court-judgement-293250/",
-      "summary": "ඊකොනොමි නමස්‌ - හැමිල්ටන් රිසර්ව් බැංකුව විසින් ශ්‍රී ලංකාවට එරෙහිව ගොනු කරන ලද නඩුවේ අධිකරණ තීන්දුවෙන් දිවයින පරාජයට පත්වීමෙන් පසු, ඒ සම්බන්ධයෙන් නීති උපදෙස් ලබා ගන්නා බව නියෝජ්‍ය මුදල් අමාත්‍යවරයා පැවසීය...",
-      "date": "Wed, 16 Dec 2026 13:41:50 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "688988551fc087de"
-    },
-    {
-      "title": "විදේශිකයන් අඛණ්ඩව අටවැනි සතියටත් ශ්‍රී ලංකා රුපියල් බැඳුම්කර ඉවත දමයි",
-      "link": "https://economynext.com/foreigners-dump-sri-lanka-rupee-bonds-for-eighth-straight-week-293247/",
-      "summary": "ECONOMYNEXT - විදේශ ආයෝජකයින් ශ්‍රී ලංකා රුපියල් බැඳුම්කර විකුණා දිවයිනේ අවදානම් රහිත වත්කම්වලින් දෙසැම්බර් 10 වැනිදායින් අවසන් වූ සතිය තුළ අඛණ්ඩව අටවැනි සතියටත් ඉවත් වූ බව මහ බැංකු දත්ත පෙන්වා දෙයි, ක්ෂයවීම් මධ්‍යයේ...",
-      "date": "Wed, 16 Dec 2026 12:42:54 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "2e431facec384a0d"
-    },
-    {
-      "title": "ශ්‍රී ලංකා කොටස් වෙළඳපොළ මඳ වශයෙන් පහළට; ප්‍රාග්ධන භාණ්ඩ පෙරමුණේ",
-      "link": "https://economynext.com/sri-lanka-stocks-edge-down-capital-goods-lead-turnover-293223/",
-      "summary": "ඊකොනොමි නෙස්ට් - ශ්‍රී ලංකාවේ කොළඹ කොටස් වෙළඳපොළ බදාදා දින මඳ වශයෙන් පහළ ගොස් අවසන් වූ බව නිල දත්ත පෙන්වා දෙන අතර, ප්‍රමිත දර්ශකය වන සියලු කොටස් මිල දර්ශකය සියයට 0.07 කින් පහළ ගියේය. ඒ අනුව ඒ.එස්.පී.අයි. දර්ශකය ලකුණු 15.68 කින් පහළ...",
-      "date": "Wed, 16 Dec 2026 12:07:58 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "c69eb57e4ca6e7ea"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ ඩොක්යාර්ඩ් ප්‍රංශ සමාගමක් සඳහා දෙවන උප මුහුදු ටෙලිකෝ කේබල්, යාත්‍රා ඉදිකිරීම ආරම්භ කරයි",
-      "link": "https://economynext.com/sri-lankas-dockyard-starts-second-subsea-telco-cable-vessel-construction-for-french-firm-293238/",
-      "summary": "ECONOMYNEXT - Sri Lanka's Colombo Dockyard PLC විසින් ප්‍රංශ සමාගමක් සඳහා නව උප මුහුදු විදුලි සංදේශ කේබල් තැබීමේ සහ නඩත්තු යාත්‍රාවක මූලික ඉදිකිරීම් දිවයිනේ එම්.",
-      "date": "Wed, 16 Dec 2026 11:56:52 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "3c469d141050e927"
-    },
-    {
-      "title": "ඉන්දියාවෙන් ශ්‍රී ලංකා මහ බැංකු නිලධාරීන් 60 දෙනෙකුට ධාරිතා වර්ධන පුහුණුවක්",
-      "link": "https://economynext.com/india-trains-60-sri-lanka-central-bank-officials-for-capacity-building-293221/",
-      "summary": "ඊකොනොමි නෙක්ස්ට් – ඉන්දීය මහ බැංකු කාර්ය මණ්ඩල විද්‍යාලය විසින් පවත්වනු ලැබූ නායකත්ව සංවර්ධන පිළිබඳ විශේෂිත ධාරිතා වර්ධන වැඩසටහනක් සඳහා ශ්‍රී ලංකා මහ බැංකු නිලධාරීන් හැට දෙනෙකු, 30 දෙනා බැඟින් වූ කණ්ඩායම් දෙකක් ලෙසභාගභාගී වූහ...",
-      "date": "Wed, 16 Dec 2026 10:31:49 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "26636f2033e7efbe"
-    },
-    {
-      "title": "ඔස්ට්‍රේලියානු සයිබර් ප්‍රහාරය පිළිබඳ සජීවී තොරතුරු: වුල්වර්ත්ස් සමාගමට කොටස් වෙළඳපොළේ ඩොලර් බිලියන 7ක පාඩුවක්; සාමාන්‍ය පරිදි බැංකු කටයුතු කරන ලෙස ANZ ප්‍රධානියාගෙන් ඉල්ලීමක්",
+      "title": "ඔස්ට්‍රේලියානු සයිබර් ප්‍රහාරය: හැකර් ප්‍රහාර රැල්ලක් වළක්වාගත් බව ANZ බැංකුව පවසයි - ව්‍යාපාරිකයන්ට ' කිසිවිටෙකත් සැහැල්ලුවෙන් සිටිය නොහැකි' බව සභාපති කියයි",
       "link": "https://www.theguardian.com/business/live/2026/dec/17/australian-cyber-attacks-woolworths-online-shopping-ntwnfb",
-      "summary": "සයිබර් ප්‍රහාර හේතුවෙන් වුල්වර්ත්ස් ඔන්ලයින් සාප්පු සවාරි සේවාව 2027 දක්වා අත්හිටුවා ඇති පසුබිමක, දත්ත උල්ලංඝනය කිරීම් පිළිබඳ අලුත්ම පුවත් මෙන්න. අර්බුද හමුවේ ඔස්ට්‍රේලියාවේ සූදානම පිළිබඳව පාර්ලිමේන්තු පරීක්ෂණයක්...",
-      "date": "Thu, 17 Dec 2026 02:14:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/884e1cb6065da54206dee322939347c03b949852/684_0_4916_3933/master/4916.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ec7224cc6fba51f91dd8f8a531136457",
+      "summary": "අද දින දත්ත උල්ලංඝනය කිරීම් පිළිබඳ නවතම පුවත් අනුගමනය කරන්න - අර්බුද හමුවේ ඔස්ට්‍රේලියාවේ සූදානම මැන බැලෙන පාර්ලිමේන්තු පරීක්ෂණය - පාර්ලිමේන්තු පරීක්ෂණයේ නියෝජ්‍ය සභාපති වන ලිබරල් සෙනෙට් සભ્ય ඩේව් ෂර්මා...",
+      "date": "Thu, 17 Dec 2026 03:04:38 GMT",
+      "image": "https://i.guim.co.uk/img/media/c77470c9b2a769f2f838fa5b44c93cfae5e16de3/797_486_2234_1786/master/2234.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1134bdc77bbb7169ef4af6006135a538",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "438f6b156a3eaee2"
+      "_hash": "15a329b132567583"
     },
     {
-      "title": "ට්‍රම්ප් සහ ඔහුට සම්බන්ධ ව්‍යාපාර බැංකු පද්ධතියෙන් ඉවත් කිරීම සම්බන්ධයෙන් ප්‍රධාන පෙළේ බැංකු වෙත ඇමරිකානු යුක්ති දෙපාර්තමේන්තුවෙන් චෝදනා – සජීවී තොරතුරු",
+      "title": "ICE නිලධාරියා අතින් වෙඩි ප්‍රහාරයට ලක්වූ වෙනිසියුලා ජාතිකයාට සිරදඬුවම් නියම වේ; පිටුවහල් කිරීමට සූදානම්",
+      "link": "https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss",
+      "summary": "මෙම බෙදාහැරීමේ රියදුරු නුදුරේදීම එක්සත් ජනපද ආගමික හා විගමන භාරයට පත්කෙරෙනු ඇතැයි ආගමික හා විගමන නීතිඥවරයා පැවසීය.",
+      "date": "Thu, 17 Dec 2026 02:50:50 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "36d111e5eaf8af50"
+    },
+    {
+      "title": "ට්‍රම්ප් සහ ඔහුට සම්බන්ධ ව්‍යාපාර 'බැංකු සේවාවලින් ඉවත් කිරීමක්' කළ බවට ප්‍රධාන පෙළේ බැංකුවලට ඇමරිකානු යුක්ති දෙපාර්තමේන්තුවෙන් චෝදනා – සජීවී තොරතුරු",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/16/g20-trump-putin-zelenskyy-ai-china-republicans-democrats-congress-politics-latest-news-updates",
-      "summary": "ට්‍රම්ප් සහ ඔහුට සම්බන්ධ ව්‍යාපාර සඳහා බැංකු සේවාවන් ලබා නොදීමට කටයුතු කර ඇත්තේ ඔවුන්ගේ ‘නීත්‍යානුකූල විශ්වාසයන්, නීත්‍යානුකූල ප්‍රකාශන’ සහ ‘නීත්‍යානුකූල සංගම්’ හේතුවෙන් බවට ඇමරිකානු අභිචෝදිකා ජැනින් පිරෝ චෝදනා කරයි. Breaking News US විද්‍යුත් තැපැල් පුවත් සේවාවට දැන්ම සම්බන්ධ වන්න. ...",
-      "date": "Wed, 16 Dec 2026 17:52:31 GMT",
-      "image": "https://i.guim.co.uk/img/media/f95b4125b38f37401b70b31114f16295a5c61049/0_174_3552_2840/master/3552.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c0246909f238b8095638901bf59dc029",
+      "summary": "මෙම සජීවී බ්ලොග් අඩවිය දැන් අවසන් කර ඇත. බ්‍රේකිං නිව්ස් (Breaking News US) විද්‍යුත් තැපැල් සේවාව සඳහා ලියාපදිංචි වන්න. එසේම අද දින ඇමරිකානු ශ්‍රේෂ්ඨාධිකරණයෙන් ද, ඩොනල්ඩ් ට්‍රම්ප්ගේ පරිපාලනය විසින් ඉදිරිපත් කරන ලද ඇමරිකානු ඩොලර් මිලියන 83.3ක ජූරි තීන්දුවක් ඉවත දමන ලෙස කළ ඉල්ලීමක් විභාග කිරීමට විනිසුරුවරුන් එකඟ වී ඇත...",
+      "date": "Thu, 17 Dec 2026 02:49:36 GMT",
+      "image": "https://i.guim.co.uk/img/media/6ee289839dfd3bda7df1b0b79caf47cee9fdf00a/711_0_5419_4334/master/5419.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7dca20b90666623014f52b101aa73ebb",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "1d9480d234421e9b"
+      "_hash": "2cf337236a5df1f1"
+    },
+    {
+      "title": "ප්‍රංශයේ ඉහළම අධිකරණයෙන් මරීන් ලී පੇන්ගේ දූෂණ නඩු අභියෝගය ප්‍රතික්ෂේප කරයි",
+      "link": "https://www.aljazeera.com/news/2026/12/17/frances-top-court-rejects-marine-le-pens-graft-case-challenge?traffic_source=rss",
+      "summary": "ජනාධිපති අපේක්ෂිකාව පවසන්නේ තම පාදයේ 'යකඩ බෝලයක්' බැඳගෙන වුවද මැතිවරණ ව්‍යාපාරයට සූදානම් බවයි.",
+      "date": "Thu, 17 Dec 2026 02:30:51 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "3af9938a79eee795"
+    },
+    {
+      "title": "මාධ්‍යවේදීන්ට හිරිහැර කිරීමේ වරදට අන්ත දක්ෂිණාංශික ටොමී රොබින්සන් සිරදඬුවමින් බේරේ",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss",
+      "summary": "බ්‍රිතාන්‍ය ඉස්ලාම් විරෝධී ක්‍රියාකාරිකයෙකු වන ටොමී රොබින්සන්, මාධ්‍යවේදීන් දෙදෙනෙකුට හිරිහැර කිරීමේ වරදකරු වීමෙන් පසු සිරදඬුවමින් බේරී ඇත.",
+      "date": "Thu, 17 Dec 2026 02:20:35 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "3f31f3d72cb4ec09"
     },
     {
       "title": "පොලිස් නිලධාරී ඩැනියෙල් ඩගන් ඕස්ට්‍රේලියාවේ සිට ඇමරිකාවට පිටුවහල් කෙරේ",
@@ -200,17 +200,6 @@
       "_hash": "720760ed06aec45b"
     },
     {
-      "title": "සයිබර් ප්‍රහාර හේතුවෙන් වුල්වර්ත් (Woolworths) සමාගමේ වෙළඳපල වටිනාකම ඩොලර් බිලියන 7 කට වඩා පහත වැටේ; ප්‍රධාන විධායක නිලධාරී අමණ්ඩා බාර්ඩ්වෙල් 'පාස්කු ඉරිදාට බොහෝ පෙර' ඔන්ලයින් සාප්පු සවාරි යථා තත්ත්වයට පත් වනු ඇතැයි අපේක්ෂා කරයි",
-      "link": "https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services",
-      "summary": "සයිබර් ප්‍රහාරයෙන් පසු පද්ධති යථා තත්ත්වයට පත් කිරීමට සති කිහිපයක් ගතවනු ඇතැයි අමණ්ඩා බාර්ඩ්වෙල් පවසයි. අපගේ ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි ඇප් එක හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් එක ලබා ගන්න. සයිබර් ප්‍රහාර හේතුවෙන් වුල්වර්ත් සමාගමේ වෙළඳපල වටිනාකම ඩොලර් බිලියන 7 කට අධික ප්‍රමාණයකින් අහිමි වී ඇත...",
-      "date": "Thu, 17 Dec 2026 01:52:18 GMT",
-      "image": "https://i.guim.co.uk/img/media/8c254adf3f2a476bb71ff22e0713a905a3458aa0/824_0_5713_4570/master/5713.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=926d390a77ff0753efb920f99e48ea77",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "c114a3e9157d3e6d"
-    },
-    {
       "title": "आcatchy ගීත දෙකක්, හුරුපුරුදු තනුවක් සහ ඩොලර් මිලියන 10ක ආරවුලක්",
       "link": "https://www.bbc.co.uk/news/videos/cqe877nn938no?at_medium=RSS&at_campaign=rss",
       "summary": "'Somebody That I Used to Know' ගීතය භාවිත කිරීම සම්බන්ධයෙන් Gotye සහ Doechii අතර පවතින නඩුවේ తాజా තත්ත්වය BBC හි Shaimaa Khalil විසින් විමසා බලයි.",
@@ -220,17 +209,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "c2b207549e58e3a7"
-    },
-    {
-      "title": "මහ ලේකම් ධුරය සඳහා වන මතභේදය විසඳීමට එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලය අසමත් වෙයි",
-      "link": "https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss",
-      "summary": "ආරක්ෂක මණ්ඩලයේ ස්ථිර සාමාජිකයන් පස් දෙනා අතර පවතින බෙදීම් බදාදා පැවති අවිධිමත් ඡන්ද විමසීමෙන් මනාව පැහැදිලි විය.",
-      "date": "Thu, 17 Dec 2026 01:48:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "41b4fc2b5395b55b"
     },
     {
       "title": "කොවිඩ් නිසා වයස අවුරුදු 10 දී රාධිකාගේ අධ්‍යාපනයට බාධා: වසර පහකට පසු ඇයට පාඩම් මග හැරී ගොස් තිබේද?",
@@ -264,39 +242,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "99a507149719f2c3"
-    },
-    {
-      "title": "බිරිඳ සෙනෙශානා සිර කර ඇගට පහර දීම ගැන සැම් වුඩ් වරද පිළිගනී",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/17/sam-wood-pleads-guilty-to-strangling-and-assaulting-his-wife-ntwnfb",
-      "summary": "මෙකී යුවළ නූසා හි නිවාඩුවක් ගත කරමින් සිටියදී ගෘහස්ථ හිංසන චෝදනා දෙකක් එල්ල වීමෙන් පසු අත්අඩංගුවේ පසුවන හිටපු බැචලර් (Bachelor) තරුව ... අපගේ උණුසුම් පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි යෙදුම හෝ දෛනික පුවත් පොඩ්කාස්ට් එක ලබා ගන්න - හිටපු ...",
-      "date": "Thu, 17 Dec 2026 01:11:01 GMT",
-      "image": "https://i.guim.co.uk/img/media/18d722af1faba6bbe16899a45e2ae5953b6138d9/441_0_4398_3520/master/4398.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ace7faa125c9f707c7119fff505f6605",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "56a77647b0916083"
-    },
-    {
-      "title": "බැග්ඩැඩයේ තුලන ක්‍රියාමාර්ගය: ඉරාකය සන්නද්ධ කණ්ඩායම් ඉලක්ක කරයි, ඇමරිකානු තෙල් දැවැන්තයන් වෙත ළඟ වේ",
-      "link": "https://www.aljazeera.com/news/2026/12/17/baghdads-balancing-act-iraq-targets-armed-groups-courts-us-oil-giants?traffic_source=rss",
-      "summary": "ඉරානයට පක්ෂපාතී සන්නද්ධ කණ්ඩායම්වල බලපෑම මැඩපැවැත්වීමට උත්සාහ කරන අතරම, බැග්ඩැඩය ඇමරිකා එක්සත් ජනපදය සමඟ ආර්ථික සබඳතා ශක්තිමත් කරමින් සිටී.",
-      "date": "Thu, 17 Dec 2026 01:02:48 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "10ad72126804e050"
-    },
-    {
-      "title": "දකුණු සිරියාවේ දී ඊශ්‍රායල කාලතුවක්කු ප්‍රහාරයකින් එක්සත් ජාතීන්ගේ සාම සාධක භටයන් හතර දෙනෙකු මිය ගිය බව ඒජන්සිය පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-      "summary": "ඊශ්‍රායල හමුදාව පවසන්නේ ගෝලාන් කඳුකරයේ එක්සත් ජාතීන්ගේ ස්ථානයකට “නොසැලකිලිමත් ලෙස” කාලතුවක්කු ප්‍රහාර එල්ල කිරීමෙන් නේපාල සාම සාධක භටයන් මිය ගිය බවයි.",
-      "date": "Thu, 17 Dec 2026 01:00:52 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d609/live/c5bcdb40-f97e-11f1-857b-116d6e26972c.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "31d672fe4c7acf5c"
     }
   ]
 }

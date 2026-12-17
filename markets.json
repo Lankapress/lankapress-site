@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-17T02:39:57.435Z",
+  "updatedAt": "2026-12-17T03:34:16.813Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Opening Auction Call",
     "aspi": {
       "value": 20976.09,
-      "change": -15.68,
-      "percentage": -0.07469594036138925
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 6059.49,
-      "change": -7.32,
-      "percentage": -0.12
-    },
-    "turnover": 2091959400.9,
-    "shareVolume": 58576194,
-    "topGainers": [
-      {
-        "symbol": "MDL",
-        "price": 25.6,
-        "changePercentage": 10.822510822510823
-      },
-      {
-        "symbol": "BERU",
-        "price": 2.3,
-        "changePercentage": 9.523809523809524
-      },
-      {
-        "symbol": "CRL",
-        "price": 3.7,
-        "changePercentage": 8.823529411764707
-      },
-      {
-        "symbol": "CABO",
-        "price": 236,
-        "changePercentage": 7.150964812712826
-      },
-      {
-        "symbol": "TESS",
-        "price": 1.9,
-        "changePercentage": 5.555555555555555
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
