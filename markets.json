@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-17T04:03:01.908Z",
+  "updatedAt": "2026-12-17T04:13:47.047Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20976.87,
-      "change": 0.78,
-      "percentage": 0.0037185195143613512
+      "value": 20975.5,
+      "change": -0.59,
+      "percentage": -0.002812726299324612
     },
     "snp": {
-      "value": 6069.75,
-      "change": 10.26,
-      "percentage": 0.16932118049538822
+      "value": 6072.77,
+      "change": 13.28,
+      "percentage": 0.21916035837999567
     },
-    "turnover": 8135418.25,
-    "shareVolume": 1554164,
+    "turnover": 26686791.85,
+    "shareVolume": 6196592,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -22,8 +22,8 @@
       },
       {
         "symbol": "SING",
-        "price": 194,
-        "changePercentage": 16.69172932330827
+        "price": 186.5,
+        "changePercentage": 12.180451127819548
       },
       {
         "symbol": "PALM",
@@ -36,9 +36,9 @@
         "changePercentage": 7.43801652892562
       },
       {
-        "symbol": "LGL.X0000",
-        "price": 34,
-        "changePercentage": 5.2631578947368425
+        "symbol": "EMER",
+        "price": 11,
+        "changePercentage": 5.769230769230769
       }
     ]
   },
