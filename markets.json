@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-18T02:39:30.420Z",
+  "updatedAt": "2026-12-18T03:39:23.428Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Opening Auction Call",
     "aspi": {
       "value": 20815.51,
-      "change": -160.58,
-      "percentage": -0.7655382866873665
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 6028.17,
-      "change": -31.32,
-      "percentage": -0.52
-    },
-    "turnover": 8243320597.5,
-    "shareVolume": 263157313,
-    "topGainers": [
-      {
-        "symbol": "LWL.R0000",
-        "price": 0.3,
-        "changePercentage": 200
-      },
-      {
-        "symbol": "PHAR",
-        "price": 239.5,
-        "changePercentage": 8.863636363636363
-      },
-      {
-        "symbol": "HAPU",
-        "price": 53.3,
-        "changePercentage": 8.775510204081632
-      },
-      {
-        "symbol": "BOPL",
-        "price": 68.2,
-        "changePercentage": 4.761904761904762
-      },
-      {
-        "symbol": "TAJ",
-        "price": 24.1,
-        "changePercentage": 4.329004329004329
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
