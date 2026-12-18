@@ -1,82 +1,115 @@
 {
-  "updatedAt": "2026-12-18T13:01:19.496Z",
+  "updatedAt": "2026-12-18T13:45:23.720Z",
   "articles": [
     {
-      "title": "දෙරට අතර තානාපති සබඳතාවල 70 වැනි සංවත්සරයට පෙර ශ්‍රී ලංකාව සහ රුසියාව අතර ක්‍රීඩා සහයෝගීතා අවබෝධතා ගිවිසුමකට අත්සන් තබයි",
-      "link": "https://www.newswire.lk/2026/12/18/sri-lanka-and-russia-sign-sports-cooperation-mou-ahead-of-70th-anniversary-of-diplomatic-relations/",
-      "summary": "ශ්‍රී ලංකාව සහ රුසියානු සමූහාණ්ඩුව අතර ද්විපාර්ශ්වික සබඳතා තවදුරටත් ශක්තිමත් කරමින් අවබෝධතා ගිවිසුමකට (MoU) අත්සන් තබා ඇත. Continue Reading The post Sri Lanka and Russia sign Sports Cooperation MoU ahe...",
-      "date": "Fri, 18 Dec 2026 12:52:48 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026547.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "be744db911abb723"
-    },
-    {
-      "title": "මාතලේ ශ්‍රී ලංකා පොදුජන පෙරමුණේ සංවිධායකවරුන් ලෙස එජාප සහ SJB හිටපු දේශපාලනඥයන් පත් කෙරේ",
-      "link": "https://www.newswire.lk/2026/12/18/ex-unp-and-sjb-politicians-appointed-as-slpp-organisers-in-matale/",
-      "summary": "ශ්‍රී ලංකා පොදුජන පෙරමුණ (SLPP) මාතලේ දිස්ත්‍රික්කය සඳහා නව සංවිධායකවරුන් කිහිප දෙනෙකු අද (18) පත් කරන ලද අතර, එහි දේශපාලනඥයින් ඇතුළුව Continue Reading The post හිටපු UNP සහ SJB දේශපාලනඥයින් ශ්‍රී ලංකා...",
-      "date": "Fri, 18 Dec 2026 12:46:42 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/FB_IMG_1797597866841-2.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "5b336940a1046440"
-    },
-    {
-      "title": "ඌව පළාත ඇතුළු දිස්ත්‍රික්ක හතරකට මිලිමීටර් 100 ඉක්මැවූ තද වැසි අපේක්ෂාවෙන්",
-      "link": "https://www.newswire.lk/2026/12/18/heavy-rain-of-up-to-100-mm-expected-in-uva-and-four-districts/",
-      "summary": "පහළ වායුගෝලීය කැලඹිලි ස්වභාවයක් හේතුවෙන් ඌව පළාතේ සහ තවත් දිස්ත්‍රික්ක හතරක ප්‍රදේශවලට මිලිමීටර් 100 ක පමණ තද වැසි අපේක්ෂා කෙරේ Continue Reading The post Heavy rain of up to 100 mm expected in Uva and four districts appeared...",
-      "date": "Fri, 18 Dec 2026 12:43:06 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Rain-weather-1.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "ef81930e16ae0fcd"
-    },
-    {
-      "title": "නමල්ගේ ඇප සටන: නිදහස ලබා ගැනීමට අපොහොසත් වූ නීතිමය තර්කවල ඇතුළతాන්තය",
-      "link": "https://www.newswire.lk/2026/12/18/namals-bail-battle-inside-the-legal-arguments-that-failed-to-secure-his-release/",
-      "summary": "ශ්‍රී ලංකා පොදුජන පෙරමුණේ පාර්ලිමේන්තු මන්ත්‍රී නමල් රාජපක්ෂ මහතා දෙසැම්බර් 29 වන දින දක්වා තවදුරටත් රක්ෂිත බන්ධනාගාරගත කරන ලෙස කොළඹ ප්‍රධාන මහෙස්ත්‍රාත් අසංග එස්. බෝදරගම මහතා අද (18) නියෝග කළේය. තවදුරටත් කියවන්න The post නමල්ගේ ඇප සටන: නිදහස ලබා ගැනීමට අපොහොසත් වූ නීතිමය තර්ක...",
-      "date": "Fri, 18 Dec 2026 12:41:55 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_161124_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "db8a1f56ea10fe62"
-    },
-    {
-      "title": "අස්වැසුම: පවුල් ලක්ෂ 10කට ආසන්න සංඛ්‍යාවකට අමතර සහන මුදක්",
-      "link": "https://www.newswire.lk/2026/12/18/nearly-1-million-families-to-receive-additional-relief-payments/",
-      "summary": "ශ්‍රී ලංකාවේ සුබසාධන ප්‍රතිලාභ මණ්ඩලය විසින් දෙසැම්බර් මාසයට අදාළ අස්වැසුම දීමනා සහ හදිසි අමතර සහන මුදල ප්‍රතිලාභීන්ගේ ගිණුම්වලට බැර කිරීම ආරම්භ කර ඇත...",
-      "date": "Fri, 18 Dec 2026 12:23:48 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/images-2026-12-18T175240.576.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "44c1ab0120addf93"
-    },
-    {
-      "title": "ශ්‍රී ලංකා කොටස් වෙළඳපොළ සුළු ඉහළ යාමකින් අවසන්; බැංකු ක්ෂේත්‍රය පෙරමුණ ගනී",
-      "link": "https://economynext.com/sri-lanka-stocks-end-marginally-higher-banks-lead-turnover-293393/",
-      "summary": "ECONOMYNEXT - නිල දත්ත වලට අනුව, ශ්‍රී ලංකාවේ කොළඹ කොටස් වෙළඳපොළ සිකුරාදා දිනයේදී සුළු ඉහළ යාමකින් අවසන් වූ අතර, ප්‍රමිත දර්ශකය වන සියලු කොටස් මිල දර්ශකය සියයට 0.08 කින් ඉහළ ගියේය. ASPI දර්ශකය ලකුණු 16.43 කින් ඉහළ යමින් 20,8...",
-      "date": "Fri, 18 Dec 2026 12:13:15 +0000",
+      "title": "ශ්‍රී ලංකාවට එරෙහි තරඟාවලියේ තීරකයා - ද ස්ටේට්ස්මන් හි පන්දු යැවීම, අවසන් හිඩැස් පිරවීමට ඉන්දියාව අපේක්ෂා කරයි",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN2NlNllKQ0xhVFJxcTRfclg4Qy1mMGJneklEaS1oclZMLXJuMXBoNl92RUxfVU9EMmx5U0NRYWtwUklqQlRKWV81WUNtbFFEOUNpaGtmNS0tWGFCYVY2dWZuc2xFZUFfeVd6aVBYZy0wQS1rS0NIUmlPbWthMlFTbU96RDY1NVk1TEo3VWZxUks3Q1NRU29sR090dnd6dmwxQTFFV3A1OEdHTS1aWk5QbzhTUDBMaXpxMmhLR2lPQU5MdGJuSExXctIBzgFBVV95cUxPbG82Z1djNUtIV3ByNzY4LWFvU2FKQm5ZTnV2d1hiTGRDOWJQckFmR1BmV24yaGRtZzlsQ3BmVWMzS1ZOWlZ5bllEckpsRHpDdThVQm5SYzZkUG92cjR0STFmUkxNODNSVWp6RDB5Vl9IVWpJYzU1dzRIQ1h2MW56UkQzWkJoQkI3ZTEyUVluQVlGNVRmRmFNcjdGUU9VSmF0ZUFVZVVpbnJBVDc0VTg3OVdTdXlLTVlXTzYzRlRyel9xM0JFRGRXUHlwN1JrZw?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Fri, 18 Dec 2026 13:33:00 GMT",
       "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "5d1d408a907ad7a7"
+      "_hash": "59f2861b9a400b89"
     },
     {
-      "title": "ශ්‍රී ලංකා රේගුවෙන් 2026 දෙසැම්බර් ඉලක්කයෙන් 75% කට වඩා දින 16ක් ඇතුළත සාක්ෂාත් කර ගනී",
-      "link": "https://economynext.com/sri-lanka-customs-achieves-over-75-pct-of-december-2026-target-in-16-days-293395/",
-      "summary": "දෙසැම්බර් 16 වන විට රුපියල් බිලියන 2,207ක ඉලක්කය ඉක්මවා යමින්, රේගුව මේ වසර තුළ මේ වන විට රුපියල් බිලියන 2,693.8ක් උපයා ඇත",
-      "date": "Fri, 18 Dec 2026 10:19:22 +0000",
+      "title": "ඉන්දියා-ශ්‍රී ලංකා එක්දින තරඟය වෙනුවෙන් අහමදාබාද්හි පොලිස් නිලධාරීන් 2,000ක් යොදවයි - The News Mill",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdG5ycHRSZ0dwZGZmN3Z2R2h2eWIwOHNrLVpDR0hySjRiTHljNzFheUJUcFlkWHRUTExHR0F5LVJHcUs4TVpLUHE2YXBvZC1CWEg0d01iaUU3d3E4eldoaXFiRU9mNlhmTDZGWFNnQ1NmYU9ITTQ0OG5CTkgybURzdl94ZVE0TU1BRjBOeTRwNA?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද මෑතම වාර්තාව.",
+      "date": "Fri, 18 Dec 2026 13:32:37 GMT",
       "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "64cc0ec1036b11ca"
+      "_hash": "3582226138c89bc0"
+    },
+    {
+      "title": "GMOA හදිසි මධ්‍යම කාරක සභා රැස්වීමක් ජනපති සමඟ සාකච්ඡා කිරීමෙන් පසු",
+      "link": "https://www.newswire.lk/2026/12/18/gmoa-sets-emergency-central-committee-meeting-after-talks-with-president/",
+      "summary": "රජයේ වෛද්‍ය නිලධාරීන්ගේ සංගමය (GMOA) හදිසි මධ්‍යම කාරක සභා රැස්වීමක් කැඳවීමට සැලසුම් කරයි එහි ඉදිරි පියවර තීරණය කිරීම සඳහා Continue Reading The post GMOA හදිසි මධ්‍යම කාරක සභා රැස්වීමක්...",
+      "date": "Fri, 18 Dec 2026 13:30:34 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2025/11/IMG_2128.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "0a0bef809ddded13"
+    },
+    {
+      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර තීරණාත්මක තෙවැනි එක්දින තරඟයක් සූදානම් - ද හින්දු",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRXkyNWhtT1U0X1FiOU03U3QtUFdHaGx5U3NSUjQxbFVZU1AtbjBnOVF6Q3ZyYUtadTE5NlVRdXhxSHY3dExhMGxvbTY4UWpBMnVwTk1NMTVmd0wzMXl2R3ozTWlzNkRHWHEzR1RnLVlHTk90dFNobWFvMDF3WWx1Sk5WNk03RU9oanNIY3FTS3ZVeEtNOTFPN0FveEJkajNMRm03VDhsbzVObVJiUENyd1Y5bDZVM05hMHRKWUh6WkN3Z9IByAFBVV95cUxQTzktV1VlR29OUUNrTDJXcFRKZ1BTbjE1QWZQNXo3emF4V1JqanZIbnFzR1c5NHFiY0dSampkRTVqMVhnNlE0QnNZbVRpOFpKVWpBUS10M0dDcEFNQWdxMTBvcW02MDBfa2dON2JDaGx6dnVIWlRYU0Z6M3FhemNyX3lBNFZoOXA3NmVCdS1kbHdfdnBVU1Z5R0o5WWU2YjJMS1I3MlF1REIzY2wwVXY0NkxtbTc2bW5GT1B3ZmZrRlBIVk1xbGxMcQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
+      "date": "Fri, 18 Dec 2026 13:22:39 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "179fb6f8d511bcbc"
+    },
+    {
+      "title": "GSP+ සහ ආරක්ෂක නීති සම්බන්ධයෙන් ITAK සංචිතය බရပ်සල්ස්හිදී යුරෝපා සංගමය දැඩි ලෙස දැනුවත් කරයි",
+      "link": "https://www.newswire.lk/2026/12/18/itak-presses-eu-in-brussels-over-gsp-and-security-laws/",
+      "summary": "ශ්‍රී ලංකා දෙමළ රජ පක්ෂයේ (ITAK) නියෝජිත පිරිසක් දෙසැම්බර් මාසයේදී බရပ်සල්ස් නුවරදී යුරෝපා සංගමයේ නිලධාරීන් සහජාන්තර ආයතන දැඩි ලෙස දැනුවත් කළහ. Continue Reading The post ITAK presses EU in Brussels over GSP+...",
+      "date": "Fri, 18 Dec 2026 13:21:06 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026552.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "42c39856a8f8b2f8"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවට ගිනිකොන දෙසින් අඩු පීඩන කලාපයක් නිර්මාණය වේ; කහ නිවේදනයක් නිකුත් කෙරේ",
+      "link": "https://www.newswire.lk/2026/12/18/low-pressure-area-develops-southeast-of-sri-lanka-amber-advisory-issued/",
+      "summary": "ශ්‍රී ලංකාවට ගිනිකොන දෙසින් පහළ වායුගෝලීය කැලඹිලි ස්වභාවයක් වර්ධනය වීම හේතුවෙන් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් කහ නිවේදනයක් නිකුත් කර ඇත Continue Reading The post Low-pressure area develops southeast of Sr...",
+      "date": "Fri, 18 Dec 2026 13:20:17 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_184945_WhatsApp.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "e3bfc034d2ab050a"
+    },
+    {
+      "title": "ඩිස්රප්ට් ආසියා (Disrupt Asia) 2027 මාර්තු මස කොළඹට; ආයෝජකයින් 100කට අධික සංඛ්‍යාවක් ඉලක්කයේ",
+      "link": "https://www.newswire.lk/2026/12/18/disrupt-asia-returns-to-colombo-in-march-2027-targets-100-investors/",
+      "summary": "ශ්‍රී ලංකාවේ ප්‍රමුඛතම ආරම්භක ව්‍යාපාර (startup) සමළුව සහ නවෝත්පාදන උළෙල වන ඩිස්රප්ට් ආසියා (Disrupt Asia), 2027 මාර්තු 16-17 දිනවල යළිත් කොළඹදී පැවැත්වේ. Continue Reading The post Disrupt Asia returns to Colombo in March 2027, t...",
+      "date": "Fri, 18 Dec 2026 13:18:50 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000026546.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "0f563710826e6ea0"
+    },
+    {
+      "title": "ජඩේජා සහ කුල්දීප් දඟ කැවීමට අපහසු වෙයි - ඉන්දීය පන්දු යැවීමේ උගුල බිඳ වැටේ",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWC1FWk1WWVdvNVBZRDVvSkRjckpJekx1ekNud3Eyb0xMQ0hRU1BNMkp3bi1mY3R0QkppVDRPY0F3N241dkV5Z0VzUkdRamh2NjI2Wk84cGhoZGRPVERlakwtdHdrRVJHZ245bjV2Y01KTl8wZF9TQ2hDR0p0Z3pRdWhEbXdjZFFYaV9tR1E2ZC1xZ1JZYUVNdnFKUnhvTWpuZUx4cEw2YUNyRFlwVy1sNlhIcnJ5OWtp0gG_AUFVX3lxTFBqVGM1bkdjUGEwYVVMTEE2cnA0eFRuYjBOUF9Xa3ZRbVg1cC1CemJjOGhKbkJxY0pqSjNQM216M2FYQkg1TXdIcGF4RmxlOWhDak1UMVBldlJqQ1BzZXpmcTFOWmd5NHNhUVFwaHk3V0JZRVdKdzJCRDZEV19CN2wwWmJBYUN6VkVWeEJ5S3FwTlBtM2tMTG9XVDZBbGE0Qnh2NnVPSzZObEE5dW1NOGpsVjI1anVjSkpPSlhPVWpj?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාව.",
+      "date": "Fri, 18 Dec 2026 13:13:26 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "4bf215b9ac78dd69"
+    },
+    {
+      "title": "2026 වසරේදී එක දිගට තරගාවලි 8ක් ජයග්‍රහණයකින් තොරව: ඉන්දියාවේදී ඓතිහාසික හැරවුමක් අපේක්ෂාවෙන් ශ්‍රී ලංකාව",
+      "link": "https://www.newswire.lk/2026/12/18/8-consecutive-series-without-a-win-in-2026-sri-lanka-eye-historic-turnaround-in-india/",
+      "summary": "ඉන්දියාව සමඟ පැවැත්වෙන තරගාවලියේදී ඉන්දීය භූමියේදී ඔවුන්ට එරෙහිව මෙතෙක් බිහි වූ පළමු ද්විපාර්ශ්වික තරගාවලි ජයග්‍රහණය වාර්තා කිරීමට ශ්‍රී ලංකාව සූදානම් වේ Continue Reading The post 8 consecutive series without a win in 2026: Sri Lanka eye historic...",
+      "date": "Fri, 18 Dec 2026 13:12:17 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261218_183556_Editor-Lite.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "0f8f7a7546b15ff8"
+    },
+    {
+      "title": "ඉන්දියා - ශ්‍රී ලංකා එක්දින තරගය: ආරක්ෂාවට පොලිස් නිලධාරීන් 2,000කට වැඩි පිරිසක් යොදවයි - ගුජරාට් සමාචාර්",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNa2RWRUgwREQyai0zdlVXWEFhSHZDQXBlNzN3MkdTVlJVY3BvOUV2RUVoM1N3NFdZVEEtU19aeVRiek81Qk1NLWZnS0ZQMmpDOC1Qdl9KU1VqUWFCUHF6bmRVSzVja3pPTDlQTS1LOEM1c2VLOVQxUHc4aDBzVnYzTjRCTkZQMmdteVc4ek15VWFhVFBsQWJxV3VYajRuX21WY0tjM2hDdm95UC0xMnlVNEhZQ0R2Si1JUjNEU09maGkzOFdUTEc0WlFFUmlrUUtpeGV1U2VRRnRVMVdkVHB2OTJDTC1ZbThPSGpWbnJoN1RUdTJJQnA1WjJFeDJxMlNnMTlJd2d4VQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Fri, 18 Dec 2026 13:00:35 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "d6ddc2c813a6b332"
     },
     {
       "title": "ඉන්දුනීසියාව ආසන්නයේ රිච්ටර් මාපකයේ 6.8ක ප්‍රබල භූකම්පනයකින් ශ්‍රී ලංකාවට සුනාමි අවදානමක් නැහැ - Ada Derana",
@@ -90,28 +123,6 @@
       "_hash": "1e45b194edd7bb9c"
     },
     {
-      "title": "ශ්‍රී ලංකාව මහ බැංකු පනතේ වෙනස්කම් තාවකාලිකව නවතී; ස්වාධීනත්වය 'ශක්තිස්ථම්භයක්' ලෙස ආරක්ෂා කරන බව පවසයි",
-      "link": "https://economynext.com/sri-lanka-puts-central-bank-act-changes-on-hold-defends-independence-as-pillar-of-strength-293324/",
-      "summary": "ඊකොනොමි නෙක්ස්ට් - උද්ධමනය යළි එහි අපේක්ෂිත ඉලක්කය කරා ගෙන යාමට කටයුතු කරන අතරම, ශ්‍රී ලංකා මහ බැංකුවේ ස්වාධීනත්වය දැනට එලෙසම පවත්වාගෙන යන බව නියෝජ්‍ය මුදල් අමාත්‍ය අනිල් ජයන්ත ප්‍රනාන්දු ප්‍රකාශ කළේය...",
-      "date": "Fri, 18 Dec 2026 07:09:26 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "3b25df5cd2c06d68"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ සොෆ්ට්ලොජික් හෝල්ඩින්ග්ස් ග්‍රෑන්ඩ්පාස් හි සිල්ලර හා වෛද්‍ය සංකීර්ණයක් විවෘත කරයි",
-      "link": "https://economynext.com/sri-lankas-softlogic-holdings-opens-retail-medical-complex-in-grandpass-293171/",
-      "summary": "ප්‍රධාන වශයෙන් ගබඩා සහ කුඩා පරිමාණ වෙළඳුන්ගෙන් සමන්විත ප්‍රදේශයකට ව්‍යාප්ත වීම.",
-      "date": "Fri, 18 Dec 2026 07:03:09 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "5811fd2271e97fb9"
-    },
-    {
       "title": "විද්‍යුත් අධිකරණ නඩු කළමනාකරණ පද්ධතිය අනුගමනය කරන ලෙස අධිකරණ සේවා කොමිෂන් සභාවෙන් සියලුම අධිකරණ වෙත නියෝග - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBMQ3lacjNVZnJyWGthd0Z0TC1mZ0Nfd0hiRTBjOEk1dlNPRF9GTGJZSVZSYXBKZk9RZ2RrcDQzZkJOX3M1R3Mw?oc=5",
       "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
@@ -121,17 +132,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "8485e09ffbbe5d8c"
-    },
-    {
-      "title": "ප්‍රාග්ධන භාණ්ඩ, ටෙලිකොම් ASPI ඔසවන විට ශ්‍රී ලංකා කොටස් ඉහළ මට්ටමක විවෘත වේ",
-      "link": "https://economynext.com/sri-lanka-stocks-open-higher-as-capital-goods-telcos-lift-aspi-293322/",
-      "summary": "ECONOMYNEXT - සිකුරාදා ශ්‍රී ලංකාවේ කොළඹ කොටස් වෙළඳපොල ඉහලින් විවෘත වූ අතර, CSE දත්ත පෙන්වා දෙන පරිදි, මිණුම් ලකුණ සියලු කොටස් මිල දර්ශකය සියයට 0.45 කින් ඉහල ගියේය. ASPI ඒකක 94.11 කින් 20,909.62 දක්වා ඉහළ ගොස් ඇති අතර, mo...",
-      "date": "Fri, 18 Dec 2026 05:00:46 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "670944bf6e9f34c8"
     },
     {
       "title": "සංක්කාර: යෂස්වි ජයිස්වාල් 'විකල්ප කිහිපයක් ගවේෂණය කිරීමට උත්සාහ කළද', රාජස්ථාන් රෝයල්ස් කණ්ඩායම සමඟ 'पूर्णව කැපවී' සිටී",
@@ -189,6 +189,17 @@
       "_hash": "c6b722177fdf6570"
     },
     {
+      "title": "රුපියල් බිලියන 5 ක ශ්‍රී ලංකා හෝටල්වල කොටස් 74 ක් රුපියල් මිලියන 50 කට විකිණේ - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVGZRaTFfejFBYUF3VU42bWMtNFg1QTlDRTBzN0RneHkzOFdHNlpGeXpCVHBWWjJpOThnMW1Eb3lOUGpIODZVWnlqU2g1OU1pNTNGUGxqUjdFd3NtWnN4bWJWdmFBQVRJVHpBeWhMWkhCZHYxdUIyc0NFWmpMTjdmSEZ3QUhWTGpoeC16LXRkczBfUQ?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 17 Dec 2026 12:49:09 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "c3ff2291a9487152"
+    },
+    {
       "title": "රුසියානු විදේශ අමාත්‍ය ලැව්රොව් සහ ශ්‍රී ලංකා විදේශ අමාත්‍ය විජිත හේරත් අතර මොස්කව්හිදී සාකච්ඡා - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wSGloM2l2dkhCeVBXc3ZuU0hyZmVJelRFNHVVbEJRcnJsTDNFdkN6cVJQdE9KeGxYN2RITG0zTFl4TWFEblln?oc=5",
       "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාව.",
@@ -211,6 +222,28 @@
       "_hash": "7fb2e51e50edb49b"
     },
     {
+      "title": "ශ්‍රී ලංකාව පොල් සඳහා කැප වූ අපනයන කලාපයක් කෙරෙහි අවධානය යොමු කරයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMEhNdFVmcnFfZ0JBeDNhR3F6MWtwSlVpdkJ5SS1fUUdOX1hDa3J4eWpwaW1OSC15TWtHNWFsNW9jaGlvRWRFcHBhOGFTUWlrSlZPampwZE5kRUcxb0llZ2xUVHlhLVV0a1dPem9FNzBlOEMxVzVpOG5US1diXzlkMDRLTnZVU2xfTDRF?oc=5",
+      "summary": "MonetaBrief වෙතින් නවම වාර්තාව.",
+      "date": "Wed, 16 Dec 2026 13:44:34 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "aa0778d677c5674f"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව භාණ්ඩාගාර බිල්පත් වෙන්දේසියෙන් 42%ක් ස්ථාවර අනුපාත යටතේ අලෙවි කරයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQOUNJRHFaUnU3NlVvSmQ0OEVkZXN2eEh3RzdXVTJ5Y1Noak9WNGFmY05leHp4YlQtVFhuZ0ttUk9XU0RoV2hKSzZrVDNDRks3S3BSYUpfaFVSUVY5eFBLWDd6MzdWMGRNNV9aN3RNV0QyenhvT0NUM01GakxQUFFidlhxQVpkOGxrMWxETXVxUXU?oc=5",
+      "summary": "මොනෙටාබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවියේ නවතම වාර්තාව.",
+      "date": "Wed, 16 Dec 2026 12:51:27 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "68b0028a6b6e9fcd"
+    },
+    {
       "title": "රාමනාදන් අර්චුනාගේ පාර්ලිමේන්තු මන්ත්‍රී ධුරය අභියෝගයට ලක් කරමින් ගොනු කළ පෙტიෂමක් 2027 ජනවාරි මාසයේදී කැඳවීමට නියමිතයි - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE13Rkx5a3M2VVVHQ0VJS0VwVEJZOW9XdVRzcUNOVzdNQ2U2bFRjemJVa0gxNURMSWhlcm0zQ2wxZ0cwLXRSNWdz?oc=5",
       "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
@@ -220,6 +253,182 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "ed85bab587bc0484"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවට එරෙහිව නඩු පැවරූ යින්ග්මාඕ වෙයි සහ හැමිල්ටන් රක්ෂිත බැංකුවේ අභිරුහස - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOTVRMOWtwOVBsbFpmVS1UTHFFWDdtNU1mWEpCbmZtRUR3aTFIT2RicW5xWkxiN0xZTEpTYjYwTzRjYnNkWkNwUDFRaVBOaXNzZ1E1VkJ6eWljSXExNGkybTFzSHFCUzI5bTFiVENrRHg1aU03VHI5djd2MlU1ZTlTTzJST2ZoSnpxZUhlYkllTVBGOUVzMWt1N3o3NEFWQkxwUjYwUkRsbWdxUQ?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවියේ නවතම වාර්තාව.",
+      "date": "Wed, 16 Dec 2026 08:16:12 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "4f0dcc22b7b82a66"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව ස්වෛරී බොන්ඩ් නඩුවෙන් පරාද වෙයි, හැමිල්ටන් රිසර්ව් බැංකුව ඩොලර් මිලියන 370ක් ඉල්ලයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb01aWFMwcUlkNDRDWUFwRkdhNlFPY24tTDVJMmZ3REptQi1lck4wWXg2aGlQWUFzN1pYY1h4bnhlVmFZWlcxS0FDWkMxZkdvb3gxTmhGa1UtYlZqOHAyTzIwaGFvNE1zT2J4T2FuUDZ3dWpWaXVfV1ROLWVBY25tNW9UWkJwa2E3SFhpcWRwMGliQlZ6Y1Rqb2ZNbTlCMFRCaEFTVVU1VQ?oc=5",
+      "summary": "මොනෙටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Wed, 16 Dec 2026 04:02:21 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "9e0224d6feea7802"
+    },
+    {
+      "title": "මුද්‍රිත සංස්කරණය - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
+      "date": "Sun, 13 Dec 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "8c63ef663a679261"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව ප්‍රධාන ජාත්‍යන්තර IODA ඔප්ටිමිස්ට් ශූරතාවලියක් සඳහා සූදානම් වෙයි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU2dKeGZBTGY4U2dFNGxUX0swMk5OSUpHNDh2Zm50ZlZaLVJKRG16bXpNMlAwZU9RbG5ESjFPV2NFR0x3aUxNRTdiVk1QNHA4Yld6eFBhZ0RGblVWWEFYTDQzdkJiZzBzdDFBMk1RZ2dwQ1VBN05Kd2E2aTN3dkxJM3BmNlR6VHRnSklQVmU1Y3RRcjB5NlBDOUZfSk5pTzFKWWFsclM1Z1owYkNwSTN1UTRtNVBmRGZ5amNPOFVCQQ?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Sun, 13 Dec 2026 02:22:47 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "1f8e472b5ce01261"
+    },
+    {
+      "title": "rikt_400,000 ක හිඟයක්: දැඩි ශ්‍රම හිඟයක් හේතුවෙන් විදේශීය ශ්‍රමිකයන් බඳවා ගැනීමට පියවර - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPMmxlVkNQOGFjMTkwcnVxUC1tVDJVYWxEa3pLdVI0eTl0c3lJTTBBaFZna3YyR25rRG0xZ2o0ZnJha25xdnBGMmtmYnk3ZnRWMjBzMUFGTmQzcE5XMDhxemVZR3YxQ1hDNk83RTFwR19jUkpWenJsQ1ZYc3IyaFlTdzA4cl85bS1lVmpnN2ppbEtxUkYwdW94bFR5LVgxMlFtR3NuUVNpRDIyNEpINkZyVEkwN2ptc29wYXBGQmRIbjZpdw?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "fcba059383a5c08f"
+    },
+    {
+      "title": "ප්‍රධාන ගිවිසුම් පිළිබඳ සාකච්ඡා සඳහා චීනයේ ඉහළ පෙළේ නියෝජිත පිරිසක් ලංකාවට පැමිණීමට නියමිතය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOekd4cFI1V0VpaDVFSjItMnNpSkgtbjRMYXJMMHhCQnZzNjdlSXlUdlZJcEJoWl9sM3JuWUJOZjljZUpFVDVYa2VmQWNORHNzM2RTdlZFeHE0ZFZlVzljSjc0cnpJLWVrM2RFZ0V3U3JwM200a3JreFlZbUVIN2xPaGtRQk05UkU2Qkc1UWctM3ZEZjlGRG1LYmczck9zV01HMWJKVHZPMWdsS3VnLUNqbFU2UjVndGc?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
+      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "d02b12af76c273e3"
+    },
+    {
+      "title": "විසාකාපට්නම්හිදී අද රාවල්පිණ්ඩි অল්භුතයක් සෙවීමේ ශ්‍රී ලංකා උත්සාහය - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEdHZ2o0Y0tCcG05RTQ3QlFoR1ZsbFNod0RhRUlrWFU4QlUtN1F6dnVlYzFIbGMwdEtiampRbE43a25YdnpoRGI2Q013N1NlbVZKUDFlTmxRMG4wUkdjaVFRNXgtVUs0eG02ZFRaaTBOQjh4ZkE2dlFsZElMZHdNaE1BUUxrTGNsVDlWajUzRS01bHJnYlJ0T1JwY0RGN01BQmdiV040ZFZQUUEzdWc?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් (Sunday Times) වෙතින් නවතම වාර්තාව.",
+      "date": "Sun, 13 Dec 2026 02:14:46 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "1eff32848130d3b9"
+    },
+    {
+      "title": "ඉරාන යුද්ධය සම්බන්ධයෙන් අරාබි රටවල් පහකින් ඉරානය වන්දි ඉල්ලන්නේ මන්ද?",
+      "link": "https://www.aljazeera.com/news/2026/12/18/why-iran-is-demanding-compensation-from-five-arab-countries-over-iran-war?traffic_source=rss",
+      "summary": "එමෙන්ම, තම රටේ වරායන් වෙත පනවා ඇති එක්සත් ජනපද නාවික අවහිරයට සහයෝගය දක්වන ඕනෑම රටකට එරෙහිව දැඩි පියවර ගන්නා බවට ටෙහෙරාන් රජය අනتبෝධ කර තිබේ.",
+      "date": "Fri, 18 Dec 2026 13:38:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "dd5c43549330c0a1"
+    },
+    {
+      "title": "ඊශ්‍රායල හමුදා අල් ජසීරා කාර්ය මණ්ඩලය වෙත ස්ටන් ග්‍රෙනේඩ් ප්‍රහාර එල්ල කරයි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israeli-forces-fire-stun-grenades-at-al-jazeera-crew?traffic_source=rss",
+      "summary": "ඊශ්‍රායල හමුදා අල් ජසීරා කාර්ය මණ්ඩලය වෙත ස්ටන් ග්‍රෙනේඩ් ප්‍රහාර එල්ල කරයි",
+      "date": "Fri, 18 Dec 2026 13:27:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "2a3411733c3e9717"
+    },
+    {
+      "title": "බර්න්හැම් පවසන්නේ ලෝඩ්ස් ප්‍රතිසංස්කරණ සම්බන්ධයෙන් රජු සමඟ ඇති වූ මතභේදය ඔහු ප්‍රතික්ෂේප කරන බැවින් බ්‍රිතාන්‍යයට 'කෞතුකාගාර රාජ්‍යයක්' විය නොහැකි බවයි - එක්සත් රාජධානියේ දේශපාලනය සජීවීව",
+      "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
+      "summary": "ඔහුගේ 10 අවුරුදු සැලැස්මේ කොටසක් ලෙස සාමි මණ්ඩලය වෙනුවට වක්‍ර ලෙස තේරී පත් වූ ජාතීන්ගේ සෙනෙට් සභාවක් පත් කිරීමට අගමැතිට අවශ්‍ය බව සැක් පොලන්ක්සි පැවසුවේ බර්න්හැම්ගේ ප්‍රකාශයට ප්‍රතිචාර දැක්වීමේදී රජු “විශාල වැරැද්දක්” කළ බවයි.",
+      "date": "Fri, 18 Dec 2026 13:25:54 GMT",
+      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=17e287692f952546070f206e7ab99299",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "265939f02b7b9381"
+    },
+    {
+      "title": "ට්‍රම්ප් පවසන්නේ එප්ස්ටයින් ලිපිගොනු මුදා හැරීම සම්බන්ධයෙන් කොන්ග්‍රසය නිෂේධ බලය අභිබවා යන බැවින් තමාට 'සැඟවීමට කිසිවක් නොමැති' බවයි - එක්සත් ජනපද දේශපාලනය සජීවීව",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
+      "summary": "අපකීර්තියට පත් මූල්‍යකරු සහ ලිංගික අපරාධකරු සම්බන්ධයෙන් තවත් ලිපිගොනු නිදහස් කරන ලෙස අධිකරණ දෙපාර්තමේන්තුවට බල කිරීමට දිවි ගලවා ගත් අය අයදුම්පත් ආරම්භ කර ඇත.",
+      "date": "Fri, 18 Dec 2026 13:23:25 GMT",
+      "image": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43e82913c0630a67eddd36595e76f4cb",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "24b7273d3d303b47"
+    },
+    {
+      "title": "රුසියාව විසින් අත්පත් කරගත් ක්‍රිමියාව සමඟ සම්බන්ධ වන කෙර්ච් දුම්රිය පාලට යුක්‍රේනයෙන් ප්‍රහාරයක්",
+      "link": "https://www.theguardian.com/world/2026/dec/18/ukraine-fresh-drone-strike-kerch-bridge-annexed-crimea-russia",
+      "summary": "පසුගිය මාසයේදී සමාන්තර මහාමාර්ගය කඩා වැටීමෙන් පසු පාලමේ ඉතිරි කොටස හරහා දුම්රිය ගමනාගමනය තාවකාලිකව නතර කෙරේ. යුක්‍රේන ඩ්‍රෝන යානා මඟින් රුසියාවට...",
+      "date": "Fri, 18 Dec 2026 13:22:23 GMT",
+      "image": "https://i.guim.co.uk/img/media/837ac8ca3a27a45dee26d320ecf97615c59c9b6d/296_0_2950_2361/master/2950.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c841e372e80c16f63e6b1202ac1e60b1",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "548ce6ac4b447f16"
+    },
+    {
+      "title": "ක්‍යිමියාවට සම්බන්ධ රුසියානු පාලමක් යුක්‍රේනයට ප්‍රහාරයක් - මොස්කව් පත් කළ නිලධාරියෙක් පවසයි",
+      "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+      "summary": "ප්‍රහාරයෙන් පසු දුම්රිය සේවා තාවකාලිකව අත්හිටුවනු ලැබූ නමුත්, සිදුව ඇති හානියේ තරම තවමත් අපැහැදිලිය.",
+      "date": "Fri, 18 Dec 2026 13:12:29 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1aa6/live/9d822fb0-fab7-11f1-911a-e113cdce18ed.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "bd1b3ceb1989611e"
+    },
+    {
+      "title": "සිකුරාදා දඬුවම් නියම කිරීමේදී Luigi Mangione ජීවිතාන්තය දක්වා සිරදඬුවම් විඳීමට සිදුවේ",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eglnlvn8po?at_medium=RSS&at_campaign=rss",
+      "summary": "දඬුවම් නියම කිරීම වසර දෙකක් තිස්සේ එක්සත් ජනපදයේ සිරස්තලවල ආධිපත්‍යය දැරූ නීතිමය කතාවක එක් පරිච්ඡේදයක් වසා දමනු ඇත.",
+      "date": "Fri, 18 Dec 2026 13:07:59 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f411/live/d4d5ac80-fa8a-11f1-bcc1-a7cb12f72d56.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "1bd6bf5209e52ca6"
+    },
+    {
+      "title": "අවසාන අදියරේ පිළිකා රෝගයෙන් පෙළෙන පලස්තීන කාන්තාවක් හෙඩ්ෆෝන් එකක් ළඟ තබා ගැනීමේ චෝදනාව මත ඊශ්‍රායල අත්අඩංගුවේ මසක් ගත වෙයි",
+      "link": "https://www.theguardian.com/world/2026/dec/18/palestinian-woman-with-terminal-cancer-held-by-israel-for-two-months-for-carrying-headphones",
+      "summary": "සිය අවසාන දින කිහිපය පවුලේ අය සමඟ ගත කිරීම සඳහා ඊජිප්තුවේ සිට ගැටුම්කාරී ප්‍රදේශයට ඇතුළු වීමෙන් පසු 60 හැවිරිදි අමල් රිෆි අත්අඩංගුවට ගෙන ඇත. අවසාන අදියරේ පිළිකා රෝගයෙන් පෙළෙන 60 හැවිරිදි පලස්තීන කාන්තාවක් ප්‍රතිකාර නොමැතිව මසක් තිස්සේ ඊශ්‍රායල අත්අඩංගුවේ පසුව...",
+      "date": "Fri, 18 Dec 2026 13:06:17 GMT",
+      "image": "https://i.guim.co.uk/img/media/3d2ba04e8939b8d3a999d183873abfa3f76368fd/0_33_985_788/master/985.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=00cf44733791b3f3fa0104b63bf03c8b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "a772566b408b063c"
+    },
+    {
+      "title": "ස්පාඤ්ඤයේ රෝම පාරේ දුර්වල තත්ත්වය ගැන ජෝර්ජියා මෙලෝනි වෙත ලිපියක් වෛරස් වේ",
+      "link": "https://www.theguardian.com/world/2026/dec/18/letter-giorgia-meloni-roman-road-spain-goes-viral",
+      "summary": "Extremadura ප්‍රදේශයේ මහාමාර්ග තත්ත්වය ගැන වෙහෙසට පත් ප්‍රදේශවාසී මිනිසා ඉතාලි අගමැතිට දිවෙන් කම්මුල් පණිවිඩ යවයි Extremadura නිරිතදිග ස්පාඤ්ඤ ප්‍රදේශය වෙනුවෙන් රෝමවරුන් මෙතෙක් කර ඇත්තේ කුමක්ද? මට දායාද කිරීම හැර ...",
+      "date": "Fri, 18 Dec 2026 12:57:51 GMT",
+      "image": "https://i.guim.co.uk/img/media/f925fda14353301a5dd695f462830a7939b8ff39/1278_0_6507_5205/master/6507.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0241d3b3bbb46bd4ce5b5d9e955bc24b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "677bcdeb04601088"
     },
     {
       "title": "ජර්මනියේ AfD පක්ෂය තහනම් කිරීමේ හැකියාව සෙවීම සඳහා කොමිසමක් පිහිටුවීමට ප්‍රාන්තවල සහය",
@@ -233,37 +442,15 @@
       "_hash": "f0313cadf3bd74a2"
     },
     {
-      "title": "ට්‍රම්ප් පවසන්නේ එප්ස්ටයින් ලිපිගොනු මුදා හැරීම සම්බන්ධයෙන් කොන්ග්‍රසය නිෂේධ බලය අභිබවා යන බැවින් තමාට 'සැඟවීමට කිසිවක් නොමැති' බවයි - එක්සත් ජනපද දේශපාලනය සජීවීව",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/18/donald-trump-corey-booker-jeffrey-epstein-files-doj-congress-latest-news-updates",
-      "summary": "අපකීර්තියට පත් මූල්‍යකරු සහ ලිංගික අපරාධකරු සම්බන්ධයෙන් තවත් ලිපිගොනු නිදහස් කරන ලෙස අධිකරණ දෙපාර්තමේන්තුවට බල කිරීමට දිවි ගලවා ගත් අය අයදුම්පත් ආරම්භ කර ඇත.",
-      "date": "Fri, 18 Dec 2026 12:23:00 GMT",
-      "image": "https://i.guim.co.uk/img/media/1888c5a399397bd2352bbb6067fd0f435896f69e/266_0_2663_2131/master/2663.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=43e82913c0630a67eddd36595e76f4cb",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "d71d17182160f6a1"
-    },
-    {
-      "title": "ටැන්සානියා අගනුවර ඇති වූ ගංවතුර තත්ත්වයක් හේතුවෙන් පුද්ගලයින් අට දෙනෙකු මිය යයි",
+      "title": "ටැන්සානියාවේ ප්‍රධාන නගරයට බලපෑ ගංවතුර හේතුවෙන් පුද්ගලයන් 8 දෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ",
       "link": "https://www.bbc.co.uk/news/articles/ck053336011zo?at_medium=RSS&at_campaign=rss",
-      "summary": "ඉදිරි දිනවලදී මෙරටට තවත් වර්ෂਾපතනයක් අපේක්ෂා කළ හැකි බව කාලගුණ විද්‍යා අංශ අනතුරු ඇඟවීම් කර තිබේ.",
+      "summary": "ඉදිරි දිනවලදී දිවයිනේ තවත් වර්ෂාපතනයක් අපේක්ෂා කරන බවට කාලගුණ අංශ අනතුරු අඟවා තිබේ.",
       "date": "Fri, 18 Dec 2026 12:34:50 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "89a0fc59c66fd83d"
-    },
-    {
-      "title": "සෙනෙට් සැලැස්මට ප්‍රතිචාර දැක්වීම සම්බන්ධයෙන් ලෝඩ්ස් කථානායකවරයාට ඇමති අනතුරු අඟවන බැවින් බර්න්හැම් රජු සමඟ ඇති වූ විරසකය ප්‍රතික්ෂේප කරයි - එක්සත් රාජධානියේ දේශපාලනය සජීවීව",
-      "link": "https://www.theguardian.com/politics/live/2026/dec/18/andy-burnham-house-of-lords-reform-king-charles-buckingham-palace-10-year-plan-latest-news-updates",
-      "summary": "ඔහුගේ 10 අවුරුදු සැලැස්මේ කොටසක් ලෙස සාමි මණ්ඩලය වෙනුවට වක්‍ර ලෙස තේරී පත් වූ ජාතීන්ගේ සෙනෙට් සභාවක් පත් කිරීමට අගමැතිට අවශ්‍ය බව සැක් පොලන්ක්සි පැවසුවේ බර්න්හැම්ගේ ප්‍රකාශයට ප්‍රතිචාර දැක්වීමේදී රජු “විශාල වැරැද්දක්” කළ බවයි.",
-      "date": "Fri, 18 Dec 2026 12:33:23 GMT",
-      "image": "https://i.guim.co.uk/img/media/480234dc8f2c7028fe6af68979e8d67d250ec1b1/437_69_2694_2157/master/2694.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=17e287692f952546070f206e7ab99299",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "2d6a9977918a7b11"
+      "_hash": "602afef9299382c0"
     },
     {
       "title": "Man Utd පිටුවහල් කිරීමෙන් බේරා ගැනීමට Pochettino ජනවාරි මාසයේදී 'සම්පූර්ණ පැකේජය' සොයයි",
@@ -275,83 +462,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "02366ffa244f278d"
-    },
-    {
-      "title": "פוטין යුද්ධය සාධාරණීකරණය කරයි; දින කිහිපයකට පසු යුක්රේනයෙන් ඔහුගේ අගනා ක්‍රමියා පාලමට ප්‍රහාරයක්",
-      "link": "https://www.aljazeera.com/news/2026/12/18/russia-pounds-ukraines-cities-as-its-forces-struggle-on-the-battlefield?traffic_source=rss",
-      "summary": "මේ අතර, රුසියානු හමුදාවන්ටබිම් ප්‍රදේශ අත්පත් කර ගැනීමට නොහැකි වී ඇති අතර ඉදිරි පෙළ පිහිටීම් ද අහිමි වෙමින් පවතින බව පෙනී යයි.",
-      "date": "Fri, 18 Dec 2026 12:30:46 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "028d18ce511e23c0"
-    },
-    {
-      "title": "ෂෙෆීල්ඩ්හි ආගමික නිකායක හිටපු පූජකවරයෙකු දූෂණ හා ලිංගික අපයෝජන සම්බන්ධයෙන් සිරගත කෙරේ",
-      "link": "https://www.theguardian.com/society/2026/dec/18/former-priest-chris-brian-sheffield-nine-o-clock-service-christian-movement-jailed",
-      "summary": "1980 සහ 1990 දශකවල 'නයින් ඕ ක්ලොක් සර්විස්' හි තම තත්වය අයුತ್ ලෙස භාවිතා කරමින් කාන්තාවන්ට ප්‍රහාර එල්ල කළ ක්‍රිස් බ්‍රයන්ට වසර 16ක සිර දඬුවමක් නියම කර ඇත...",
-      "date": "Fri, 18 Dec 2026 12:23:01 GMT",
-      "image": "https://i.guim.co.uk/img/media/6aca405377591b433f072d74fcde70369b383983/144_0_1441_1153/master/1441.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=49aec00f9da7078a0e3f0b613f9248f3",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "4c764edaf61b40fb"
-    },
-    {
-      "title": "ඊශ්‍රායලයේ අඛණ්ඩ අවහිර කිරීම් මධ්‍යයේ ගාසා තීරයේ සීතලෙන් මාසයක් වයසැති දැරියක් මිය යයි",
-      "link": "https://www.aljazeera.com/news/2026/12/18/month-old-baby-girl-dies-from-cold-in-gaza-amid-israels-ongoing-blockade?traffic_source=rss",
-      "summary": "මෙම ශීත ඍතුවේ අධික ශීතල නිසා මිය ගිය ගාසා තීරයේ තුන්වන ළදරුවා වන්නේ රාජා අබු හතාබ්, නිලධාරීන් අනතුරු අඟවන්නේ සංඛ්‍යාව ඉහළ යා හැකි බවයි.",
-      "date": "Fri, 18 Dec 2026 12:17:57 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ef372f9bf44f9399"
-    },
-    {
-      "title": "සාම සාධක භටයින් ඉවත් වීමේ කොන්දේසි පිළිබඳ එක්සත් ජාතීන්ගේ සංවිධානය ඡන්දය විමසයි. ලෙබනනයට එහි බලපෑම කුමක්ද?",
-      "link": "https://www.aljazeera.com/news/2026/12/18/un-votes-on-terms-of-peacekeepers-exit-what-that-means-for-lebanon?traffic_source=rss",
-      "summary": "ඊශ්‍රායලය විසින් අල්ලාගෙන සිටින දකුණු ලෙබනනයේ සතුරු ක්‍රියාකාරීත්වයන් නිරීක්ෂණය කිරීමට සහ ආධාර බෙදා හැරීමට UNIFIL හමුදාව අඛණ්ඩව රැඳී සිටිනු ඇතැයි බේרותය අපේක්ෂා කරයි.",
-      "date": "Fri, 18 Dec 2026 12:07:17 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "9bf49d22d817715c"
-    },
-    {
-      "title": "'සිවිල් යුද්ධය' සහ 'වෛරය' උපුටා දක්වමින් නිදහස් වූ වහලෙක් ඊශ්‍රායලය හැර යයි",
-      "link": "https://www.aljazeera.com/news/2026/12/18/freed-captive-leaves-israel-citing-civil-war-and?traffic_source=rss",
-      "summary": "Rom Braslavski මීට පෙර පලස්තීන සිරකරුවන් එල්ලා තැබීමේ ඔහුගේ ආශාව ගැන කතා කළේය.",
-      "date": "Fri, 18 Dec 2026 12:06:21 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "4e77822c2dd94787"
-    },
-    {
-      "title": "ඉතාලි දූපතට ඔබ්බෙන් වූ ඩිංගි යාත්‍රාවක් පර්වතයක ගැටීමෙන් අවම වශයෙන් සංක්‍රමණිකයන් 14 දෙනෙක් මිය ගියහ",
-      "link": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-      "summary": "ඔවුන්ගෙන් අට දෙනෙක් කාන්තාවන් වන අතර හය දෙනෙක් ළමයින් වූහ. තවත් 32 දෙනෙකු බේරාගෙන ඇති අතර තවත් කිහිප දෙනෙකු අතුරුදන්ව සිටිති.",
-      "date": "Fri, 18 Dec 2026 11:57:00 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22c8/live/bdfde9d0-facd-11f1-8681-e74b0f3b9c42.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "06502634da77722b"
-    },
-    {
-      "title": "මේ තරම් සයිබර් ප්‍රහාර අපි කවදාවත් දැකලා නැහැ. මේ නිසා තමයි ඒවා වෙන්නේ",
-      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
-      "summary": "පසුගිය මාස දෙක තුළ අනවසරයෙන් ඇතුළුවීමේ පිපිරීමක් සිදුවී ඇති අතර, සේවා සහ විශාල වෙළඳ නාමවලට ​​එකසේ පහර වැදී ඇත.",
-      "date": "Fri, 18 Dec 2026 11:56:13 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "bae1c5c59c7a077e"
     }
   ]
 }
