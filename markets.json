@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18T04:40:40.398Z",
+  "updatedAt": "2026-12-18T04:44:45.482Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20913.25,
-      "change": 97.74,
-      "percentage": 0.46955371259219686
+      "value": 20908.05,
+      "change": 92.54,
+      "percentage": 0.44457234052876915
     },
     "snp": {
-      "value": 6055.11,
-      "change": 26.94,
-      "percentage": 0.4469017960674633
+      "value": 6051.94,
+      "change": 23.77,
+      "percentage": 0.3943153560699184
     },
-    "turnover": 65006436.65,
-    "shareVolume": 7270245,
+    "turnover": 68993787.45,
+    "shareVolume": 7420364,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
@@ -36,9 +36,9 @@
         "changePercentage": 7.126436781609195
       },
       {
-        "symbol": "DPL",
-        "price": 13.5,
-        "changePercentage": 6.299212598425197
+        "symbol": "SHOT",
+        "price": 16,
+        "changePercentage": 5.960264900662252
       }
     ]
   },
