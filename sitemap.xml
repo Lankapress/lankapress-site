@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-18T12:59:32.809Z</lastmod>
+    <lastmod>2026-12-18T13:01:17.543Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-spends-just-0-1-of-gdp-on-research-prime-minister-says.html</loc>
+    <lastmod>2026-12-18T13:00:58.114Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/rs-1-billion-luxury-vehicle-racket-busted-presidential-fleet-numbers-found-on-il.html</loc>
