@@ -1,29 +1,24 @@
 {
-  "updatedAt": "2026-12-18T05:00:17.463Z",
+  "updatedAt": "2026-12-18T05:25:15.760Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20901.7,
-      "change": 86.19,
-      "percentage": 0.4140662419513142
+      "value": 20861.09,
+      "change": 45.58,
+      "percentage": 0.21897133435596822
     },
     "snp": {
-      "value": 6054.51,
-      "change": 26.34,
-      "percentage": 0.43694852666729705
+      "value": 6057.72,
+      "change": 29.55,
+      "percentage": 0.4901985179581863
     },
-    "turnover": 90461409.15,
-    "shareVolume": 8335965,
+    "turnover": 166389257.1,
+    "shareVolume": 15721199,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
         "price": 0.4,
         "changePercentage": 33.333333333333336
-      },
-      {
-        "symbol": "SING",
-        "price": 175.75,
-        "changePercentage": 9.161490683229813
       },
       {
         "symbol": "CITW",
@@ -32,13 +27,18 @@
       },
       {
         "symbol": "DIAL",
-        "price": 46.5,
-        "changePercentage": 6.896551724137931
+        "price": 46.3,
+        "changePercentage": 6.436781609195402
       },
       {
         "symbol": "SHOT",
         "price": 16,
         "changePercentage": 5.960264900662252
+      },
+      {
+        "symbol": "CHL.X0000",
+        "price": 51.9,
+        "changePercentage": 5.918367346938775
       }
     ]
   },
