@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18T05:25:15.760Z",
+  "updatedAt": "2026-12-18T05:26:34.192Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20861.09,
-      "change": 45.58,
-      "percentage": 0.21897133435596822
+      "value": 20858.25,
+      "change": 42.74,
+      "percentage": 0.20532766192132693
     },
     "snp": {
-      "value": 6057.72,
-      "change": 29.55,
-      "percentage": 0.4901985179581863
+      "value": 6058.88,
+      "change": 30.71,
+      "percentage": 0.5094415054651743
     },
-    "turnover": 166389257.1,
-    "shareVolume": 15721199,
+    "turnover": 167505936,
+    "shareVolume": 15785871,
     "topGainers": [
       {
         "symbol": "LWL.R0000",
