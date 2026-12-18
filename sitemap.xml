@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-18T01:47:39.547Z</lastmod>
+    <lastmod>2026-12-18T02:34:10.879Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-targets-15-billion-in-reserves-by-2029-as-government-weighs-future-imf.html</loc>
+    <lastmod>2026-12-18T02:33:51.785Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/former-treasurer-of-charity-linked-to-sri-lanka-ex-first-lady-remanded-in-34-000.html</loc>
