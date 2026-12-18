@@ -1,16 +1,46 @@
 {
-  "updatedAt": "2026-12-18T03:39:23.428Z",
+  "updatedAt": "2026-12-18T04:40:40.398Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20815.51,
-      "change": 0,
-      "percentage": 0
+      "value": 20913.25,
+      "change": 97.74,
+      "percentage": 0.46955371259219686
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 6055.11,
+      "change": 26.94,
+      "percentage": 0.4469017960674633
+    },
+    "turnover": 65006436.65,
+    "shareVolume": 7270245,
+    "topGainers": [
+      {
+        "symbol": "LWL.R0000",
+        "price": 0.4,
+        "changePercentage": 33.333333333333336
+      },
+      {
+        "symbol": "SING",
+        "price": 178,
+        "changePercentage": 10.559006211180124
+      },
+      {
+        "symbol": "CITW",
+        "price": 1.5,
+        "changePercentage": 7.142857142857143
+      },
+      {
+        "symbol": "DIAL",
+        "price": 46.6,
+        "changePercentage": 7.126436781609195
+      },
+      {
+        "symbol": "DPL",
+        "price": 13.5,
+        "changePercentage": 6.299212598425197
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
