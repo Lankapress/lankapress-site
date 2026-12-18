@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:54:41.538Z",
+  "updatedAt": "2026-12-18T05:55:40.062Z",
   "articles": [
     {
       "title": "Airport taxi reforms: Government assures drivers their jobs will not be lost",
@@ -9,6 +9,16 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Airport-taxi-reforms.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "European Union strengthens and transforms industrial energy-management capacity in Sri Lanka - EEAS",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNXRtU0FCT1E1R0pCTzRHNnY4eEt1aDQxVzhFMm9XMENtWnJnNmhYWU9JSUhVN29ydjdOTEctN1dZSlYyelBhbnJUWDhmcG5RME9KOURFWTBHc21STUYxd0ttT2J4TExmZVdUNVluREQyN3Rsem1nc3lnU3VMV0pUdEhvbHFJWEZkb3NQTlM5d0FDYW9keEcxTW9TMDN1a2l1cHNmOUlKZ1c0NUZkZmdWMGRQVzY0RC0tLWJkdXlCRVFyczBXWEFWZGVqTXY2QjNpekhpalNWWl8?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Fri, 18 Dec 2026 05:52:34 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -92,16 +102,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka National Dengue Control Unit: Weekly Dengue Update, Week 50 (07th - 13th December 2026) - ReliefWeb",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZ2RTbzN3bF8tOFBxdmdBT1FVdGxIdV9xamotRERfZlhUbzVZUWJ2RDFacHgwUGJ4dXRWS1RMd3VVV1lEaGZ5Yl9MWlFnb0pUQkNhU3hXcFpoZVpNcmVJcmk1SktKSzk1MU1qYkxzUzk2YkdXUWkzdTRlR0ROU0RmUkZkZ3dlQ3JrdzVzVjkxUkt3TUVBWjFFQVhPSjRab2RLNjlkM1hTSlJGMFNRN3F5VmpjNzFXcVExRzRpSEZXdmZVY05ueVZmMmxR?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Fri, 18 Dec 2026 05:08:20 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sangakkara: Jaiswal ‘wanted to explore some options’ but is ‘fully committed’ to Rajasthan Royals",
       "link": "http://island.lk/sangakkara-jaiswal-wanted-to-explore-some-options-but-is-fully-committed-to-rajasthan-royals/",
       "summary": "Yashasvi Jaiswal is “fully committed to the Rajasthan Royals (RR)” for IPL 2027, head coach Kumar Sangakkara said in response to a question on the uncertainty surrounding the opening batter in the wake of ch...",
@@ -149,6 +149,16 @@
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "74-Pct Stake in Rs5bn Sri Lanka Hotels Sell for Rs50Mn - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOVGZRaTFfejFBYUF3VU42bWMtNFg1QTlDRTBzN0RneHkzOFdHNlpGeXpCVHBWWjJpOThnMW1Eb3lOUGpIODZVWnlqU2g1OU1pNTNGUGxqUjdFd3NtWnN4bWJWdmFBQVRJVHpBeWhMWkhCZHYxdUIyc0NFWmpMTjdmSEZ3QUhWTGpoeC16LXRkczBfUQ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Thu, 17 Dec 2026 12:49:09 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -302,6 +312,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "How much can a stadium change in 50 years?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/how-much-can-a-stadium-change-in-50-years?traffic_source=rss",
+      "summary": "Khalifa International Stadium, Qatar’s first international sports venue, began with 20,000-seats in the 70s.",
+      "date": "Fri, 18 Dec 2026 05:49:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Extinction fears for endangered birds grow after rocket launch site approved in SA conservation area",
       "link": "https://www.theguardian.com/australia-news/2026/dec/18/extinction-fears-endangered-birds-southern-launch-whalers-way-orbital-launch-complex-sa",
       "summary": "Advocates say state took ‘quite extreme steps’ to amend heritage agreement for space project expected to seriously affect Eyre peninsula southern emu-wren and Mallee whipbird Get our breaking news email , fr...",
@@ -396,16 +416,6 @@
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
       "summary": "Israeli police used water cannons and stun grenades against anti-government protesters blocking roads in Jerusalem.",
       "date": "Fri, 18 Dec 2026 03:53:14 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Cuba strengthens defences as US military pressure mounts",
-      "link": "https://www.aljazeera.com/news/2026/12/18/cuba-strengthens-defences-as-us-military-pressure-mounts?traffic_source=rss",
-      "summary": "Havana says it has updated plans for possible air strikes as Cuban lawmakers warn against US military intervention.",
-      "date": "Fri, 18 Dec 2026 03:46:28 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
