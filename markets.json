@@ -1,29 +1,34 @@
 {
-  "updatedAt": "2026-12-18T07:54:48.367Z",
+  "updatedAt": "2026-12-18T08:43:51.206Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20841.87,
-      "change": 26.36,
-      "percentage": 0.12663633992152967
+      "value": 20835.65,
+      "change": 20.14,
+      "percentage": 0.09675477564566037
     },
     "snp": {
-      "value": 6047.51,
-      "change": 19.34,
-      "percentage": 0.32082705033202447
+      "value": 6045.03,
+      "change": 16.86,
+      "percentage": 0.27968687014467075
     },
-    "turnover": 892051941.55,
-    "shareVolume": 37597749,
+    "turnover": 1028238467.8,
+    "shareVolume": 44948820,
     "topGainers": [
       {
         "symbol": "SING",
-        "price": 174.75,
-        "changePercentage": 8.540372670807454
+        "price": 179.75,
+        "changePercentage": 11.645962732919255
       },
       {
         "symbol": "CITW",
         "price": 1.5,
         "changePercentage": 7.142857142857143
+      },
+      {
+        "symbol": "SCAP",
+        "price": 10.6,
+        "changePercentage": 7.070707070707071
       },
       {
         "symbol": "LCEY",
@@ -34,11 +39,6 @@
         "symbol": "SHOT.X0000",
         "price": 12.9,
         "changePercentage": 6.6115702479338845
-      },
-      {
-        "symbol": "DIAL",
-        "price": 46.3,
-        "changePercentage": 6.436781609195402
       }
     ]
   },
