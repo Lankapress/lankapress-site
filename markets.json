@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-18T09:40:33.490Z",
+  "updatedAt": "2026-12-18T10:37:22.552Z",
   "cse": {
-    "status": "Market Close (Statistics Being Finalized)",
+    "status": "Market Closed",
     "aspi": {
       "value": 20831.94,
       "change": 16.43,
       "percentage": 0.07893152750040715
     },
     "snp": {
-      "value": 6043.99,
-      "change": 15.82,
-      "percentage": 0.262434536517716
+      "value": 6042.22,
+      "change": 14.05,
+      "percentage": 0.23
     },
     "turnover": 1144026402.65,
     "shareVolume": 49466331,
