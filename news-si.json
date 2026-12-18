@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-18T05:55:40.062Z",
+  "updatedAt": "2026-12-18T06:05:14.868Z",
   "articles": [
+    {
+      "title": "හයිටියේ Lion’s Claw මෙහෙයුමේදී ශ්‍රී ලංකා භට පිරිස් නිර්භීතව ගෞරව කළහ",
+      "link": "https://www.newswire.lk/2026/12/18/sri-lankan-troops-honoured-for-bravery-during-operation-lions-claw-in-haiti/",
+      "summary": "නිව්ස්වයර් කතුවැකිය මගින් හයිටියේ කල්ලි මර්දන බළකායේ (ජීඑස්එෆ්) සේවයේ යෙදී සිටින ශ්‍රී ලංකා භටයින්ට ප්‍රශංසා පදක්කම් ප්‍රදානය කර ඇත Continue Reading The post ශ්‍රී ලංකා භට පිරිස් ඔප් කාලසීමාවේදී නිර්භීතකම වෙනුවෙන් ගෞරව...",
+      "date": "Fri, 18 Dec 2026 06:01:42 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Haiti-SL-troops.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "f4445f3bcaf94533"
+    },
     {
       "title": "ගුවන් තොටුපළ කුලී රථ ප්‍රතිසංස්කරණ: රියදුරන්ගේ රැකියා අහිමි නොවන බවට රජයෙන් සහතිකයක්",
       "link": "https://www.newswire.lk/2026/12/18/airport-taxi-reforms-government-assures-drivers-their-jobs-will-not-be-lost/",
@@ -99,17 +110,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "e8acda19340fd105"
-    },
-    {
-      "title": "අද ඩොලර් අනුපාතිකය: ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට එරෙහිව මඳක් ඉහළ යයි",
-      "link": "https://www.newswire.lk/2026/12/18/dollar-rate-today-sri-lankan-rupee-appreciates-slightly-against-usd-9/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් - ශ්‍රී ලංකාවේ වාණිජ බැංකු වලදී එක්සත් ජනපද ඩොලරයට එරෙහිව ශ්‍රී ලංකා රුපියල මඳක් ඉහළ ගොස් තිබේ. තවදුරටත් කියවන්න The post Dollar Rate today: Sri Lankan Rupee appreciates slightly a...",
-      "date": "Fri, 18 Dec 2026 05:10:26 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/02/2-1.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "5e36c50422d58ab8"
     },
     {
       "title": "සංක්කාර: යෂස්වි ජයිස්වාල් 'විකල්ප කිහිපයක් ගවේෂණය කිරීමට උත්සාහ කළද', රාජස්ථාන් රෝයල්ස් කණ්ඩායම සමඟ 'पूर्णව කැපවී' සිටී",
@@ -266,26 +266,15 @@
       "_hash": "9e0224d6feea7802"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ සේවා අංශය පුළුල් වෙයි, සංචාරක ව්‍යාපාරය පිළිබඳ ධනාත්මක අපේක්ෂා: PMI - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPb3c5OXVRNzhOdnBPT2ZBak5QTFoxUjJJaC1BYWtBMlhaZmxjSkx6WEp6RWdUSmExS0p6UWZzVWtrSkRlNlJDellwWW5TVTB3dlN6LW5tajl0S0RUZFRwMFZ0YlZGNllVRVMteFZTQUhTbTByT3pzVUhoaUlPU0kwMV9yQi1WOFF6eWJmTS02TDBtaVVBeVhpVA?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 16 Dec 2026 02:16:50 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "63394a7ec726ee09"
-    },
-    {
-      "title": "ලේඛනාගාරය | ශ්‍රී ලංකා පුවත් | අද දෙරණ | Truth First - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9DczR1eTNDWjM3UF94VGJTTHVmWGo5NkJLeF9fMmdtb1Q0N3NSX3UtLWh3ckhCd0VqckVQWnRIU1RSd3d3eEpkSjd3cldMcXFIWEU3aDQyRzRKRnJJTWR5S1N5MTA?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Mon, 14 Dec 2026 12:15:00 GMT",
+      "title": "අයවැය සහය සම්බන්ධයෙන් කෞසල්යා නරෙන්දිරන් සමඟ එකඟතාවක් නැහැ - කැබිනට් ප්‍රකාශක - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFA3MnlHNVotbzdDdmtxLVBleVN6Sk4zYjNsemJPdmdCN3lRNjhyYkRVRUdKWTBzZFRlcjVaX1AyRjB1OHNXYlpr?oc=5",
+      "summary": "නවතම වාර්තාව අද දෙරණ.",
+      "date": "Tue, 15 Dec 2026 09:50:42 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
-      "_hash": "b88be4caad2296b6"
+      "_hash": "19f495f478b2be86"
     },
     {
       "title": "මුද්‍රිත සංස්කරණය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
@@ -341,6 +330,17 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "d02b12af76c273e3"
+    },
+    {
+      "title": "AI වලට ඔබේ දත්ත ආරක්ෂා කරන අගුළු බිඳ දැමිය හැකිද?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/can-ai-break-the-locks-protecting-your-data?traffic_source=rss",
+      "summary": "අන්තර්ජාලය ආරක්ෂා කරන සමහර සංකේතන ක්‍රමවල (cryptography) දුර්වලතා සොයාගෙන ඇති බව AI පර්යේෂණාගාර පවසයි.",
+      "date": "Fri, 18 Dec 2026 05:57:59 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "af1f7eeb95c637e2"
     },
     {
       "title": "වසර 50ක් තුළ ක්‍රීඩාංගනයක් කොතරම් දුරට වෙනස් විය හැකිද?",
@@ -451,17 +451,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "f87b2feabadcd4a6"
-    },
-    {
-      "title": "ඊශ්‍රායලයේ රජයට එරෙහි ප්‍රචණ්ඩ විරෝධතා හේතුවෙන් මාර්ග අවහිර වේ",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/18/israelis-block-roads-in-violent-anti-government-protests?traffic_source=rss",
-      "summary": "ජෙරුසලමේ මාර්ග අවහිර කරමින් රජයට එරෙහිව විරෝධතාවල නිරත වූ පිරිසක් විසුරුවා හැරීම සඳහා ඊශ්‍රායල පොලිසිය ජල ප්‍රහාර සහ මංජු කෝෂ (stun grenades) භාවිතා කළේය.",
-      "date": "Fri, 18 Dec 2026 03:53:14 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "04295ac0749c6f6a"
     },
     {
       "title": "විශ්ලේෂණය: ඉදිරියේ සිදුවීමට නියමිත දේ පිළිබඳ πρόγνෝසවක් ලෙස ට්‍රම්ප්ට කොන්ග්‍රසයෙන් දැඩි ප්‍රහාරයක්",
