@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18T06:05:16.604Z",
+  "updatedAt": "2026-12-18T06:06:09.366Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20866.32,
-      "change": 50.81,
-      "percentage": 0.24409682971976185
+      "value": 20865.92,
+      "change": 50.41,
+      "percentage": 0.2421751857148828
     },
     "snp": {
       "value": 6052.91,
       "change": 24.74,
       "percentage": 0.41040647493352045
     },
-    "turnover": 314255477.2,
-    "shareVolume": 23765823,
+    "turnover": 315716209.05,
+    "shareVolume": 23807970,
     "topGainers": [
       {
         "symbol": "SING",
