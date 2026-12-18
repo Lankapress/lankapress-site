@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-18T13:48:04.950Z</lastmod>
+    <lastmod>2026-12-18T13:55:24.511Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-puts-central-bank-act-changes-on-hold-defends-independence-as-pillar-o.html</loc>
+    <lastmod>2026-12-18T13:55:03.528Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-spends-just-38-of-2026-capital-budget-despite-economic-growth.html</loc>
