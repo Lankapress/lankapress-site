@@ -1,24 +1,29 @@
 {
-  "updatedAt": "2026-12-18T05:36:01.116Z",
+  "updatedAt": "2026-12-18T05:54:42.745Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20863.16,
-      "change": 47.65,
-      "percentage": 0.22891584208121732
+      "value": 20860.06,
+      "change": 44.55,
+      "percentage": 0.21402310104340466
     },
     "snp": {
-      "value": 6054.33,
-      "change": 26.16,
-      "percentage": 0.4339625458472472
+      "value": 6055.16,
+      "change": 26.99,
+      "percentage": 0.44773123518414376
     },
-    "turnover": 188389804.3,
-    "shareVolume": 17287194,
+    "turnover": 278102764.45,
+    "shareVolume": 22255935,
     "topGainers": [
       {
-        "symbol": "LWL.R0000",
-        "price": 0.4,
-        "changePercentage": 33.333333333333336
+        "symbol": "SING",
+        "price": 174.25,
+        "changePercentage": 8.229813664596273
+      },
+      {
+        "symbol": "KHC",
+        "price": 11.5,
+        "changePercentage": 7.4766355140186915
       },
       {
         "symbol": "CITW",
@@ -34,11 +39,6 @@
         "symbol": "SHOT",
         "price": 16,
         "changePercentage": 5.960264900662252
-      },
-      {
-        "symbol": "CHL.X0000",
-        "price": 51.9,
-        "changePercentage": 5.918367346938775
       }
     ]
   },
