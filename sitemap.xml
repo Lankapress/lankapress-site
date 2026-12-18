@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-18T06:06:06.281Z</lastmod>
+    <lastmod>2026-12-18T06:43:38.798Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/appeals-court-sets-jan-11-decision-on-ravi-karunanayake-arjun-aloysius-bid-to-dr.html</loc>
+    <lastmod>2026-12-18T06:43:19.200Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-jails-former-state-minister-diana-gamage-over-forged-identity-document.html</loc>

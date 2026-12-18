@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-18T06:06:09.366Z",
+  "updatedAt": "2026-12-18T06:43:42.740Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20865.92,
-      "change": 50.41,
-      "percentage": 0.2421751857148828
+      "value": 20853.84,
+      "change": 38.33,
+      "percentage": 0.18414153676753536
     },
     "snp": {
-      "value": 6052.91,
-      "change": 24.74,
-      "percentage": 0.41040647493352045
+      "value": 6052.4,
+      "change": 24.23,
+      "percentage": 0.40194619594337916
     },
-    "turnover": 315716209.05,
-    "shareVolume": 23807970,
+    "turnover": 777492061,
+    "shareVolume": 33067278,
     "topGainers": [
       {
         "symbol": "SING",
@@ -31,14 +31,14 @@
         "changePercentage": 7.142857142857143
       },
       {
-        "symbol": "LCEY",
-        "price": 32,
+        "symbol": "DIAL",
+        "price": 46.4,
         "changePercentage": 6.666666666666667
       },
       {
-        "symbol": "DIAL",
-        "price": 46.3,
-        "changePercentage": 6.436781609195402
+        "symbol": "LCEY",
+        "price": 32,
+        "changePercentage": 6.666666666666667
       }
     ]
   },
