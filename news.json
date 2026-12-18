@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T13:45:23.720Z",
+  "updatedAt": "2026-12-18T13:48:05.771Z",
   "articles": [
     {
       "title": "India look to plug bowling, finishing gaps in series decider against Sri Lanka - The Statesman",
@@ -292,14 +292,24 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka seek Rawalpindi miracle at Visakhapatnam today - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcEdHZ2o0Y0tCcG05RTQ3QlFoR1ZsbFNod0RhRUlrWFU4QlUtN1F6dnVlYzFIbGMwdEtiampRbE43a25YdnpoRGI2Q013N1NlbVZKUDFlTmxRMG4wUkdjaVFRNXgtVUs0eG02ZFRaaTBOQjh4ZkE2dlFsZElMZHdNaE1BUUxrTGNsVDlWajUzRS01bHJnYlJ0T1JwY0RGN01BQmdiV040ZFZQUUEzdWc?oc=5",
+      "title": "Junior Tuskers face biggest test against Hong Kong after crushing Chinese Taipei - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNFhzTzhKMlJXcHZBaE5RQUFaa0dOREowby1KWG9YZF90MGFfcEhKcVhIVHBEMnpHSFhadnVPV0k5bzc5UEQ0V2NmVDVZQVNFbzhYMHh0ZTZURE5MV0lTbWJnUFZtTUhDaDJ5ZjIxendhak1UbmxXTGRzcXpmZndQWFhtclJlY2ozaGFwTFA5Q0QzR1dIbHNLZmNweDRQYmFqSmFEQnd3VkZxWWJibVc1cWRZeFR5UEhGSHdnTDNJYm5wUy1RUVEyTmNBNWVwdw?oc=5",
       "summary": "Latest report from Sunday Times.",
       "date": "Sun, 13 Dec 2026 02:14:46 GMT",
       "image": "",
       "source": "sundaytimes.lk",
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
+    },
+    {
+      "title": "Israel strike on peacekeepers in Syria: What the investigation shows so far",
+      "link": "https://www.aljazeera.com/news/2026/12/18/israel-strike-on-peacekeepers-in-syria-what-the-investigation-shows-so-far?traffic_source=rss",
+      "summary": "Syria has pushed back on claims that the strike was a 'mistake', pointing to hundreds of recent Israeli incursions.",
+      "date": "Fri, 18 Dec 2026 13:45:57 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
     },
     {
       "title": "Why Iran is demanding compensation from five Arab countries over Iran war",
@@ -409,16 +419,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a37/live/9b0f1030-fae0-11f1-9a3b-5d1eca5dc5f4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Pochettino seeks ‘whole package’ in January to save Man Utd from relegation",
-      "link": "https://www.aljazeera.com/sports/2026/12/18/pochettino-seeks-whole-package-in-january-to-save-man-utd-from-relegation?traffic_source=rss",
-      "summary": "United face the realistic prospect of slipping to the bottom of the league when they travel to Arsenal on Sunday.",
-      "date": "Fri, 18 Dec 2026 12:31:23 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
