@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-19T14:33:10.728Z",
+  "updatedAt": "2026-12-19T15:26:22.586Z",
   "articles": [
+    {
+      "title": "ඉන්දியா-ශ්‍රී ලංකා පාපැදි චාරිකාව කාමරෙඩ්ඩි වෙත ළඟා වෙයි - ඩෙකන් ක්‍රොනිකල්",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQNzBLSlZ0TjFIT0dyQ01Pa3pUZU9WTzNmNUR2OXBCR2gtZ3ptdkV4bEE0Zm5EeHdiQlJYM2haRzI4eFVKWEdPZ0FzQmMzenJSVFVUVXVsY0lLbVNfODJfN2J0TWR1ZUpKaGNWQWtfRmFma2szZWIyUlF1dloxZHp4MnpLYzRVNkRUNTRiYzFYNGFOb2x0ZDhQd1BqSHdfbVVjUFZVc3QtYXZTb043NzhOVUI1X2NKeGV1MVHSAb8BQVVfeXFMUEU4bHpmMUZfcEZtVjVmT3VHVS1iMWI2S2RqSGk0dzkyNVhhS0JOVTZUUlFwaERoejVYMl8yVTQzc2pCRWdmWWRvVGw4TXhha1J5UjVRZUp4R09aUm94MmgwTC1ybW9SUjdvdThDZ0ZVQ0FvM3ZIRy02RkJFZzJPcVkxa3l2b2hFcnZSSWMwSGZJd0haMFIxaXUtOVdGYnBZb2FsX1JPVWZoNVdVYjFYZUVzTXZwNDlUNk9Mc09BVzg?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Sat, 19 Dec 2026 14:56:23 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "8ed051b946aa3a89"
+    },
+    {
+      "title": "ශ්‍රී ලංකා මුහුදු සීමාවේ නීතිවිරෝධී ලෙස මසුන් ඇල්ලූ ඉන්දීය ට්‍රෝලර් යාත්‍රාවක් සහ ධීවරයන් 07 දෙනෙක් නාවික හමුදා භාරයට",
+      "link": "http://island.lk/navy-seizes-indian-fishing-trawler-and-07-fishermen-for-illegal-fishing-in-sri-lankan-waters/",
+      "summary": "2026 දෙසැම්බර් 19 වන අද දින අනලතිව් දූපතට ආසන්න උතුරු මුහුදු ප්‍රදේශයේ සිදු කළ සෝදිසි මෙහෙයුමකදී, ශ්‍රී ලංකා නාවික හමුදාව විසින් ඉන්දීය ධීවර ට්‍රෝලර් යාත්‍රාවක් සහ ඉන්දීය ධීවරයන් හੱදෙනෙක් අත්අඩංගුවට ගන්නා ලදී. මෙම යාත්‍රාව නිරීක්ෂණයට ලක් විය...",
+      "date": "Sat, 19 Dec 2026 14:42:11 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "90d07410a1f70328"
+    },
+    {
+      "title": "ඉන්දියා - ශ්‍රී ලංකා ක්‍රිකට් - අයිඩාහෝ ස්ටේට් ජර්නල්",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbW9ZZTRheWR0bVk3Mk8xWDQ2T3doLV9FVWdvX2lpTUpMYVlUeVZZN0V5Njc0amR5clMzbEQ2NDlVTy1pb3hmY0xmdzZyWm1oTW9faDN4TG8waVV4Uml2MnNPMk9nQ3JlN3ZxeVhPNWg2THQ1by1qdGlGQl9VQkRCdDVKUkdGamgyR0F3a2V2UFFaUFBQYmpweHAxZGx5Z0ItQ2JRRzJldVNNUjFVSVJ3bUdJWDJjRW9CWXZyRnBB?oc=5",
+      "summary": "ඉන්දියා ශ්‍රී ලංකා ක්‍රිකට් සහ අයිඩාහෝ ස්ටේට් ජර්නල්",
+      "date": "Sat, 19 Dec 2026 14:21:22 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "9282b07f5e0e63ab"
+    },
     {
       "title": "ශ්‍රී ලංකාවේදී සහෝදරිය සමඟ අලුත විවාහ වූ යුවළක් ලෙස වරදවා වටහාගත් පාක් සෝ-ජින් - චෝසන් ඉල්බෝ",
       "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNcEtfWjBLMTRmamNYemVMUTFjSWZ4M0tFUTBlcG5ka3FWSmZtcmFFSEJhN0JvSUlDeUxfVFhEVTl5RXloMnNVZXNuSzdnelc0Z1I4dUlXZW05MnN0NldFNlUzR2MxX1FqcEV2QW5EbHg2RTJDOHZmbzdTd0FiMTd3WXowSnZyQUJwNXJaTGFn?oc=5",
@@ -46,28 +79,6 @@
       "_hash": "dc83c559a087cc9b"
     },
     {
-      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර 3 වන එක්දින ක්‍රිකට් තරගයේ සජීවී තොරතුරු, නවතම ලකුණු තත්ත්වය, කඩුලු සහ තරගයේ යාවත්කාලීන කිරීම් (ශ්‍රී ලංකාව 311/5; ඉන්දියාව 83/1, ඕවර 12) - VAVEL.com",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNN1V2TlJtNzlWSFo1MUpIQWNoS1JfVTM2cnY5WXBYX0NfcWQ3bFo1ZEJSalNIS1ljLVJNeVFhZXlEYmlYVUd2WFJQUlQxUS1lb0RkajRQa1RRSHB6LUpBdGdqYmEyWWF5djhud1FyMV9sTUxQQXZTSDNJMkw5dTJINnF3UG5uVU9oX3V2NkhodllVbGVmeHRlZF9ZUVdsQ25NcjBSSnBDSEdnc2RzaTBIZUFaaFBNS19qcVQ3VWhVaWVsdTJGZmJRaw?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාව.",
-      "date": "Sat, 19 Dec 2026 13:32:12 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "804e3bd89b3e924e"
-    },
-    {
-      "title": "U19 කාන්තා ආසියානු කුසලාන අවසන් මහා තරගයේදී ඉන්දියාවට ශ්‍රී ලංකා දඟපන්දු උගුලක් - The Statesman",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOHZ2Z0I4eG92eVhKcWFNSWZkaDJ2ejR3OEZKRVFJaGxyb052WXhFWnYtNnpKZTFpaVMyY3MyLTVxbFpOemdtdWRndUU5aFRGRVkyS0NDVXlRTllVazJsLU1nUXNrZlJ2VDJIZWdKNl9PRDlFQnF0SkhVV1Z0TF94X3RJMWdDTmFqUHlFb0UyZlRYakRVNFRLZlE3Z3R4WXlQdEhZb01zRWVsaWZrSU9Yakxn0gG3AUFVX3lxTE51NFBDWTNpWVJvYlFFSXRWc3BNMlJuREZ4UkdUYVFvckNJekx0R3JDU1g4SGxOc196WjJOWk9jZ1FsVjBVZk9nbkdJTXltQ3c4MVVEQTNIcXUweVExSENpQ0xkSXlldkZzZXNDSG14T0xhWDAxamk3NzlBeUc2NDQ0YXRKVTRnbllJby0zUTlfNXE0M3Y4TEhkWkVMalY4eUh4NlpIZHVLYW5NRXVDMHdzRE40ZmItSQ?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 19 Dec 2026 13:32:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "f570b9c6ed4ab885"
-    },
-    {
       "title": "වාහන තදබදයක් පිළිබඳ දැනුම්දීමක්: වැල්ලවත්තේ අද රාත්‍රියේ සිට තාවකාලිකව මාර්ගයක් වසා දැමේ",
       "link": "https://www.newswire.lk/2026/12/19/traffic-alert-temporary-road-closure-in-wellawatte-from-tonight/",
       "summary": "වැල්ලවත්ත ඩබ්ලිව්.ඒ. සිල්වා මංසන්ධිය අසල ගාලු පාරේ කොළඹ දෙසට වන මංතීරුව තාවකාලිකව වසා තබන බව පොලිසිය නිවේදනය කර ඇත. Continue Reading The post Traffic alert: Temporary road closure in Wellawatte fr...",
@@ -77,6 +88,17 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "16f603805e82b7b3"
+    },
+    {
+      "title": "නිල සංචාරය නිම කරමින් 'INS ජමුනා' නෞකාව යළි පිටත්වෙයි",
+      "link": "http://island.lk/ins-jamuna-sets-sail-after-official-visit/",
+      "summary": "නිල සංචාරය සාර්ථකව නිමා කරමින් ඉන්දියානු නාවික හමුදාවට අයත් 'INS ජමුනා' නෞකාව අද (2026 දෙසැම්බර් 19) ශ්‍රී ලංකාවෙන් පිටත්ව ගිය අතර, පිටත්ව යන නෞකාවට ශ්‍රී ලංකා නාවික හමුදාව විසින් සම්ප්‍රදායානුකූල නාවික ...",
+      "date": "Sat, 19 Dec 2026 12:29:38 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "747531e67cadc54f"
     },
     {
       "title": "“කෘත්‍රිම බුද්ධිය ඉතා වේගයෙන් ඉදිරියට යයි”: ආරක්ෂක ගැටළු හේතුවෙන් ජ්‍යෙෂ්ඨ ගූගල් කෘත්‍රිම බුද්ධි පර්යේෂකයෙක් ඉල්ලා අස්වෙයි",
@@ -154,28 +176,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "724575b34ebecf02"
-    },
-    {
-      "title": "දකුණු මුහුදු තීරයේදී මත්ද්‍රව්‍ය ජාවාරම් කළ සැකකටයුතු බහුදින යාත්‍රාවක් නාවික හමුදා භාරයට",
-      "link": "http://island.lk/navy-seizes-multi-day-fishing-trawler-suspected-of-smuggling-narcotics-off-southern-coast/",
-      "summary": "දොන්දරට ඔබ්බෙන් වූ දකුණු මුහුදු තීරයේ සිදු කළ සෝදිසි මෙහෙයුමකදී, මත්ද්‍රව්‍ය ජාවාරම් කළ බවට සැක කෙරෙන දේශීය බහුදින ධීවර යාත්‍රාවක් ශ්‍රී ලංකා නාවික හමුදාව විසින් අත්අඩංගුවට ගෙන තිබේ. මෙම මෙහෙයුම හේතුවෙන් පුද්ගලයින් 06 දෙනෙකු අත්අඩංගුවට පත්ව ඇත ...",
-      "date": "Sat, 19 Dec 2026 05:05:15 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "592deab67d801b63"
-    },
-    {
-      "title": "රෝයල් ෆ්ලීට් ඔක්සිලියරි 'ලයම් බේ' නෞකාව ශ්‍රී ලංකාවෙන් පිටත්ව යයි",
-      "link": "http://island.lk/royal-fleet-auxiliary-lyme-bay-sets-sail-from-sri-lanka/",
-      "summary": "කොළඹ වරායේ නිල සංචාරයකින් අනතුරුව, රෝයල් ෆ්ලීට් ඔක්සිලියරි (RFA) 'ලයම් බේ' නෞකාව 2026 දෙසැම්බර් 18 වන දින ශ්‍රී ලංකාවෙන් පිටත්ව ගියේය. නෞකාව පිටත්ව යාමේදී ශ්‍රී ලංකා නාවික හමුදාව විසින් සම්ප්‍රදායානුකූල නාවික ප්‍රණාම පුද කරන ලදී...",
-      "date": "Sat, 19 Dec 2026 05:02:23 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "c540d7dc74336a42"
     },
     {
       "title": "ඓතිහාසික දීඝවාපි මහා සෑය කඩිනමින් හා විද්‍යාත්මක ක්‍රමවේදයකට අනුව සංරක්ෂණය කරන ලෙස ජනපதி ඉල්ලයි - Ada Derana",
@@ -387,6 +387,72 @@
       "_hash": "1eff32848130d3b9"
     },
     {
+      "title": "සුපිරි වෙළඳසැල් සේවකයන්ට ගිනිදැල් විදිමින් මංකොල්ලකෑම්වල යෙදුණු සොරෙකුට වසර 8ක සිරදඬුවම්",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/19/shoplifter-jailed-eight-years-flamethrower-attacks-supermarket-staff-nottingham",
+      "summary": "නොටිංහැම්හි කෝ-ඔප් (Co-op) සහ ටෙස්කෝ එක්ස්ප්‍රස් (Tesco Express) සුපිරි වෙළඳසැල්වලින් භාණ්ඩ සොරකම් කරමින් ආරක්ෂක අංශ සාමාජිකයන් දෙදෙනෙකුට ස්වයංක්‍රීය ගිනිදැල් විදි ජේම්ස් බෙක්ටන් නැමැත්තෙකුට වසර අටක සිරදඬුවම් නියම කර තිබේ....",
+      "date": "Sat, 19 Dec 2026 15:19:00 GMT",
+      "image": "https://i.guim.co.uk/img/media/988f53c45fb638b5eabe82d87ca1deaa9756e451/717_154_2413_1931/master/2413.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9902a6031f025f838f2dbc533b615e4e",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "42e758f2b8b1e669"
+    },
+    {
+      "title": "ජනමත විමසුමක පෙරමුණ ගත් යුක්‍රේනයේ ‘යකඩ ජෙනරාල්’ බ්‍රිතාන්‍ය තානාපති තනතුරින් ඉල්ලා අස්වෙයි",
+      "link": "https://www.theguardian.com/world/2026/dec/19/ukraine-valerii-zaluzhnyi-resigns-uk-ambassador",
+      "summary": "පසුගිය මාසයේ පැවති ජනමත විමසුමකින් හිටපු හමුදා ප්‍රධානී වැලරි සලුෂ්නි, ජනාධිපති සెలෙන්ස්කිගේ ප්‍රමුඛතම දේශපාලන ප්‍රතිවාදියා බවට පත්ව ඇති බව අනාවරණය විය. යුක්‍රේන සන්නද්ධ හමුදාවේ ජනප්‍රිය හිටපු ප්‍රධානියා වන වැලරි සලුෂ්නි සිය තනතුරින් ඉල්ලා අස්විය...",
+      "date": "Sat, 19 Dec 2026 15:12:04 GMT",
+      "image": "https://i.guim.co.uk/img/media/15085fc100257b4c63137d4d2b65f4e835651bb7/442_0_4421_3537/master/4421.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cfe019f7308809dbb2f2a1f9cc76051e",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "9c7f383d093636d4"
+    },
+    {
+      "title": "නැටෝ සාමාජික රටක මුහුදු සීමාවේදී භාණ්ඩ ප්‍රවාහන නෞකා තුනකට රුසියාව ප්‍රහාර එල්ල කළ බවට රුමේනියාවෙන් චෝදනා",
+      "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+      "summary": "යුක්‍රේනයට සහයෝගය පළ කරන රටවලට එරෙහිව රුසියාව විසින් දියත් කරනු ලබන දෙමුහුන් ප්‍රහාර සම්බන්ධයෙන් යුරෝපා රටවල් අතර දැඩි අවධානයක් යොමුවෙමින් පවතී.",
+      "date": "Sat, 19 Dec 2026 15:05:05 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8a30/live/55e22230-fbbd-11f1-b462-6bbda1ac84cb.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "64b7adc5a53ed581"
+    },
+    {
+      "title": "මත්පැන්වලට ඇබ්බැහි වීම සඳහා වන 'විප්ලවීය' ප්‍රතිකාරයක් අත්හදා බැලීමට NHS ආයතනය සූදානම් වෙයි",
+      "link": "https://www.theguardian.com/society/2026/dec/19/nhs-to-trial-game-changing-treatment-for-alcohol-dependence",
+      "summary": "ඕස්ට්‍රේලියානු වැඩසටහනක් ඇසුරින් පවුම් මිලියන 2ක වියදමින් ක්‍රියාත්මක වන මෙම අත්හදා බැලීමට කෙන්ට්, සරේ සහ සසෙක්ස් ප්‍රදේශවල මත්පැන්වලට තදින් ඇබ්බැහි වූවන් 500ක් පමණ සහභාගී වීමට නියමිතය • මත්පැන් ඇබ්බැහියෙන් මිදුණු අයගේ සාර්ථක කතා: \"ඔබ ඔබේ ජීවිතය යළි හිමි කර ගනිමින් සිටිනවා\"...",
+      "date": "Sat, 19 Dec 2026 15:00:40 GMT",
+      "image": "https://i.guim.co.uk/img/media/3d23327e0603b4f489a9c39f1d3e4f038a1487ad/722_0_7217_5773/master/7217.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=050a85b58bb58c3a450595679547fba7",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "039f3337bbe2ab0c"
+    },
+    {
+      "title": "‘විනාශයක්’: බීබීසී ආධාර මතභේදය බ්‍රිතාන්‍යය උණුසුම් කළේ ඇයි?",
+      "link": "https://www.theguardian.com/media/2026/dec/19/why-the-bbc-funding-row-gripped-the-uk-burnham",
+      "summary": "යුද්ධය සහ සාමය පිළිබඳ බරපතල කාරණා පසෙක තබා, අග්‍රාමාත්‍යවරයා මහජන ප්‍රචාරක සේවය කෙරෙහි අවධානය යොමු කිරීම බ්‍රිතාන්‍යයන් අතර පවතින බෙදුම්වාදී උමතුවක සලකුණකි. “බර්නම්ගේ ලොකුම විනාශය” යැයි මුල් පිටුව කෑකෝ ගැසීය...",
+      "date": "Sat, 19 Dec 2026 15:00:39 GMT",
+      "image": "https://i.guim.co.uk/img/media/b3dfdee6260e628b294b7a0bed7d4b3fba31502e/0_0_4317_3454/master/4317.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4b0fc20b02a934db8f4ef42c24307353",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "f9840379096cb848"
+    },
+    {
+      "title": "ඩෙරී හි නිවසක හටගත් ගින්නකින් තිදෙනෙකු මිය යයි",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/19/three-die-in-derry-house-fire",
+      "summary": "ගිනි නිවන භටයින් 30 දෙනෙකුට වැඩි පිරිසක් විසින් මැඩපැවැත්වීමට කටයුතු කළ ඩෙරී හි ක්‍රෙගන් ප්‍රදේශයේ නිවසක හටගත් ගින්නකින් දුම් ආඝ්‍රාණය වීම හේතුවෙන් රෝහල්ගතව ප්‍රතිකාර ලබන සංඛ්‍යාව දෙකකි. මෙම ගින්නෙන් තිදෙනෙකු ජීවිතක්ෂයට පත්ව ඇත...",
+      "date": "Sat, 19 Dec 2026 14:48:23 GMT",
+      "image": "https://i.guim.co.uk/img/media/393299996d74341c1d21fcd86943d2585a9c1d45/762_0_5258_4207/master/5258.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0d30c9b90dd71fddfc54413d499cffa0",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "e7f7ef4055344ddd"
+    },
+    {
       "title": "ලිවර්පූල් එදිරිව ටොටන්හැම් හොට්ස්පර් සජීවීව: ප්‍රිමියර් ලීගය",
       "link": "https://www.aljazeera.com/sports/liveblog/2026/12/19/liverpool-vs-tottenham-hotspur-live-premier-league?traffic_source=rss",
       "summary": "ක්‍රීඩාවේ ගොඩනැගීම, විශ්ලේෂණය සහ සජීවී පෙළ විවරණ ඇතුළුව ප්‍රිමියර් ලීග් ගැටුමේ යාවත්කාලීනයන් අනුගමනය කරන්න.",
@@ -420,50 +486,6 @@
       "_hash": "7fe2d44c36e19a7a"
     },
     {
-      "title": "හල් හිදී මුහුණට පයින් පහර දෙන ලද සරණාගතයා පොලිස් පරීක්ෂණ අත්හිටුවීමෙන් පසු නීතිමය පියවර ගැනීමට සූදානම් වෙයි",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/19/sudanese-refugee-hull-legal-challenge-police-shut-assault-case",
-      "summary": "වීඩියෝ ගත කරන ලද ප්‍රහාරයකදී සුදු ජාතිකයෙකු විසින් මුස්තාෆා යාගූබ් බෂාරා සිහිසුන් කරනු ලැබීය. අනතුරු ඇඟවීමයි: මෙම ලිපියේ සමහර අයට පීඩාකාරී විය හැකි දර්ශන අඩංගු වේ. මුහුණට පයින් පහර දෙන ලද සුඩාන සරණාගතයා...",
-      "date": "Sat, 19 Dec 2026 14:00:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/651697c72be9f5fc5ff9203a4c66b4661d40a13e/527_0_5746_4596/master/5746.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=766543d21aed66d83b1b46c30e6004bf",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "9cc24ab5d059ab28"
-    },
-    {
-      "title": "සැන් ෆ්‍රැන්සිස්කෝ හි ඇන්ත්‍රොපික් (Anthropic) ආයතනය ඉදිරිපිට සිව්වන සතියට ළඟ වන මාරාන්තික උපවාසය: ‘මෙය සවිබල ගැන්වීමකි’",
-      "link": "https://www.theguardian.com/us-news/2026/dec/19/san-francisco-hunger-striker-anthropic",
-      "summary": "ඕපන් ඒඅයි (OpenAI) හග්ගිං ෆේස් (Hugging Face) හැකර් ප්‍රහාරය තම කාලය ක්‍රියාකාරීත්වය වෙනුවෙන් කැප කිරීමට හේතු වූ බව 22 හැදි එලියට් කැලන්ඩර් පවසයි. සැන් ෆ්‍රැන්සිස්කෝ නගර මධ්‍යයේ කාර්යබහුල වීදි කෙළවරක මසකට ආසන්න කාලයක් එලියට් කැලන්ඩර් රැඳී සිටියි...",
-      "date": "Sat, 19 Dec 2026 14:00:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/44f13d3754e4dcc1611e79e468ce6683820f59c7/179_0_5356_4284/master/5356.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=97f18d0468cf423f74ae02040fec867e",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "984b5be77e79848a"
-    },
-    {
-      "title": "ජෝ සහ ලෝරන්ට ඕස්ට්‍රේලියාවේ රැකියා සූදානම්. නමුත් වීසා මන්දගාමී වීම නිසා ඔවුන් ආගමන විගමන අβεන්ගුරුවක සිරවී සිටිති",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/20/australia-uk-working-holiday-visa-rules-delays-processing-time-backpackers-albanese-labor-immigration",
-      "summary": "ඕස්ට්‍රේලියාව සංක්‍රමණිකයන් සීමා කිරීමට කටයුතු කරමින් සිටියදී, තරුණ බ්‍රිතාන්‍ය සංචාරකයින් වැඩ කරන නිවාඩු වීසා (working holiday visas) ප්‍රමාද වීම නිසා පුද්ගලික සහ වෘත්තීයමය අර්බුදවලට මුහුණ දී සිටිති. බ්‍රිතාන්‍ය වැඩ කරන නිවාඩු අපේක්ෂකයින් සහ තරුණ වෘත්තිකයන් සිය ගණනක්...",
-      "date": "Sat, 19 Dec 2026 14:00:38 GMT",
-      "image": "https://i.guim.co.uk/img/media/cdd68f68a090bcf6adf848f66f380d78da21de2c/0_1460_3000_2400/master/3000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a3e6dd33301233859d0d5ff3dc45ed80",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "cfbf922aebab9ecf"
-    },
-    {
-      "title": "AI මඟින් ජනනය කළ නිරූපිකාවන් භාවිතය හෙළි කරන ලෙස ආකෘතිකරණ ආයතන විලාසිතා වෙළඳ නාමවලින් ඉල්ලයි",
-      "link": "https://www.theguardian.com/technology/2026/dec/19/modelling-agencies-fears-fashion-brands-ai-generated-models",
-      "summary": "වැඩෙන වියදම් පීඩනය හේතුවෙන් වෙළඳ නාම මෙම තාක්ෂණය වෙත යොමුවීම නිසා නිරූපිකාවන් තම අනාගතය පිළිබඳව කනස්සල්ලෙන්සුව සිටින බව පැවසේ. ප්‍රමුඛ පෙළේ ආකෘතිකරණ ආයතන පවසන්නේ වෙළඳ නාම විසින් ... තෝරාගැනීම නිසා තමන්ට වැඩි වැඩියෙන් වෙන්කරවා ගැනීම් අහිමි වෙමින් පවතින බවයි",
-      "date": "Sat, 19 Dec 2026 14:00:38 GMT",
-      "image": "https://i.guim.co.uk/img/media/1c9b166801e0c49e2bbada4d030d683e760d843c/0_334_1170_934/master/1170.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb82542ed74431ecceaf897f2c915990",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "3ae369b68ce02943"
-    },
-    {
       "title": "శాಂತಿ ರಕ್ಷಕයන්ගේ මරණ සම්බන්ධයෙන් ඊශ්‍රාಯಲයෙන් වගවීම ඉල්ලන නේಪಾදය සහ සිරියාව",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss",
       "summary": "මෙම සතියේ නේಪಾල් ජාතික සාම සාධක භටයන් හතර දෙනෙකු මරා දැමීම සම්බන්ධයෙන් ඊශ්‍රාಯලයෙන් වගවීම තහවුරු කරන ලෙස නේಪಾදය සහ සිරියාව දැඩි ලෙස ඉල්සා සිටී.",
@@ -473,17 +495,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "1b4c2ff0994d4ce7"
-    },
-    {
-      "title": "‘Married at First Sight UK’ වැඩsatahanahi saptuwo, show ehi welfare pilibada visiirunu parikshanayak illai",
-      "link": "https://www.theguardian.com/media/2026/dec/19/married-at-first-sight-uk-contestants-demand-wider-investigation-into-welfare-on-show",
-      "summary": "Nirmanyakarivun rape ha sexual misconduct pilibada chodanakarannu pasu, Channel 4 ehi reality show eka araksha karana ladi. ‘Married at First Sight UK’ hi purana saptuwo “sampurna ha swadeena” parikshanayak illaa stithi...",
-      "date": "Sat, 19 Dec 2026 13:34:33 GMT",
-      "image": "https://i.guim.co.uk/img/media/a6b67ef3e1652e2fd5bcd2d331cbf005965d2bc1/66_0_4778_3824/master/4778.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=82d5665e2c417e4046b6e722e1691a24",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "fcab79de2be6cf2d"
     },
     {
       "title": "ගාසා යුද අපරාධ චෝදනා එල්ල වූ පලස්තීන සන්නද්ධ කණ්ඩායම් පහකට ඊශ්‍රායලය අරමුදල් සපයයිද?",
@@ -506,17 +517,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "2d3aed63332423b5"
-    },
-    {
-      "title": "චීන ප්‍රදර්ශනය අවලංගු කිරීමෙන් පසු 'ඩියුන්' චිත්‍රපට බෙදාහරින්නා ඇඳුම් නිර්මාණ ශිල්පියාගේ ප්‍රකාශය සම්බන්ධයෙන් සමාව අයැද සිටී",
-      "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-      "summary": "චීන නගර කිහිපයක සිනමාහල් විසින් අත්තිකාරම් දර්ශනවාර ද අත්හිටුවා ඇත.",
-      "date": "Sat, 19 Dec 2026 12:37:58 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4952/live/48a17c60-fbae-11f1-9e45-9b61e08bd868.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "ca0705e46f30dc05"
     }
   ]
 }
