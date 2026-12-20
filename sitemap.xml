@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-20T06:19:19.816Z</lastmod>
+    <lastmod>2026-12-20T06:20:43.086Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-issues-red-marine-alert-as-bay-of-bengal-low-pressure-system-nears.html</loc>
+    <lastmod>2026-12-20T06:18:55.014Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/russia-sri-lanka-target-700-million-trade-goal-amid-widening-great-power-courtsh.html</loc>
