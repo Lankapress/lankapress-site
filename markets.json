@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-21T05:44:59.596Z",
+  "updatedAt": "2026-12-21T05:46:02.304Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20834.37,
-      "change": 2.43,
-      "percentage": 0.011664780140495797
+      "value": 20832.79,
+      "change": 0.85,
+      "percentage": 0.004080272888650793
     },
     "snp": {
       "value": 6046.56,
       "change": 4.34,
       "percentage": 0.0718279043133153
     },
-    "turnover": 200995229.2,
-    "shareVolume": 31900259,
+    "turnover": 207330503.6,
+    "shareVolume": 32101715,
     "topGainers": [
       {
         "symbol": "GREG",
