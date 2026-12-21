@@ -1,27 +1,57 @@
 {
-  "updatedAt": "2026-12-21T03:25:44.168Z",
+  "updatedAt": "2026-12-21T04:26:35.896Z",
   "cse": {
-    "status": "Pre Trading",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20831.94,
-      "change": 0,
-      "percentage": 0
+      "value": 20844.68,
+      "change": 12.74,
+      "percentage": 0.06115609011930718
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 6052.7,
+      "change": 10.48,
+      "percentage": 0.17344618368745263
+    },
+    "turnover": 21881373.95,
+    "shareVolume": 1707622,
+    "topGainers": [
+      {
+        "symbol": "LHL",
+        "price": 68.3,
+        "changePercentage": 8.240887480190175
+      },
+      {
+        "symbol": "PEG",
+        "price": 17.1,
+        "changePercentage": 6.875
+      },
+      {
+        "symbol": "LCEY",
+        "price": 32,
+        "changePercentage": 6.666666666666667
+      },
+      {
+        "symbol": "CITW",
+        "price": 1.6,
+        "changePercentage": 6.666666666666667
+      },
+      {
+        "symbol": "GREG",
+        "price": 32.4,
+        "changePercentage": 6.229508196721311
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "rates": {
       "USD": 333.26,
-      "EUR": 357.72,
-      "GBP": 426.58,
-      "AUD": 215.35,
-      "CAD": 231.12,
-      "SGD": 256.23,
+      "EUR": 356.09,
+      "GBP": 425.9,
+      "AUD": 215.68,
+      "CAD": 231.31,
+      "SGD": 255.88,
       "INR": 3.61
     }
   }
