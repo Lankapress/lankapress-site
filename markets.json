@@ -1,20 +1,25 @@
 {
-  "updatedAt": "2026-12-21T07:54:17.033Z",
+  "updatedAt": "2026-12-21T07:55:46.380Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20793.1,
-      "change": -38.84,
-      "percentage": -0.1864444694061139
+      "value": 20799.36,
+      "change": -32.58,
+      "percentage": -0.15639445966146215
     },
     "snp": {
-      "value": 6037.22,
-      "change": -5,
-      "percentage": -0.08275104183561671
+      "value": 6036.23,
+      "change": -5.99,
+      "percentage": -0.09913574811906882
     },
-    "turnover": 382859784.95,
-    "shareVolume": 40954712,
+    "turnover": 384274947.3,
+    "shareVolume": 41142976,
     "topGainers": [
+      {
+        "symbol": "GREG",
+        "price": 32.8,
+        "changePercentage": 7.540983606557377
+      },
       {
         "symbol": "LCEY",
         "price": 32.1,
@@ -26,19 +31,14 @@
         "changePercentage": 6.91449814126394
       },
       {
+        "symbol": "UDPL",
+        "price": 139,
+        "changePercentage": 4.708097928436912
+      },
+      {
         "symbol": "PHAR",
         "price": 233.75,
         "changePercentage": 4.586129753914989
-      },
-      {
-        "symbol": "MCPL",
-        "price": 46.5,
-        "changePercentage": 4.49438202247191
-      },
-      {
-        "symbol": "HPFL",
-        "price": 11.7,
-        "changePercentage": 4.464285714285714
       }
     ]
   },
