@@ -1,20 +1,30 @@
 {
-  "updatedAt": "2026-12-21T08:23:19.385Z",
+  "updatedAt": "2026-12-21T08:53:11.752Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20803.32,
-      "change": -28.62,
-      "percentage": -0.13738518832139493
+      "value": 20808.1,
+      "change": -23.84,
+      "percentage": -0.11443965372404107
     },
     "snp": {
-      "value": 6042.2,
-      "change": -0.02,
-      "percentage": -0.00033100416734246685
+      "value": 6040.37,
+      "change": -1.85,
+      "percentage": -0.030617885479178184
     },
-    "turnover": 415126495.55,
-    "shareVolume": 41878198,
+    "turnover": 499954654.2,
+    "shareVolume": 47739701,
     "topGainers": [
+      {
+        "symbol": "LHL",
+        "price": 68.5,
+        "changePercentage": 8.55784469096672
+      },
+      {
+        "symbol": "GREG",
+        "price": 32.8,
+        "changePercentage": 7.540983606557377
+      },
       {
         "symbol": "SHAW",
         "price": 269.75,
@@ -29,16 +39,6 @@
         "symbol": "UDPL",
         "price": 139,
         "changePercentage": 4.708097928436912
-      },
-      {
-        "symbol": "ODEL",
-        "price": 13.4,
-        "changePercentage": 4.6875
-      },
-      {
-        "symbol": "PHAR",
-        "price": 233.75,
-        "changePercentage": 4.586129753914989
       }
     ]
   },
