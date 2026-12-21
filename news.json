@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T22:32:23.552Z",
+  "updatedAt": "2026-12-21T23:16:24.649Z",
   "articles": [
     {
       "title": "Lal Kantha’s blunt talk: Food for thought",
@@ -9,6 +9,16 @@
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Rajkot weather forecast for India vs. Sri Lanka: Chances of rain, average temperatures for 1st T20I - Sporting News",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOaUFGOS11NjlvWHh0dFBzeEg3ZUI1ZXI0bmxqNW1oZDU5c0VlaUktM0R5cGxaWC1ZeGlOWm1qX0FjMi1EU29Sci12cW9zXzhMbGhBcmI4R3pyTGlSVjVYLTZwVHcweUpxRWRCY2FTVGpabWlaZzVzMkRWX2xuT2JROHE5M3lyampVaktSNERWQWZMcGMxc2djcjBnc0UzT2xRQTJEWnEza1A2Smlob1pHQ3RGMnFNUG04VU05YndfVHpWQ2hGaXVfVUJfWTdwRmlCX1dyaEU1RHY3ZG0x?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 21 Dec 2026 22:30:01 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -92,16 +102,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka captain treats Sooryavanshi like any other batter - The News Mill",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZkZHR2xERG9hUDNzUGs4bjlhY0MyWkxGaDk1UHdTV1BPckV6bFloR1RjX2Fjb2RoemJOSzN5TDFZMF95NXpESXZuTEw4b0FnVmFFRjBwcmdNc0xRUTI4bktrM2tVNFo1TFVDZk1vVjJlb21tQ1NiQVhhNWUxcTBPUVI1NERFZDRVTlN4NDFYdGVGYmZ0aDUw?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 21 Dec 2026 17:29:14 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "GCE A/L Results Released 2026 – Doenets.lk Department of Examination",
       "link": "https://www.newswire.lk/2026/12/21/gce-a-l-results-released-2026-doenets-lk-department-of-examination/",
       "summary": "The results of the 2026 G.C.E. Advanced Level Examination have been released by the Department of Examinations. Candidates can access Continue Reading The post GCE A/L Results Released 2026 – Doenets.lk Depa...",
@@ -179,6 +179,16 @@
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Lending and Deposit Rates Diverge to Oct : Analysis - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3R1dldmT2lfamc2dE9WWDNpeU1odHlZX1cwNmY5aDdLVzc4YzhKUEZySXRpanFidXRUUUlSTm1CWnhuQnVfc2dpc2JRQkFjU3BfeGx2RVNyTEpOb3M4YUxYMWNlc0FfTy1qRmpYOEN4UGtlTmtaMVRZQ2c4aE9vM3VNLXBKaGNnRU84bkJYZHZNNDU2SWRkVA?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Mon, 21 Dec 2026 06:09:57 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -342,31 +352,81 @@
       "category": "sri-lanka"
     },
     {
-      "title": "BYD Ti7 Launched in Sri Lanka - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oeW9HZENBVkRFV19Md0JrSkROZzdfZlpfZTM1WDVVdFpkeUtOdkFVRWRER1NPMlpuLWkzR2JIYUhyWkNmejc1OVJtQ1lmeUt1NVllVzJYalNld0V0amw0eGM3OUdueHhZYk02d01QcDU?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Fri, 18 Dec 2026 08:51:17 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
+      "title": "Hydropower project threatens one of India's richest biodiversity hotspots",
+      "link": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+      "summary": "A push for clean energy is raising concerns over the future of forests and communities in the Western Ghats.",
+      "date": "Mon, 21 Dec 2026 23:06:49 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e294/live/28ab1560-f857-11f1-8532-635291c868b6.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Why Canada is asking citizens to keep cash on hand",
+      "link": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss",
+      "summary": "New cyber-attack preparedness guidelines in Canada has sparked a conversation on how to best be ready for possible AI-enabled attacks.",
+      "date": "Mon, 21 Dec 2026 23:02:47 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e7f6/live/171e98a0-fd78-11f1-bba7-8df62552dfa9.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
     },
     {
       "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
       "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
       "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-      "date": "Mon, 21 Dec 2026 22:31:20 GMT",
+      "date": "Mon, 21 Dec 2026 22:52:24 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
     },
     {
-      "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
+      "title": "US lawmakers celebrate overwhelming passage of AI chip export bill as Trump’s support for measure uncertain – live",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed Sign up for the Breaking News US email OpenAI ...",
-      "date": "Mon, 21 Dec 2026 22:14:26 GMT",
+      "summary": "House votes 331-0 to support measure that approves AI chip export controls as Nvidia scandal roils Trump administration; unclear if US president will sign it into law House passes export-control bill in emph...",
+      "date": "Mon, 21 Dec 2026 22:51:19 GMT",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9fecb3530c86c884e19f4e944599df41",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+      "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+      "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+      "date": "Mon, 21 Dec 2026 22:46:57 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/700d/live/b11da6c0-fd1f-11f1-adc9-23e6e114da34.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "date": "Mon, 21 Dec 2026 22:44:35 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "California sues DraftKings for allegedly running illegal sports betting platform",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/california-sues-draftkings-sports-betting-platform",
+      "summary": "Rob Bonta, the state attorney general, had penned an opinion stating that fantasy sports games constitute betting California’s attorney general sued DraftKings on Monday, arguing that ⁠the popular online pla...",
+      "date": "Mon, 21 Dec 2026 22:34:24 GMT",
+      "image": "https://i.guim.co.uk/img/media/5b6a784a3da974c75873c9feaa4f2b660cc43613/503_0_2699_2160/master/2699.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0d1ca32c955525b238ab552ac9f1b782",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Inspectors had already shut two rides at Glasgow funfair where woman was badly injured",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/21/inspectors-shut-two-rides-at-glasgow-irn-bru-carnival",
+      "summary": "Health and Safety Executive attended Irn-Bru Carnival day before ride cart reportedly overturned on to people Safety inspectors shut down two rides at a funfair in Glasgow the day before a serious accident o...",
+      "date": "Mon, 21 Dec 2026 22:27:16 GMT",
+      "image": "https://i.guim.co.uk/img/media/0c856923257762c2eee66ec55617a5509dee7120/477_0_4259_3407/master/4259.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba8351f5ff2fd807f75b4d8764186777",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -386,7 +446,7 @@
       "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
       "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general...",
       "date": "Mon, 21 Dec 2026 21:56:46 GMT",
-      "image": "https://i.guim.co.uk/img/media/589ad9f86523b5760a506cbd7d1c68a16622999d/0_39_4158_3328/master/4158.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=96d4a6b05f8cbc88cc83380111af17d7",
+      "image": "https://i.guim.co.uk/img/media/a8d3f90da11894cc7a12526faddf35384ef3c399/712_431_2565_2052/master/2565.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eca8763bd82eff62cd75ccf3709993a8",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -409,66 +469,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Famine threatens South Sudan as millions face worsening hunger",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
-      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
-      "date": "Mon, 21 Dec 2026 21:41:29 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
-      "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
-      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have...",
-      "date": "Mon, 21 Dec 2026 21:41:01 GMT",
-      "image": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d47edcd6faafbe4a4011ff129515f3bc",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
-      "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
-      "date": "Mon, 21 Dec 2026 21:37:11 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
-      "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant t...",
-      "date": "Mon, 21 Dec 2026 21:34:35 GMT",
-      "image": "https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cda1a98e8ce3d883f7452303c01d42b1",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Manchester United go rock bottom of the Premier League",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
-      "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
-      "date": "Mon, 21 Dec 2026 21:28:35 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
-      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
-      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
-      "date": "Mon, 21 Dec 2026 19:58:49 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     }
   ]
