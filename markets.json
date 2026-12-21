@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-21T05:46:02.304Z",
+  "updatedAt": "2026-12-21T06:29:15.804Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20832.79,
-      "change": 0.85,
-      "percentage": 0.004080272888650793
+      "value": 20774.12,
+      "change": -57.82,
+      "percentage": -0.27755456284916336
     },
     "snp": {
-      "value": 6046.56,
-      "change": 4.34,
-      "percentage": 0.0718279043133153
+      "value": 6033.14,
+      "change": -9.08,
+      "percentage": -0.15027589197347996
     },
-    "turnover": 207330503.6,
-    "shareVolume": 32101715,
+    "turnover": 272360351.8,
+    "shareVolume": 35652769,
     "topGainers": [
       {
-        "symbol": "GREG",
-        "price": 32.8,
-        "changePercentage": 7.540983606557377
-      },
-      {
-        "symbol": "SHOT",
-        "price": 15.8,
-        "changePercentage": 6.756756756756757
-      },
-      {
-        "symbol": "TAJ",
-        "price": 24.3,
-        "changePercentage": 5.6521739130434785
+        "symbol": "PHAR",
+        "price": 233.75,
+        "changePercentage": 4.586129753914989
       },
       {
         "symbol": "MCPL",
@@ -39,6 +29,16 @@
         "symbol": "HPFL",
         "price": 11.7,
         "changePercentage": 4.464285714285714
+      },
+      {
+        "symbol": "PEG",
+        "price": 16.7,
+        "changePercentage": 4.375
+      },
+      {
+        "symbol": "CERA",
+        "price": 172.75,
+        "changePercentage": 4.223227752639517
       }
     ]
   },
