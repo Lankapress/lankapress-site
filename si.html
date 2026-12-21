@@ -140,7 +140,9 @@
     <aside class="sidebar">
       <div class="sidebar-box">
         <div class="sidebar-title">පුවත් සොයන්න</div>
-        <div class="search-box"><input type="search" id="news-search" placeholder="පුවත් පෙරන්න..." aria-label="පුවත් පෙරන්න" /></div>
+        <div class="search-box">
+          <input type="search" id="news-search" placeholder="පුවත්, ලිපි හා ටැග් සොයන්න..." aria-label="පුවත්, ලිපි හා ටැග් සොයන්න" />
+        </div>
       </div>
 
       <nav class="sidebar-box" aria-label="පුවත් අංශ">
@@ -273,6 +275,31 @@
       return d.toLocaleString(undefined, { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' });
     }
 
+    function buildSearchText(item) {
+      const kw = Array.isArray(item.keywords) ? item.keywords.join(' ') : String(item.keywords || '');
+      const bodyClean = String(item.fullText || '')
+        .replace(/\[(?:image|embed):[^\]]+\]/gi, ' ')
+        .replace(/\*\*(.+?)\*\*/g, '$1');
+      return [
+        item.title,
+        item.summary,
+        bodyClean,
+        item.seoTitle,
+        item.seoDescription,
+        kw,
+        item.slug,
+        item.source,
+        item.sourceLabel
+      ].filter(Boolean).join(' ').toLowerCase();
+    }
+
+    function matchesSearch(item, query) {
+      if (!query) return true;
+      const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+      const haystack = item._searchText || buildSearchText(item);
+      return terms.every((term) => haystack.includes(term));
+    }
+
     function buildCardHtml(item, isLead) {
       const isExclusive = item.source === 'lankapress.com';
       const isWorld = item.category === 'international';
@@ -315,11 +342,6 @@
             ${actionHtml}
           </div>
         </article>`;
-    }
-
-    function matchesSearch(item, query) {
-      if (!query) return true;
-      return (item.title || '').toLowerCase().includes(query) || (item.summary || '').toLowerCase().includes(query) || (item.sourceLabel || '').toLowerCase().includes(query);
     }
 
     function renderArticles() {
@@ -435,6 +457,7 @@
         ]);
         if (tSi && tSi !== item.title) { item.title = tSi; changed = true; }
         if (sSi && sSi !== item.summary) { item.summary = sSi; changed = true; }
+        item._searchText = buildSearchText(item);
       }
 
       if (changed) {
@@ -456,24 +479,30 @@
         if (!Array.isArray(list)) return [];
         return list
           .filter((item) => item && item.title && !item.withdrawn && (!item.date || Number.isNaN(Date.parse(item.date)) || Date.parse(item.date) <= Date.now()))
-          .map((item) => ({
-            title: String(item.title),
-            summary: String(item.summary || ''),
-            link: item.link || (linkPrefix + makeSlug(item) + '.html'),
-            date: item.date || '',
-            image: item.image || '',
-            pinned: Boolean(item.pinned),
-            source: 'lankapress.com',
-            sourceLabel: 'ලංකාප්‍රෙස්',
-            category: 'original'
-          }));
+          .map((item) => {
+            const mapped = {
+              title: String(item.title),
+              summary: String(item.summary || ''),
+              fullText: String(item.fullText || ''),
+              seoTitle: String(item.seoTitle || ''),
+              seoDescription: String(item.seoDescription || ''),
+              keywords: item.keywords || [],
+              slug: item.slug || '',
+              link: item.link || (linkPrefix + makeSlug(item) + '.html'),
+              date: item.date || '',
+              image: item.image || '',
+              pinned: Boolean(item.pinned),
+              source: 'lankapress.com',
+              sourceLabel: 'ලංකාප්‍රෙස්',
+              category: 'original'
+            };
+            mapped._searchText = buildSearchText(mapped);
+            return mapped;
+          });
       };
 
-      try {
-        return await tryFetch('./my-news-si.json', 'articles-si/');
-      } catch {
-        return await tryFetch('./my-news.json', 'articles/').catch(() => []);
-      }
+      try { return await tryFetch('./my-news-si.json', 'articles-si/'); }
+      catch { return await tryFetch('./my-news.json', 'articles/').catch(() => []); }
     }
 
     async function fetchWireSinhala() {
@@ -499,6 +528,7 @@
         });
 
         wireArticles = [...(autoData.articles || [])].sort((a, b) => (Date.parse(b.date) || 0) - (Date.parse(a.date) || 0));
+        wireArticles.forEach((item) => { item._searchText = buildSearchText(item); });
 
         const topSl = wireArticles.filter((a) => (a.category || 'sri-lanka') === 'sri-lanka').slice(0, 2);
         const topWorld = wireArticles.filter((a) => a.category === 'international').slice(0, 2);
