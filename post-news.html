@@ -18,15 +18,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
-      background-color: var(--bg-page);
-      color: var(--text-main);
-      line-height: 1.5;
-      padding-bottom: 48px;
-    }
-
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif; background: var(--bg-page); color: var(--text-main); line-height: 1.5; padding-bottom: 48px; }
     .top-bar { background: var(--brand-dark); color: #ffffff; padding: 10px 16px; font-size: 13px; }
     .top-bar-inner { max-width: 820px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .top-bar a { color: #dbeafe; text-decoration: none; font-weight: 600; }
@@ -34,11 +26,9 @@
 
     .container { max-width: 820px; margin: 24px auto 0; padding: 0 16px; }
     .composer-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08); overflow: hidden; }
-
     .composer-header { background: var(--brand-primary); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
     .composer-header.editing-mode { background: var(--brand-dark); }
     .composer-header h1 { font-size: 17px; font-weight: 700; }
-
     .settings-toggle { background: rgba(255, 255, 255, 0.2); color: #ffffff; border: none; padding: 6px 12px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .settings-toggle:hover { background: rgba(255, 255, 255, 0.3); }
 
@@ -48,13 +38,16 @@
     .gh-field.full { grid-column: 1 / -1; }
     .gh-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
     .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
-
     .remember-row { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--text-muted); }
     .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
 
-    .edit-bar { background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 10px 20px; display: flex; align-items: center; flex-wrap: wrap; gap: 10px; }
+    /* Edit & Search Bar */
+    .edit-bar { background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 10px 20px; display: flex; flex-direction: column; gap: 8px; }
+    .edit-bar-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
     .edit-bar-label { font-size: 12.5px; font-weight: 700; color: var(--brand-dark); white-space: nowrap; }
-    .edit-bar select { flex: 1; min-width: 220px; padding: 6px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
+    .edit-bar-search { flex: 1; min-width: 190px; padding: 6px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
+    .edit-bar-search:disabled { background: #f1f5f9; color: var(--text-muted); cursor: not-allowed; }
+    .edit-bar select { width: 100%; padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
 
     .withdrawn-banner { display: none; background: #fef3c7; border-bottom: 1px solid #fcd34d; color: #92400e; padding: 10px 20px; font-size: 13.5px; font-weight: 600; }
     .withdrawn-banner.open { display: block; }
@@ -121,7 +114,6 @@
     .schedule-controls input, .schedule-controls select { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; font-family: inherit; background: #ffffff; color: var(--text-main); }
     .schedule-preview { font-size: 12px; color: var(--brand-dark); font-weight: 600; }
 
-    /* Kill / Withdraw Panel */
     .kill-details { display: none; border-bottom: 1px solid #fecaca; background: #fffafa; }
     .kill-details.visible { display: block; }
     .kill-details summary { padding: 10px 20px; font-size: 13px; font-weight: 700; color: var(--danger-red); cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; }
@@ -198,13 +190,24 @@
         </div>
       </div>
 
+      <!-- Edit / Search / Withdraw Published Story Bar -->
       <div class="edit-bar">
-        <span class="edit-bar-label">Edit / Withdraw:</span>
-        <button type="button" class="tool-btn" id="load-stories-btn">Load Published Stories</button>
+        <div class="edit-bar-top">
+          <span class="edit-bar-label">Edit / Withdraw:</span>
+          <button type="button" class="tool-btn" id="load-stories-btn">Load Published Stories</button>
+          <input
+            type="search"
+            class="edit-bar-search"
+            id="story-filter-input"
+            placeholder="Search loaded stories (title, slug, body, tags)..."
+            aria-label="Search loaded stories"
+            disabled
+          />
+          <button type="button" class="tool-btn" id="new-story-btn" style="display:none;">+ New Story</button>
+        </div>
         <select id="edit-story-select" disabled aria-label="Select story to edit">
           <option value="">-- Click "Load Published Stories" to edit, withdraw, or kill --</option>
         </select>
-        <button type="button" class="tool-btn" id="new-story-btn" style="display:none;">+ New Story</button>
       </div>
 
       <div class="withdrawn-banner" id="withdrawn-banner"></div>
@@ -293,7 +296,6 @@
         </div>
       </div>
 
-      <!-- Kill / Withdraw Story Controls (only shown when editing an existing story) -->
       <details class="kill-details" id="kill-panel">
         <summary>
           <span>Withdraw or Kill This Story</span>
@@ -355,6 +357,7 @@
     const rememberInput = document.getElementById('remember-gh');
 
     const loadStoriesBtn = document.getElementById('load-stories-btn');
+    const storyFilterInput = document.getElementById('story-filter-input');
     const editStorySelect = document.getElementById('edit-story-select');
     const newStoryBtn = document.getElementById('new-story-btn');
     const withdrawnBanner = document.getElementById('withdrawn-banner');
@@ -681,12 +684,54 @@
       if (item) loadStoryIntoForm(item);
     });
 
-    function populateStoryDropdown(stories) {
-      loadedStories = Array.isArray(stories) ? stories.filter((x) => x && x.title) : [];
-      editStorySelect.innerHTML = '<option value="">-- Select a story to edit, withdraw, or kill --</option>';
-      loadedStories.forEach((story, index) => {
+    function buildStorySearchHaystack(story) {
+      const ms = Date.parse(story.date || '');
+      const isSched = Number.isFinite(ms) && ms > Date.now();
+      const kw = Array.isArray(story.keywords) ? story.keywords.join(' ') : String(story.keywords || '');
+      const dateStr = story.date
+        ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Colombo' })
+        : '';
+      return [
+        story.title,
+        story.slug,
+        story.summary,
+        story.fullText,
+        story.seoTitle,
+        story.seoDescription,
+        kw,
+        dateStr,
+        story.withdrawn ? 'withdrawn' : '',
+        isSched ? 'scheduled' : ''
+      ].filter(Boolean).join(' ').toLowerCase();
+    }
+
+    function renderStoryOptions() {
+      const previousSelectedValue = editStorySelect.value;
+      const query = storyFilterInput.value.trim().toLowerCase();
+      const terms = query ? query.split(/\s+/).filter(Boolean) : [];
+
+      const matches = [];
+      loadedStories.forEach((story, originalIndex) => {
+        if (!terms.length || terms.every((term) => story._searchHaystack.includes(term))) {
+          matches.push({ story, originalIndex });
+        }
+      });
+
+      editStorySelect.innerHTML = '';
+      const placeholder = document.createElement('option');
+      placeholder.value = '';
+      if (!loadedStories.length) {
+        placeholder.textContent = '-- No stories found in my-news.json --';
+      } else if (terms.length) {
+        placeholder.textContent = `-- ${matches.length} matching stor${matches.length === 1 ? 'y' : 'ies'} (of ${loadedStories.length}) --`;
+      } else {
+        placeholder.textContent = `-- Select a story (${loadedStories.length} loaded) to edit, withdraw, or kill --`;
+      }
+      editStorySelect.appendChild(placeholder);
+
+      matches.forEach(({ story, originalIndex }) => {
         const opt = document.createElement('option');
-        opt.value = String(index);
+        opt.value = String(originalIndex);
         const ms = Date.parse(story.date || '');
         const isSched = Number.isFinite(ms) && ms > Date.now();
         const dateLabel = story.date
@@ -695,12 +740,27 @@
         let prefix = dateLabel ? `[${dateLabel}] ` : '';
         if (story.withdrawn) prefix = `[Withdrawn] `;
         else if (isSched) prefix = `[Scheduled ${dateLabel}] `;
-        const shortTitle = story.title.length > 66 ? story.title.slice(0, 63) + '...' : story.title;
+        const shortTitle = story.title.length > 78 ? story.title.slice(0, 75) + '...' : story.title;
         opt.textContent = `${prefix}${shortTitle}`;
         editStorySelect.appendChild(opt);
       });
+
       editStorySelect.disabled = loadedStories.length === 0;
+      if (previousSelectedValue && matches.some((m) => String(m.originalIndex) === previousSelectedValue)) {
+        editStorySelect.value = previousSelectedValue;
+      }
     }
+
+    function populateStoryDropdown(stories) {
+      loadedStories = (Array.isArray(stories) ? stories : [])
+        .filter((x) => x && x.title)
+        .map((story) => ({ ...story, _searchHaystack: buildStorySearchHaystack(story) }));
+      storyFilterInput.disabled = loadedStories.length === 0;
+      storyFilterInput.value = '';
+      renderStoryOptions();
+    }
+
+    storyFilterInput.addEventListener('input', renderStoryOptions);
 
     loadStoriesBtn.addEventListener('click', async () => {
       const owner = ownerInput.value.trim();
@@ -734,7 +794,7 @@
 
         const parsed = JSON.parse(base64ToUtf8(data.content) || '[]');
         populateStoryDropdown(parsed);
-        showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Select one from the dropdown above.`);
+        showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Type in the search box or pick from the dropdown.`);
       } catch (err) {
         showStatus('error', 'Error loading stories: ' + err.message);
       } finally {
@@ -1159,8 +1219,6 @@
       });
     }
 
-    // --- Kill / Withdraw / Restore Handlers ---
-
     btnWithdrawNote.addEventListener('click', async () => {
       if (!editingTarget) return;
       const note = cleanInputText(withdrawalNoteInput.value).trim();
@@ -1329,8 +1387,6 @@
         setActionButtonsDisabled(false);
       }
     });
-
-    // --- Main Publish / Update Submit ---
 
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
