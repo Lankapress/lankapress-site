@@ -1,34 +1,24 @@
 {
-  "updatedAt": "2026-12-21T08:09:14.009Z",
+  "updatedAt": "2026-12-21T08:23:19.385Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20799.53,
-      "change": -32.41,
-      "percentage": -0.155578405083732
+      "value": 20803.32,
+      "change": -28.62,
+      "percentage": -0.13738518832139493
     },
     "snp": {
-      "value": 6041.73,
-      "change": -0.49,
-      "percentage": -0.008109602099890438
+      "value": 6042.2,
+      "change": -0.02,
+      "percentage": -0.00033100416734246685
     },
-    "turnover": 404298200.4,
-    "shareVolume": 41420105,
+    "turnover": 415126495.55,
+    "shareVolume": 41878198,
     "topGainers": [
-      {
-        "symbol": "GREG",
-        "price": 32.8,
-        "changePercentage": 7.540983606557377
-      },
       {
         "symbol": "SHAW",
         "price": 269.75,
         "changePercentage": 7.0436507936507935
-      },
-      {
-        "symbol": "LCEY",
-        "price": 32.1,
-        "changePercentage": 7
       },
       {
         "symbol": "CIT",
@@ -39,6 +29,16 @@
         "symbol": "UDPL",
         "price": 139,
         "changePercentage": 4.708097928436912
+      },
+      {
+        "symbol": "ODEL",
+        "price": 13.4,
+        "changePercentage": 4.6875
+      },
+      {
+        "symbol": "PHAR",
+        "price": 233.75,
+        "changePercentage": 4.586129753914989
       }
     ]
   },
