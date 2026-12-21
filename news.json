@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-21T21:32:49.778Z",
+  "updatedAt": "2026-12-21T22:32:23.552Z",
   "articles": [
+    {
+      "title": "Lal Kantha’s blunt talk: Food for thought",
+      "link": "http://island.lk/lal-kanthas-blunt-talk-food-for-thought/",
+      "summary": "Tuesday 22nd December, 2026 Most politicians are in the news for all the wrong reasons in this country. Agriculture Minister K. D. Lal Kantha is among them. Known for his undiplomatic candour, he has stirred...",
+      "date": "Mon, 21 Dec 2026 22:30:38 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka hasn’t let in any foreign ‘spy ship’ since 2024, says MEA - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHpxa1Bwd0JSZG5ScEtVN3JSVklFNlYwTWpKamRqMnpONU05ZDhjR2JrYWdab3lOOHFod1NXcjJkcU1pQ2NGZ3VZaEZyWWxYSUd4ZVR2NXZoQVBMVGJPLTB1OGxRN2ZFWWZfWWtpaHVnUXBNMmZnTEJkZXpiZ3Y0enV5Ny1fa3FPUVpPaHhla0NKQzRNZ3Z3ZEM5ZGg4eHZhanBEd2hEX05YMHNrdzAyVFctZ05aa3V1bUFDUVpHbll6VlVVUDVRQm0zWdIB0AFBVV95cUxORlFOZ3VuMllwWTRJd2VrT19veVZFeHh4RlRnYkJqY1E2Q19ZaGFzNFNqODZ1VklLbm5tZjJvMjdVeDR1U0lzLU5vYnkwWkllWDF0SmlmMzVocllHZXNvSGlhZHpqcmtkQi13WXIwWXVEQUlYcHpSSnQyZUUteFVUWjRnUHVSd2pySTg0b2pNWFBDMEd4TVh1cjhMZWZudkZQQ1ktczdPNVJWNk5RYUNwRVFvODB3alV1MVlfdmpVUnJhdW00NnVvR3RwdnR4M21Y?oc=5",
@@ -19,6 +29,16 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_014757_ChatGPT-1.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Prime Minister Meets Second- and Third-Generation Young Sri Lankans Living Overseas",
+      "link": "http://island.lk/prime-minister-meets-second-and-third-generation-young-sri-lankans-living-overseas/",
+      "summary": "A group of second- and third-generation Sri Lankan children and young people living overseas who are participating in the “Rhythm of Lanka – Cultural Homecoming 2026” met Prime Minister Dr. Harini Amarasuriy...",
+      "date": "Mon, 21 Dec 2026 19:44:14 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
       "category": "sri-lanka"
     },
     {
@@ -202,16 +222,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Showers or thundershowers will occur at times in the Uva and Southern provinces and in Ampara, Batticaloa, Kandy and Nuwaraeliya districts",
-      "link": "http://island.lk/showers-or-thundershowers-will-occur-at-times-in-the-uva-and-southern-provinces-and-in-ampara-batticaloa-kandy-and-nuwaraeliya-districts/",
-      "summary": "WEATHER FORECAST FOR 21 December 2026 Issued at 05.30 a.m. on 21 December 2026 by the Department of Meteorology The low-pressure area located over the Southwest Bay of Bengal, was centered approximately 550 ...",
-      "date": "Mon, 21 Dec 2026 02:58:00 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
       "title": "'Dunesday' helps smash US box office record with $465m weekend - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5HZ0VFNWgtV21aNzRXY2NKWmJ0VjRhU0FUaWVNMzhONFQ5Y1p3LWdLZTVodDk1aTluQ05EQ2JMYmp6LU5zOTlV?oc=5",
       "summary": "Latest report from Ada Derana.",
@@ -219,16 +229,6 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Army officer arrested over alleged arms supply to NTJ terrorists",
-      "link": "http://island.lk/army-officer-arrested-over-alleged-arms-supply-to-ntj-terrorists/",
-      "summary": "By Norman Palihawadane The CID is widening its probe into the associates, contacts and other connections of a Lieutenant Colonel arrested over alleged supply of weapons to the National Thowheed Jamaath (NTJ)...",
-      "date": "Mon, 21 Dec 2026 00:06:06 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
       "category": "sri-lanka"
     },
     {
@@ -352,121 +352,121 @@
       "category": "sri-lanka"
     },
     {
-      "title": "China threatens ‘resolute measures’ if House passes bill to tighten export controls on advanced chips amid Nvidia scandal – live",
+      "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+      "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+      "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+      "date": "Mon, 21 Dec 2026 22:31:20 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/570f/live/829ab9b0-fd82-11f1-993b-a72b9521925d.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "House unanimously passes bill to tighten export controls on advanced AI chips amid Nvidia scandal – live",
       "link": "https://www.theguardian.com/us-news/live/2026/dec/21/house-vote-chips-nvidia-huang-schumer-warren-booker-trump-china-ai-security-latest-news-updates",
-      "summary": "US lawmakers want to further crack down on Chinese access to advanced chipmaking equipment Sign up for the Breaking News US email OpenAI and Anthropic are planning to offer companies multi-million-dollar dea...",
-      "date": "Mon, 21 Dec 2026 21:28:23 GMT",
+      "summary": "US lawmakers give broad support to crack down on Chinese access to advanced chipmaking equipment; China had threatened ‘resolute measures’ if legislation passed Sign up for the Breaking News US email OpenAI ...",
+      "date": "Mon, 21 Dec 2026 22:14:26 GMT",
       "image": "https://i.guim.co.uk/img/media/a8e7842b54526ddcd78567b6b8ac35e2ee3dcb6e/1_0_2918_2334/master/2918.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9fecb3530c86c884e19f4e944599df41",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Ex-Olympian moves to sue Trump administration over reflecting pool ‘smear campaign’",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/david-hearn-legal-claim-reflecting-pool",
-      "summary": "David Hearn was charged with intentionally damaging the pool and court ordered case against him dismissed A former Olympic canoeist who was charged with intentionally damaging the Lincoln Memorial reflecting...",
-      "date": "Mon, 21 Dec 2026 21:27:51 GMT",
-      "image": "https://i.guim.co.uk/img/media/0342429053d30007bacf54227c2009c30fb883e7/397_0_4649_3718/master/4649.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=482580bb4accc7b8462f707a8accf716",
+      "title": "Boat carrying ‘over a dozen migrants’ reaches San Diego beach",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/boat-carrying-over-a-dozen-migrants-reaches-san-diego-beach?traffic_source=rss",
+      "summary": "A boat allegedly carrying “over a dozen migrants” has reached a San Diego beach, where people were seen running.",
+      "date": "Mon, 21 Dec 2026 22:07:32 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "UN forced to appoint caretaker secretary general as UK row with UAE deepens",
+      "link": "https://www.theguardian.com/world/2026/dec/21/un-caretaker-secretary-general-uk-row-uae-lana-nusseibeh",
+      "summary": "Catherine Pollard takes up role for two months as supporters of blocked Emirati candidate Lana Nusseibeh round on Britain The UN security council was forced on Monday to appoint a caretaker secretary general...",
+      "date": "Mon, 21 Dec 2026 21:56:46 GMT",
+      "image": "https://i.guim.co.uk/img/media/589ad9f86523b5760a506cbd7d1c68a16622999d/0_39_4158_3328/master/4158.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=96d4a6b05f8cbc88cc83380111af17d7",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Four people killed in drone attack on Iraq highway",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/four-people-killed-in-drone-attack-on-iraq-highway?traffic_source=rss",
-      "summary": "At least four people were killed in a car explosion on a highway in Al-Batha, southern Iraq.",
-      "date": "Mon, 21 Dec 2026 21:05:29 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "British court sentences man to life for raping ex-wife in Pelicot-like case",
-      "link": "https://www.aljazeera.com/news/2026/12/21/british-court-sentences-man-to-life-for-raping-ex-wife-in-pelicot-like-case?traffic_source=rss",
-      "summary": "Joanne Young chose to waive her anonymity, saying she hoped case would encourage other victims to come forward.",
-      "date": "Mon, 21 Dec 2026 20:59:07 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting",
-      "summary": "Charge carries possible death sentence as Payton Gendron, 23, already serving life prison sentence for murder The man who killed 10 people at a grocery store in Buffalo, New York in 2022 has been convicted o...",
-      "date": "Mon, 21 Dec 2026 20:50:56 GMT",
-      "image": "https://i.guim.co.uk/img/media/852ffb5789933db4cc3fdd3f64f3f1968022757c/289_0_3843_3075/master/3843.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=38aca96197a45890ef07cedeb32fc686",
+      "title": "US House unanimously passes export-control bill in emphatic rebuke to Trump",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/congress-china-exports-ai-chips",
+      "summary": "Law aimed at blocking China’s access to advanced US technology after backlash from Nvidia scandal The US Congress has issued its second emphatic rebuke of Donald Trump in days by passing a law aimed at block...",
+      "date": "Mon, 21 Dec 2026 21:56:24 GMT",
+      "image": "https://i.guim.co.uk/img/media/ace011b19c9fd6fad8465216fbd7977934b2405e/503_0_4899_3918/master/4899.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5ad08de680775bab77ba59423e90465a",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Egyptian music legend Mohamed Mounir dies at 72",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss",
-      "summary": "El Malik (The King) and Egyptian music legend Mohamed Mounir has died at the age of 72.",
-      "date": "Mon, 21 Dec 2026 20:50:13 +0000",
+      "title": "US House votes to tighten AI chip exports to China amid Nvidia scandal",
+      "link": "https://www.aljazeera.com/news/2026/12/21/us-house-votes-to-tighten-ai-chip-exports-to-china-amid-nvidia-scandal?traffic_source=rss",
+      "summary": "The new measures would give Congress greater oversight of AI chip exports and require companies to track certain chips.",
+      "date": "Mon, 21 Dec 2026 21:55:59 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "Sydney woman charged with domestic violence murder over death of one-year-old",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/sydney-woman-charged-with-dv-after-death-of-one-year-old-ntwnfb",
-      "summary": "Police allege the boy suffered head injury following incident at Seven Hills home Get our breaking news email , free app or daily news podcast A woman has been charged with domestic violence related murder a...",
-      "date": "Mon, 21 Dec 2026 20:43:50 GMT",
-      "image": "https://i.guim.co.uk/img/media/8fae3335b5e3af4f9c1bfb011b6dcd2ab1126055/480_0_4796_3837/master/4796.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2465dbf4e8b0aecb5b28ad25a66c7e87",
+      "title": "Famine threatens South Sudan as millions face worsening hunger",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/famine-threatens-south-sudan-as-millions-face-worsening-hunger?traffic_source=rss",
+      "summary": "A UN-backed panel warns famine could hit parts of South Sudan by March 2027, as millions face severe hunger.",
+      "date": "Mon, 21 Dec 2026 21:41:29 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Swans players foreshadow defamation against lawyers of women accusing them of sexual assault",
+      "link": "https://www.theguardian.com/sport/2026/dec/22/swans-players-foreshadow-defamation-against-lawyers-of-women-accusing-them-of-sexual-assault-ntwnfb",
+      "summary": "Isaac Heeney and Chad Warner engage leading defamation lawyer Sue Chrysanthou over the matter Get our breaking news email , free app or daily news podcast Sydney Swans stars Isaac Heeney and Chad Warner have...",
+      "date": "Mon, 21 Dec 2026 21:41:01 GMT",
+      "image": "https://i.guim.co.uk/img/media/42df75499b58b30e9da6ab4751d0c183268ff162/963_1_4290_3432/master/4290.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d47edcd6faafbe4a4011ff129515f3bc",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Spain’s traffic authority hit by cyberattack, services disrupted",
-      "link": "https://www.aljazeera.com/news/2026/12/21/spains-traffic-authority-hit-by-cyberattack-services-disrupted?traffic_source=rss",
-      "summary": "Authority says citizens' information was protected, just days after a cyberattack on Spain's rail operator.",
-      "date": "Mon, 21 Dec 2026 20:27:31 +0000",
+      "title": "Venezuela’s jailed dissidents absent from Christmas celebrations",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/venezuelas-jailed-dissidents-absent-from-christmas-celebrations?traffic_source=rss",
+      "summary": "Venezuelan families have marked Christmas with empty chairs for political prisoners still behind bars.",
+      "date": "Mon, 21 Dec 2026 21:37:11 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "New Jersey shooting death toll rises to four after grandmother dies in hospital",
-      "link": "https://www.theguardian.com/us-news/2026/dec/21/nj-stafford-shooting-death-toll",
-      "summary": "Shooter was killed by police in early December after fatally shooting two children at a home and later a police officer The paternal grandmother of a teenage boy and his younger sister who were killed in a s...",
-      "date": "Mon, 21 Dec 2026 20:01:44 GMT",
-      "image": "https://i.guim.co.uk/img/media/bd7afc3e21cf5a72d5ad96b9ea5fabb83570f48d/452_0_4510_3609/master/4510.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ace997af5a93aa53c256f6990fe762e6",
+      "title": "Elon Musk and SpaceX donate shares worth billions to ‘Trump accounts’ for children",
+      "link": "https://www.theguardian.com/us-news/2026/dec/21/spacex-elon-musk-trump-accounts-share-donation",
+      "summary": "Trump praises Musk, who pledged to match shares for child investment accounts, as ‘very spectacular’ Elon Musk and SpaceX have donated billions of dollars’ worth of shares in the rocket and satellite giant t...",
+      "date": "Mon, 21 Dec 2026 21:34:35 GMT",
+      "image": "https://i.guim.co.uk/img/media/bf912b70d8ab606ffa3a2dc7a882cde355e706d7/358_0_3334_2667/master/3334.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=cda1a98e8ce3d883f7452303c01d42b1",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "US issues travel restrictions on four members of UK-based Palestine Action",
-      "link": "https://www.aljazeera.com/news/2026/12/21/us-issues-travel-restrictions-on-four-members-of-uk-based-palestine-action?traffic_source=rss",
-      "summary": "Cofounder accuses US government of seeking to influence UK appeal of members of pro-Palestine group.",
-      "date": "Mon, 21 Dec 2026 20:00:50 +0000",
+      "title": "Manchester United go rock bottom of the Premier League",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/manchester-united-go-rock-bottom-of-the-premier-league?traffic_source=rss",
+      "summary": "Al Jazeera’s Ahmed Ghoneim joins Man United fans as they slumped to rock bottom of the Premier League table.",
+      "date": "Mon, 21 Dec 2026 21:28:35 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
-      "link": "https://www.bbc.co.uk/news/articles/cq6228l377mdo?at_medium=RSS&at_campaign=rss",
-      "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-      "date": "Mon, 21 Dec 2026 19:12:03 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30d1/live/e256b610-fd5f-11f1-bba1-1dc7aaef0ea9.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Two polar bears killed in Iceland after rare sighting in country",
-      "link": "https://www.bbc.co.uk/news/articles/c5evvjwm0l7no?at_medium=RSS&at_campaign=rss",
-      "summary": "The animals, thought to be mother and cub, were shot as they were \"unpredictable predators\", police said.",
-      "date": "Mon, 21 Dec 2026 18:58:37 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/407e/live/fa308d90-fd6b-11f1-b462-6bbda1ac84cb.jpg",
+      "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+      "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+      "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+      "date": "Mon, 21 Dec 2026 19:58:49 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dbf7/live/f8e39e60-fd6f-11f1-b462-6bbda1ac84cb.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
