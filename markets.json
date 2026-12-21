@@ -1,16 +1,16 @@
 {
-  "updatedAt": "2026-12-21T09:51:47.456Z",
+  "updatedAt": "2026-12-21T10:46:02.808Z",
   "cse": {
-    "status": "Market Close (Statistics Being Finalized)",
+    "status": "Market Closed",
     "aspi": {
       "value": 20815.86,
       "change": -16.08,
       "percentage": -0.07718916241118207
     },
     "snp": {
-      "value": 6041.28,
-      "change": -0.94,
-      "percentage": -0.015557195865095942
+      "value": 6037.51,
+      "change": -4.71,
+      "percentage": -0.08
     },
     "turnover": 527272039,
     "shareVolume": 51263673,
@@ -43,16 +43,16 @@
     ]
   },
   "fx": {
-    "source": "CBSL Indicative",
-    "date": "2026-12-21",
+    "source": "Market Mid-Rate",
+    "date": "Mon, 21 Dec 2026 00:02:31 +0000",
     "rates": {
-      "USD": 333.26,
-      "EUR": 356.09,
-      "GBP": 425.9,
-      "AUD": 215.68,
-      "CAD": 231.31,
-      "SGD": 255.88,
-      "INR": 3.61
+      "USD": 332.99,
+      "EUR": 355.74,
+      "GBP": 425.64,
+      "AUD": 215.25,
+      "CAD": 230.98,
+      "SGD": 255.72,
+      "INR": 3.6
     }
   }
 }
