@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-21T07:58:59.728Z",
+  "updatedAt": "2026-12-21T08:09:10.205Z",
   "articles": [
+    {
+      "title": "ව්‍යාජ වෙළඳ යෙදුම්: වැඩිහිටියන් ඉලක්ක කරගත් නව මූල්‍ය වංචාවක් ගැන පොලිසිය අනතුරු අඟවයි",
+      "link": "https://www.newswire.lk/2026/12/21/fake-trading-apps-police-warn-of-new-financial-scam-targeting-the-elderly/",
+      "summary": "නිව්ස්වයර් කතුවැකිය මගින් ශ්‍රී ලංකා පොලිසිය විසින් සිදුකෙරෙන නවීන මූල්‍ය වංචා සම්බන්ධයෙන් මහජනතාවට අනතුරු ඇඟවීමක් කර තිබේ Continue Reading The post ව්‍යාජ වෙළඳ යෙදුම්: නව මූල්‍ය වංචාවක් ගැන පොලිසිය අනතුරු අඟවයි ...",
+      "date": "Mon, 21 Dec 2026 08:07:47 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/fake-trading-apps-2.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "7b999eca5f713148"
+    },
     {
       "title": "ශ්‍රී ලංකා මහ බැංකු විනිමය අනුපාත: අමෙරිකානු ඩොලරයට එරෙහිව රුපියලේ ස්ථාවරත්වයක්",
       "link": "https://www.newswire.lk/2026/12/21/cbsl-rates-today-rupee-steady-against-us-dollar/",
@@ -66,17 +77,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "b4dd1baaa4c9b944"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවට කළ සේවය වෙනුවෙන් යාපනයේ ජෙකාන් අරුලියාට චාල්ස් මහ රජුගෙන් MBE සම්මානයක්",
-      "link": "https://www.newswire.lk/2026/12/21/jaffna-based-jekhan-aruliah-receives-mbe-from-king-charles-iii-for-services-to-sri-lanka/",
-      "summary": "යාපනය පදනම් කරගත් ව්‍යවසායක සහ සංවර්ධන වෙනුවෙන් පෙනී සිටින්නෙකු වන ජෙකාන් අරුලියා වෙත බ්‍රිතාන්‍ය අධිරාජ්‍යයේ සාමාජික (MBE) ගෞරව සම්මානය හිමි වී තිබේ. දිගටම කියවන්න The post Jaffna-based Jekhan Aruliah receives MBE fr...",
-      "date": "Mon, 21 Dec 2026 07:09:31 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/FB_IMG_1797836791784.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "50fdd52962976fb9"
     },
     {
       "title": "ශ්‍රී ලංකා විස්සයි20 තරගාවලිය ආරම්භ වෙද්දී ශ්‍රೇಯස් අයියර් දැඩි පීඩනයක - Rediff.com",
@@ -200,17 +200,6 @@
       "_hash": "724af35d723a9382"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ වාහන බලපත්‍ර 26,000ක් නිසා අහිමි වූ බදු ආදායම ඩොලර් මිලියන 600කි: ජනපති - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkMtMkxLZm5kUVQ4VHlVMDliWF9KakZSX1UweVF3QzFndl81QXpZTnlCWjlQRl9MQ09QLUh3WmFxMmJ2ZUc1M2Zvc2p6VmxYNnFCZzNHcTFLYjVucmVOTEF0TVptUm5kNVFXWnlzUkF0YU9ybjU2bXZvMGt2R2NMRm9qMF9zeUU2cFhOV3ZWamlydF9sSmdKbG9LWXBFZENnaE1PMg?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවියේ නවතම වාර්තාවක්.",
-      "date": "Sun, 20 Dec 2026 08:04:12 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "a2dae3aa19c65df3"
-    },
-    {
       "title": "ශ්‍රී ලංකාව අඛණ්ඩව නවවැනි සතියටත් රුපියල් බැඳුම්කරවලින් විදේශගතවීම්වලට ගොදුරු වේ",
       "link": "https://economynext.com/sri-lanka-suffers-foreign-outflows-from-rupee-bonds-for-ninth-straight-week-293460/",
       "summary": "රට රු. පසුගිය සති 11 තුළ රුපියල් බිලියන 53 (ඇමරිකානු ඩොලර් 160.6) වටිනා විදේශයන් රුපියල් බැඳුම්කර වලින් පිටතට ගලා ගියේය.",
@@ -231,17 +220,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "355cd5ce7512355b"
-    },
-    {
-      "title": "ලේඛනාගාරය | ශ්‍රී ලංකා ප්‍රවෘත්ති | අද දෙරණ | සත්‍යය පළමුව - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5vQnFZU0NJaGdTakhQeVM3YVlaZTZWazVGdk9rTzJoTXgzZHFVTUFOMFhlRHkxRGhZLURXM3FOc3VldTNtSk82LWJzZlVYSkU1bTBWU0FHeDFZMWYxN0Y5V2JhVVZCUQ?oc=5",
-      "summary": "අද දෙරණ වෙතින් ගෙන එන නවතම වාර්තාව.",
-      "date": "Sun, 20 Dec 2026 04:42:00 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "d622253df69a5c97"
     },
     {
       "title": "ශ්‍රී ලංකාවේ එල් නිනෝ ගංවතුර ප්‍රධාන කන්නයේ වී වගාවෙන් සියයට 7කට බලපායි - monetabrief.com",
@@ -343,6 +321,17 @@
       "_hash": "ec9edbac8efbd1fa"
     },
     {
+      "title": "ඓතිහාසික දීඝවාපි මහ සෑය ඉක්මනින් හා විද්‍යාත්මක ක්‍රමවේදයකට අනුව සංරක්ෂණය කරන ලෙස ජනාධිපතිතුමාගෙන් ඉල්ලීමක් - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9pMHBSeV9mUTltMXBiYjI3ZkZNamhycnQ5OXRGVC1vNS1ZU2xiRV9YaE96cFh2elVIV3htWkYta3VORlRxUHI0?oc=5",
+      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Fri, 18 Dec 2026 16:09:48 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "8828cceb46efa236"
+    },
+    {
       "title": "ශ්‍රී ලංකාව ණය ගන්නේ ප්‍රාග්ධන වියදම් සඳහා පමණක් බව රන් නීතිය ක්‍රියාත්මක කරමින් ජනපති පවසයි - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOczZyTWlDSmpaLVhfRklCUnZ0UFIxU1FMZ3NBSFpNWWxCZ3FlNWp6U0NkS1VpcENyZ202aXZrWV8zSzk3ejZlV0M3WTRNa3BPWlV1bHYwc1FLQklWb2J1VW1pQmpYbW5qbUdhLTdySW5jWmloZkZhWVJqZ1lWVDZ5VjhyZ1ZzSWhkYTBtWlh0M0tZTHVvWUFqd3dhNjVkWVI5RUY4Y2pqN3BNUQ?oc=5",
       "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
@@ -387,15 +376,59 @@
       "_hash": "e1aca2cd6869cede"
     },
     {
-      "title": "වෙලඳපොලවල් චීනයට චිප් අලෙවිය පිළිබඳ එක්සත් ජනපද අපනයන පාලන නීති ඉවත් කරයි - ව්‍යාපාරික සජීවීව",
+      "title": "ශ්‍රී ලංකාවේ මුදල් මුද්‍රණය සහ හුවමාරු කිරීම් යළි ඉහළ යන්න පටන් ගනී - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTlQOTVQd1UxMGVwQV9fbm1BVEZRUi1mSTdqNmhxcnF3enZDSm12aVFOa24tSDk5bXhwX29aRzZuZzA1MEFpN3pnbzVFNnk1RmZJMFJ5X1hmNFJ3MkhLSU1QOVh1VHU1Yk9ZWWptcEpDcXR3R3FkY2R5RVVHSlM4R0htN0xQNWRoSDFZOUhR?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවියේ නවතම වාර්තාව.",
+      "date": "Fri, 18 Dec 2026 01:29:22 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "cf02a705ad643738"
+    },
+    {
+      "title": "පූර්ව-රැපැයlite 'පිටපතක්' යැයි සැලකුණු කෘතියක් සැබෑ රොසෙටි විශිෂ්ට කෘතියක් බව කෞතුකාගාරයක් විසින් අනාවරණය කර ගනී",
+      "link": "https://www.theguardian.com/artanddesign/2026/dec/21/museum-realises-pre-raphaelite-copy-is-an-original-rossetti-masterpiece",
+      "summary": "කේම්බ්‍රිජ් විශ්වවිද්‍යාලයේ ෆිට්ස්විලියම් කෞතුකාගාරයේ ඇති, 1800 ගණන්වල කලා ව්‍යාපාරයේ සම-නිර්මාතෘවරයාගේ සිතුවමක් ලෙස දිගු කලක් තිස්සේ සැක කළ 1863 සිතුවමක 'අතිශයින් විචිත්‍රවත්' ලෙස යොදා ඇති කුඩාරම් පහරවල් මඟින් එය තහවුරු කර ගැනීමට ඉඟියක් ලැබී ඇත...",
+      "date": "Mon, 21 Dec 2026 08:00:28 GMT",
+      "image": "https://i.guim.co.uk/img/media/1f5fb875ddacd2e6007652ebe165b3a75517f527/0_310_7174_5735/master/7174.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=54b7c92b64e863805e8abcaba53338b9",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "bbd319dfb90fa563"
+    },
+    {
+      "title": "MERS ආසාදිතයන් තිදෙනෙකු හමු වූ බව චීනය WHO වෙත තහවුරු කරයි",
+      "link": "https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss",
+      "summary": "තහවුරු කරන ලද ආසාදිතයන් තිදෙනෙකු පිළිබඳව චීනයේ ජාතික රෝග පාලන හා වැළැක්වීමේ පරිපාලනය විසින් එක්සත් ජාතීන්ගේ සංවිධානයේ ඒජන්සිය වෙත දන්වා ඇත.",
+      "date": "Mon, 21 Dec 2026 07:58:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "649d2059a05d2ea3"
+    },
+    {
+      "title": "ඊශ්‍රායලය ජෝර්දානයේ ජල හිඟය දේශපාලන යැපුම් මාර්ගයක් බවට පත් කළේ කෙසේද?",
+      "link": "https://www.aljazeera.com/opinions/2026/12/21/how-israel-turned-jordans-water-scarcity-into-political-dependency?traffic_source=rss",
+      "summary": "දශක ගණනාවක් පුරා ජලය කොල්ලකෑම සහ අසමාන ගිවිසුම් හේතුවෙන් ජෝර්දානයේ ස්වභාවික ජල හිඟය තවත් උග්‍ර වී ඇත.",
+      "date": "Mon, 21 Dec 2026 07:58:14 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "5ac12b464cf4a609"
+    },
+    {
+      "title": "චීනයට චිප් අලෙවිය සම්බන්ධයෙන් එක්සත් ජනපද අපනයන පාලන නීති වෙළඳපොළ විසින් නොසලකා හරියි – ව්‍යාපාරික සජීවී පුවත්",
       "link": "https://www.theguardian.com/business/live/2026/dec/21/stock-markets-us-clampdown-chip-exports-china-nvidia-latest-news-updates",
-      "summary": "නවතම ආර්ථික හා මූල්‍ය ප්‍රවෘත්ති ආවරණය කිරීම නත්තල් සැන්දෑව අවසන් වීමට පෙර දුම්කොළ සමාගමක් වන Imperial Brands සඳහා අත්පත් කර ගැනීමේ සටන අද උදෑසන තීව්‍ර වී තිබේ. ප්‍රතිවාදී ඇල්ට්‍රියා සහ ජපන් දුම්කොළ...",
-      "date": "Mon, 21 Dec 2026 07:47:57 GMT",
+      "summary": "මෑතකදී N... සිද්ධියෙන් පසු චිප් අපනයන පාලනය දැඩි කිරීම අරමුණු කරගත් පනත් තුනක් එක්සත් ජනපද සෙනෙට් සභිකයන් විසින් සම්මත කිරීමෙන් අනතුරුව, “দৃઢ ක්‍රියාමාර්ග” ගැනීමට චීනය ප්‍රතිඥා දී තිබේ; නවතම ආර්ථික හා මූල්‍ය පුවත් පිළිබඳ අඛණ්ඩ වාර්තාකරණය",
+      "date": "Mon, 21 Dec 2026 07:54:55 GMT",
       "image": "https://i.guim.co.uk/img/media/be56cbe7dd0dc3eeb3dc2111b1eb8e61d58092f5/125_0_4625_3700/master/4625.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=49dd0d68779fd103f33d32d179867470",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "1ae568106f67fe35"
+      "_hash": "50cd10574f313a8e"
     },
     {
       "title": "ඔස්ට්‍රේලියාවේ විශාලතම සීතල රෝගවලින් එකක මධ්‍යයේ සිටින කුඩා දරුවා මියගොස් ඇති බව හදිසි මරණ පරීක්ෂක නියෝග කරයි",
@@ -484,39 +517,6 @@
       "sourceLabel": "The Guardian",
       "category": "international",
       "_hash": "5a001f5fe0191cd1"
-    },
-    {
-      "title": "ඇන්ඩි බර්නම්ගේ අමාරු තත්වයේ පසුවන නිවෙසක් නොමැති අය වෙනුවෙන් වූ ප්‍රතිඥාවේ ශක්‍යතාව පිළිබඳ පෙරමුණේ කාර්ය මණ්ඩලය සැක මතු කරයි",
-      "link": "https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt",
-      "summary": "සංකීර්ණ නඩු සහ නුසුදුසු නවාතැන් වැනි 'ස්ථිර' සෑම කෙනෙක්ම ඇතුළත් (Everyone In) ප්‍රතිපත්තියට ඇති බාධා පිළිබඳව විශේෂඥයෝ අනතුරු අඟවති. මහ මඟ ජීවත් වන අය වීදිවලින් ඉවත් කිරීමට ඇන්ඩි බර්නම් දුන් ප්‍රතිඥාව ඉටු කිරීම \"අපහසු\" වනු ඇතැයි පෙරමුණේ...",
-      "date": "Mon, 21 Dec 2026 06:00:29 GMT",
-      "image": "https://i.guim.co.uk/img/media/83ae1eeda777118b801d6a4eb30267f621004964/404_0_4683_3746/master/4683.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b8fdcda2fdfa9978597a76878b86ea10",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "7fcbf1029ca0b8c3"
-    },
-    {
-      "title": "බ්‍රිතාන්‍යයේ රියැදුරන්ට අසාධාරණ පෞද්ගලික ර차 ගාල් දඩවලට එරෙහිව අභියාචනා කිරීමේ අයිතිය හිමිවේ",
-      "link": "https://www.theguardian.com/money/2026/dec/21/drivers-great-britain-right-to-challenge-private-car-park-fines-charges",
-      "summary": "ආණ්ඩුවේ නව චර්යාධර්ම සංග්‍රහය යටතේ එංගලන්තය, ස්කොට්ලන්තය සහ වේල්සයේ රියැදුරන්ට ‘රියැදුරන් සඳහා සුවිශේෂී දවසක්’ බවට පත්ව ඇති බව RAC ආයතනය පවසයි. පෞද්ගලික ර차 ගාල් මගින් පනවනු ලබන අසාධාරණ ර차 ගාල් දඩවලට එරෙහිව අභියාචනා කිරීමට රියැදුරන්ට බලය...",
-      "date": "Mon, 21 Dec 2026 06:00:27 GMT",
-      "image": "https://i.guim.co.uk/img/media/f970a70ccac3a9e1f1c80d2d2d6653eb5727b071/2467_2743_2171_1737/master/2171.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28e89cd5e193508d600ac41c7eb84a52",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "9764c123f3b1292a"
-    },
-    {
-      "title": "වැරදි ලෙස වසර 16ක් සිරගත කර සිටි පුද්ගලයෙක් නිදහස් කරමින් විනිසුරුවරයෙක් හැඟීම්බර වේ",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/21/judge-gets-emotional-freeing-man-wrongly-jailed-for-16-years?traffic_source=rss",
-      "summary": "ඇමරිකාවේ ටෙනසි ​​රාජ්‍යයේ විනිසුරුවරයෙක් ඇන්ඩෲ හේස්ගේ ත්‍රිත්ව මිනීමරු චෝදනාවලින් නිදහස් කිරීමේදී හැඟීම්බර ප්‍රකාශයක් කළේය.",
-      "date": "Mon, 21 Dec 2026 05:39:29 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "e899ad181c448867"
     }
   ]
 }
