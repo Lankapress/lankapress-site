@@ -1,20 +1,30 @@
 {
-  "updatedAt": "2026-12-21T06:29:15.804Z",
+  "updatedAt": "2026-12-21T07:54:17.033Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20774.12,
-      "change": -57.82,
-      "percentage": -0.27755456284916336
+      "value": 20793.1,
+      "change": -38.84,
+      "percentage": -0.1864444694061139
     },
     "snp": {
-      "value": 6033.14,
-      "change": -9.08,
-      "percentage": -0.15027589197347996
+      "value": 6037.22,
+      "change": -5,
+      "percentage": -0.08275104183561671
     },
-    "turnover": 272360351.8,
-    "shareVolume": 35652769,
+    "turnover": 382859784.95,
+    "shareVolume": 40954712,
     "topGainers": [
+      {
+        "symbol": "LCEY",
+        "price": 32.1,
+        "changePercentage": 7
+      },
+      {
+        "symbol": "CIT",
+        "price": 359.5,
+        "changePercentage": 6.91449814126394
+      },
       {
         "symbol": "PHAR",
         "price": 233.75,
@@ -29,16 +39,6 @@
         "symbol": "HPFL",
         "price": 11.7,
         "changePercentage": 4.464285714285714
-      },
-      {
-        "symbol": "PEG",
-        "price": 16.7,
-        "changePercentage": 4.375
-      },
-      {
-        "symbol": "CERA",
-        "price": 172.75,
-        "changePercentage": 4.223227752639517
       }
     ]
   },
