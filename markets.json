@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-21T05:29:25.271Z",
+  "updatedAt": "2026-12-21T05:44:59.596Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20833.03,
-      "change": 1.09,
-      "percentage": 0.005232349939563958
+      "value": 20834.37,
+      "change": 2.43,
+      "percentage": 0.011664780140495797
     },
     "snp": {
-      "value": 6044.14,
-      "change": 1.92,
-      "percentage": 0.031776400064876816
+      "value": 6046.56,
+      "change": 4.34,
+      "percentage": 0.0718279043133153
     },
-    "turnover": 154819291.05,
-    "shareVolume": 30208330,
+    "turnover": 200995229.2,
+    "shareVolume": 31900259,
     "topGainers": [
       {
         "symbol": "GREG",
@@ -27,8 +27,8 @@
       },
       {
         "symbol": "TAJ",
-        "price": 24.5,
-        "changePercentage": 6.521739130434782
+        "price": 24.3,
+        "changePercentage": 5.6521739130434785
       },
       {
         "symbol": "MCPL",
