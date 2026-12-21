@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-21T07:58:12.322Z",
+  "updatedAt": "2026-12-21T07:59:02.290Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20799.59,
-      "change": -32.35,
-      "percentage": -0.1552903858210037
+      "value": 20800.2,
+      "change": -31.74,
+      "percentage": -0.1523621899832661
     },
     "snp": {
-      "value": 6035.8,
-      "change": -6.42,
-      "percentage": -0.10625233771693185
+      "value": 6036.93,
+      "change": -5.29,
+      "percentage": -0.08755060226208249
     },
-    "turnover": 386006574.2,
-    "shareVolume": 41157013,
+    "turnover": 386236841.3,
+    "shareVolume": 41166401,
     "topGainers": [
       {
         "symbol": "GREG",
@@ -36,9 +36,9 @@
         "changePercentage": 4.708097928436912
       },
       {
-        "symbol": "PHAR",
-        "price": 233.75,
-        "changePercentage": 4.586129753914989
+        "symbol": "HPFL",
+        "price": 11.7,
+        "changePercentage": 4.464285714285714
       }
     ]
   },
