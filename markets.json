@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-22T02:45:10.176Z",
+  "updatedAt": "2026-12-22T02:54:19.405Z",
   "cse": {
     "status": "Market Closed",
     "aspi": {
       "value": 20815.86,
-      "change": -16.08,
-      "percentage": -0.07718916241118207
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 6037.51,
-      "change": -4.71,
-      "percentage": -0.08
-    },
-    "turnover": 527272039,
-    "shareVolume": 51263673,
-    "topGainers": [
-      {
-        "symbol": "GREG",
-        "price": 32.8,
-        "changePercentage": 7.540983606557377
-      },
-      {
-        "symbol": "LHL",
-        "price": 67.8,
-        "changePercentage": 7.448494453248811
-      },
-      {
-        "symbol": "MCPL",
-        "price": 46.5,
-        "changePercentage": 4.49438202247191
-      },
-      {
-        "symbol": "HPFL",
-        "price": 11.7,
-        "changePercentage": 4.464285714285714
-      },
-      {
-        "symbol": "PEG",
-        "price": 16.7,
-        "changePercentage": 4.375
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
