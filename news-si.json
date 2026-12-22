@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:42:24.336Z",
+  "updatedAt": "2026-12-22T07:50:04.112Z",
   "articles": [
     {
       "title": "බෞද්ධ උරුමයන් ප්‍රවර්ධනය කිරීම සඳහා ජපාන බෞද්ධ විහාර නියෝජිත පිරිසක් ශ්‍රී ලංකා අමාත්‍යවරයා හමුවෙයි - Tamil Guardian",
@@ -44,6 +44,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "c4a038c0642d051c"
+    },
+    {
+      "title": "Shreyas Iyer මගහැරීමේ තර්ජනය අඩු කරයි, ඔහු එක්දින තරඟවලින් ඉවත් නොකළ බව පවසයි: 'ඔබේ අධ්‍යයන කටයුතු හරියට කර නැත... - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHdpYlZudHhlX01OdWtOb1kyYXFGMVN5Rlh3VmZ0TEs5ODBBWVJ3cks0LS1NREtqZE5qMlVBbzZOc3Y5bFFtZnR6eVJPMlg0R3BkbmJ6bFBpN2lZamh2UDFNUXZ4VGVvNUVHNk01Z2ZxSXE0UWxKN2x0SUU4Q2tJOXlqcDBidDM1c01hMFpOaThTb1JkVVFLR0EzRFFiZ3VESnNBQmxXSzhUMWRIa3R4b0R2V1c4dGJmUkFFT1VTQ3JjRHZPRUZ6QlpmamFTVjhramxEWHBob05BaUJhZ3lDbVA4YmRxaTB3aDhV0gHwAUFVX3lxTE5MVzdfdmhpRnotVVFqM19PWHQ5cS1CeXpIMGlmNE9udExfS1R0SE1QOWpNeHM2Mk01cEx3S00tR3M3emJJTm05QmMtM29pam5YZndOVzJFZmdrVXRodENLNVlUbG80WUhBQWRwYk5oaEx4VFNXVkZ5cGJlbjNUQndGMG1iTGdXamY5LTktZXEtM1VQbnNiN0MwOVNzQzdXUEIyWXg0SmZuVEVVeVZtdHFmTzdpajNPZF9IakZHYzd6RkhLZlBPRkVsRnhxWWJXSjc4WTJyNEZBQXdDbUMwejJPY1ktRWVNcGZaUlR3Rzk4NQ?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 22 Dec 2026 07:05:48 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "547b7e1e948789a6"
     },
     {
       "title": "ඉන්දියාවේ මීළඟ ශ්‍රී ලංකා මහ කොමසාරිස් අරින්දම් බාග්චි යනු කාගෙන් කවුරුන්ද? - ඉන්ඩියා සෙන්ටිනල්ස්",
@@ -99,17 +110,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "a14b04c44fde0981"
-    },
-    {
-      "title": "ශ්‍රේයස් අයියර්: 'මගේ සිතින් මම (එදිජා) සංචිතයෙන් ඉවත් කර නැහැ' - ගයනා ක්‍රොනිකල්",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEJvMGoyMVVCUG5YakQwWXg2OHdjS3dIc00xb3BEUXNfRlBvVldaQk4xUmhsX1pFalY1M21GY2NYcjRUVnZfSVpkTzlGR09ZdDlKNVloZ3QtVW5VV0tYTWl1SkhUSXI1aHo5dEVNQUtmZkNNdzVEZkU4UjRCd09lS0IwN19fbHd6em5WZVlBajgwNVpvbkU4Y1cxQ3hxemhEMkNn?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 06:30:28 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "ce38c0abc3fe028b"
     },
     {
       "title": "එක්සත් ජාතීන්ගේ ආරක්‍ෂක මණ්ඩලය වැඩබලන ප්‍රධානියා ලෙස කැතරින් පොලාඩ් නිර්දේශ කරයි",
@@ -354,6 +354,17 @@
       "_hash": "fe42ae28e7a83ffa"
     },
     {
+      "title": "ඔස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර වසරක් තුළ 70කින් ඉහළ යද්දී, ක්වීන්ස්ලන්ත සෞඛ්‍ය අංශයට එල්ල වූ හැකර් ප්‍රහාරයකින් පුද්ගලයින් 30,000කට බලපෑම්",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "summary": "හැකර් ප්‍රහාරවලට ලක් වූ නවතම ආයතන අතරට State Trustees Victoria සහ JB Hi-Fi ද ඇතුළත් වේ. අපගේ ක්ෂණික පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි අපගේ ජංගම යෙදුම හෝ දෛනික පුවත් පොඩ්කාස්ට් එක ලබා ගන්න. පුද්ගලයින් 30කට ආසන්න සංඛ්‍යාවකගේ සහ ව්‍යාපාර 6,900ක දත්ත...",
+      "date": "Tue, 22 Dec 2026 07:12:12 GMT",
+      "image": "https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "8c05635bc333568c"
+    },
+    {
       "title": "AfD බලයට පත්වන විට, නැගෙනහිර ජර්මනියේ ඇතැමුන් විරුද්ධ වීමට සංවිධානය වේ",
       "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
       "summary": "නැඟෙනහිර ජර්මනියේ අන්ත දක්ෂිණාංශික ජයග්‍රහණයකින් පසුව, ප්‍රාදේශීය දේශපාලනඥයන් සහ ක්‍රියාකාරීන් ප්‍රජා සහභාගීත්වය ගොඩනඟා ගැනීමට විරුද්ධ වෙති.",
@@ -396,17 +407,6 @@
       "sourceLabel": "The Guardian",
       "category": "international",
       "_hash": "53d060b219699cde"
-    },
-    {
-      "title": "නත්තලට පෙර වික්ටෝරියාහිදී සම්මත කර ගැනීමට ජෙස් විල්සන් අපේක්ෂා කරන පනත් කෙටුම්පත් හය",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "summary": "වික්ටෝරියා අගමැතිවරිය පවසන්නේ තම රජය විසින් අනුමත කරගත යුතු නීති සම්පාදන කටයුතු නත්තල් ඉヴ දින දක්වාම සිදු කරන බවයි. එහෙත්, මේ සඳහා කිසිදු පරික්ෂා කිරීමේ කාලයක් ලබා දී නොමැති බව විරුද්ධවාදීන් චෝදනා කරයි. අපගේ ක්ෂණික පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබාගත හැකි යෙදුම (app) හෝ දෛනික පුවත් ලබා ගන්න...",
-      "date": "Tue, 22 Dec 2026 06:10:55 GMT",
-      "image": "https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e0e0454334d8e441ff1971fc92e790c",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "955af39c87f1ac14"
     },
     {
       "title": "පාකිස්තානයේ මිනිස් අපද්‍රව්‍ය පිරිසිදු කිරීම කුලය පිළිබඳ ප්‍රශ්නයක් වන්නේ ඇයි?",

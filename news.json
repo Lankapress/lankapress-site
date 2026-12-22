@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:42:24.336Z",
+  "updatedAt": "2026-12-22T07:50:04.112Z",
   "articles": [
     {
       "title": "Japanese Buddhist temple delegation meets Sri Lankan minister to promote Buddhist heritage - Tamil Guardian",
@@ -36,6 +36,16 @@
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3ZvWC1pMzBTYjJCX1hvTDZvLW5EN1RRRHh0c1ZJVmRtOV9IQUFLdFRNNmZDNHVjSnhPbE5fNnRZc3FNWDlLc0JxZm5mX1B2UjBhdXYxNHpkUXE5RG5jeDgtemtPN2tGSExSeGtTOFE0dWZ5bFQ1bUJGUi1SN182WDBnRmpqajdhcHI0YmhTUUJ6dTZBT0N3WFVsVDBSV0FrSnItOVcxQ2Q5cFRN?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Tue, 22 Dec 2026 07:15:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Shreyas Iyer plays down omission threat, says he wasn’t dropped from ODIs: 'Haven't done your studies right... - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHdpYlZudHhlX01OdWtOb1kyYXFGMVN5Rlh3VmZ0TEs5ODBBWVJ3cks0LS1NREtqZE5qMlVBbzZOc3Y5bFFtZnR6eVJPMlg0R3BkbmJ6bFBpN2lZamh2UDFNUXZ4VGVvNUVHNk01Z2ZxSXE0UWxKN2x0SUU4Q2tJOXlqcDBidDM1c01hMFpOaThTb1JkVVFLR0EzRFFiZ3VESnNBQmxXSzhUMWRIa3R4b0R2V1c4dGJmUkFFT1VTQ3JjRHZPRUZ6QlpmamFTVjhramxEWHBob05BaUJhZ3lDbVA4YmRxaTB3aDhV0gHwAUFVX3lxTE5MVzdfdmhpRnotVVFqM19PWHQ5cS1CeXpIMGlmNE9udExfS1R0SE1QOWpNeHM2Mk01cEx3S00tR3M3emJJTm05QmMtM29pam5YZndOVzJFZmdrVXRodENLNVlUbG80WUhBQWRwYk5oaEx4VFNXVkZ5cGJlbjNUQndGMG1iTGdXamY5LTktZXEtM1VQbnNiN0MwOVNzQzdXUEIyWXg0SmZuVEVVeVZtdHFmTzdpajNPZF9IakZHYzd6RkhLZlBPRkVsRnhxWWJXSjc4WTJyNEZBQXdDbUMwejJPY1ktRWVNcGZaUlR3Rzk4NQ?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 22 Dec 2026 07:05:48 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -86,16 +96,6 @@
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSWx4VjlIT0VNS2Nod0pYaHZQTDFuLVhpMDY2Wnp2eXBDMEs1M3dYWHBjWE85eDl5MWxKOGJjMDViZDdVX3ZIRll4VGdrSVpkRHFxbm9yYkRISkVmOWlvNWFLbE9Wc3lRYUZQdGRHMXNBVktDNlZaQzRiSTFGSmQ4cHczdTJ0UUJCdWRfMENDbVBiUDU0YjZjVllwb0pjOUNQNktXZ2ZQaDRvTnNlQzZqZkx6WHBNTk5ZTTBxNm9ZSzdJNmpfSTQtVF9RMVAzMk9GcWtGLVItdWE2clc5azA1cm9uYWoxbnlnSW1HYUswVWNMX3Vm?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Tue, 22 Dec 2026 06:34:03 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Shreyas Iyer: ‘In my mind, I’ve not been dropped off the (ODI) team’ - Guyana Chronicle",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNTEJvMGoyMVVCUG5YakQwWXg2OHdjS3dIc00xb3BEUXNfRlBvVldaQk4xUmhsX1pFalY1M21GY2NYcjRUVnZfSVpkTzlGR09ZdDlKNVloZ3QtVW5VV0tYTWl1SkhUSXI1aHo5dEVNQUtmZkNNdzVEZkU4UjRCd09lS0IwN19fbHd6em5WZVlBajgwNVpvbkU4Y1cxQ3hxemhEMkNn?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 22 Dec 2026 06:30:28 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -322,6 +322,16 @@
       "category": "international"
     },
     {
+      "title": "Hack involving Queensland Health affects 30,000 people as cyber-attacks in Australia surge 70% in a year",
+      "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
+      "summary": "State Trustees Victoria and JB Hi-Fi among latest organisations to report being affected by hacks Get our breaking news email , free app or daily news podcast The data of nearly 30,000 people and 6,900 busin...",
+      "date": "Tue, 22 Dec 2026 07:12:12 GMT",
+      "image": "https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
       "title": "As the AfD enters power, some in eastern Germany organise to resist",
       "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
       "summary": "After a far-right triumph in east Germany, local politicians and activists resist by building on community engagement.",
@@ -357,16 +367,6 @@
       "summary": "Country-by-country data analysed by UK Foreign Office reveals one in 10 refused applications were in Sweden British people had a higher chance of being refused post-Brexit residency in Sweden than in any oth...",
       "date": "Tue, 22 Dec 2026 07:00:56 GMT",
       "image": "https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7070d5a11865cf905bdc69f0e36cb9c3",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "The six bills Jess Wilson wants passed in Victoria before Christmas",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/22/jess-wilson-victoria-parliament-new-legislation-crime-law-order-tax",
-      "summary": "Victorian premier says her government will work through to Christmas Eve to get its legislation through, but opponents claim it allows no time for scrutiny Get our breaking news email , free app or daily new...",
-      "date": "Tue, 22 Dec 2026 06:10:55 GMT",
-      "image": "https://i.guim.co.uk/img/media/f9f84fe68e7ec1cff2f5a73b2838dd34fb8f4b47/0_429_1598_1278/master/1598.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e0e0454334d8e441ff1971fc92e790c",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
