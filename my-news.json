@@ -10,10 +10,9 @@
       "uploads/1797895665439-qhcw-image_f652a3a0.jpg"
     ],
     "videos": [],
-    "pinned": false,
-    "mostRead": false,
-    "sourceLabel": "Lankapress",
-    "scheduled": true
+    "pinned": true,
+    "mostRead": true,
+    "sourceLabel": "Lankapress"
   },
   {
     "title": "Sri Lanka targets public debt below 87% of GDP by 2032 as economy grows 4.7%",
