@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T07:50:04.112Z",
+  "updatedAt": "2026-12-22T07:51:03.295Z",
   "articles": [
     {
       "title": "බෞද්ධ උරුමයන් ප්‍රවර්ධනය කිරීම සඳහා ජපාන බෞද්ධ විහාර නියෝජිත පිරිසක් ශ්‍රී ලංකා අමාත්‍යවරයා හමුවෙයි - Tamil Guardian",
@@ -189,6 +189,50 @@
       "_hash": "116ea7ac92caafef"
     },
     {
+      "title": "නිවාඩු කාලය නිසා මන්දගාමී වෙළඳපොළක් සමඟ ශ්‍රී ලංකා කොටස් 0.08% කින් පහළට",
+      "link": "https://economynext.com/sri-lanka-stocks-close-down-0-08-in-thin-trade-ahead-of-holidays-293525/",
+      "summary": "ECONOMYNEXT – නිල දත්ත වලට අනුව, සඳුදා දින කොළඹ කොටස් හුවමාරුව පහළ මට්ටමක අවසන් වූ අතර, සමස්ත මිල දර්ශකය සියයට 0.08 කින් පහළ ගියේය. ඒ අනුව ASPI දර්ශකය ලකුණු 16.08 කින් පහළ යමින් 20,815.86 ක් ලෙස සටහන් විය,...",
+      "date": "Mon, 21 Dec 2026 11:28:14 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "93b5db366dda4fa5"
+    },
+    {
+      "title": "TISL විසින් ශ්‍රී ලංකාවේ යෝජිත PPP පනත් කෙටුම්පත ශ්‍රේෂ්ඨාධිකරණයේදී අභියෝග කරයි",
+      "link": "https://economynext.com/tisl-challenges-proposed-sri-lankas-ppp-bill-in-supreme-court-293501/",
+      "summary": "ECONOMYNEXT – යෝජිත රාජ්‍ය පෞද්ගලික හවුල්කාරිත්ව (PPP) පනත් කෙටුම්පතේ වගන්ති කිහිපයක් අභියෝගයට ලක් කරමින් දූෂණ නිරීක්ෂණ ආයතනයක් වන Transparency International Sri Lanka (TISL) ශ්‍රේෂ්ඨාධිකරණයට පෙත්සමක් ගොනු කර ඇත.",
+      "date": "Mon, 21 Dec 2026 10:13:46 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "f66326932d37ca14"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ ජාතික උද්ධමනය නොවැම්බර් මාසයේදී 9.8% දක්වා මාස 42 ක ඉහළම මට්ටම දක්වා ඉහළ ගියේය. ආහාර නොවන මිල ගණන් ඉලක්කම් දෙකකින්",
+      "link": "https://economynext.com/sri-lankas-national-inflation-rises-to-42-mo-high-of-9-8-in-nov-non-food-prices-hit-double-digit-293506/",
+      "summary": "NCPI 2023 ජූනි මාසයෙන් පසු එහි ඉහළම අගය වාර්තා කළේය",
+      "date": "Mon, 21 Dec 2026 10:01:47 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "cad47fc3435677ee"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව අතථ්‍ය ආර්ථික කලාප දියත් කිරීමට, තාක්ෂණික සමාගම් සඳහා බාහිර ප්‍රේෂණ පහසු කිරීමට: BOI සභාපති",
+      "link": "https://economynext.com/sri-lanka-to-launch-virtual-economic-zones-ease-outward-remittances-for-tech-firms-boi-chair-293482/",
+      "summary": "ECONOMYNEXT - ශ්‍රී ලංකාව අතථ්‍ය ආර්ථික කලාප නිර්මාණය කිරීම සඳහා ගැසට් දෙකක් ප්‍රකාශයට පත් කිරීමට සහ විදේශ ප්‍රේෂණ සඳහා විදේශ විනිමය නීති ලිහිල් කිරීමට සූදානම් වන අතර එමඟින් දිවයිනේ මූලස්ථානය පිහිටි තාක්‍ෂණ සමාගම්වලට අලෙවි කළ හැකිය.",
+      "date": "Mon, 21 Dec 2026 06:36:53 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "9972663becc7cd44"
+    },
+    {
       "title": "ඉහළ නගින ෆැසෙටෝ ගායන ශෛලියට ප්‍රසිද්ධ ෆ්‍රැන්කි වලි, 'ෆෝ සීසන්ස්' සංගීත කණ්ඩායමේ ප්‍රධාන ගායකයා 92 හැවිරිදි වියේදී මිය යයි - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE42LUhsNmpYUDh2X2QxMWs4d243ZE43TnBkYnc0d0xUaFI4dGdVYWVtWFZ5WmRJSHRaald3WE4teGVuQk54Ynlz?oc=5",
       "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාවක්.",
@@ -209,6 +253,17 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "9ae441e8c1899073"
+    },
+    {
+      "title": "ශ්‍රී ලංකා කොටස් වෙළඳපොළ ඉහළට",
+      "link": "https://economynext.com/sri-lanka-stocks-open-slightly-higher-293472/",
+      "summary": "ECONOMYNEXT - කොළඹ කොටස් වෙළඳපොළ සඳුදා දිනයේදී ඉහළ අගයකින් ආරම්භ වූ බව CSE දත්ත පෙන්වා දෙයි. ඒ අනුව පෙරවරු 10.30 වන විට ප්‍රමිත දර්ශකය වන සියලු කොටස් මිල දර්ශකය (ASPI) සියයට 0.08 කින් ඉහළ ගොස් ඇත. ASPI දර්ශකය ලකුණු 16.14 කින් ඉහළ යමින් 20,...",
+      "date": "Mon, 21 Dec 2026 05:13:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "52202d0c9452781b"
     },
     {
       "title": "ණය ගෙවීම පැහැර හරින ලද Hamilton Reserve බැඳුම්කර හිමියාට ශ්‍රී ලංකාවට 9%ක පොලියක් ගෙවීමට සිදුවේවිද? - monetabrief.com",
@@ -354,9 +409,9 @@
       "_hash": "fe42ae28e7a83ffa"
     },
     {
-      "title": "ඔස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර වසරක් තුළ 70කින් ඉහළ යද්දී, ක්වීන්ස්ලන්ත සෞඛ්‍ය අංශයට එල්ල වූ හැකර් ප්‍රහාරයකින් පුද්ගලයින් 30,000කට බලපෑම්",
+      "title": "ඔස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර වසරක් තුළ 70%කින් ඉහළ යද්දී, ක්වීන්ස්ලන්ත සෞඛ්‍ය අංශයට එල්ල වූ හැකර් ප්‍රහාරයකින් පුද්ගලයින් 30,000කට බලපෑම්",
       "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "summary": "හැකර් ප්‍රහාරවලට ලක් වූ නවතම ආයතන අතරට State Trustees Victoria සහ JB Hi-Fi ද ඇතුළත් වේ. අපගේ ක්ෂණික පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි අපගේ ජංගම යෙදුම හෝ දෛනික පුවත් පොඩ්කාස්ට් එක ලබා ගන්න. පුද්ගලයින් 30කට ආසන්න සංඛ්‍යාවකගේ සහ ව්‍යාපාර 6,900ක දත්ත...",
+      "summary": "හැකර් ප්‍රහාරවලට ලක් වූ නවතම ආයතන අතරට State Trustees Victoria සහ JB Hi-Fi ද ඇතුළත් වේ. පුද්ගලයින් gần 30,000කගේ සහ ව්‍යාපාර 6,900කගේ දත්ත...",
       "date": "Tue, 22 Dec 2026 07:12:12 GMT",
       "image": "https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f",
       "source": "theguardian.com",

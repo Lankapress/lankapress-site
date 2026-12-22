@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-22T07:50:05.257Z",
+  "updatedAt": "2026-12-22T07:51:05.541Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20813.26,
-      "change": -2.6,
-      "percentage": -0.012490476012040818
+      "value": 20814.65,
+      "change": -1.21,
+      "percentage": -0.005812875374834381
     },
     "snp": {
-      "value": 6039.48,
-      "change": 1.97,
-      "percentage": 0.03262934554145666
+      "value": 6040.17,
+      "change": 2.66,
+      "percentage": 0.04405789804074859
     },
-    "turnover": 708658011.45,
-    "shareVolume": 35446966,
+    "turnover": 710663246.75,
+    "shareVolume": 35488790,
     "topGainers": [
       {
         "symbol": "BERU.R0000",
