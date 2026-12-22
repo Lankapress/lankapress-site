@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-22T07:25:52.523Z</lastmod>
+    <lastmod>2026-12-22T07:27:13.981Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-national-inflation-surges-to-42-month-high-of-9-8-well-above-central-b.html</loc>
+    <lastmod>2026-12-22T07:25:35.795Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-graft-watchdog-challenges-ppp-bill-in-supreme-court-over-secrecy-and-m.html</loc>
