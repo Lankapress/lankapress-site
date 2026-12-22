@@ -1,16 +1,93 @@
 {
-  "updatedAt": "2026-12-22T07:58:33.138Z",
+  "updatedAt": "2026-12-22T08:52:16.394Z",
   "articles": [
     {
-      "title": "\"හොඳින් නිදාගන්න\": දිවයිනේ ඉහළින්ම සිටින ආනන්ද විද්‍යාලයේ ගණිත විශාරද සිසුන්ට උපදෙස්",
-      "link": "https://www.newswire.lk/2026/12/22/sleep-well-advice-for-students-from-ananda-colleges-maths-whiz-who-topped-the-island/",
-      "summary": "නිව්ස්වයර් කතුවැකිය මගින් ප්‍රමාණවත් නින්දක් ලබා ගැනීම, ප්‍රමාද වී රාත්‍රිය දක්වා පාඩම් කිරීම සඳහා විවේකය කැප කිරීම ප්‍රධාන කරුණක් වන්නේ Continue Reading The post “හොඳින් නිදාගන්න”: ආනන්ද විද්‍යාලයේ පැදුරෙන් සිසුන්ට උපදෙස්...",
-      "date": "Tue, 22 Dec 2026 07:55:45 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Ananda-College-Sethul-Vihanga.jpg",
+      "title": "නූතන ක්‍රිකට් ක්‍රීඩාවේ ක්‍රීඩක කළමනාකරුවන් වැදගත් කාර්යභාරයක් ඉටු කරයි - සිදත් වෙත්තමුනි",
+      "link": "https://www.newswire.lk/2026/12/22/player-managers-play-an-important-role-in-modern-cricket-sidath-wettimuny/",
+      "summary": "ක්‍රීඩක කළමනාකරුවන් කණ්ඩායම් තේරීම්වලට බලපෑම් නොකරන බවට ශ්‍රී ලංකා ක්‍රිකට් පරිවර්තන කමිටු සාමාජික සිදත් වෙත්තමුනි ක්‍රිකට් ලෝලීන්ට සහතික වෙයි Continue Reading The post ක්‍රීඩක කළමනාකරුවන් වැදගත්...",
+      "date": "Tue, 22 Dec 2026 08:46:20 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_141511_YouTube.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "0252bbad89e26660"
+      "_hash": "a140e16a2eabc567"
+    },
+    {
+      "title": "දිකෝය රෝහලේ සේවකයෙක් 15 හැවිරිදි දැරියකට ලිංගික අපයෝජනයක් සිදුකළැයි සැකපිට අත්අඩංගුවට",
+      "link": "https://www.newswire.lk/2026/12/22/dickoya-hospital-employee-arrested-over-alleged-sexual-abuse-of-15-year-old-girl/",
+      "summary": "නිව්වයර් කර්තෘ මණ්ඩලය විසිනි දිකෝය මූලික රෝහලේ සේවකයෙකු මත්පැන් ලබා දීම සම්බන්ධයෙන් සැකපිට අත්අඩංගුවට ගෙන ඇත Continue Reading The post Dickoya Hospital employee arrested over alleged sexual abuse ...",
+      "date": "Tue, 22 Dec 2026 08:34:24 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/arrest-1.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "6eb5ddd63fe1557e"
+    },
+    {
+      "title": "හේරත් දෙමළ ජන සංහාරය ප්‍රතික්ෂේප කරන අතරම රුවන්ඩා ජන සංහාරයට ගොදුරු වූවන්ට ගෞරව කරයි - ටැමිල් ගාඩියන්",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMF9RV3JjQnZfdUpGRDNiOTdSWUVLWFhGR3I3c2p2dDNybEZqdVJzdEgtcUg0eHRubWhLVFdQNEpWQWMySUtoMjFNenhmanE2TmNRby1BQ2UybHF3dlpTb2hUT0p1RGVkMjdfUVNvY2RMUFg5eHFoTG54MThWR256Z0t5eDVMN3JUWlNiQ0xwU2dyR29iRm43azRDcFM4OHI2eHJoYnZlN2U?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 22 Dec 2026 08:28:04 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "0d99f40217f196f5"
+    },
+    {
+      "title": "ශ්‍රී ලංකා දේශපාලන පරම්පරාවේ ප්‍රබලයෙකු නිදහස් කරන ලෙස ඉල්මින් පැවති රැලියක ඡායාරූප කෘත්‍රිම බුද්ධියෙන් (AI) නිර්මාණය කරන ලද ඒවා වේ - යාහූ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGRCX3dOc0RNS3ZzUHVFd01vUG95VnVaNm81bkNGczlWZUxIM2xEcWxnYkdSb3pvMkpfcDJ5d0tXMzVJSEVkeFRXSlBTTEhzbm1hM2dWWmozNE13Z3R2ZlZkM2M3cUpiM2xGa3luNjhwRjVHQlI2YjFiRGtOTS1nRGNsU19nYU04M0o4QmM4VlZGZw?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාවක්.",
+      "date": "Tue, 22 Dec 2026 08:16:42 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "a5cc8ccbfa070d2e"
+    },
+    {
+      "title": "මාස 6ක් ඇතුළත ශ්‍රී ලංකාවට යළිත් ආර්ථික අර්බුදයකට මුහුණ දීමට සිදු විය හැකි බවට එක්සත් ජාතික පක්ෂයෙන් (UNP) අනතුරු ඇඟවීමක්",
+      "link": "https://www.newswire.lk/2026/12/22/unp-warns-sri-lanka-could-face-another-economic-crisis-within-6-months/",
+      "summary": "මාස හයක් ඇතුළත ශ්‍රී ලංකාවට තවත් ආර්ථික අර්බුදයකට මුහුණ දීමට සිදු විය හැකි බවට එක්සත් ජාතික පක්ෂය (UNP) අනතුරු ඇඟවීමක් කර තිබේ...",
+      "date": "Tue, 22 Dec 2026 08:03:25 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG-20261222-WA0043.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "7c689cd5b380a01f"
+    },
+    {
+      "title": "ශ්‍රී ලංකා මහ බැංකුවේ අද විනිමය අනුපාතික: එක්සත් ජනපද ඩොලරයට එරෙහිව රුපියලේ අගය මඳක් පහළට",
+      "link": "https://www.newswire.lk/2026/12/22/cbsl-rates-today-rupee-depreciates-slightly-against-us-dollar-4/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් සකස් කරන ලදී - සඳුදා දිනයට සාපේක්ෂව අද (22) දිනයේදී එක්සත් ජනපද ඩොලරයට එරෙහිව ශ්‍රී ලංකා රුපියලේ අගය මඳක් පහළ ගොස් ඇත, වැඩිදුර කියවීමට...",
+      "date": "Tue, 22 Dec 2026 08:03:23 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Dollar-1.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "be6de3acd5e8b909"
+    },
+    {
+      "title": "ශ්‍රී ලංකාව විසින් පුද්ගලයින් තිදෙනෙකු ත්‍රස්තවාදී නම් කිරීමේ ලැයිස්තුවට එකතු කරයි",
+      "link": "https://www.newswire.lk/2026/12/22/sri-lanka-adds-3-individuals-to-terrorism-designation-list/",
+      "summary": "ත්‍රස්තවාදී ක්‍රියාකාරකම් සමඟ සම්බන්ධ පුද්ගලයින් නම් කර ඇති ලැයිස්තුවට ශ්‍රී ලංකා රජය විසින් තවත් පුද්ගලයින් තිදෙනෙකු ඇතුළත් කර ඇත...",
+      "date": "Tue, 22 Dec 2026 07:59:48 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_132914_Facebook.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "4c0068d97475115b"
+    },
+    {
+      "title": "නිෂ්පාදන, පුනර්ජනනීය බලශක්ති සහ ඖෂධ ක්ෂේත්‍රවල තවත් ඉන්දීය ආයෝජන ලංකාවට කැඳවයි - නිව්ස්ෆස්ට්",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNcWNjZl83c3dnY09TU0tzS3pCTzVMN2h3UDZDem9panlaZlVDUjRReDJvaHlpdDZGTVJJNXpqZnBYM19URDBkQU5acDlwZEtIdmcxQmtTT0dEZVRSWFRMZEhsZVhUX3lyTmJ2Ujl0OTI5eTdVcFlIakFLUm1WZ2ZaOHFSdHFUUlRiSURMNC1ubHhKSHNENElJVmxFZU9kdWRmSXYtM1paN2M1bDJsQzlnZGEtdm9PeS10eTQtRTVfbzc3MDBPWWtR?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 22 Dec 2026 07:56:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "d0e398c6ff5f76e2"
     },
     {
       "title": "බෞද්ධ උරුමයන් ප්‍රවර්ධනය කිරීම සඳහා ජපාන බෞද්ධ විහාර නියෝජිත පිරිසක් ශ්‍රී ලංකා අමාත්‍යවරයා හමුවෙයි - Tamil Guardian",
@@ -24,28 +101,6 @@
       "_hash": "98366fddb0c072c5"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ සංචාරක ව්‍යාපාර නීතිවිරෝධී ලෙස පවත්වාගෙන යන විදේශිකයන්ට එරෙහිව දැඩි ක්‍රියාමාර්ගයක්",
-      "link": "https://www.newswire.lk/2026/12/22/sri-lanka-launches-crackdown-on-foreigners-illegally-operating-tourism-businesses/",
-      "summary": "නිව්වයර් කර්තෘ මණ්ඩලය විසිනි - සංචාරක ක්ෂේත්‍රයට අදාළ ව්‍යාපාර නීතිවිරෝධී ලෙස පවත්වාගෙන යන විදේශීය ජාතිකයින්ට එරෙහිව දැඩි ක්‍රියාමාර්ග ගැනීමේ ඒකාබද්ධ වැඩපිළිවෙළක් ශ්‍රී ලංකා බලධාරීන් විසින් ආරම්භ කර ඇත...",
-      "date": "Tue, 22 Dec 2026 07:24:15 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Illegal-foreign-tourists.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "ed05ac88432b3fb6"
-    },
-    {
-      "title": "එයාර්බස් ඒ 320 ගුවන් නියමු බලපත්‍රය වංචා කළැයි කියන සිද්ධියක් සම්බන්ධයෙන් රහස් පොලිසිය පරීක්‍ෂණ අරඹයි",
-      "link": "https://www.newswire.lk/2026/12/22/cid-launches-probe-into-alleged-fraudulent-airbus-a320-pilot-licence/",
-      "summary": "නිව්ස්වයර් කතුවැකිය By Newswire කතුවැකිය මගින් අපරාධ පරීක්ෂණ දෙපාර්තමේන්තුව (CID) විසින් වංචනික ලෙස අත්පත් කර ගැනීමක් සම්බන්ධයෙන් පුළුල් විමර්ශනයක් ආරම්භ කර තිබේ Continue Reading The post CID විසින් චෝදනාව සම්බන්ධයෙන් පරීක්ෂණයක් අරඹයි...",
-      "date": "Tue, 22 Dec 2026 07:15:20 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Airbus-pilot.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "616a41d6b7a0f858"
-    },
-    {
       "title": "නීතිවිරෝධී සංචාරක ව්‍යාපාර පවත්වාගෙන යන විදේශිකයන්ට එරෙහිව ශ්‍රී ලංකාව මර්දනය දියත් කරයි - DD India",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQR3ZvWC1pMzBTYjJCX1hvTDZvLW5EN1RRRHh0c1ZJVmRtOV9IQUFLdFRNNmZDNHVjSnhPbE5fNnRZc3FNWDlLc0JxZm5mX1B2UjBhdXYxNHpkUXE5RG5jeDgtemtPN2tGSExSeGtTOFE0dWZ5bFQ1bUJGUi1SN182WDBnRmpqajdhcHI0YmhTUUJ6dTZBT0N3WFVsVDBSV0FrSnItOVcxQ2Q5cFRN?oc=5",
       "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
@@ -55,61 +110,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "c4a038c0642d051c"
-    },
-    {
-      "title": "Shreyas Iyer මගහැරීමේ තර්ජනය අඩු කරයි, ඔහු එක්දින තරඟවලින් ඉවත් නොකළ බව පවසයි: 'ඔබේ අධ්‍යයන කටයුතු හරියට කර නැත... - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPUHdpYlZudHhlX01OdWtOb1kyYXFGMVN5Rlh3VmZ0TEs5ODBBWVJ3cks0LS1NREtqZE5qMlVBbzZOc3Y5bFFtZnR6eVJPMlg0R3BkbmJ6bFBpN2lZamh2UDFNUXZ4VGVvNUVHNk01Z2ZxSXE0UWxKN2x0SUU4Q2tJOXlqcDBidDM1c01hMFpOaThTb1JkVVFLR0EzRFFiZ3VESnNBQmxXSzhUMWRIa3R4b0R2V1c4dGJmUkFFT1VTQ3JjRHZPRUZ6QlpmamFTVjhramxEWHBob05BaUJhZ3lDbVA4YmRxaTB3aDhV0gHwAUFVX3lxTE5MVzdfdmhpRnotVVFqM19PWHQ5cS1CeXpIMGlmNE9udExfS1R0SE1QOWpNeHM2Mk01cEx3S00tR3M3emJJTm05QmMtM29pam5YZndOVzJFZmdrVXRodENLNVlUbG80WUhBQWRwYk5oaEx4VFNXVkZ5cGJlbjNUQndGMG1iTGdXamY5LTktZXEtM1VQbnNiN0MwOVNzQzdXUEIyWXg0SmZuVEVVeVZtdHFmTzdpajNPZF9IakZHYzd6RkhLZlBPRkVsRnhxWWJXSjc4WTJyNEZBQXdDbUMwejJPY1ktRWVNcGZaUlR3Rzk4NQ?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 22 Dec 2026 07:05:48 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "547b7e1e948789a6"
-    },
-    {
-      "title": "ඉන්දියාවේ මීළඟ ශ්‍රී ලංකා මහ කොමසාරිස් අරින්දම් බාග්චි යනු කාගෙන් කවුරුන්ද? - ඉන්ඩියා සෙන්ටිනල්ස්",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxObUhoZjJnR1JKZ0lIdlU3QTF3enRtSGN3MHdqbnF5UmxId1ZsUE05ZkRENlhmYmZlNUJMZnljNi1vQTViSzBjMWZfSTdiVHNOek44bjZGelhKV3QwNEVrWDRYWWFUSHZ3MlZGSzcyRk1HZjdTU0VYMENRbVlpNy1SQm0tc1Q4MW1ST1YxRHpTbThzRTZtYW9LY2diOE5BWWwyUl9ENEZ0Qm93eXdKNlkw?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 06:59:02 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "cf1e1e931eb82acc"
-    },
-    {
-      "title": "කල්පිටියේ නව සංචාරක බස් රථ සේවයක් සහ බෝට්ටු කැටියක් ආරම්භ කෙරේ",
-      "link": "https://www.newswire.lk/2026/12/22/new-tourist-bus-service-and-boat-pier-launched-in-kalpitiya/",
-      "summary": "කල්පිටියේ පාලාවිය සිට කඳක්කුളිය දක්වා නව සංචාරක බස් රථ සේවයක් අද (22) නිල වශයෙන් ආරම්භ කරන ලදී...",
-      "date": "Tue, 22 Dec 2026 06:43:58 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Kalpitiya-boat-bus-service.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "4511120db85446c6"
-    },
-    {
-      "title": "MY T20: ම레이සියාවේ නව T20 ලීගයක් IPG විසින් නිවේදනය කරයි",
-      "link": "https://www.newswire.lk/2026/12/22/my-t20-ipg-announces-new-t20-league-in-malaysia/",
-      "summary": "ශ්‍රී ලංකාවේ ලංකා ප්‍රිමියර් ලීග් (LPL) තරගාවලිය පවත්වන අනිල් මෝහන්ගේ ප්‍රධානත්වයෙන් යුත් ඉනොවේටිව් ප්‍රඩක්ෂන් ගෲප් (IPG) ආයතනය විසින්, තවදුරටත් කියවන්න The post MY T20 : IPG announces new T20 league in Malaysia appeared ...",
-      "date": "Tue, 22 Dec 2026 06:34:07 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261222_120228_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "85c84a1b7ccad560"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව: ජ්‍යෙෂ්ඨ මාධ්‍යවේදිනී හනා ඉබ්‍රාහිම් ඉලක්ක කරගනිමින් සන්නද්ධ කොල්ලයක් - ජාත්‍යන්තර ජනමාධ්‍යවේදීන්ගේ සහයෝගීතාවය (IFJ)",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPSWx4VjlIT0VNS2Nod0pYaHZQTDFuLVhpMDY2Wnp2eXBDMEs1M3dYWHBjWE85eDl5MWxKOGJjMDViZDdVX3ZIRll4VGdrSVpkRHFxbm9yYkRISkVmOWlvNWFLbE9Wc3lRYUZQdGRHMXNBVktDNlZaQzRiSTFGSmQ4cHczdTJ0UUJCdWRfMENDbVBiUDU0YjZjVllwb0pjOUNQNktXZ2ZQaDRvTnNlQzZqZkx6WHBNTk5ZTTBxNm9ZSzdJNmpfSTQtVF9RMVAzMk9GcWtGLVItdWE2clc5azA1cm9uYWoxbnlnSW1HYUswVWNMX3Vm?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 06:34:03 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "a14b04c44fde0981"
     },
     {
       "title": "එක්සත් ජාතීන්ගේ ආරක්‍ෂක මණ්ඩලය වැඩබලන ප්‍රධානියා ලෙස කැතරින් පොලාඩ් නිර්දේශ කරයි",
@@ -233,6 +233,28 @@
       "_hash": "9972663becc7cd44"
     },
     {
+      "title": "ශ්‍රී ලංකාවේ ණය සහ තැන්පත් පොලී අනුපාතික ඔක්තෝබර් දක්වා වෙනස් වේ: විශ්ලේෂණයක් - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3R1dldmT2lfamc2dE9WWDNpeU1odHlZX1cwNmY5aDdLVzc4YzhKUEZySXRpanFidXRUUUlSTm1CWnhuQnVfc2dpc2JRQkFjU3BfeGx2RVNyTEpOb3M4YUxYMWNlc0FfTy1qRmpYOEN4UGtlTmtaMVRZQ2c4aE9vM3VNLXBKaGNnRU84bkJYZHZNNDU2SWRkVA?oc=5",
+      "summary": "මොනෙටාබ්‍රීෆ් (MonetaBrief) හි නවතම වාර්තාව.",
+      "date": "Mon, 21 Dec 2026 06:09:57 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "6321d51a360a4ca4"
+    },
+    {
+      "title": "ශ්‍රී ලංකා රුපියල ඩොලරයට සාපේක්ෂව 333.25/35 ක් ලෙස විවෘත වේ, බැඳුම්කර ප්‍රතිශත වෙනස් වීමක් නැත - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQakhxVjhXcFljeHR6WEhSMGdCQlYwdm5CN1FfT3BGX3g5NExVTmdmQjdrS1dCekd0S2ZkclcxR1Zuc3BDM1p2a1NtTnlGWXMzdkJTa1hxVXNLUWV6U0YtWHVlTDk1Y1laSmxwVlZJUE9iZndQeHB5aG90T0pibFFMYUZzNGZRYWR0Ymg4WFB5TWNrZ3JBb3p5Z1RhM1Q?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාව.",
+      "date": "Mon, 21 Dec 2026 06:09:32 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "056779eaa3691668"
+    },
+    {
       "title": "ශ්‍රී ලංකාව සහ යුනිසෙෆ් ළමා සුභසාධනය සහ ආරක්ෂාව පිළිබඳ සහයෝගීතාව ශක්තිමත් කිරීම පිළිබඳව සාකච්ඡා කරයි - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9YdE9oRGVyRG5uaG94UTUySGlmQk5VbjEzdUJ0M1BWaDljZGFsY3ZhbjFONnViYklfb1RFYndXNy1TRUs1M01Z?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
@@ -288,17 +310,6 @@
       "_hash": "94067d1cc2257cae"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ වාහන බලපත්‍ර 26,000ක් නිසා අහිමි වූ බදු ආදායම ඩොලර් මිලියන 600කි: ජනාධිපති - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNkMtMkxLZm5kUVQ4VHlVMDliWF9KakZSX1UweVF3QzFndl81QXpZTnlCWjlQRl9MQ09QLUh3WmFxMmJ2ZUc1M2Zvc2p6VmxYNnFCZzNHcTFLYjVucmVOTEF0TVptUm5kNVFXWnlzUkF0YU9ybjU2bXZvMGt2R2NMRm9qMF9zeUU2cFhOV3ZWamlydF9sSmdKbG9LWXBFZENnaE1PMg?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාවක්.",
-      "date": "Sun, 20 Dec 2026 08:04:12 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "a2dae3aa19c65df3"
-    },
-    {
       "title": "මුද්‍රිත සංස්කරණය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් පුවත්පතේ නවතම වාර්තාව.",
@@ -319,17 +330,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "355cd5ce7512355b"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ එල් නිනෝ ගංවතුර ප්‍රධාන කන්නයේ සහල් කුඹුරුවලින් සියයට 7කට ගොදුරු විය - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdkh5TjMzMmtReUFFQXpMT29uTGxuQ0pnTWYxME5WaTN6TFFOYm5INGFqdElMT0lHeEduWE1YRlhpVm5hMDZOQ2ZFUkxnblhBSy1ZZFhNLWVBQWQwSVJjcVV5MTZ1UkdaZnZ3Qnl3dkVHZ2hjdnhEdWt5UmFvX0QxR1p6eGQ4OUdZeUpwU1FYanY0RUMwNDVpcUJ6X0w?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Sun, 20 Dec 2026 03:48:15 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "b0bab64db28916e7"
     },
     {
       "title": "වැලිගම මුහුද පසුබැසීම: 2004 සුනාමි බිය ඇතිවීමට හේතු වූ දේ විශේෂඥයෝ පැහැදිලි කරති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
@@ -387,6 +387,72 @@
       "_hash": "f2f336b647a04c81"
     },
     {
+      "title": "හැකර්වරුන් දත්ත සොරකම් කළ බව බදු ගෙවන්නන් මිලියන 8.5 කට දැනුම් දීමට HMRC ආයතනය අසමත් වෙයි",
+      "link": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+      "summary": "2023 වසරේදී 'තර්ජනාත්මක ක්‍රියාකාරියෙකු' විසින් මිලියන සංඛ්‍යාත නම් සහ ලිපිනයන් වෙත ප්‍රවේශ වීමෙන් පසු මුරපොළ මගින් බදු කාර්යාලයට දැඩි ලෙස දොස් පවරයි. ආයතන ඔබේ දත්ත කොපමණ කාලයක් තබා ගත හැකිද, සහ ඔබ මේ ගැන සැලකිලිමත් විය යුතුද? ව්‍යාපාරික පුවත් - නවතම තොරතුරු...",
+      "date": "Tue, 22 Dec 2026 08:35:26 GMT",
+      "image": "https://i.guim.co.uk/img/media/abc0aecfef69593fa4954ed5f235a152a81a463c/0_25_2668_2135/master/2668.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b4380a11afdf036aa292b95c152095ff",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "87b585b84414dd7b"
+    },
+    {
+      "title": "ජර්මානු රජය විදේශ ප්‍රතිපත්තිය මත මහජනතාව අහිමි වීමේ අවදානමක් ඇත",
+      "link": "https://www.aljazeera.com/opinions/2026/12/22/the-german-government-risks-losing-the-public-on-foreign-policy?traffic_source=rss",
+      "summary": "දේශපාලන මධ්‍යස්ථානයට දකුණේ සහ වමේ මායිම්වලට සාමයේ භාෂාව අහිමි වී ඇත.",
+      "date": "Tue, 22 Dec 2026 08:18:29 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "72f0405adae9f1dc"
+    },
+    {
+      "title": "ඉරාන විප්ලවීය ආරක්ෂක බලකාය ඇමරිකානු පැට්‍රොට් මිසයිල මර්දන පද්ධතියකට ප්‍රහාර එල්ල කළ බව පැවසීමෙන් පසු කුවේටය එම ප්‍රහාර හෙළා දකියි",
+      "link": "https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss",
+      "summary": "ඇමරිකා එක්සත් ජනපදයේ පැට්‍රොට් මිසයිල ආරක්ෂක පද්ධතියක් ඉලක්ක කර ප්‍රහාර එල්ල කළ බව ඉරානයේ ඉස්ලාමීය විප්ලවීය ආරක්ෂක බලකාය (IRGC) ප්‍රකාශ කළේය.",
+      "date": "Tue, 22 Dec 2026 08:14:20 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "fce869b435e2aaee"
+    },
+    {
+      "title": "ණය පොලී අනුපාත පහත වැටීමත් සමඟ නොවැම්බර් මාසයේදී බ්‍රිතාන්‍යය අපේක්ෂා කළ ප්‍රමාණයට වඩා අඩු ණය ප්‍රමාණයක් ලබා ගනී",
+      "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
+      "summary": "පසුගිය මාසයේ ණය මුදල බිލියන 8.7ක් බව ONS වාර්තා කරයි, එය නගරයේ ආර්ථික විද්‍යාඥයන් විසින් පුරෝකථනය කරන ලද බිලියන 10.2ට වඩා බෙහෙවින් අඩුය. ව්‍යාපාරික සජීවී - නවතම යාවත්කාලීන කිරීම් බ්‍රිතාන්‍ය රජය නොවැම්බර් මාසයේදී අපේක්ෂිත ප්‍රමාණයට වඩා අඩු බිලියන 8.7ක ණය මුදලක් ලබා ගත්තේය...",
+      "date": "Tue, 22 Dec 2026 08:05:14 GMT",
+      "image": "https://i.guim.co.uk/img/media/e24c3311bd312e9e951d81ec64ae1697057626a9/543_359_6026_4821/master/6026.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f3d3b7076fb9ee2bb93f5a6f1b219559",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "b9cd60dbb3efc09c"
+    },
+    {
+      "title": "නැගෙනහිර-බටහිර බෙදීම වසර 15 කට පසු අවසන් කිරීමට ගෙనుණු ගිවිසුම, ආන්දෝලනාත්මක වාර්තාවක් හේතුවෙන් අසාර්ථක වෙයි",
+      "link": "https://www.theguardian.com/world/2026/dec/22/deal-unify-libya-after-15-years-east-west-division-falters-incendiary-report",
+      "summary": "මෙי ගම්ස්‌ කාලයේ බටහිර ලිබියාවට එරෙහි අස්ථාවර කිරීමේ කුමන්ත්‍රණයකට සම්බන්ධ බවට චෝදනා ලබන, ඇමරිකාව විසින් ජනාධිපති ලෙස යෝජනා කරන ලද පුද්ගලයා... ලිබියාවේ නැගෙනහිර සහ බටහිර අතර පවතින වසර 15 ක හමුදාමය හා දේශපාලන බෙදීම් අවසන් කිරීමේ ගිවිසුම...",
+      "date": "Tue, 22 Dec 2026 08:00:03 GMT",
+      "image": "https://i.guim.co.uk/img/media/8b5034347312e88d3d12d32858c09c254dd51dc8/480_0_4800_3840/master/4800.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dc1a1f8eb785c61eec3d84af3907d6cd",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "fff165d1fa14ff6e"
+    },
+    {
+      "title": "නත්තල වෙනුවෙන් ළමයින්ට බාලවයස්කාර සූදුවට ප්‍රවේශය ලබා දී තිබෙන්නට පුළුවන්",
+      "link": "https://www.theguardian.com/business/2026/dec/22/children-access-gambling-christmas-video-games-rainbet",
+      "summary": "වයස් සත්‍යාපනයකින් තොර ක්‍රියාවලියක් යටතේ වීඩියෝ ක්‍රීඩා වෙබ් අඩවියක් වන Kinguin විසින් ක්‍රිප්ටෝ කැසිනෝ ශාලාවක් වන Rainbet සඳහා ත්‍යාග කාඩ්පත් විකුණන බව Guardian අනාවරණය කරයි...",
+      "date": "Tue, 22 Dec 2026 08:00:02 GMT",
+      "image": "https://i.guim.co.uk/img/media/475d0c676d464ce9c5d70d5cb748ce32e74e1901/358_0_989_792/master/989.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e69642bee6338af544000b16387341f6",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "14a8cd652b6c876f"
+    },
+    {
       "title": "චීනයෙන් MERS රෝගීන් තහවුරු වෙයි: ඔබ දැනගත යුතු කරුණු",
       "link": "https://www.aljazeera.com/news/2026/12/22/mers-cases-confirmed-in-china-heres-what-you-need-to-know?traffic_source=rss",
       "summary": "උරුමුචි හි MERS ආසාදිතයන් තිදෙනෙක් හමුවී ඇති නමුත්, චීනය වෙත ගමන් සීමා පැනවීමෙන් වළකින ලෙස එක්සත් ජාතීන්ගේ සෞඛ්‍ය ඒජන්සිය උපදෙස් දී තිබේ.",
@@ -409,17 +475,6 @@
       "_hash": "5c343ada0883ab4c"
     },
     {
-      "title": "නය පොලී අනුපාත පහත වැටීම නිසා එක්සත් රාජධානිය නොවැම්බර් මාසයේදී බලාපොරොත්තු වූවාට වඩා අඩුවෙන් ණය ලබා ගනී",
-      "link": "https://www.theguardian.com/business/2026/dec/22/uk-government-borrowing-november-debt-interest-rates-ons",
-      "summary": "ONS විසින් පසුගිය මාසය සඳහා පවුම් බිලියන 8.7 ක අගයක් වාර්තා කරයි, නගර ආර්ථික විද්‍යාඥයින් විසින් පුරෝකථනය කරන ලද පවුම් බිලියන 10.2 ට වඩා බෙහෙවින් අඩුය ව්‍යාපාරික සජීවී - නවතම යාවත්කාලීන පොලී අනුපාත පහත වැටීමට ප්‍රතිචාර වශයෙන් රජය නොවැම්බර් මාසයේදී ඩොලර් බිලියන 8.7 ක් ණයට ගෙන ඇත...",
-      "date": "Tue, 22 Dec 2026 07:29:05 GMT",
-      "image": "https://i.guim.co.uk/img/media/e24c3311bd312e9e951d81ec64ae1697057626a9/543_359_6026_4821/master/6026.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f3d3b7076fb9ee2bb93f5a6f1b219559",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "d58e6a7be8f1216e"
-    },
-    {
       "title": "ව්‍යසනකාරී තත්ත්වයන් මධ්‍යයේ ෆ්ලින්ඩර්ස් දූපතේ යළිත් ලැව්ගිනි ඇතිවීමත් සමඟ බැලරට් අසල හදිසි ලැව්ගිනි අනතුරු ඇඟවීමක්",
       "link": "https://www.theguardian.com/australia-news/2026/dec/22/australia-weather-fire-ban-summer-heatwave-bushfires",
       "summary": "මෙල්බර්න් දෙසැම්බර් සාමාන්‍යයට වඩා 38.6C, 14C ඉහළ අගයක් වාර්තා කරන අතර Hobart හි උපරිම 39.7C වාර්තා කර ඇත. අපගේ උණුසුම් පුවත් විද්‍යුත් තැපෑල, නොමිලේ යෙදුම හෝ දිනපතා පුවත් පොඩ්කාස්ට් ලබා ගන්න හදිසි ලැව්ගිනි අනතුරු ඇඟවීම් කර ඇත ...",
@@ -431,17 +486,6 @@
       "_hash": "fe42ae28e7a83ffa"
     },
     {
-      "title": "ඔස්ට්‍රේලියාවේ සයිබර් ප්‍රහාර වසරක් තුළ 70%කින් ඉහළ යද්දී, ක්වීන්ස්ලන්ත සෞඛ්‍ය අංශයට එල්ල වූ හැකර් ප්‍රහාරයකින් පුද්ගලයින් 30,000කට බලපෑම්",
-      "link": "https://www.theguardian.com/technology/2026/dec/22/australia-cyber-attacks-national-cabinet-protect-yourself-online-albanese-warns",
-      "summary": "හැකර් ප්‍රහාරවලට ලක් වූ නවතම ආයතන අතරට State Trustees Victoria සහ JB Hi-Fi ද ඇතුළත් වේ. පුද්ගලයින් gần 30,000කගේ සහ ව්‍යාපාර 6,900කගේ දත්ත...",
-      "date": "Tue, 22 Dec 2026 07:12:12 GMT",
-      "image": "https://i.guim.co.uk/img/media/8b91abe1b26e975765b93c9f5b594e218610dc51/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fde864f782207f504db6d6a7262bd00f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "8c05635bc333568c"
-    },
-    {
       "title": "AfD බලයට පත්වන විට, නැගෙනහිර ජර්මනියේ ඇතැමුන් විරුද්ධ වීමට සංවිධානය වේ",
       "link": "https://www.aljazeera.com/news/2026/12/22/as-the-afd-enters-power-some-in-eastern-germany-organise-to-resist?traffic_source=rss",
       "summary": "නැඟෙනහිර ජර්මනියේ අන්ත දක්ෂිණාංශික ජයග්‍රහණයකින් පසුව, ප්‍රාදේශීය දේශපාලනඥයන් සහ ක්‍රියාකාරීන් ප්‍රජා සහභාගීත්වය ගොඩනඟා ගැනීමට විරුද්ධ වෙති.",
@@ -451,50 +495,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "cb193a681d3fb586"
-    },
-    {
-      "title": "ඊශ්‍රායලයේ අන්ත දක්ෂිනාංශික මාධ්‍ය ආයතන සහ ජාතික රාජ්‍ය නීතිය ප්‍රහාරයට ලක්ව තිබේද?",
-      "link": "https://www.aljazeera.com/news/2026/12/22/are-israels-far-right-media-outlets-and-nation-state-law-under-attack?traffic_source=rss",
-      "summary": "නෙතන්යාහුගේ චෝදනාවෙන් පසුව නීතිය අවලංගු කිරීමට හෝ අන්ත දක්ෂිණාංශික මාධ්‍ය ආයතන වසා දැමීමට සැලසුම් කිරීම PM Eisenkot ප්‍රතික්ෂේප කරයි.",
-      "date": "Tue, 22 Dec 2026 07:02:18 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "155f0daab96ebd3a"
-    },
-    {
-      "title": "‘රුසියානු තර්ජන අපි දනිමු’: හමුදා ඩ්‍රෝන් කර්මාන්ත ශාලාවක් සඳහා වූ සැලසුම් ඉංග්‍රීසි ගම්මානයක් බෙදී ගිය ආකාරය",
-      "link": "https://www.theguardian.com/business/2026/dec/22/semley-wiltshire-village-drone-factory-rotron",
-      "summary": "ආධාරකරුවන් රැකියා සහ රට වෙනුවෙන් යුතුකම් දකියි, නමුත් විරුද්ධවාදීන් ක්‍රෙම්ලිනයේ පළිගැනීම් සහ ඔවුන්ගේ භූ දර්ශනයට කැළලක් වේ යැයි බිය වෙති. ගංගාවක් ආශ්‍රිතව...",
-      "date": "Tue, 22 Dec 2026 07:00:59 GMT",
-      "image": "https://i.guim.co.uk/img/media/df1c274126c2bc0c9fe96fb579d7dfa5bef7c8a8/0_0_1350_1080/master/1350.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=76c50285a6ade2404d945d08f6b8a123",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "150aac372d4c5f92"
-    },
-    {
-      "title": "යුරෝපා සංගමයේ පශ්චාත්-බ්‍රෙක්සිට් පදිංචිය ප්‍රතික්ෂේප කිරීමේ ඉහළම අනුපාතය ස්වීඩනයට ඇති බව දත්ත පෙන්වා දෙයි",
-      "link": "https://www.theguardian.com/world/2026/dec/22/sweden-highest-rate-post-brexit-residency-rejections-eu-data",
-      "summary": "බ්‍රිතාන්‍ය විදේශ කාර්යාලය විසින් රටින් රට විශ්ලේෂණය කරන ලද දත්ත අනාවරණය කරන්නේ ප්‍රතික්ෂේප කරන ලද අයදුම්පත් 10 න් එකක් ස්වීඩනයේ ඇති බවයි.",
-      "date": "Tue, 22 Dec 2026 07:00:56 GMT",
-      "image": "https://i.guim.co.uk/img/media/3172fb7a9441eeba4b6c36f8018ae8d8d14adedd/0_656_2096_1676/master/2096.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7070d5a11865cf905bdc69f0e36cb9c3",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "53d060b219699cde"
-    },
-    {
-      "title": "පාකිස්තානයේ මිනිස් අපද්‍රව්‍ය පිරිසිදු කිරීම කුලය පිළිබඳ ප්‍රශ්නයක් වන්නේ ඇයි?",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/why-cleaning-human-waste-in-pakistan-is-a-question-of-caste?traffic_source=rss",
-      "summary": "ඔවුන් මලාපවහනවලට බැස, මිනිස් අපද්‍රව්‍ය හිස් අතින් ඉවත් කරන අතර විෂ වායු වලින් මිය යාමේ අවදානමක් ඇත.",
-      "date": "Tue, 22 Dec 2026 06:01:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "dbad6341544b5d9c"
     },
     {
       "title": "'පරම්පරාවක් මානසික කම්පනයට පත් කිරීමට උත්සාහ කරයි': ඉරාන වැසියන් වැඩිවන වධහිංසා සහ මරණ දඬුවම් ගැන පවසති",
