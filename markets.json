@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-22T05:43:02.075Z",
+  "updatedAt": "2026-12-22T06:39:33.474Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20847.54,
-      "change": 31.68,
-      "percentage": 0.152191646177482
+      "value": 20823.77,
+      "change": 7.91,
+      "percentage": 0.03799987125201649
     },
     "snp": {
-      "value": 6053.48,
-      "change": 15.97,
-      "percentage": 0.26451301944013345
+      "value": 6042.65,
+      "change": 5.14,
+      "percentage": 0.08513443455994275
     },
-    "turnover": 269697004.5,
-    "shareVolume": 13046258,
+    "turnover": 408031245.4,
+    "shareVolume": 20741975,
     "topGainers": [
       {
-        "symbol": "PARA",
-        "price": 391,
-        "changePercentage": 10.843373493975903
-      },
-      {
-        "symbol": "AFS",
-        "price": 24.4,
-        "changePercentage": 9.90990990990991
-      },
-      {
-        "symbol": "CFLB",
-        "price": 52,
-        "changePercentage": 7.6604554865424435
+        "symbol": "BERU.R0000",
+        "price": 0.5,
+        "changePercentage": 25
       },
       {
         "symbol": "MULL",
-        "price": 5.7,
-        "changePercentage": 7.547169811320755
+        "price": 5.8,
+        "changePercentage": 9.433962264150944
       },
       {
-        "symbol": "LGIL",
-        "price": 6.7,
-        "changePercentage": 6.349206349206349
+        "symbol": "PARA",
+        "price": 386,
+        "changePercentage": 9.425939050318922
+      },
+      {
+        "symbol": "COLO",
+        "price": 33.3,
+        "changePercentage": 9.180327868852459
+      },
+      {
+        "symbol": "AFS",
+        "price": 24.2,
+        "changePercentage": 9.00900900900901
       }
     ]
   },
