@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-22T04:44:44.450Z",
+  "updatedAt": "2026-12-22T05:43:02.075Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20849.57,
-      "change": 33.71,
-      "percentage": 0.16194382552534461
+      "value": 20847.54,
+      "change": 31.68,
+      "percentage": 0.152191646177482
     },
     "snp": {
-      "value": 6052.46,
-      "change": 14.95,
-      "percentage": 0.2476186374846584
+      "value": 6053.48,
+      "change": 15.97,
+      "percentage": 0.26451301944013345
     },
-    "turnover": 126807810.05,
-    "shareVolume": 5773712,
+    "turnover": 269697004.5,
+    "shareVolume": 13046258,
     "topGainers": [
       {
-        "symbol": "LWL.R0000",
-        "price": 0.3,
-        "changePercentage": 50
-      },
-      {
         "symbol": "PARA",
-        "price": 410,
-        "changePercentage": 16.22962437987243
+        "price": 391,
+        "changePercentage": 10.843373493975903
       },
       {
-        "symbol": "SHOT.X0000",
-        "price": 12.8,
-        "changePercentage": 6.666666666666667
+        "symbol": "AFS",
+        "price": 24.4,
+        "changePercentage": 9.90990990990991
+      },
+      {
+        "symbol": "CFLB",
+        "price": 52,
+        "changePercentage": 7.6604554865424435
+      },
+      {
+        "symbol": "MULL",
+        "price": 5.7,
+        "changePercentage": 7.547169811320755
       },
       {
         "symbol": "LGIL",
         "price": 6.7,
         "changePercentage": 6.349206349206349
-      },
-      {
-        "symbol": "SHOT",
-        "price": 15.9,
-        "changePercentage": 6
       }
     ]
   },
