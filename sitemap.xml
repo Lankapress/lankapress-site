@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-22T07:27:13.981Z</lastmod>
+    <lastmod>2026-12-22T07:42:23.433Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/nearly-63-of-sri-lanka-s-2026-a-l-candidates-qualify-for-university-admission.html</loc>
+    <lastmod>2026-12-22T07:41:54.755Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-national-inflation-surges-to-42-month-high-of-9-8-well-above-central-b.html</loc>
