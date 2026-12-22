@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T15:40:59.153Z",
+  "updatedAt": "2026-12-22T15:53:10.857Z",
   "cse": {
     "status": "Market Closed",
     "aspi": {
@@ -43,16 +43,16 @@
     ]
   },
   "fx": {
-    "source": "Market Mid-Rate",
-    "date": "Tue, 22 Dec 2026 00:02:31 +0000",
+    "source": "CBSL Indicative",
+    "date": "2026-12-22",
     "rates": {
-      "USD": 332.99,
-      "EUR": 356.28,
-      "GBP": 425.54,
-      "AUD": 216.03,
-      "CAD": 231.46,
-      "SGD": 255.9,
-      "INR": 3.6
+      "USD": 333.38,
+      "EUR": 356.45,
+      "GBP": 425.39,
+      "AUD": 216.23,
+      "CAD": 231.93,
+      "SGD": 256.14,
+      "INR": 3.61
     }
   }
 }
