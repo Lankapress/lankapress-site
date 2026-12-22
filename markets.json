@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-22T07:51:05.541Z",
+  "updatedAt": "2026-12-22T07:58:36.598Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20814.65,
-      "change": -1.21,
-      "percentage": -0.005812875374834381
+      "value": 20811.94,
+      "change": -3.92,
+      "percentage": -0.018831794602769236
     },
     "snp": {
-      "value": 6040.17,
-      "change": 2.66,
-      "percentage": 0.04405789804074859
+      "value": 6036.95,
+      "change": -0.56,
+      "percentage": -0.00927534695594707
     },
-    "turnover": 710663246.75,
-    "shareVolume": 35488790,
+    "turnover": 728032014.4,
+    "shareVolume": 35877748,
     "topGainers": [
       {
         "symbol": "BERU.R0000",
@@ -31,14 +31,14 @@
         "changePercentage": 12.244897959183673
       },
       {
+        "symbol": "MULL",
+        "price": 5.8,
+        "changePercentage": 9.433962264150944
+      },
+      {
         "symbol": "COLO",
         "price": 33.3,
         "changePercentage": 9.180327868852459
-      },
-      {
-        "symbol": "AFS",
-        "price": 24.2,
-        "changePercentage": 9.00900900900901
       }
     ]
   },
