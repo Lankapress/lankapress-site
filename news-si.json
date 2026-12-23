@@ -1,6 +1,39 @@
 {
-  "updatedAt": "2026-12-23T16:41:00.338Z",
+  "updatedAt": "2026-12-23T17:39:13.873Z",
   "articles": [
+    {
+      "title": "Toyota සහ Nissan චීන මෝටර් රථ නිෂ්පාදකයින් සමඟ අත්වැල් බැඳගනී?",
+      "link": "https://www.newswire.lk/2026/12/23/toyota-and-nissan-joining-hands-to-take-on-chinese-carmakers/",
+      "summary": "ජපාන මෝටර් රථ නිෂ්පාදකයින් වන Toyota Motor සහ Nissan Motor එන්ජින් සහ දෙමුහුන් තාක්‍ෂණය සම්බන්ධ විභව හවුල්කාරිත්වයක් පිළිබඳව සාකච්ඡා කරමින් සිටින බව වාර්තා වේ, දිගටම කියවන්න The post Toyota සහ Nissan අත්වැල් බැඳගනී...",
+      "date": "Wed, 23 Dec 2026 17:17:37 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261223_224701_ChatGPT.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "4f4906d14cef7414"
+    },
+    {
+      "title": "රුපියල් මිලියන 425ක කාසි තොගයක් සැපයීමේ යුරෝ මිලියන 6.4ක කොන්ත්‍රාත්තුව චීන සමාගමකට - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBMTFiVlNOVk43WDhnc21UMnBHMVdZaEFEWElZUk9WTFZnTDdKaDhLVVBBOEJVcnF1WnJiVncxWnlzUndyN1lF?oc=5",
+      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Tue, 22 Dec 2026 09:11:19 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "c0eac14c3ad83338"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවට ඔබ්බෙන් වූ මුහුදේ ඉරාන තෙල් ටැංකි 19ක් තවදුරටත් හිස්ව නැංගුරම්ලා තිබේ - ද මැරිටයිම් එෙක්සිකියුටිව්",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMWJGckNvS3FBaUwzYlVJT3dzMTA1S1dUQkxpbW5wVjNZSXZzVTk4eC1FbTR3TXFLeUI3Z3FIbzIyUDdtb2Rkcl9IT1NyRGdJS3BPM2FhbUxIVjBLRHh2c0lhNzBMMUtKdVhHT1ZVbmRGbklFek12bFRDOHdPaFdsd3Q5RW9tU1NMNG9HUVhKMm5iSzQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
+      "date": "Wed, 23 Dec 2026 17:03:37 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "bb10aadf5bef4759"
+    },
     {
       "title": "ශ්‍රී ලංකා - ඉන්දියා සජීවී විකාශය: විස්සයි20 ක්‍රිකට් තරඟය නරඹන්නේ කෙසේද (2026 දෙසැම්බර් 24) - Fubo",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSHlPN2ZxOWdGb3Q0YzJaRFpUTDItc25oWEpwRnBZaFZTNURIQ2RiNlZEMjhMY25UQkx1b3phb1NKMk1MbWVEQ2RGTW44YU1uTTZtbF85VVpidGEzdk9feldSQUI1TFRVNXBzc2hKOGFlRWJpV1N1ZW84bzZMc2Z3Q2VHejNSZ0U4dlVmTUliV2h5UUVlNVVCZU1PRHdJclBEQ2F3WEdsdkc?oc=5",
@@ -33,6 +66,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "5fec83b6cc5b5b50"
+    },
+    {
+      "title": "ඊශ්‍රායල ප්‍රහාර හේතුවෙන් ගැසාහි මියගිය සංඛ්‍යාව 74,962 දක්වා ඉහළ යයි: සෞඛ්‍ය අමාත්‍යාංශය",
+      "link": "http://island.lk/gazas-death-toll-hits-74962-as-israeli-attacks-continue-health-ministry/",
+      "summary": "ඊශ්‍රායල ප්‍රහාර අඛණ්ඩව ගැසා වෙත එල්ල වීමත් සමඟ, පෙර තුවාල ලබා ප්‍රතිකාර ලබමින් සිටි අයෙකු ද ඇතුළුව පලස්තීනුවන් අවම වශයෙන් ခြදෙනෙකු ගත වූ පැය 24 තුළ ජීවිතක්ෂයට පත්ව ඇති බව එක්ස්ක්ලේව් හි සෞඛ්‍ය අමාත්‍යාංශය වාර්තා කරයි. එහි දෛනික යාවත්කාලීන කිරීම්වලට අනුව, ...",
+      "date": "Wed, 23 Dec 2026 15:50:42 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "0bbbbd808daae2a5"
     },
     {
       "title": "ත්‍රස්තවාදය, මත්ද්‍රව්‍ය ජාවාරම සහ සයිබර් අපරාධ ඒකාබද්ධව මැඩපැවැත්වීමට ශ්‍රී ලංකාව සහ පාකිස්තානය එකඟ වෙයි",
@@ -123,28 +167,6 @@
       "_hash": "148fb23405ebd33d"
     },
     {
-      "title": "ජොහැන්ස්බර්ග් ජයග්‍රහණයෙන් පසු රූට් සහ රොබින්සන් ටෙස්ට් ශ්‍රේණිගත කිරීම්වල පෙරමුණට",
-      "link": "http://island.lk/root-robinson-go-top-of-test-rankings-after-johannesburg-triumph/",
-      "summary": "ජොහැන්ස්බර්ග්ීී හිදී එංගලන්ත නායක ජෝ රූට් වාර්තා කළ ශතකය සමඟින්, ඔහු තම ක්‍රීඩක සමාජික ह्याරි බෲක් අභිබවා ICC පිරිමි ටෙස්ට් පිතිකරණ ශ්‍රේණිගත කිරීම්වල පළමු ස්ථානයට පත්වූ අතර, වේග පන්දු යන්ත්‍ර ඔලී රොබින්සන් පන්දු යැවීමේ ශ්‍රේණිගත කිරීම්වල පෙරමුණ ...",
-      "date": "Wed, 23 Dec 2026 14:53:48 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "cbdcbdd4d2ad23c2"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ අතරමං වූ ඔඩිෂා කම්කරුවෝ 14 දෙනෙක් යළි පැමිණීමට රජයේ සහය ඉල්ලති - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNZW5XSXV1c21URnZzTXdBVUpSTzE4QTZkZVhlYW96S1ZfRHZUX3J3VGNXTjVmajRJT1Jsbkk5YnMtQ1pRNloxOHZyUlpqUi1pZTVaZXk4dzg4SjdfMFZlRGZUXzQxeGdkencyQlBNdXRhWk94cU5KUzFQdDdWMnVaZmtJOUhmTks0THNVcjN5c0c0d0s2aDVvc1lHeU9Cdi1OX0ZXeG5aOG0zN3Q0SmpjY1Y4VEhWVzRFR3d0dmFQaVBsOUVkN0RCQnRIeEJXd1RibEdCVFJPckFTYnPSAeABQVVfeXFMT2ZiTUNFY0xCRDc1bWI3R05yWUx4dFBBRDhrYnRITzlvUWdUeU5lbkdmTldPRjJhQVVVSE11cmxTWkdzM20xSHNpcWNDWXlLWWxyMnFhRG0wWVRoTVhHZ0hudTRvbTM1TE83VTd3Z0FQeHVNWDFFbjRUMXR3d3hrTEdtUUgtdHhwSnNJamw1WG9XZTFxRlVoVDRNOTA1T0oyTGpPWUlqOUVnazdXT2NfMlBBTkpmS0pibUF2Y2kxR2xqWG1hTlpnVjczeDIxcUNMQWIxS2JIemFXalVvbXRwbDQ?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවකි.",
-      "date": "Wed, 23 Dec 2026 14:45:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "db4198537dcba584"
-    },
-    {
       "title": "කෑගල්ලේදී දිට්වාවෙන් පීඩාවට පත් පවුල් 159 කට ඔප්පු ප්‍රදානය කරමින් අගමැති නිවාස ව්‍යාපෘතිය දියත් කරයි",
       "link": "https://www.newswire.lk/2026/12/23/pm-launches-housing-project-as-159-ditwah-hit-families-get-deeds-in-kegalle/",
       "summary": "අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය මහත්මිය විසින් කෑගල්ල පින්නවල දිරිය උයන නිවාස ව්‍යාපෘතිය අද (දෙසැ. 23) දියත් කර ඉඩම් ප්‍රදානය Continue Reading The post අගමැති දිට්වා 159 ක් ලෙස නිවාස ව්‍යාපෘතිය දියත් කරයි...",
@@ -167,28 +189,6 @@
       "_hash": "283adfabe9351ba1"
     },
     {
-      "title": "ලොෆ් ගෑස් සැපයුම 2027 ජනවාරි අග දක්වා තහවුරු කර ඇතැයි පවසයි",
-      "link": "https://www.newswire.lk/2026/12/23/laugfs-gas-says-supplies-secured-until-end-of-january-2027/",
-      "summary": "අපේක්ෂිත ඉල්ලුම සපුරාලීම සඳහා ප්‍රමාණවත් තරම් එල්.පී. ගෑස් තොග තහවුරු කර ඇති බව ලොෆ් ගෑස් පී.එල්.සී. (Laugfs Gas PLC) මහජනතාවට සහතික කරයි. Continue Reading The post Laugfs Gas says supplies secured until end of January 2027 appe...",
-      "date": "Wed, 23 Dec 2026 13:59:23 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/02/Laugfs-gas-cylingers.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "94db4edb4a57b511"
-    },
-    {
-      "title": "කොළොන්නාව ජාල බැටරි ව්‍යාපෘතියේ රුපියල් මිලියන 24ක කොන්ත්‍රාත්තුව හේලීස් ෆෙන්ටන්ස් ප්‍රමුඛ එකමුතුවකට",
-      "link": "https://economynext.com/sri-lanka-awards-24mn-kolonnawa-grid-battery-contract-to-hayleys-fentons-led-consortium-293590/",
-      "summary": "ECONOMYNEXT - කොළොන්නාව ජාල උපපොළේ මෙගාවොට් 100/මෙගාවොට් පැය 100ක බැටරි බලශක්ති ගබඩා පද්ධතියක් ඉදි කිරීමේ කොන්ත්‍රාත්තුව හේලීස් ෆෙන්ටන්ස් හවුල් ව්‍යාපාරයට ප්‍රදානය කිරීමට ශ්‍රී ලංකා අමාත්‍ය මණ්ඩලය අනුමැතිය ලබා දී ඇත...",
-      "date": "Wed, 23 Dec 2026 11:02:46 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "604961461699531e"
-    },
-    {
       "title": "ප්‍රංශයේ සිට මාලදිවයින හරහා ශ්‍රී ලංකාවට ගුවන් ගමන් ආරම්භ කළ ප්‍රංශී බී (French Bee) - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1phckZYb3UtUDBEOUlLdkNLbk9GZXl3bmRBRlVLMTluNWYybTJSMjVxNTJBXzhWY2wyWTdzR2FabXgtVE8xUW9fSHZUVWlOTGotVkg3WGk3Y2lwb3ZDTXBicXRuaXNuM2xmTFhtWWJZUGdaSEpkVnRUWkhheFZ3dVhRQno3cjFGQURTSU5GSTlXNUk4N1pUZXMydHoza20zcnpCOFBIZw?oc=5",
       "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
@@ -200,48 +200,15 @@
       "_hash": "ffbeb34a7ddb54e1"
     },
     {
-      "title": "ශ්‍රී ලංකාව මඟපෙන්වන්නන් පුහුණු කිරීම පුළුල් කරයි; රියැදුරන් සහ මැණික් අලෙවිය නියාමනය කිරීමට පියවර",
-      "link": "https://economynext.com/sri-lanka-expands-guide-training-moves-to-regulate-drivers-gem-sales-293557/",
-      "summary": "ECONOMYNEXT – සංචාරකයන්ගේ විශ්වාසය ආරක්ෂා කිරීම සහ...",
-      "date": "Tue, 22 Dec 2026 10:42:30 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "0c48f3fc3b46f7ec"
-    },
-    {
-      "title": "නිවාඩු දිනට පෙර ශ්‍රී ලංකා කොටස් තුනී වෙළඳාමකින් ස්ථායීව අවසන් වේ",
-      "link": "https://economynext.com/sri-lanka-stocks-close-steady-in-thin-trade-ahead-of-holidays-293571/",
-      "summary": "ECONOMYNEXT - ශ්‍රී ලංකාවේ කොළඹ කොටස් වෙළෙඳපොළ අඟහරුවාදා සමතලාව වසා දැමූ බව CSE දත්ත පෙන්වා දෙයි, මිණුම් ලකුණ සියලු කොටස් මිල දර්ශකය කිසිසේත්ම වෙනස් නොවේ. ASPI ඒකක 0.02 ක් හෝ 5.16 කින් පහළ ගොස් 20,810.7 හි අවසන් විය.",
-      "date": "Tue, 22 Dec 2026 10:26:42 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "261a7af22e5c259c"
-    },
-    {
-      "title": "රුපියල් මිලියන 425ක කාසි තොගයක් සැපයීමේ යුරෝ මිලියන 6.4ක කොන්ත්‍රාත්තුව චීන සමාගමකට - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBMTFiVlNOVk43WDhnc21UMnBHMVdZaEFEWElZUk9WTFZnTDdKaDhLVVBBOEJVcnF1WnJiVncxWnlzUndyN1lF?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 09:11:19 GMT",
+      "title": "ශ්‍රී ලංකාවට ගිනිකොන දෙසින් අඩු පීඩන කලාපය තවදුරටත් තීව්‍ර විය හැක; ධීවරයින්ට අනතුරු ඇඟවීම ඉවත් කර ගනී - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNERwalUySm9lTk5iUnRad2hmZ0U2MU5xSVM4cFhMUXBDTTR0SVBuS0d2RC13R0FIZ2VnSEpZTGNzTmh6NWFj?oc=5",
+      "summary": "නවතම වාර්තාව අද දෙරණ.",
+      "date": "Tue, 22 Dec 2026 06:25:20 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
-      "_hash": "c0eac14c3ad83338"
-    },
-    {
-      "title": "2026 උසස් පෙළ විභාග අපේක්ෂකයින්ගෙන් gần 63%ක් විශ්වවිද්‍යාල ප්‍රවේශය සඳහා සුදුසුකම් ලබති - විභාග ප්‍රධානී - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVAxWllPRUlwUU5lV0JtaHNEaVBRTk9fdkI0MkxVZGNLZkNMMTc0Tmt6Ymd4eG9leG5ZQUV2WVZzVkcteF9V?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 03:48:48 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "e9aa522374b99b69"
+      "_hash": "2914f11bf0c7014e"
     },
     {
       "title": "ශ්‍රී ලංකාවේ ජාතික උද්ධමනය 9.8% දක්වා ඉහළට; මහ බැංකු ස්වාධීනත්වය පිළිබඳ ගැටලු මතු වෙයි - monetabrief.com",
@@ -264,28 +231,6 @@
       "sourceLabel": "MonetaBrief",
       "category": "sri-lanka",
       "_hash": "5e872d9908e017ea"
-    },
-    {
-      "title": "නිවාඩු දිනට පෙර තුනී වෙළඳාමකින් ශ්‍රී ලංකා කොටස් 0.08% කින් වසා දමයි",
-      "link": "https://economynext.com/sri-lanka-stocks-close-down-0-08-in-thin-trade-ahead-of-holidays-293525/",
-      "summary": "ECONOMYNEXT - ශ්‍රී ලංකාවේ කොළඹ කොටස් වෙළෙඳපොළ සඳුදා පහළට වැසී ගිය අතර, Offcail දත්ත පෙන්නුම් කළේ, සියලු කොටස් මිල දර්ශකය සියයට 0.08 කින් පහළ යාමත් සමඟ ය. ASPI ඒකක 16.08 කින් පහළ ගොස් 20,815.86 ක් ලෙස අවසන් විය.",
-      "date": "Mon, 21 Dec 2026 11:28:14 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "93b5db366dda4fa5"
-    },
-    {
-      "title": "යෝජිත රාජ්‍ය-පෞද්ගලික හවුල්කාරී (PPP) පනත් කෙටුම්පතට එරෙහිව TISL ශ්‍රේෂ්ඨාධිකරණයට නඩු පවරයි",
-      "link": "https://economynext.com/tisl-challenges-proposed-sri-lankas-ppp-bill-in-supreme-court-293501/",
-      "summary": "ECONOMYNEXT - දූෂණ විරෝධී මුරපොළක් වන ට්‍රාන්ස්පේරන්සි ඉන්ටර්නැෂනල් ශ්‍රී ලංකා (TISL) ආයතනය, යෝජිත රාජ්‍ය-පෞද්ගලික හවුල්කාරී (PPP) පනත් කෙටුම්පතේ ඇතැම් වගුරුවලට අභියෝග කරමින් ශ්‍රේෂ්ඨාධිකරණය හමුවේ පෙтиමක් ගොනු කර ඇති බව අනතුරු අඟවයි...",
-      "date": "Mon, 21 Dec 2026 10:13:46 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "f66326932d37ca14"
     },
     {
       "title": "ශ්‍රී ලංකාවේ ණය සහ තැන්පතු අනුපාතික ඔක්තෝබර් දක්වා වෙනස් වූ ආකාරය: විශ්ලේෂණයක් - monetabrief.com",
@@ -398,15 +343,103 @@
       "_hash": "6deeb21b27a5dbbd"
     },
     {
-      "title": "ධනවත් එක්සත් ජනපද ක්‍රියාකාරිකයාගේ නීතිඥයින් අයර්ලන්ත අධිකරණයෙන් ඉල්ලා සිටින්නේ ඩබ්ලින් නිවස වැටලීම නීති විරෝධී ලෙස තීන්දු කරන ලෙසයි",
-      "link": "https://www.theguardian.com/world/2026/dec/23/james-fergie-chambers-dublin-raid-extradition",
-      "summary": "පිටුවහල් කිරීමට එරෙහිව සටන් කරන පලස්තීන හේතූන් සඳහා පරිත්‍යාගශීලියෙකු වන ජේම්ස් ‘ෆර්ගී’ චේම්බර්ස්, මහාධිකරණයට පෙත්සමක් ඉදිරිපත් කරයි ජේම්ස් “ෆර්ගී” චේම්බර්ස් හි නීතිඥයින් අයර්ලන්ත මහාධිකරණයට පෙත්සමක් ඉදිරිපත් කර ඇත්තේ පසුගිය මාසයේ රායි...",
-      "date": "Wed, 23 Dec 2026 16:23:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/4a5946271078ee87786e4a910228a6f380431cd4/467_0_4681_3744/master/4681.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2af136be2c332b1162ff35f527c8735b",
+      "title": "නත්තල් සටන් විරාමයට පෙර රුසියානු ප්‍රහාරවලින් යුක්රේනයේ අවම වශයෙන් 19 දෙනෙකු මිය යයි",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "summary": "මොස්කව් සහ කියෙව් අතර නිවාඩු කාලය සඳහා වන තෙකඩ සටන් විරාමවල පළමුවැන්න ආරම්භ වීමට නියමිතව තිබූ පැය කිහිපයකට පෙර මිසයිල සහ ඩ්‍රෝන ප්‍රහාර දියත් කෙරේ. බදාදා අලුයම සහ දහවල් වන තෙක් රුසියාව යුක්රේනයට මිසයිල සහ ඩ්‍රෝන මඟින් දැඩි ලෙස ප්‍රහාර එල්ල කළේය...",
+      "date": "Wed, 23 Dec 2026 17:21:09 GMT",
+      "image": "https://i.guim.co.uk/img/media/a5454e1454edc999a649fc924a202407d8377c9c/30_0_2472_1979/master/2472.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5100db653e2727927c4015e8e430cd46",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "67853231544dee76"
+      "_hash": "c74184d963114dab"
+    },
+    {
+      "title": "මෙම වසරේ ආණ්ඩු ක්‍රම සභා රැස්වීම්වලින් 10% කටත් වඩා අඩු වාර ගණනකට සාමාජිකයන් 80කට වැඩි පිරිසක් සහභාගී වී ඇති අතර, අට දෙනෙක් කිසිදු වාරයකට සහභාගී වී නැත",
+      "link": "https://www.theguardian.com/politics/2026/dec/23/house-of-lords-peers-sittings-attendance-burnham-elected-senate",
+      "summary": "සමහර සාමාජිකයන් අඩු වශයෙන් සහභාගී වීම, ඉහළ මන්ත්‍රී මණ්ඩලය තෝරාගත් සෙනෙට් මණ්ඩලයක් මගින් ප්‍රතිස්ථාපනය කිරීමට ඇන්ඩි බර්නම් (Andy Burnham) ගෙන යන සැලසුම්වලට රුකුලක් විය හැකිය. ආණ්ඩු ක්‍රම සභාවේ සාමාජිකයන් 80කට අධික සංඛ්‍යාවක් ...",
+      "date": "Wed, 23 Dec 2026 17:19:59 GMT",
+      "image": "https://i.guim.co.uk/img/media/6957ccfd982f66187100c9af35ab70bf68a71e3f/75_0_5216_4175/master/5216.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5f18552798d9cde28c4862a92f36849a",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "27a2ad4ed7bc10e9"
+    },
+    {
+      "title": "AI චිප්ස් මත ඇමරිකානු සම්බාධකවලට ප්‍රතිචාර ලෙස චීනය දුර්ලභ පස් (rare earth) අපනයන තහනමක් ගැන සලකා බලමින් සිටින බව වාර්තා වේ",
+      "link": "https://www.theguardian.com/world/2026/dec/23/china-rare-earth-exports-us-curbs-ai-chips",
+      "summary": "වොෂින්ටන් හි තාක්ෂණික සීමා කිරීම් හමුවේ තීරණාත්මක ඛනිජ සම්පත් මත තමන්ට ඇති ආධිපත්‍යය ආයුධයක් ලෙස භාවිතා කිරීමට බීජිං රජය කැමැත්තෙන් සිටින බව පෙන්වා දී ඇත. ඇමරිකානු තහන්දු හමුවේ චීනය විසින් නව දුර්ලභ පස් අපනයන සීමා කිරීම් පැනවීම සම්බන්ධයෙන් සලකා බලමින් සිටින බව වාර්තා වන අතර...",
+      "date": "Wed, 23 Dec 2026 17:14:53 GMT",
+      "image": "https://i.guim.co.uk/img/media/0e7915edfb633884bc7797b6b67eca895fe755c3/0_9_4821_3856/master/4821.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ab7cfd6030a667519f6b7d4907ab7f3b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "ae2c098ed99c5dc3"
+    },
+    {
+      "title": "වසර හතරකට වැඩි කාලයක් අතුරුදහන් වූ එක්සත් ජනපද කොන්ත්‍රාත්කරු තලෙයිබාන් විසින් ලබා දුන් DNA අනුව මිය ගොස් ඇත",
+      "link": "https://www.theguardian.com/world/2026/dec/23/missing-contractor-dead-taliban",
+      "summary": "මහමුද් හබීබි 2022 දී රඳවාගෙන සිටි නමුත් තලේබාන් සංවිධානය ඔහුව වහල්භාවයේ තබාගෙන සිටින බව පිළිගැනීම ප්‍රතික්ෂේප කර තිබුණේ වසර හතරකට වැඩි කාලයක් අතුරුදහන්ව සිටි ඇෆ්ගනිස්ථාන ඇමෙරිකානු කොන්ත්‍රාත්කරුවෙකු මියගොස් ඇති බව එක්සත් ජනපද රජය පවසයි.",
+      "date": "Wed, 23 Dec 2026 17:07:29 GMT",
+      "image": "https://i.guim.co.uk/img/media/9df8ef93b66341d4c42ba2505c276f57964db648/959_0_4801_3840/master/4801.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=2b5c0842913113d1aa564c0d6c90ccd2",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "1278f620d90110a2"
+    },
+    {
+      "title": "නැටෝ සංවිධානය තවදුරටත් අරමුණට ගැළපේද? වෙනස් වන තර්ජන හමුවේ හමුදා ප්‍රධානියා දැක්වූ අදහස්",
+      "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/23/is-nato-still-fit-for-purpose-military-chief-on-a-changing-threat?traffic_source=rss",
+      "summary": "ඇමරිකා එක්සත් ජනපදය සිය කැපවීම් අවම කරමින් සිටින පසුබිමක, හිඩැස් පුරවා ගැනීමට සංවිධානය ආයෝජනය කරමින් සිටින බව නැටෝ සංවිධානයේ හමුදා ප්‍රධානියා පවසයි.",
+      "date": "Wed, 23 Dec 2026 17:00:00 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "bbf218613e2eea3d"
+    },
+    {
+      "title": "හිස්බොලා ආධාරකරුවන්ගෙන් බේרותි ගුවන්තොටුපළ මාර්ග අවහිර කෙරේ",
+      "link": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+      "summary": "හිස්බොලා සංවිධානය නිරුද්ධ කිරීමට එරෙහි විරෝධතා තීව්‍ර වීමත් සමඟ, බේרותි නගරයේ විරෝධතාකරුවන් මාර්ග අවහිර කරමින් නගරයේ ගුවන්තොටුපළට පිවිසෙන මාර්ගයට බාධා පමුණුවා තිබේ.",
+      "date": "Wed, 23 Dec 2026 16:56:28 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3344/live/25e24000-febb-11f1-b629-6b90790b66f4.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "8f8763b06e32e76e"
+    },
+    {
+      "title": "රුසියාව සමඟ ඇති නැගෙනහිර දේශසීමාව ඉක්මවා යාමෙන් පසු නියමුවන් රහිත වස්තුවක් බිම හෙළූ බව ෆින්ලන්තය පවසයි",
+      "link": "https://www.bbc.co.uk/news/articles/cw200m0pekdro?at_medium=RSS&at_campaign=rss",
+      "summary": "මෙම වස්තුව නියමුවන් රහිත ගුවන් යානයක් හෝ මිසයිලයක් වන්නට ඇති බව බලධාරීන් පැවසුවද, එය රුසියාව දෙසින් එල්ල වූවක්ද යන්න පිළිබඳව ප්‍රකාශ කිරීමෙන් වැළකී සිටියහ.",
+      "date": "Wed, 23 Dec 2026 16:54:36 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4382/live/facc99a0-fee3-11f1-9f6b-0f12987c0a22.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "bf5ef236547981a2"
+    },
+    {
+      "title": "ලෙබනනයේ ජනතාව විරෝධතා සහ මාර්ග අවහිර කිරීම්වලට හැඩගැසෙති",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/people-in-lebanon-adapt-to-protests-and-road-closures?traffic_source=rss",
+      "summary": "හිස්බੁੱලාහ් ගැති විරෝධතා සිව්වන සතියටත් ක්‍රියාත්මක වීමත් සමඟ ලෙබනන් ජනතාව මාර්ග අවහිර කිරීම් හේතුවෙන් පීඩාවට පත්ව සිටිති.",
+      "date": "Wed, 23 Dec 2026 16:38:11 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "0b1237679b9e5adb"
+    },
+    {
+      "title": "ඊශ්‍රායලය 'මහා ජෙරුසලම' තල්ලු කරන විට පදිංචිකරුවන්ගේ වැටලීම් සහ කඩා බිඳ දැමීම් වැඩි වේ",
+      "link": "https://www.aljazeera.com/news/2026/12/23/settler-raids-and-demolitions-mount-as-israel-pushes-greater-jerusalem?traffic_source=rss",
+      "summary": "වෙස්මුහුණු පදිංචිකරුවන්ගේ ප්‍රහාර, නිවාස කඩා දැමීම් සහ 'මහා ජෙරුසලම' ජනාවාස සැලසුම් බටහිර ඉවුරේ පලස්තීනුවන් මිරිකයි.",
+      "date": "Wed, 23 Dec 2026 16:34:23 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "b37628ab9c4a46c4"
     },
     {
       "title": "ගaza අර්බුදය හේතුවෙන් ස්පාඤ්ඤය අඛණ්ඩව දෙවන වරටත් යුරෝවිෂන් තරගයෙන් ඉවතට",
@@ -420,39 +453,6 @@
       "_hash": "a28acee9bfb87d1b"
     },
     {
-      "title": "ලෝක මධ්‍යම මුළුතැන්ගෙයි සූපවේදියෙකු වන හොසේ ඇන්ඩ්‍රෙස් ගාසා තීරයේ ආනයන සීමාවන් ලිහිල් කරන ලෙස ඊශ්‍රායලයට බලපෑම් කරයි",
-      "link": "https://www.theguardian.com/world/2026/dec/23/jose-andres-israel-gaza",
-      "summary": "ඇන්ඩ්‍රෙස් පවසන්නේ නව ඊශ්‍රායල රජය තවමත් සීමාවන් ලිහිල් කර නොමැති අතර එය මංමුලා සහගත ජීවිතයක් වඩාත් දුෂ්කර කරවන බවයි, ලෝක මධ්‍යම මුළුතැන්ගෙයෙහි ලක්ෂ සංඛ්‍යාත ආහාර වේලක් සපයන සූපවේදියෙකු වන හොසේ ඇන්ඩ්‍රෙස් ...",
-      "date": "Wed, 23 Dec 2026 16:12:28 GMT",
-      "image": "https://i.guim.co.uk/img/media/cc1513c08ef3bcfafa90cb38ba82d0c7e6ef0e7e/333_0_3334_2667/master/3334.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=159755883dcde32d955009d4222be244",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "5d9b27ac41d90f42"
-    },
-    {
-      "title": "නිදහස් වන අපරාධකරුවන්ට ඉලෙක්ට්‍රොනික ලේබල් පැළඳවීම සඳහා එංගලන්තයේ සහ වේල්සයේ බන්ධනාගාර නිලධාරීන් පුහුණු කළ යුතු යැයි මුරකාර සංවිධානයක් පවසයි",
-      "link": "https://www.theguardian.com/society/2026/dec/23/train-prison-officers-tag-offenders-on-release-watchdog-advises",
-      "summary": "වික්ටම්ස් සංවිධානය ප්‍රමාදයන් සහ දෝෂයන් සම්බන්ධයෙන් පැමිණිලි කිරීමෙන් පසු මහජනතාවට සහනයක් අවශ්‍ය බව පරිවාස ප්‍රධානියා පවසයි. නිදහස් කිරීමට පෙර අපරාධකරුවන්ට ඉලෙක්ට්‍රොනික ලේබල් සක්‍රීය කිරීමට සහ පැළඳවීමට බන්ධනාගාර නිලධාරීන් පුහුණු කළ යුතුය...",
-      "date": "Wed, 23 Dec 2026 16:06:33 GMT",
-      "image": "https://i.guim.co.uk/img/media/3b3663adb66085df6b1a79e455b39ec4798879e2/309_0_5623_4501/master/5623.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98fb303ce3912805a3846d854f48017d",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "cc9bb7f9da345539"
-    },
-    {
-      "title": "හිම පිරුණු දේවස්ථාන භූමියක්, කහ පැහැති කලිසම් සහ සම්පූර්ණයෙන්ම සුදු ජාතික නළුවන් පිරිසක් - මෙය 'Reform UK' පක්ෂයේ නත්තල් දැන්වීම හැර වෙන කුමක් වන්නද?",
-      "link": "https://www.theguardian.com/politics/2026/dec/23/reform-uk-christmas-advert",
-      "summary": "මෙම පක්ෂයේ 'අව්‍යාජ ලෙසම ක්‍රිස්තියානි' නත්තල් දැන්වීම මඟින් ආගන්තුකයන් පිළිගන්නා ලෙස ප්‍රේක්ෂකයන්ට ආරාධනා කරයි. අපට මතු වීමට ප්‍රශ්න කිහිපයක් තිබේ... 'Reform UK' හි ක්‍රිප්ටෝ මිලියන ගෙගුණ වූයේ කොතැනට දැයි ඔබ කල්පනා කරන්නේ නම්, තවදුරටත් සෙවීම අවශ්‍ය නොවේ. කම්කරු...",
-      "date": "Wed, 23 Dec 2026 16:04:24 GMT",
-      "image": "https://i.guim.co.uk/img/media/70de0a4d097b54563e2ad65b680920380f9fa142/796_380_1793_1434/master/1793.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b58848a78244a28cea5e959e3565be49",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "48bee261d55f6b8c"
-    },
-    {
       "title": "වයස අවුරුදු 96 කදී අභාවප්‍රාප්ත වූ ක්ලින්ට් ඊස්ට්වුඩ් වෙනුවෙන් හොලිවුඩය ප්‍රණාමය පුද කරයි",
       "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
       "summary": "ප්‍රසිද්ධ නළුව සහ අධ්‍යක්ෂවරයා වෙනුවෙන් ගෞරවය පුද කළ තරු අතරට ආර්නෝල්ඩ් ෂෙනෙගර් ද එක්වෙයි.",
@@ -462,61 +462,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "dd4ca0108833de11"
-    },
-    {
-      "title": "නව රෝගියෙකු නොමැතිව දින 42 කට පසු කෙන්යාව නිල වශයෙන් ඉබෝලා-නිදහස්: සෞඛ්‍ය අමාත්‍යාංශය",
-      "link": "https://www.aljazeera.com/news/2026/12/23/kenya-officially-ebola-free-after-42-days-with-no-new-case-health-ministry?traffic_source=rss",
-      "summary": "ඩීආර්සී වෙතින් කෙන්යාවට පැමිණි සංචාරකයෙකුට සම්බන්ධ වූ රට ඔක්තෝබර් මාසයේදී එහි පළමු නඩුව වාර්තා කළේය.",
-      "date": "Wed, 23 Dec 2026 15:52:23 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "eaebf1bece429bd8"
-    },
-    {
-      "title": "පුළුල් යුද්ධයක් සඳහා සහ ආර්ථික ස්ථාවරත්වය ගොඩනැඟීම සඳහා ඉරානයේ උපායමාර්ගය",
-      "link": "https://www.aljazeera.com/opinions/2026/12/23/irans-strategy-for-a-wider-war-and-building-economic-resilience?traffic_source=rss",
-      "summary": "ඇමරිකානු සම්බාධකවලට මුහුණ දීම සඳහා ආර්ථිකය ප්‍රතිව්‍යුහගත කරන අතරම, ටෙහෙරන් රජය තම හමුදාමය නිصرයනයේ විෂය පථය පුළුල් කරමින් සිටී.",
-      "date": "Wed, 23 Dec 2026 15:43:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "45e9f8ec13d2f745"
-    },
-    {
-      "title": "ප්‍රිමියර් ලීග් තරඟය අතරතුර චෙල්සිගේ කෝල් පාමර් නිවස සොරකම් කර ඇත",
-      "link": "https://www.aljazeera.com/sports/2026/12/23/chelseas-cole-palmer-has-london-home-burgled-during-premier-league-game?traffic_source=rss",
-      "summary": "ප්‍රිමියර් ලීග් තරඟාවලියේ Aston Villa සමග තරඟයක් ක්‍රීඩා කරමින් සිටියදී ලන්ඩනයේ තදාසන්නයේ පිහිටි එංගලන්ත ඉදිරිපෙළ ක්‍රීඩකයාගේ නිවස සොරකම් කර ඇත.",
-      "date": "Wed, 23 Dec 2026 15:35:54 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ce72467dc9062e0d"
-    },
-    {
-      "title": "ඉරානයේ ඉදිරි හමුදා ක්‍රියාමාර්ග සඳහා ක්ෂණික සැලැස්මක් නොමැති බව අයිසන්කොට් රැස්වීමෙන් පසු ට්‍රම්ප් පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "නව ඊශ්‍රායල අග්‍රාමාත්‍යවරයා අමෙරිකානු ජනාධිපතිවරයා සමඟ කළ පළමු හමුවේදී ට්‍රම්ප් හඳුන්වා දුන්නේ “ඊශ්‍රායලයේ හොඳම මිතුරා” ලෙසයි.",
-      "date": "Wed, 23 Dec 2026 15:26:37 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bb3/live/841edd70-fe9a-11f1-b462-6bbda1ac84cb.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "dd58e58ac5a5e569"
-    },
-    {
-      "title": "නත්තල් යුධ විරාමයට පෙර යුක්‍රේනියානුවන් කියෙව්හි υπόවෛළ මාර්ග දුම්රිය ස්ථානයක රැකවරණ ලබයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/ukrainians-shelter-in-kyivs-metro-station-before-christmas-ceasefire?traffic_source=rss",
-      "summary": "බදාදා දින ගුවන් ප්‍රහාර අනතුරු ඇඟවීමක් අතරතුර යුක්‍රේනියානුවන් කියෙව් υπόවෛළ මාර්ග දුම්රිය ස්ථානයක රැකවරණ ලබන අයුරු දැක්වෙන දර්ශන",
-      "date": "Wed, 23 Dec 2026 15:03:08 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "273c1fa6e7abea82"
     }
   ]
 }
