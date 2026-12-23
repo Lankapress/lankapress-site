@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-23T07:58:20.440Z",
+  "updatedAt": "2026-12-23T08:26:52.227Z",
   "articles": [
+    {
+      "title": "නත්තල් දිනයේදී පොලිස්පතිගේ මහජන සහන දිනය නොපැවැත්වේ",
+      "link": "https://www.newswire.lk/2026/12/23/igps-public-relief-day-will-not-be-held-on-christmas-day/",
+      "summary": "නිව්වයර් ඒඩිටෝරියල් - පොලිස් මූලස්ථානය නිවේදනය කර ඇත්තේ පොලිස්පතිවරයාගේ මහජන සහන දිනය මෙවර නත්තල් දිනයේදී නොපැවැත්වෙන බවයි...",
+      "date": "Wed, 23 Dec 2026 08:25:28 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IGP-public-relief.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "123dc0a65d39eac1"
+    },
+    {
+      "title": "2026 උසස් පෙළ විභාග සහතිකපත් මාර්ගගත ක්‍රමවේදය යටතේ පමණක් නිකුත් කෙරේ",
+      "link": "https://www.newswire.lk/2026/12/23/2026-a-l-exam-certificates-to-be-issued-exclusively-through-online-system/",
+      "summary": "නිව්වයර් සංස්කාරක මණ්ඩලය විසිනි - 2026 වසරේ අපොස උසස් පෙළ විභාගයට අදාළ සහතිකපත් මාර්ගගත (online) ක්‍රමවේදය යටතේ පමණක් නිකුත් කිරීමට විභාග දෙපාර්තමේන්තුව තීරණය කර ඇත... තවදුරටත් කියවන්න",
+      "date": "Wed, 23 Dec 2026 08:13:05 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2021/04/AL-exam.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "bcfd9d9cea8e823d"
+    },
+    {
+      "title": "'තම මව්බිමේදීම සරණාගත්වැसීන්' - චුండిක්කුලම් භූමියට ඇතුළුවීම තහනම් කර ඇති දෙමළ ජනතාව හමුවීමට පොන්නම්බලම් යයි - දෙමළ ගාඩියන්",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzFUaVJnVGRIeDc5aE9aVWFOemVSNEdDaUw3UC0wb2hmb0dXN2oyci1hZjhOeTVkWnktWlVIM09URW5yc3RFUWJmeG9ncWJkVER6X3d1a1hoeDJxcy1pUkZxYlNKU1EtUy1vTXpIYnZBdVZlOEZqdW5haTZaOGItQzdMd25fV3hTTmZ0eWZfdEFPMXZBd20xY3FLazFUZHpoTzI2cklVT3RtNm11Z2NXSEJ0WGZ0TFJzUU1EcDhWVnZyZw?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Wed, 23 Dec 2026 08:11:30 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "7a2ca63883e21e0e"
+    },
+    {
+      "title": "ලැබුදූව උසස් තාක්ෂණ ආයතනයේ ගැටුමකින් සිසුන් 7 දෙනෙක් රෝහල්ගත කෙරේ",
+      "link": "https://www.newswire.lk/2026/12/23/7-students-hospitalized-following-clash-at-labuduwa-advanced-technological-institute/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි ලැබුදූව උසස් තාක්ෂණ ආයතනයේ සිසුන් කණ්ඩායම් දෙකක් අතර ඇති වූ ගැටුමක් හේතුවෙන් සිසුන් හත් දෙනෙකු රෝහල්ගත කර තිබේ. තවදුරටත් කියවන්න The post 7 students hospitalized following clash at Labu...",
+      "date": "Wed, 23 Dec 2026 08:03:37 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/clash-assault.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "90a7216861d42a68"
+    },
     {
       "title": "අක්සර් සහ అభిషేක් ඉන්දියාවට ශ්‍රී ලංකාවට එරෙහිව කඩුලු පහක ජයක් ගෙන යති - Howl.link",
       "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBKbUd4WXJ5dVlIYWo0SmJMdFpZU19iYkNlU3JjUFczUlV4S1l3cnpGQTdVRFB0RDJfSXY4?oc=5",
@@ -11,17 +55,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "4eb932c70a06092a"
-    },
-    {
-      "title": "ඉන්දියාව වෙනුවෙන් මංගල තරගයට එක්වෙමින් වෛභව් සූර්යවංශී වසර 15ක් පැරණි වාර්තාවක් බිඳ දමයි - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNazQ3UXp1bFVJRUdsVVRiME8xZ0d2WjVGM1oyVjdQS1BFZnZsaTItSEhoRnpXZ01RaDRBSmZQTU9IMFpJdldmRnk1ZG5RYnJZS1RrMl8wZVZoVDBNUXBtUS1ONVUzS210dEN3dUh0bkNiTjBVYjNaV29kQTJwN3lCY2VmT2ZPSUxjTWVteno2LVNiRW12cUM1U2dRZWtZeTNsOEdzVjd5c09CVnV0R3BkOE1SQk5jYVByN2ZmX1hYaFdlelhDSUVLSllacTVocVJxMDBzdzZROGZmcjBPWnNqQWdoT1hvM3g1SGc?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද මෑතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 23:13:57 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "7453b01af9cd0b1c"
     },
     {
       "title": "ඉන්දියාව තරඟාවලිය මුද්‍රා තැබීමට බලාපොරොත්තු වේ, නමුත් ශ්‍රී ලංකාව අනිවාර්යයෙන්ම ජයග්‍රහණය කළ යුතු අභියෝගයකට මුහුණ දෙන බැවින් පන්දු යැවීමේ ගැටළු කල් යයි - DT Next",
@@ -68,48 +101,15 @@
       "_hash": "15e6bc897a8412bd"
     },
     {
-      "title": "উසස් පෙළ චීන නියෝජිත පිරිසක් ශ්‍රී ලංකාවට පැමිණීමට නියමිතයි: ජවිපෙ මහලේකම්",
-      "link": "https://www.newswire.lk/2026/12/23/high-level-chinese-delegation-to-visit-sri-lanka-jvp-general-secretary/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි උසස් පෙළ චීන නියෝජිත පිරිසක් ශ්‍රී ලංකාවට පැමිණීමට අපේක්ෂා කරන බව චීන තානාපති ක්වි වෙයිහොං මහතා ජවිපෙ වෙත දන්වා ඇත. තවදුරටත් කියවන්න The post High-level Chinese delegation to visit Sri Lan...",
-      "date": "Wed, 23 Dec 2026 07:01:53 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/JVP-China.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "4849206586900050"
-    },
-    {
-      "title": "'අපි ඒකට පිළිතුරු දෙනවා' - යුද අපරාධ නඩු සඳහා එක්සත් ජාතීන්ගේ උදව් පිළිබඳව ශ්‍රී ලංකාව පවසයි - දෙමළ ගාඩියන්",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEFLTG5PWERBNVh4eE91TGdVMDVrSEhnNVVtdVJ3RU9FMkExMXVyd2RpUzZrRzZCYUFFdW1KRFdnWV8yQ1dBeFBqWXJ4Ym53Q1o0SFJBVnVRSHIxOVVDSjczNlhibU9sQ1VtSXhrZndMdHUtaWJPNE9FRkdfOTRUS2VRQ3NMZWZyQkZQTnFB?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 23 Dec 2026 06:55:53 GMT",
+      "title": "\"පුහුණුවීම් කළා\": වැඩිදුර පන්දු යැවීමේ කාර්යභාරයක් පිළිබඳ අභිෂේක් ශර්මාගෙන් ඉඟියක් - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOM1JCX2wzQTd0eXBlU29WLXlwSFhJQXhCNDlzM25XYUsyU2JJN3owWG9KYXc3Zk4yOTBlczJKdm5aN0lxeVhwRFRRS0ItR0JLZ1J5a25yVGt0MTFOQktNNXRCTkJFQ2MwX09WbkI0XzdsamJwYS1PVDRxcWRKRW5jMER6TjA2aUtYb3RUYTJSelFUOENrZmt4OTlsYXlqME1qSnJJbGNybU1Ia1JrUW5SWEo3VmFnNExYOV9zaXN3?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Wed, 23 Dec 2026 07:11:18 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "e15675e2a35931c0"
-    },
-    {
-      "title": "එල් නීනෝ තර්ජනය: රජයට කිසිදු සැලැස්මක් නැතැයි සஜித் පවසයි",
-      "link": "https://www.newswire.lk/2026/12/23/el-nino-threat-sajith-says-govt-has-no-plan/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් - එල් නීනෝ හේතුවෙන් මතුවිය හැකි ඉදිරි අභියෝගවලට මුහුණ දීම සඳහා ශ්‍රී ලංකාව සූදානම් වී ඇති ආකාරය පිළිබඳව විපක්ෂ නායක සஜித் ප්‍රේමදාස මහතා ප්‍රශ්න කර තිබේ. Continue Reading The post El Niño threat: Sajith says Govt has no...",
-      "date": "Wed, 23 Dec 2026 06:18:27 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/elnino_sajith.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "94949afbd2491df8"
-    },
-    {
-      "title": "පීඩන අවපාතය: තද සුළන් සහ රළු මුහුද පිළිබඳව ඇම්බර් අනතුරු ඇඟවීමක් නිකුත් කෙරේ",
-      "link": "https://www.newswire.lk/2026/12/23/low-pressure-area-amber-advisory-issued-for-strong-winds-and-rough-seas/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි නිරිතදිග බෙංගාල බොක්ක ආශ්‍රිතව පවතින පීඩන අවපාතය හේතුවෙන් කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් ඇම්බර් අනතුරු ඇඟවීමක් නිකුත් කර ඇත. දිගටම කියවන්න පීඩන අවපාතය: තද සුළන් සහ රළු මුහුද පිළිබඳව ඇම්බර්...",
-      "date": "Wed, 23 Dec 2026 06:07:47 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/low-pressure-warning.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "d1b675410dd1921d"
+      "_hash": "4513cf32574af7c8"
     },
     {
       "title": "සුදු මන්දිරය අසල ඓතිහාසික දේපළක් ට්‍රම්ප්ගේ පුස්තකාල පදනමට විකිණීමට ට්‍රම්ප් අනුමැතිය දෙයි",
@@ -167,6 +167,17 @@
       "_hash": "6aaff12c60ed43e8"
     },
     {
+      "title": "ප්‍රංශයේ සිට මාලදිවයින හරහා ශ්‍රී ලංකාවට ගුවන් ගමන් ආරම්භ කරයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1phckZYb3UtUDBEOUlLdkNLbk9GZXl3bmRBRlVLMTluNWYybTJSMjVxNTJBXzhWY2wyWTdzR2FabXgtVE8xUW9fSHZUVWlOTGotVkg3WGk3Y2lwb3ZDTXBicXRuaXNuM2xmTFhtWWJZUGdaSEpkVnRUWkhheFZ3dVhRQno3cjFGQURTSU5GSTlXNUk4N1pUZXMydHoza20zcnpCOFBIZw?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Tue, 22 Dec 2026 19:11:18 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "ffbeb34a7ddb54e1"
+    },
+    {
       "title": "ශ්‍රී ලංකාව මඟපෙන්වන්නන් පුහුණු කිරීම පුළුල් කරයි; රියැදුරන් සහ මැණික් අලෙවිය නියාමනයට පියවර",
       "link": "https://economynext.com/sri-lanka-expands-guide-training-moves-to-regulate-drivers-gem-sales-293557/",
       "summary": "ECONOMYNEXT – සංචාරකයින්ගේ විශ්වාසය ආරක්ෂා කිරීම සහ...",
@@ -198,17 +209,6 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "c0eac14c3ad83338"
-    },
-    {
-      "title": "ප්‍රංශයේ සිට මාලදිවයින හරහා ශ්‍රී ලංකාවට ගුවන් ගමන් ආරම්භ කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNcmVWa25ndU5QeGpzUDJlZkI4Y0dwbmNIX2pRTUdyNDllaE1TUlEwU2h2cDZ0OW4zQ21NZWFNYXZtVk81TldGcnJ4NXhmR2x5S2s3anJKSmlrQTF6bUVfa3pzYXBwTktfN2FFcnhPcENzREpIVUxuMG9pUTVnZWVmeE0yZEdFMjdiQU54T2FwdTlZeGo2Z2JERmZvM1RVdw?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
-      "date": "Tue, 22 Dec 2026 03:58:24 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "9b91159f42cd2d98"
     },
     {
       "title": "2026 උසස් පෙළ විභාග අපේක්ෂකයින්ගෙන් gần 63%ක් විශ්වවිද්‍යාල ප්‍රවේශය සඳහා සුදුසුකම් ලබති - විභාග ප්‍රධානී - Ada Derana",
@@ -354,17 +354,6 @@
       "_hash": "c2bce500d515301e"
     },
     {
-      "title": "කර්තෘට ලිපි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSE9aLW5lUDVnLWZzdWVUMlBBZGNvYmFma1RKWW9vOFdEeDJoLTRnWjZJQ0NPZC1tWW5ZVWpydDBuVW11eWJYaTVoTUM2R0pab0hlcUlLa0xvel8ySlllVDU4OGsxLWFTN1dCOHlVVU5DMXA4V2hTQ25Ec01yWXpnUw?oc=5",
-      "summary": "ශ්‍රී ලංකාවේ සංස්කාරක සහ සහ ද සන්ඩේ ටයිම්ස් වෙත ලිපි",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "72647b83cb19fe94"
-    },
-    {
       "title": "කෝලි සහ ගිල්, ඝාතනය මුද්‍රා තැබූහ - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbl82NXdOZUhxcDZKSjBqTnpXZ0dHYVEtMWNhOE1TMDNlWlZvLTdGTFRXTzRldW0yWXVQTGMzdEFuWlJrV0tCaXd4U25aeS1XQTk5Vy1leWhhQ3JuWVJVeHZhV04wRmJha0hUb3A1N2t2Ykx3ajFxeGUzSm0tTWlvWWd1eUw0Umpt?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
@@ -385,6 +374,105 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "a59abafd2512b123"
+    },
+    {
+      "title": "2027 අයවැය විශේෂාංග එක බැල්මකට - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "2ac78c17ae415a28"
+    },
+    {
+      "title": "රෝහල්ගත කිරීමේ වාර්තා හමුවේ ජිමී ලායි නිදහස් කරන ලෙස බ්‍රිතාන්‍යය යළිත් ඉල් සිටියි",
+      "link": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
+      "summary": "ජිමී ලායි සිරගතව ගත කළ වසර කිහිපය තුළ ඔහුගේ සෞඛ්‍ය තත්ත්වය පිරිහීම සම්බන්ධයෙන් ඔහුගේ පවුලේ අය නැවත නැවතත් අනතුරු අඟවා තිබේ.",
+      "date": "Wed, 23 Dec 2026 08:04:26 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2bba/live/9d419830-fe70-11f1-b712-a9927e494361.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "1207e1c6fa32145a"
+    },
+    {
+      "title": "සර්බියාවේ ජනාධිපති වුචිච් බලයෙන් පහ කර මාස දෙකකට පසු, අගමැති තේරීම සඳහා ශිෂ්‍ය ව්‍යාපාරය අවසානයේ එකඟතාවකට පැමිණෙයි",
+      "link": "https://www.bbc.co.uk/news/articles/cm4ggdqgv0e1o?at_medium=RSS&at_campaign=rss",
+      "summary": "සර්බියානු ජාතික බැංකුවේ හිටපු ආණ්ඩුකාරවරයෙකු වන ඩෙජාන් ෂොෂ්කිච්, ප්‍රධාන රාජ්‍ය ආයතනයක් පවත්වාගෙන යාමේ පළපුරුද්ද ඇති 'ශිෂ්‍ය ලැයිස්තුවෙන්' සිටින ඉතා ස්වල්ප දෙනාගෙන් කෙනෙකි.",
+      "date": "Wed, 23 Dec 2026 08:03:46 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/31b9/live/90489140-fe36-11f1-b462-6bbda1ac84cb.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "0eb47889952338e9"
+    },
+    {
+      "title": "‘විහිළුකාරී කුඩා සතුන්’: උණුසුම් ශීත සෘතුවට හැඩගැසෙන චිෆ්චැෆ් කුඩා පක්ෂීන් ස්කොට්ලන්තයට සංක්‍රමණය වෙයි",
+      "link": "https://www.theguardian.com/environment/2026/dec/23/chiffchaffs-scotland-warmer-winters-climate-crisis",
+      "summary": "පසුගිය වසර 30 තුළ මෙම ගීතිකා ගායනා කරන පක්ෂියාගේ සංඛ්‍යාව 1,400%කින් ඉහළ ගොස් ඇති අතර, රාජ්‍ය පක්ෂි ආරක්ෂණ සංගමය (RSPB) පවසන්නේ මෙය කෙසේ වෙතත් προβλημαකාරී (කනස්සල්ලට කරුණක් වන) ප්‍රවණතාවක් බවයි. පසුගිය වසර 30 තුළ ස්කොට්ලන්තයේ චිෆ්චැෆ් පක්ෂි ගහනය 1,400%කට වඩා වැඩි වී තිබේ...",
+      "date": "Wed, 23 Dec 2026 08:00:28 GMT",
+      "image": "https://i.guim.co.uk/img/media/6e44f8998787da0f2600cc4299b258c7085cb035/1068_305_2905_2325/master/2905.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=892c5adf1148b36f31c88ad6b8b15953",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "85ec01a925d67173"
+    },
+    {
+      "title": "සංගීත උත්සව සේවාව වැසීමේ සැලැස්ම නිසා සමාරිටන්ස් ස්වේච්ඡා සේවකයන් කුපිත වෙයි",
+      "link": "https://www.theguardian.com/society/2026/dec/23/samaritans-angers-volunteers-with-plan-to-close-music-festival-service",
+      "summary": "මානසික සෞඛ්‍ය පුණ්‍යායතනයේ උත්සව අංශය ග්ලාස්ටන්බරි වැනි සංගීත උත්සවවලදී වසර 50කට වැඩි කාලයක් පුරා පැය 24 පුරාම උදව් ලබා දී ඇත. මුහුණට මුහුණ...",
+      "date": "Wed, 23 Dec 2026 08:00:27 GMT",
+      "image": "https://i.guim.co.uk/img/media/15b69b2888a9ab5f93bc1c6f2ab2fb41634b8d67/0_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b5b8874463234710cde709d0d994bc12",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "2675320224472369"
+    },
+    {
+      "title": "බ්‍රිතාන්‍යයේ උතුරු-දකුණු නිවාස මිල පරතරය 'වසර 15ක් තුළ අවම මට්ටමක', දත්ත පෙන්වා දෙයි",
+      "link": "https://www.theguardian.com/business/2026/dec/23/uk-north-south-house-price-divide-data",
+      "summary": "දකුණු එංගලන්තයේ නිවාස මිල අඩුවෙමින් පවතින අතර ස්කො틀න්තයේ සහ උතුරු එංගලන්තයේ මිල ඉහළ යමින් පවතින බව සූප්ලා (Zoopla) ආයතනය පවසයි. ලන්ඩන් නගරයේ ඉල්ලුම අඩාල වීමට උකස් සහ මුද්දර ගාස්තු හේතු වී ඇති බව ද එහි සඳහන් වේ.",
+      "date": "Wed, 23 Dec 2026 08:00:26 GMT",
+      "image": "https://i.guim.co.uk/img/media/a64c00429da2b55e9434b8f20c0ed5473703b6ed/496_0_2635_2109/master/2635.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=615e40aee971f310f1be7559f2157479",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "05a9f707767f8c64"
+    },
+    {
+      "title": "බෙරූට් නගරයේ ಹುකුදුව් චතුරස්‍රයේ නත්තල් ගසකට ගිනි තබයි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/christmas-tree-in-beiruts-martyrs-square-set-ablaze?traffic_source=rss",
+      "summary": "පවතින විරෝධතා අතරතුර බෙරූට් නගරයේ මර්ටර්ස් චතුරස්‍රයේ පිහිටි නත්තල් ගසකට ගිනි තබා ඇති අතර, ඒ සමඟම හදිසි ප්‍රතිචාර දැක්වීමක් ද ක්‍රියාත්මක විය",
+      "date": "Wed, 23 Dec 2026 07:55:34 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "f63b75f7dc7f70bb"
+    },
+    {
+      "title": "ට්‍රම්ප් සහ අයිසන්කොට් පළමු රැස්වීමේදී ඉරාන යුද්ධයට සම්බන්ධ වූවාද?",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/did-trump-and-eisenkot-strike-a-chord-on-iran-war-in-first-meeting?traffic_source=rss",
+      "summary": "ඊශ්‍රායල අග්‍රාමාත්‍ය ගාඩි අයිසන්කොට් සිය පළමු හමුව අමෙරිකානු ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් සමඟ පැවැත්වීය. අල් ජසීරා හි ඇලන් ෆිෂර් වාර්තා කරයි.",
+      "date": "Wed, 23 Dec 2026 07:55:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "c1ccecb9efd93ebe"
+    },
+    {
+      "title": "නත්තල් යුද විරාමයට පෙර යුක්රේනයට එල්ල වූ රුසියානු ප්‍රහාරවලින් 10 දෙනෙක් මිය යති",
+      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
+      "summary": "මොස්කව් සහ කියෙව් අතර පළමු නිවාඩු කාලීන යුද විරාම තුනෙන් එකක් ආරම්භ වීමට නියමිතව තිබූ රාත්‍රියේදී, රුසියාව විසින් යුක්රේනයට බැලස්ටික් මිසයිල ප්‍රහාර එල්ල කර ඇති අතර, ඉන් අවම වශයෙන් පුද්ගලයින් 10 දෙනෙකු මිය ගොස් ඇති බව වාර්තා වේ...",
+      "date": "Wed, 23 Dec 2026 07:49:01 GMT",
+      "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=427d69901f6303ccb8c3bb4f422dd03f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "ea699e70c9316446"
     },
     {
       "title": "හෝමූස්ට එරෙහිව කටාර්හි ආරක්ෂක වැට සහ ඉන් ඔබ්බට ඇති අවස්ථාව",
@@ -420,17 +508,6 @@
       "_hash": "8d3c411a58cbadc3"
     },
     {
-      "title": "කියුව් නගරයට ද ප්‍රහාර: රුසියානු ප්‍රහාරවලින් සපොරෝෂියා හි අවම වශයෙන් හය දෙනෙක් මරුට",
-      "link": "https://www.theguardian.com/world/2026/dec/22/at-least-six-killed-in-zaporizhzhia-by-russian-attacks-as-kyiv-also-hit",
-      "summary": "මොස්කව් සහ කියුව් අතර නිවාඩු කාලය සඳහා වන පළමු සටන් විරාම තුනෙන් එකක් ආරම්භ වීමට නියමිතව තිබූ දිනයට පෙර දින රාත්‍රියේ මෙම ප්‍රහාර එල්ල වී ඇත. යුක්‍රේන නගර දෙකකට එල්ල වූ රුසියානු ප්‍රහාරවලින් පුද්ගලයින් අවම වශයෙන් හත් දෙනෙකු මියගොස් ඇති බව බලධාරීන් අඟහරුවාදා ප්‍රකාශ කළේය, ...",
-      "date": "Wed, 23 Dec 2026 07:03:59 GMT",
-      "image": "https://i.guim.co.uk/img/media/8dc98aee7e27a0241666791449d219bf6e773c26/214_170_6409_5126/master/6409.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=427d69901f6303ccb8c3bb4f422dd03f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "de38ee90d490bf95"
-    },
-    {
       "title": "කැරිබියානු මුහුදේ මත්ද්‍රව්‍ය ප්‍රවාහනය කළ බවට සැකකෙරුණු යාත්‍රාවකට එල්ල කළ ප්‍රහාරයකින් ඇමරිකානු හමුදා දෙදෙනෙකු මරයි",
       "link": "https://www.aljazeera.com/news/2026/12/23/us-military-kills-two-people-in-strike-on-alleged-drug-boat-in-caribbean?traffic_source=rss",
       "summary": "මත්ද්‍රව්‍ය ජාවාරම් කරන බවට සැක කෙරෙන යාත්‍රාවලට එරෙහිව ඇමරිකාව අඛණ්ඩව දියත් කරන ප්‍රහාර මාලාව නීති විරෝධී ඝාතනයන්ට සමාන වන බව මානව හිමිකම් සංවිධාන පවසයි.",
@@ -440,83 +517,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "c5c65dae4135012e"
-    },
-    {
-      "title": "SpaceX රොකට් නිසා තමාගේ මසුන් ඇල්ලීමට බාධා වන බව මෙක්සිකානු ධීවරයෙක් පවසයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/23/mexican-fisherman-says-spacex-is-hurting-his-catch?traffic_source=rss",
-      "summary": "ටෙක්සාස් හි දේශසීමාව හරහා නැවත නැවතත් සිදු කරන SpaceX රොකට් අභ්‍යවකාශගත කිරීම් හේතුවෙන් මසුන් බිය වී පලා යන බව මෙක්සිකානු ධීවරයෙක් පවසයි.",
-      "date": "Wed, 23 Dec 2026 06:43:04 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "36b58a53e278362c"
-    },
-    {
-      "title": "උණුසුම් කාලගුණයෙන් පසු ඇති වූ කුණාටු: සිඩ්නි නගරයට දැඩි සුළං සහ වර්ෂාවෙන් බලපෑම්",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/australia-heatwave-cool-change-christmas-day-weather",
-      "summary": "උෂ්ණත්වය සෙල්සියස් අංශක 20කින් පමණ පහළ බැසීමත් සමඟ ලැබුණු වර්ෂාව වික්ටෝරියා, දකුණු ඔස්ට්‍රේලියා සහ ටැස්මීනියා ප්‍රාන්තවල ලැව්ගිනි පාලනය කර ගැනීමට උපකාරී වේ.",
-      "date": "Wed, 23 Dec 2026 06:42:29 GMT",
-      "image": "https://i.guim.co.uk/img/media/202458c80ace9ec923a4c3281ae4d5b9069c3196/8_0_1070_856/master/1070.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fbf89a6a6d776353ea3ea33af0664248",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "78e335807bea216f"
-    },
-    {
-      "title": "බشار අසාද් පාලන තන්ත්‍රය යුක්තිය ඉදිරියට පැමිණවීමට සිරියාව උත්සාහ කළත්, රුසියාවෙන් යළි පැමිණීම අවිනිශ්චිතයි",
-      "link": "https://www.aljazeera.com/news/2026/12/23/syria-wants-assad-regime-to-face-justice-but-returns-from-russia-unlikely?traffic_source=rss",
-      "summary": "බشار අසාද් රුසියාවේ හුදකලා ජීවිතයක් ගත කරන නමුත්, ඔහුව පිටුවහල් කිරීම තවදුරටත් අපහසු කාරණයක් බව විශ්ලේෂකයෝ පවසති.",
-      "date": "Wed, 23 Dec 2026 06:18:09 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "495b7c5cea1732c6"
-    },
-    {
-      "title": "අයිසන්කොට් හමුවෙන් පසු ට්‍රම්ප් පවසන්නේ ඉරානයට එරෙහිව තවත් හමුදා ක්‍රියාමාර්ග ගැනීමට ආසන්න සැලසුමක් නොමැති බවයි",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-      "summary": "එක්සත් ජනපද ජනාධිපතිවරයා හමුවූ පළමු අවස්ථාවේදී නව ඊශ්‍රායල අග්‍රාමාත්‍යවරයා ට්‍රම්ප් හැඳින්වූයේ \"ඊශ්‍රායලයේ හොඳම මිතුරා\" ලෙසිනි.",
-      "date": "Wed, 23 Dec 2026 02:16:02 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4074/live/3ad08990-fe75-11f1-b47d-9fa1cadb0892.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "dd58e58ac5a5e569"
-    },
-    {
-      "title": "බොට්ස්වානාහි වසර බිලියන 3.7ක් පැරණි මහාද්වීපික හරය භූ තැکتෝනික විද්‍යාව වෙනස් කරයි",
-      "link": "https://www.theguardian.com/science/2026/dec/23/a-37bn-year-old-continental-core-in-botswana-is-rewriting-plate-tectonics",
-      "summary": "යළි සක්‍රීය වූ විභේදයක් මඟින් දිගුකාලීන පිළිගැනීම් අභියෝගයට ලක් කරන අතර, මහාද්වීපික විභේද සෑදෙන ආකාරය පිළිබඳ දුර්ලභ දසුනක් භූ විද්‍යාඥයින්ට ලබා දෙයි. පැරණි මහාද්වීපික තැکتෝනික තහඩු පෘථිවියේ වඩාත්ම ස්ථාවර ස්ථාන වන නමුත් දැන් ඒවායින්...",
-      "date": "Wed, 23 Dec 2026 06:00:25 GMT",
-      "image": "https://i.guim.co.uk/img/media/220c48b3dcfd9459c733961fa7417afff9575411/334_0_3331_2665/master/3331.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3305b0499dde39910b8787fb0456e6b0",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "b640b501378f4f78"
-    },
-    {
-      "title": "වෛද්‍යමය කංසා සඳහා ඉල්ලුම ඉහළට - එය ඉක්මනින්ම NHS හරහා ලබා ගත හැකි වේද?",
-      "link": "https://www.theguardian.com/society/2026/dec/23/gps-prescribe-medical-cannabis-oils-gummies-nhs",
-      "summary": "දිගින් දිගු වර්ධනයක් පෙන්නුම් කරන පෞද්ගලික වෙළඳපොළ පිළිබඳ අනතුරු ඇඟවීම් මධ්‍යයේ, ඉක්මන් සායනික පරීක්ෂණ ඉල්ලා සිටින වාර්තාවක් මඟින් වෛද්‍ය නිර්දේශ (GP prescriptions) මත ඒවා ලබා දීමට මග සැලසී යා හැක. ඇන්ඩෲ* සිය 40 වැනි උපන්දිනය වෙනුවෙන් ඇම්ස්ටර්ඩෑම් වෙත ගිය අතරතුර...",
-      "date": "Wed, 23 Dec 2026 06:00:25 GMT",
-      "image": "https://i.guim.co.uk/img/media/3e678b13ad4bb9230c18ded8f50ae84cd09577d7/293_0_2915_2333/master/2915.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c8f1ae92965d384a6446a81c71ae4d8",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "bf7d5919ed9312fe"
-    },
-    {
-      "title": "එංගලන්තයේ බලහත්කාරයෙන් දරුකමට දීමේ අපකීර්තියෙන් දිවි ගලවා ගත් පිරිසක් එය අමතක නොවන බව තහවුරු කිරීමට පුණ්‍යායතනයක් අරඹයි",
-      "link": "https://www.theguardian.com/society/2026/dec/23/survivors-of-englands-forced-adoption-scandal-launch-charity-to-ensure-it-is-not-forgotten",
-      "summary": "අවිවාහක මව්වරුන්ගේ නිවාසවලදී විඳදරාගත් සැලකිලිවල බලපෑම 'Judith Archive' මගින් සාක්ෂි සහ වාර්තා ඩිජිටල්කරණය කිරීම මගින් ඉස්මතු කරනු ඇත. “ජුඩිත් යනු යහපත්කමම විය - නමුත් ඔවුන් ඇයව ධර්මිෂ්ඨ නොවන අයෙකු ලෙස කාවද්දා තිබූ නිසා ඇය සිතුවේ ඇය දුෂ්ටයෙකු බවයි...",
-      "date": "Wed, 23 Dec 2026 06:00:24 GMT",
-      "image": "https://i.guim.co.uk/img/media/1393ce3840a38818ca49edeae23f45c41c5c0ba4/0_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4fbae196bcc9ac91652b2d74bcc63af3",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "a46f122e77a491a8"
     }
   ]
 }
