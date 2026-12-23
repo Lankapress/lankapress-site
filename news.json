@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T00:44:55.516Z",
+  "updatedAt": "2026-12-23T00:58:53.028Z",
   "articles": [
     {
       "title": "Vaibhav Sooryavanshi Breaks 15-Year-Old Record With Debut In India - NDTV Sports",
@@ -202,6 +202,36 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka stocks close down 0.08% in thin trade ahead of holidays",
+      "link": "https://economynext.com/sri-lanka-stocks-close-down-0-08-in-thin-trade-ahead-of-holidays-293525/",
+      "summary": "ECONOMYNEXT – Sri Lanka’s Colombo Stock Exchange closed lower on Monday, offcail data showed, with the benchmark All Share Price Index moving down 0.08 percent. The ASPI ended down 16.08 points at 20,815.86,...",
+      "date": "Mon, 21 Dec 2026 11:28:14 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "TISL challenges proposed Sri Lanka’s PPP Bill in Supreme Court",
+      "link": "https://economynext.com/tisl-challenges-proposed-sri-lankas-ppp-bill-in-supreme-court-293501/",
+      "summary": "ECONOMYNEXT – Corruption watchdog Transparency International Sri Lanka (TISL) has filed a petition in the Supreme Court challenging several clauses of the proposed Public Private Partnership (PPP) Bill, warn...",
+      "date": "Mon, 21 Dec 2026 10:13:46 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s national inflation rises to 42-mo high of 9.8% in Nov; non-food prices hit double digit",
+      "link": "https://economynext.com/sri-lankas-national-inflation-rises-to-42-mo-high-of-9-8-in-nov-non-food-prices-hit-double-digit-293506/",
+      "summary": "The NCPI hit its highest since June 2023",
+      "date": "Mon, 21 Dec 2026 10:01:47 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Sri Lanka Lending and Deposit Rates Diverge to Oct : Analysis - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQS3R1dldmT2lfamc2dE9WWDNpeU1odHlZX1cwNmY5aDdLVzc4YzhKUEZySXRpanFidXRUUUlSTm1CWnhuQnVfc2dpc2JRQkFjU3BfeGx2RVNyTEpOb3M4YUxYMWNlc0FfTy1qRmpYOEN4UGtlTmtaMVRZQ2c4aE9vM3VNLXBKaGNnRU84bkJYZHZNNDU2SWRkVA?oc=5",
       "summary": "Latest report from MonetaBrief.",
@@ -322,19 +352,59 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
-      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-      "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to D...",
-      "date": "Wed, 23 Dec 2026 00:19:13 GMT",
-      "image": "https://i.guim.co.uk/img/media/732b0fc6356e4b1128e5ff37bad75f75144269fa/539_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ab71f2caff0c917c87f83c4accb987ae",
+      "title": "Chile charges Anglo American executives over copper mine river spill",
+      "link": "https://www.theguardian.com/business/2026/dec/23/chile-charges-anglo-american-executives-over-copper-mine-spill",
+      "summary": "Anglo American has blamed the river pollution on an unusual build-up of snow in the Andes followed by a sudden thaw Chile has filed criminal charges against two executives of Anglo American’s local subsidiar...",
+      "date": "Wed, 23 Dec 2026 00:44:34 GMT",
+      "image": "https://i.guim.co.uk/img/media/a47886cdcff8afc74780f6e12c5394ea7019ffb2/689_0_4164_3333/master/4164.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e17859165f4e28f2de4d992afd302b8f",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Burnham may temper plan to cut number of police forces in England and Wales, senior chiefs fear",
+      "title": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – US politics live",
+      "link": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
+      "summary": "The president took questions from reporters at Mar-a-Lago seated next to Israel’s newly elected leader Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to D...",
+      "date": "Wed, 23 Dec 2026 00:35:03 GMT",
+      "image": "https://i.guim.co.uk/img/media/992a32285a1a0687ac1ea3d35fa8092a7e6d73e9/271_0_4335_3468/master/4335.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f2b44c9e21f5acc4682d2bf6ae93304a",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "IMF approves $2bn loan for Senegal as Olympic workers await pay",
+      "link": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay?traffic_source=rss",
+      "summary": "More than 800 Olympic workers in Senegal remain unpaid despite a $2bn IMF loan.",
+      "date": "Wed, 23 Dec 2026 00:33:28 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Wave of high-profile burglaries rattles Los Angeles before holidays",
+      "link": "https://www.theguardian.com/us-news/2026/dec/22/los-angeles-high-profile-burglaries",
+      "summary": "Spate of brazen crimes, including at celebrity and industry homes, within a short time span draw unease A wave of burglaries has swept affluent pockets of Los Angeles during the holiday season, as thieves ta...",
+      "date": "Wed, 23 Dec 2026 00:33:10 GMT",
+      "image": "https://i.guim.co.uk/img/media/56db3f3800d627f40e53b3c34fbb41f4b07a81e8/732_0_5600_4480/master/5600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aeb26738c64c4bceade415219684dccc",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Russia pounds Ukraine’s Kyiv, Zaporizhzhia ahead of Christmas ceasefire",
+      "link": "https://www.aljazeera.com/news/2026/12/23/russia-pounds-ukraines-kyiv-zaporizhzhia-ahead-of-christmas-ceasefire?traffic_source=rss",
+      "summary": "Officials say one person was killed in a ballistic missile attack on Kyiv and six others in strikes on Zaporizhzhia.",
+      "date": "Wed, 23 Dec 2026 00:18:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "PM may moderate plan to trim police forces in England and Wales, senior chiefs fear",
       "link": "https://www.theguardian.com/uk-news/2026/dec/23/burnham-may-limit-cut-number-police-forces-england-and-wales-chiefs-fear",
-      "summary": "Rescue plan would have slashed 43 constabularies to nine, but PM now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to slash...",
+      "summary": "Rescue plan would have slashed 43 constabularies to nine, but Burnham now expected to compromise on 20 or more Senior police chiefs are increasingly fearful Andy Burnham will compromise on a radical plan to ...",
       "date": "Wed, 23 Dec 2026 00:14:09 GMT",
       "image": "https://i.guim.co.uk/img/media/e997967725beffa62bf3aca42f471c639d630c9f/589_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b7721a0ffcc40bdf3ca62775e2818b51",
       "source": "theguardian.com",
@@ -372,26 +442,6 @@
       "category": "international"
     },
     {
-      "title": "William Kennedy, Pulitzer-winning author of Albany tales, dies aged 98",
-      "link": "https://www.theguardian.com/us-news/2026/dec/22/william-kennedy-author-death",
-      "summary": "Kennedy’s son says the novelist, who won Pulitzer for Ironweed, stayed ‘sharp as a tack’ until week before death William Kennedy , the Pulitzer prize-winning author who spun tales about fixers, swells and dr...",
-      "date": "Tue, 22 Dec 2026 23:31:47 GMT",
-      "image": "https://i.guim.co.uk/img/media/eae662753caaf804afa6e66fa2d66ee870d7d1da/1185_0_3018_2414/master/3018.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7e1ba095f61d75d7e2298bf4d99d7dcd",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "‘A win for patients’: pregnancy loss medication could soon be listed on PBS, helping thousands of women",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/23/pregnancy-loss-miscarriage-drug-medication-ms2step-pbs-australia-health-subsidised",
-      "summary": "Women experiencing missed miscarriages could soon pay $25 for treatment they can complete at home Get our breaking news email , free app or daily news podcast Tens of thousands of women are closer to accessi...",
-      "date": "Tue, 22 Dec 2026 23:00:15 GMT",
-      "image": "https://i.guim.co.uk/img/media/31d1244ea3e5d79b36a00b7dfd8d83ce8d7dc481/0_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f0d6be6ff48de02863302f208d5ab174",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Eisenkot arrives at Mar-a-Lago for first meeting with Trump",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/eisenkot-arrives-at-mar-a-lago-for-first-meeting-with-trump?traffic_source=rss",
       "summary": "Israeli Prime Minister Gadi Eisenkot has arrived to meet US President Donald Trump at his Mar-a-Lago estate.",
@@ -412,16 +462,6 @@
       "category": "international"
     },
     {
-      "title": "Crane falls onto six-storey apartment building in Istanbul",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/crane-falls-onto-six-storey-apartment-building-in-istanbul?traffic_source=rss",
-      "summary": "A construction crane toppled onto a six-storey apartment building in Istanbul’s Silivri district.",
-      "date": "Tue, 22 Dec 2026 22:17:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "New Israeli PM Eisenkot meets Trump for first time, with Iran high on agenda",
       "link": "https://www.bbc.co.uk/news/articles/cmn003y2p407o?at_medium=RSS&at_campaign=rss",
       "summary": "Israel's new prime minister flies to Florida on a trip which will set the tone of his relationship with Donald Trump.",
@@ -429,16 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5dd/live/54464450-fe61-11f1-b462-6bbda1ac84cb.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Mexico’s president condemns death of another Mexican in US ICE custody",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/22/mexicos-president-condemns-death-of-another-mexican-in-us-ice-custody?traffic_source=rss",
-      "summary": "‘It is outrageous’ Mexico’s President Claudia Sheinbaum has condemned the death of Ricardo Rojas-Morales.",
-      "date": "Tue, 22 Dec 2026 22:13:39 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
