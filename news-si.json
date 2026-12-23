@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T02:48:59.621Z",
+  "updatedAt": "2026-12-23T02:51:56.410Z",
   "articles": [
     {
       "title": "විශිෂ්ට ලංකා හඹා යාමේදී වෛභව් සූර්යවංශී සමඟ පිතිකරණය යෙදීම ගැන අභිෂේක් ශර්මා දැක්වූ අදහස: 'සැමවිටම සතුටක්' | ක්‍රිකට් - හින්දුස්තාන් ටයිම්ස්",
@@ -22,17 +22,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "6e034e056329e9e7"
-    },
-    {
-      "title": "ඉන්දියාවේ මීළඟ ශ්‍රී ලංකා මහ කොමසාරිස්වරයා ලෙස අරිନ୍ଦම් බග්චි පත් කෙරේ - Sarkaritel.com",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVXh3a3N4cTJtZ3EzM3A1UVZ6cHZJWDlOZXI3a2EwTkVsU2xPeXhkMF9fLTZRYWlOamx1RVE2Y19kemF1anZqWHljZUNTNkpUelRvTldhTDRtWm95MzdPbzZ1cHBGUjRpZXMxbFk1Vkx4aXZZNlJrVFk5Sko2Z2J4VUtR?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Wed, 23 Dec 2026 02:23:31 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "06fd071217bce064"
     },
     {
       "title": "ඉන්දියාව වෙනුවෙන් මංගල තරගයට එක්වෙමින් වෛභව් සූර්යවංශී වසර 15ක් පැරණි වාර්තාවක් බිඳ දමයි - NDTV Sports",
@@ -66,6 +55,17 @@
       "sourceLabel": "The Island",
       "category": "sri-lanka",
       "_hash": "089046ef88a66af0"
+    },
+    {
+      "title": "අරින්දම් බග්චි ඉන්දියාවේ මීළඟ ශ්‍රී ලංකා මහ කොමසාරිස්වරයා ලෙස පත් කෙරේ; සන්තුෂ් ජාගෙන් පසු තනතුර භාර ගැනීමට නියමිතයි | ඉන්දියානු ප්‍රවෘත්ති - היन्दुස්තාන් ටයිම්ස්",
+      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQVzMwUlI4dGNabjhxaEF4RE81WlRsUGtFQVFvaFFZNjZDYXNvSC1FRW9ud09GZWZ5YW00YlUxSzcxZ2Y4SUZoSFd4Nkw0cF9kN2lhRkZBeWczSm52YWNLSWNNNS0xZnU5TV9QYjEtQ0VnV2gzNV9Td0dfc0tEZW1USFI1ZVhjUDJtbFZqQVM2REYwMlBQa01nYUl6Mi00NmtpcWpNdDVwQXVCQjF6WkpvYXdPdG5CUzJPWFJvMEJmQ0xLcDZtSk1CNzU5ZnVSa0hFQlNHcnJtNG5NSVQzeHJSeVVMOXBPZnNhMGRjZWVkM1VfMFhKbGRWMGZUSExuMXg4OUp3NmExNkLSAY4CQVVfeXFMTXFaMVg4SGFYSHdYeEVXeEdGeEljenhYRFMyTDdGM016d1pkSmZFbkZKbVFNR3l2WFJmVWVfanNqalk2S0ZBbFplbjEwMk9vNXJQMWFYaWNaNXV1NUlqMUdXWjUtdkE0b0NJekxlbndUQVRZenhxSGRVb3RSZzM3WWRjOEJJLUZWaXM5dE9MUUNRM2NLQjR5aDg4cGFRbWtZQk9ZczlRRjVRSUh1TlRXeGNCbXlYWjkxUEJaTUVfTzRPSm5rYU5vbWVuNnpKZzB0cUxPejBKLUxrdlJHTWRCSmg2VW03dkZuNXBaWG42d2Z0LUtQOUxtQm9pN2s4cmdlZkd1dVpoUnA2d2xhUlF3?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
+      "date": "Wed, 23 Dec 2026 01:04:27 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "6dfc83ffbe2a824b"
     },
     {
       "title": "චීන යාත්‍රා සම්බන්ධයෙන් නවදිල්ලිය ශ්‍රී ලංකාවට තදින්ම අවධාරණය කරයි",
@@ -400,13 +400,13 @@
     {
       "title": "දශක අටක් පුරා ඇමරිකානු සිනමාවේ දැවැන්තයෙකු වූ ක්ලින්ට්‌ඊස්ට්වුඩ් වයස අවුරුදු 96 දී මිය යයි",
       "link": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-dies-actor-director-dead-aged-96",
-      "summary": "‘Rawhide’ රූපවාහිනී වැස්‌ටර්න් ටෙලි නාට්‌ය මගින් ලද පුහුණුවෙන් පසු, සන්ධිස්ථානීය හොලිවුඩ් වෘත්තීය දිවියක් තුළ විවිධ සිනමා ප්‍රභේදයන් ඔස්සේ අධ්‍යක්ෂණයෙන් සහ රංගනයෙන් අතිමහත් සාර්ථකත්වයක් අත්කරගත් පැරණි බටහිර සිනමාවේ තුවක්කුකරුවා සහ ප්‍රති-නායකයා (antihero) වූ ක්ලින්ට්‌ඊස්ට්වුඩ්...",
+      "summary": "ටෙලිවිෂන් වෙස්ටර්න් චිත්‍රපට මාලාවක් වූ ‘රෝහයිඩ්’ හරහා ලැබූ පුහුණුවෙන් පසු, සිනමා දිවිය තුළ සුවිශේෂී සන්ධිස්ථාන සනිටුහන් කරමින් ඊස්ට්වුඩ් ප්‍රභේද රාශියක් යටතේ අධ්‍යක්ෂණයෙන් සහ රංගනයෙන් අතිමහත් සාර්ථකත්වයක් අත්කර ගත්තේය. ගුණ ಕථනය: ක්ලින්ට්‌ඊස්ට්වුඩ් - සිනමා ඉතිහාසයේ අමරණීය චරිතයක්...",
       "date": "Wed, 23 Dec 2026 02:07:09 GMT",
       "image": "https://i.guim.co.uk/img/media/5153ebc4d384c32c44d4f946243a008f884d3ff9/49_0_2744_2194/master/2744.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ba601479531bcdfc9bd84e5f6ed6bedc",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "06f10eea14a8e4d1"
+      "_hash": "44e22b622c1287b6"
     },
     {
       "title": "ජස්ටින් ටිම්බර්ලේක් කුඩා කාලයේදී මුහුණ දුන් බව කියන අපයෝජනය ගැන යළිත් කතා කරයි: 'මම විනාශකාරී සිතුවිලිවලින් පෙළුණා'",
