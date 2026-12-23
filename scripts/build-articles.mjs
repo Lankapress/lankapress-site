@@ -424,6 +424,7 @@ function buildSitemap(entries) {
 function run() {
   const baseSite = SITE_URL.replace(/\/+$/, '');
   const sitemapEntries = [];
+  const publishedItems = [];
 
   if (existsSync('my-news.json')) {
     const list = JSON.parse(readFileSync('my-news.json', 'utf8'));
@@ -437,6 +438,7 @@ function run() {
       const outPath = `articles/${slug}.html`;
       writeFileSync(outPath, renderArticleHtml(item, slug, list), 'utf8');
       if (!item.withdrawn) {
+        publishedItems.push(item);
         sitemapEntries.push({ url: `${baseSite}/articles/${slug}.html`, lastmod: toIsoDate(item.updatedAt || item.date) });
       }
       console.log(`Built ${outPath}`);
@@ -445,8 +447,9 @@ function run() {
     console.log('No my-news.json found; building homepage-only sitemap.');
   }
 
+  writeFileSync('my-news-published.json', JSON.stringify(publishedItems, null, 2));
   writeFileSync('sitemap.xml', buildSitemap(sitemapEntries), 'utf8');
-  console.log(`Generated ${sitemapEntries.length} article page(s) and sitemap.xml`);
+  console.log(`Generated ${sitemapEntries.length} article page(s), my-news-published.json, and sitemap.xml`);
 }
 
 run();
