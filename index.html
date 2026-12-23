@@ -545,7 +545,10 @@
 
     async function fetchCustomNews() {
       try {
-        const res = await fetch('./my-news.json?t=' + Date.now(), { cache: 'no-store' });
+        let res = await fetch('./my-news-published.json?t=' + Date.now(), { cache: 'no-store' });
+        if (!res.ok) {
+          res = await fetch('./my-news.json?t=' + Date.now(), { cache: 'no-store' });
+        }
         if (!res.ok) return [];
         const list = await res.json();
         if (!Array.isArray(list)) return [];
