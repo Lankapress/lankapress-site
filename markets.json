@@ -1,24 +1,24 @@
 {
-  "updatedAt": "2026-12-24T08:07:40.567Z",
+  "updatedAt": "2026-12-24T08:54:42.274Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20788.86,
-      "change": -21.84,
-      "percentage": -0.10494601334890225
+      "value": 20790.48,
+      "change": -20.22,
+      "percentage": -0.09716155631478038
     },
     "snp": {
-      "value": 6006.41,
-      "change": -21.88,
-      "percentage": -0.3629553322749901
+      "value": 6009.11,
+      "change": -19.18,
+      "percentage": -0.3181665115646394
     },
-    "turnover": 1107852034.3,
-    "shareVolume": 38807599,
+    "turnover": 1316141082,
+    "shareVolume": 49993281,
     "topGainers": [
       {
-        "symbol": "ASPH",
-        "price": 0.6,
-        "changePercentage": 20
+        "symbol": "UBC.R0000",
+        "price": 0.3,
+        "changePercentage": 50
       },
       {
         "symbol": "BERU.R0000",
@@ -26,19 +26,19 @@
         "changePercentage": 20
       },
       {
-        "symbol": "MULL",
-        "price": 6.6,
-        "changePercentage": 11.864406779661017
+        "symbol": "SEMB",
+        "price": 1,
+        "changePercentage": 11.11111111111111
+      },
+      {
+        "symbol": "PARA",
+        "price": 412,
+        "changePercentage": 9.574468085106384
       },
       {
         "symbol": "COLO",
         "price": 33.5,
         "changePercentage": 9.477124183006536
-      },
-      {
-        "symbol": "TESS.X0000",
-        "price": 1.5,
-        "changePercentage": 7.142857142857143
       }
     ]
   },
