@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T20:20:30.243Z",
+  "updatedAt": "2026-12-24T20:32:07.876Z",
   "articles": [
     {
       "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර 2 වැනි විස්සයි20 තරඟය: ඉෂාන් කිෂාන්ගේ 'විශිෂ්ට' ඉනිම ගැන නායක ශ්‍රೇಯස් අයියර් ප්‍රශංසා කරයි - Rediff.com",
@@ -35,17 +35,6 @@
       "_hash": "64e791c514be9cf4"
     },
     {
-      "title": "ශ්‍රී ලංකාවට එරෙහිව විස්සයි20 තරඟාවලිය ජයගැනීමත් සමඟ ඉන්දියාව 2000 වැනි ජාත්‍යන්තර ක්‍රිකට් තරඟය සමරයි - අරාබි පුවත්",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZlpma3doVGN0OEdEWGNWM2R0NzROYkRNekwyTEpyVzZHdkNvck4yNkk2UkV4MGFfTkhlOTRTZEdmR1ktcGlPcFkyRkVxNXlULTRLcWUxU1FHcmpxWTNZTlFBNEJoWU9DU3EtNGVCWUhIR09FUDRULTZJb2xWYnh2ek5GUERFRUVVd1BGZHppTm95emRVNm5Ydnl4Y0c1aXdteHluV1dCUnBDRHZFTHY4dFVUS1B0ZU54OFdyRVpEaTBIc3NCTnVsSnl1NA?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 24 Dec 2026 19:03:47 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "9e54aeb04226b13f"
-    },
-    {
       "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර T20 තරගාවලිය ජය ගැනීමට කිෂාන්ගෙන් විශිෂ්ඨ ඉනිමක් (82ක්) - ඩෙකන් හෙරල්ඩ්",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMEFWSEJ5UlgyUnE5YlhRdjI0Z1NWQjN5cVpad08wT19fdVRzN3hHSUxkWXVYS29ZR190VTE5dm53T3Y2RzYtMjVjaWRjbGFoLUs2NGhIZXlYTEtWS3llcFpfVm1EaHZxU3NaWUZaSXBYRjRlSEo5ZDhjT3B6MHZiMnRFVzdScVVhT1FjVWdwa05wSnJlY1FwVm8xZWVlc3M1QzZtTlJ3RmFCWVpLY0dHVk5FYVM?oc=5",
       "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
@@ -55,6 +44,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "0a0c385c7e7bf77a"
+    },
+    {
+      "title": "ඉන්දියාව ශ්‍රී ලංකාවට එරෙහිව T20 තරගාවලියේ ජයග්‍රහණයත් සමඟ සිය 2,000 වැනි ජාත්‍යන්තර ක්‍රිකට් තරගය සමරයි - 巴士的報",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNRFpaRzlqOEg4S2lVZHVWVUk2dzlpRlhiMmVDTTdoUWVGZ1FzNGxOUXF4eHlSa1YxT0lUQjBHbE9DSGZnT3pZWmZ5cHcwOWRTRUtMRk82X0liNFNzM1VjVzVCeW9kMUZPV0s4U1Z2NDZIRllTUGZXRWZUN0NuOUJyaUZoSE9JNlRST0N4WGxBenR3U0VKY3FITG4wUnp1QVNYRFktMHZJUExZMFo2aU1GRkVoLXIwb2Vyd1AyTmk5ME9DTlVQaW84aG9PbnJDcWFWdEFzX1N5UzdHQQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලද නවතම වාර්තාවයි.",
+      "date": "Thu, 24 Dec 2026 18:52:36 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "160da0ecbe4ded10"
     },
     {
       "title": "DPGC - MCA ලීග ක්‍රිකට්: සියපතා ෆිනෑන්ස්, සවුත් ඒෂියන් ටෙක්නොලොජීස්, එක්ස්පෝ ලංකා සහ කොමර්ෂල් බැංකු B කණ්ඩායමට ජය",
@@ -398,7 +398,7 @@
       "_hash": "4c7ee7cd04cb63d5"
     },
     {
-      "title": "ඉරාකයේ හිටපු කටයිබ් හිස්බුල්ලා බලකොටුවට ඩ්‍රෝන ප්‍රහාර එල්ල විය",
+      "title": "ඉරාකයේ හිටපු කටයිබ් හිස්බුල්ලා බලකොටුවේ වාහනවලට පිපිරීමක්",
       "link": "https://www.aljazeera.com/news/2026/12/24/drone-strikes-hit-vehicles-in-former-kataib-hezbollah-stronghold-in-iraq?traffic_source=rss",
       "summary": "ඉරාක රජය ජුර්ෆ් අල්-සකාර් හි 'පිපිරීමක්' වාර්තා කරන අතර ආරක්ෂක මූලාශ්‍ර පවසන්නේ කටයිබ් හිස්බුල්ලා සාමාජිකයින් මිය ගිය බවයි.",
       "date": "Thu, 24 Dec 2026 19:36:19 +0000",
@@ -406,7 +406,7 @@
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "c7283dc3d55f1c81"
+      "_hash": "a4e2ef9870129a61"
     },
     {
       "title": "කියුබාවට එරෙහිව ඇමරිකානු යුධ ක්‍රියාමාර්ග ගැන කතා වැඩිවන්නේ ඇයි?",
