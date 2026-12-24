@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T01:39:06.507Z",
+  "updatedAt": "2026-12-24T02:44:32.956Z",
   "articles": [
     {
       "title": "ශ්‍රී ලංකා වීසා මෙහෙයුමෙන් පසු අත්අඩංගුවට ගැනීම් 1,00,000 ඉක්මවයි - https://deeparrival.com/",
@@ -11,6 +11,17 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "dd77c59c784b46bf"
+    },
+    {
+      "title": "BlackRock හි ප්‍රධාන ප්‍රකෝටිපති ලැරී ෆින්ක් පෞද්ගලික සංචාරයක ශ්‍රී ලංකාව භුක්ති විඳියි - Daily FT",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRmVlV2pmbk9UbTV1Znk2RE9CMnEydW1USm9KMTVnaHczS2NEOS0tT2doeHNrX1haNW1CZ3hyeTlZa0FkWFRORkxqd2hoOEpma2hCN29Fa2dkX240RF80S3Nvb1ZOUEVnNEZud2ZhNENpblI1Yjk5S05XV2hnYWZwMVZlTkxBaUNBZE11VERzMnF4LWhETkNLQ0EtUS1oYTF4LVhJZnNyYThiSm8zTEhtdTdZMA?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Thu, 24 Dec 2026 00:03:47 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "417b4c1bcef0e9f5"
     },
     {
       "title": "වසර 30කට පසු නිව්යорк නගරයේ වඩාත්ම ප්‍රසිද්ධ ශ්‍රී ලංකා ආපන ශාලාව වසා දමයි - ටයිම් අවුට් වර්ල්ඩ්වයිඩ්",
@@ -99,17 +110,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "eed5561fce0216ea"
-    },
-    {
-      "title": "පොල් කටුවල ගබඩා කළ ලුණු වල මයික්‍රොප්ලාස්ටික් 73% කින් පමණ අඩුවී ඇති බව ශ්‍රී ලංකා පරීක්ෂණ වලින් අනාවරණය වේ - ද කූල් ඩවුන්",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONkJGX3dieEotRVc0NkR5UmZpM0V0YTg2b1AwZTFhNkhkU3UxRHBCd1o5RWFLS0p6YnlHb2JJMU5faWY0NzB4d1pmRFhiU2xLWkxfR1FtMnVnVHdlTkZjYV9kZ2tSU1VzQi11bWd4d2lYLXY4bXhtWWExVkRoR1I1bUpnRFdiNnE4OEE?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 23 Dec 2026 20:40:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "b3759f14e9f60d05"
     },
     {
       "title": "කොහුවලදී ත්‍රිරෝද රථ රියදුරෙකුට වෙඩි තැබීමක්",
@@ -343,28 +343,6 @@
       "_hash": "8c63ef663a679261"
     },
     {
-      "title": "සුන්දර අවිනිශ්චිතතා - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEZlekdJZ3FrcWpmVWxiS2hpdmRxT3QzN1dwN1lVeGVwcmVySFRKYXhHOXdIMzByMjJzblVZQ0lrbV85M1hhZTU0VWpUZnVwRU9JWGtUVXd2VVJfLWpoS0tNczY1WG83YVFEMlZmQ1AzU0RXMmVMdE9Lejlfa01YLUZn?oc=5",
-      "summary": "සුන්දර අවිනිශ්චිතතා & & ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "a59abafd2512b123"
-    },
-    {
-      "title": "වැලිගම මුහුදුබත් වීම: 2004 සුනාමි භීතිය ඇති කළේ කුමක් දැයි විශේෂඥයින් පැහැදිලි කරයි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdllEemVuTl85a203WGpmZkhMSGh0cTFlNm5PcHlUY2Q0Nk1LLVpTeEh5bHFtWDFXaEIxQlYxd1JhR3Q0YWJTZ2VYRVB6ZU9tZk1WblJremZuWkFqUDIxZWh6X0JTNC1lQ25CUWtQQ0dZVmJkVTlFSUgyck53cTVkczVQdDFZOFQzWTgxZXRROWppYUp5X3VlQ2VNLWp4MVF0Y1BsVE1lZXdGMHFYaFhZZjRQYjZHS0QtM2NuWnp3?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "c2bce500d515301e"
-    },
-    {
       "title": "ජාතිය ඔවුන්ට තිළිණයකට වඩා වැඩි යමක් ණයගැතියි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOWdvWVB2REgtMnAwOE9qOGtPWmhpcGtxUGFaR04tNy1qejBvM2RYM0ltNHpnVmlBRXU1V19qVU1tR3p4TG5lVS1kUkc2OFNtM2NybVcyR0dkX0ZmbUYwbUg1ZmlDMm1zaEluOXUwbm56MGlLY2ZDZDRjZG1MY2dEOWdQTnlxOFZCLXREV241WmRtQQ?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
@@ -376,6 +354,17 @@
       "_hash": "c38c62edb6211495"
     },
     {
+      "title": "සුන්දර අවිනිශ්චිතතා - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEZlekdJZ3FrcWpmVWxiS2hpdmRxT3QzN1dwN1lVeGVwcmVySFRKYXhHOXdIMzByMjJzblVZQ0lrbV85M1hhZTU0VWpUZnVwRU9JWGtUVXd2VVJfLWpoS0tNczY1WG83YVFEMlZmQ1AzU0RXMmVMdE9Lejlfa01YLUZn?oc=5",
+      "summary": "සුන්දර අවිනිශ්චිතතා & & ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "a59abafd2512b123"
+    },
+    {
       "title": "එය ආර්ථිකය, වෘත්තීය සමිති: සහන සැලසීමේ බාධාවන් ගැන ජනපති පැහැදිලි කරයි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdTVRZkZQUkNFV0JHM0hnZkNPZXlHMzBhNWpPanJ0eWt6UU9ucl9NOXA3eHU3V3Z1UnFlanI3dTFTei1zbmVWUkJMcG5UcHJTZ1VyMmtNVUJpNnZXQ19wLWRxcEVjc0NvU3VfOHFFZ2F4LXkxaXREeEhtenhjSkhrSEw4ZEU5S2JfV2VmMWtISk1zYWJVMmVfM1drc2Jmbkhpa3NZaW4zZEFRYUc0Rkw5ak9naDVxbngzcHRtUWJCTExzMmw1Ymc?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
@@ -385,6 +374,50 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "f173153d34582016"
+    },
+    {
+      "title": "රුපියල් මිලියන 137 ක් නොගෙවූ පොලිස් ත්‍යාග මුදල් කපා හැරිය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPbVc3eXgtaU5hRTBOb3JaWkcwSmpzeDJ2XzkzTzdTSFUzZEh2SHZtNFhmUTBuSGpXUVNPN1NES1htbGdJU0RZUTdtem9QcFJUVjFEOWpfdTh3UmdrbVJHWDlWSmcxZVNkQ0ZZbGphenN3bnJiYm1zWEpaZDZJdmNtRFVxOGFUelVZdlZVUGtBS0IzX01kUVQzYnFNU2pDTXZmV19ndw?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
+      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "86c39084021dad68"
+    },
+    {
+      "title": "Starlink අනුමත නොකළ ඩ්‍රෝන මෙහෙයුම් සඳහා භාවිත කිරීම නිසා යුක්රේනයේ එහි වේගය සීමා කළ බව SpaceX පවසයි",
+      "link": "https://www.aljazeera.com/news/2026/12/24/spacex-says-it-slowed-starlink-in-ukraine-over-unauthorized-drone-use?traffic_source=rss",
+      "summary": "යුක්රේනය ගිවිසුම්ගත කොන්දේසි උල්ලංඝනය කර ඇති බව එලොන් මස්ක්ගේ සමාගම පවසන අතර, සේවාව අයථා ලෙස භාවිත කර ඇති බව තමන්ට කිසිදු අවස්ථාවක දන්වා නොතිබූ බව කිය්ව් නගරය ප්‍රකාශ කරයි.",
+      "date": "Thu, 24 Dec 2026 02:10:17 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "8cc09d26a87b3307"
+    },
+    {
+      "title": "පদচ্যুত බංග්ලාදේශ අගමැති හසීනා සෙනසුරාදා යළි දිවයිනට පැමිණීමට සැලසුම් කර ඇති බව ඇයගේ සමීප සහායකයෙක් පවසයි",
+      "link": "https://www.theguardian.com/world/2026/dec/24/ousted-bangladesh-pm-sheikh-hasina-to-return-home",
+      "summary": "2024 වසරේ විරෝධතාකරුවන්ට එරෙහි මර්දනයක් සම්බන්ධයෙන් මනුෂ්‍යත්වයට එරෙහි අපරාධ යටතේ ෂීක් හසීනාට නොපැමිණ සිටියදී මරණ දඬුවම නියම විය. පලාගොස් සිටින බංග්ලාදේශයේ හිටපු අගමැතිවරිය වන ෂීක් හසීනා සෙනසුරාදා දින ස්වයං විපवासයෙන් යළි මව්බිමට පැමිණීමට නියමිතය...",
+      "date": "Thu, 24 Dec 2026 02:00:38 GMT",
+      "image": "https://i.guim.co.uk/img/media/f7dc7d9310ae1e8759de2d42ccda5097c43a7a22/376_0_3945_3156/master/3945.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ff5272e82085e24b6fdf49ddc094a4e0",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "5128b58d76b760b5"
+    },
+    {
+      "title": "නත්තලට පෙර කාර්යබහුලම සංචාරක දිනයේදී දැඩි අයහපත් කාලගුණයක් එක්සත් ජනපදය හරහා පැතිර යයි",
+      "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+      "summary": "මධ්‍යම එක්සත් ජනපදයේ විශාල ප්‍රදේශවලට හිම කුණාටු අනතුරු ඇඟවීම් නිකුත් කර ඇති අතර, දකුණු ප්‍රදේශවල හදිසි ගංවතුර සහ සුළි කුණාටු ඇතිවීමේ තර්ජනයක් පවතී.",
+      "date": "Thu, 24 Dec 2026 01:46:12 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2669/live/f125ef90-ff39-11f1-8e7e-f1e5bb030fb5.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "be7fe8772fa9a203"
     },
     {
       "title": "සොමාලියානු සරණාගතයින් පිටුවහල් කිරීමේ ට්‍රම්ප් පාලනාධිකාරියේ උත්සාහය ඇමරිකානු විනිසුරුවරයෙකු විසින් නවත්වයි",
@@ -484,39 +517,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "5f49fa45291f35d7"
-    },
-    {
-      "title": "ඉරාන යුද්ධය සජීවීව: හූති ඩ්‍රෝන යානා රියාද් ඉලක්ක කරයි; හෝමුස් හි ටැංකි 4ක් ගිනි ගනී",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/24/iran-war-live-houthi-drones-target-riyadh-four-tankers-ablaze-in-hormuz?traffic_source=rss",
-      "summary": "සෞදි ප්‍රමුඛ සන්ධානය රියාද් හිදී දියත් කරන ලද හවුති ඩ්‍රෝන යානා හතරක් බිම හෙලූ අතර ඉරානය පවසන්නේ තෙල් ටැංකි හතරක් හෝමුස්හි මුහුදු පතල්වලට පහර දුන් බවයි.",
-      "date": "Thu, 24 Dec 2026 00:00:00 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "3653995225afffc9"
-    },
-    {
-      "title": "ටෙක්සාස් ප්‍රාන්තයේ ඉදිවෙමින් පවතින ගබඩාවක් කඩා වැටීමෙන් පුද්ගලයන් තිදෙනෙකු ජීවිතක්ෂයට පත්ව තිබේ",
-      "link": "https://www.theguardian.com/us-news/2026/dec/23/texas-warehouse-collapses",
-      "summary": "මෙක්සිකෝවේ දේශසීමාවේ ලැරෙඩෝ අසල කඩා වැටීමක් සිදු වූ අතර තවත් පුද්ගලයින් තිදෙනෙකු තුවාල ලබා ටෙක්සාස් හි ඉදිකරමින් තිබූ ගබඩාවක් බදාදා කඩා වැටී තිදෙනෙකු මිය ගොස් තවත් තිදෙනෙකුට තුවාල සිදු විය.",
-      "date": "Wed, 23 Dec 2026 23:56:22 GMT",
-      "image": "https://i.guim.co.uk/img/media/9706172d2cf5a4c81c9c1da26675a72c7ad69e40/139_0_2700_2160/master/2700.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53608727e0bc8c251203b37106a5e0e0",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "7debde9565436706"
-    },
-    {
-      "title": "ඩ්‍රෝන් භාවිතය සම්බන්ධයෙන් යුක්රේනයේ Starlink සීමා කළ බව Musk's SpaceX පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
-      "summary": "නිවේදනයක් නිකුත් කරමින් සමාගම සිය තීරණය සාධාරණීකරණය කළේ යුක්රේනය \"පුළුල්\" අනවසර ඩ්‍රෝන් ක්‍රියාකාරකම්වල නිරත වූ බව පවසමිනි.",
-      "date": "Wed, 23 Dec 2026 23:54:02 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e206/live/38cbdfb0-ff14-11f1-83aa-1be806eb3ef7.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "b75ab91a5b8a31f1"
     }
   ]
 }
