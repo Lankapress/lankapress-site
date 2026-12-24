@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-24T02:44:36.562Z",
+  "updatedAt": "2026-12-24T03:43:36.154Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Opening Auction Call",
     "aspi": {
-      "value": 20810.7,
-      "change": -5.16,
-      "percentage": -0.024788790854665625
+      "value": 20810.69,
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 6028.29,
-      "change": -9.22,
-      "percentage": -0.15
-    },
-    "turnover": 889498811.75,
-    "shareVolume": 44344967,
-    "topGainers": [
-      {
-        "symbol": "BERU.R0000",
-        "price": 0.5,
-        "changePercentage": 25
-      },
-      {
-        "symbol": "MULL",
-        "price": 5.9,
-        "changePercentage": 11.320754716981131
-      },
-      {
-        "symbol": "AFS",
-        "price": 24.2,
-        "changePercentage": 9.00900900900901
-      },
-      {
-        "symbol": "CFLB",
-        "price": 52,
-        "changePercentage": 7.6604554865424435
-      },
-      {
-        "symbol": "PARA",
-        "price": 376,
-        "changePercentage": 6.591070163004961
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
