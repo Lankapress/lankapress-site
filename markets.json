@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-24T08:54:42.274Z",
+  "updatedAt": "2026-12-24T09:45:24.246Z",
   "cse": {
-    "status": "Regular Trading",
+    "status": "Market Close (Statistics Being Finalized)",
     "aspi": {
-      "value": 20790.48,
-      "change": -20.22,
-      "percentage": -0.09716155631478038
+      "value": 20790.95,
+      "change": -19.75,
+      "percentage": -0.09490310273080675
     },
     "snp": {
-      "value": 6009.11,
-      "change": -19.18,
-      "percentage": -0.3181665115646394
+      "value": 6008.27,
+      "change": -20.02,
+      "percentage": -0.33210081134119296
     },
-    "turnover": 1316141082,
-    "shareVolume": 49993281,
+    "turnover": 1332931630.5,
+    "shareVolume": 50700428,
     "topGainers": [
       {
         "symbol": "UBC.R0000",
@@ -26,19 +26,19 @@
         "changePercentage": 20
       },
       {
-        "symbol": "SEMB",
-        "price": 1,
-        "changePercentage": 11.11111111111111
-      },
-      {
         "symbol": "PARA",
-        "price": 412,
-        "changePercentage": 9.574468085106384
+        "price": 417.5,
+        "changePercentage": 11.037234042553191
       },
       {
         "symbol": "COLO",
         "price": 33.5,
         "changePercentage": 9.477124183006536
+      },
+      {
+        "symbol": "MULL",
+        "price": 6.4,
+        "changePercentage": 8.474576271186441
       }
     ]
   },
