@@ -1,58 +1,58 @@
 {
-  "updatedAt": "2026-12-24T04:46:27.056Z",
+  "updatedAt": "2026-12-24T05:44:28.275Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20858.86,
-      "change": 48.16,
-      "percentage": 0.23141941405142546
+      "value": 20826.45,
+      "change": 15.75,
+      "percentage": 0.07568222116507374
     },
     "snp": {
-      "value": 6037.68,
-      "change": 9.39,
-      "percentage": 0.15576556535933075
+      "value": 6026.53,
+      "change": -1.76,
+      "percentage": -0.029195675722302677
     },
-    "turnover": 118217622.45,
-    "shareVolume": 12252921,
+    "turnover": 748781699.35,
+    "shareVolume": 23445083,
     "topGainers": [
       {
-        "symbol": "UBC.R0000",
-        "price": 0.3,
-        "changePercentage": 50
+        "symbol": "ASPH",
+        "price": 0.6,
+        "changePercentage": 20
       },
       {
-        "symbol": "SHOT.X0000",
-        "price": 12.9,
-        "changePercentage": 7.5
+        "symbol": "BERU.R0000",
+        "price": 0.6,
+        "changePercentage": 20
+      },
+      {
+        "symbol": "ATLL",
+        "price": 20.2,
+        "changePercentage": 7.446808510638298
+      },
+      {
+        "symbol": "TESS.X0000",
+        "price": 1.5,
+        "changePercentage": 7.142857142857143
       },
       {
         "symbol": "MULL",
-        "price": 6.2,
-        "changePercentage": 5.084745762711864
-      },
-      {
-        "symbol": "BERU",
-        "price": 2.1,
-        "changePercentage": 5
-      },
-      {
-        "symbol": "MDL",
-        "price": 21.5,
-        "changePercentage": 4.878048780487805
+        "price": 6.3,
+        "changePercentage": 6.779661016949152
       }
     ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-22",
+    "date": "2026-12-24",
     "rates": {
-      "USD": 333.38,
-      "EUR": 356.45,
-      "GBP": 425.39,
-      "AUD": 216.23,
-      "CAD": 231.93,
-      "SGD": 256.14,
-      "INR": 3.61
+      "USD": 333.5,
+      "EUR": 356.61,
+      "GBP": 426.08,
+      "AUD": 217.21,
+      "CAD": 232.37,
+      "SGD": 256.7,
+      "INR": 3.59
     }
   }
 }
