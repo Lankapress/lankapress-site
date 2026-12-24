@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-24T06:52:44.902Z",
+  "updatedAt": "2026-12-24T06:54:48.362Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20813.13,
-      "change": 2.43,
-      "percentage": 0.011676685551182805
+      "value": 20812.29,
+      "change": 1.59,
+      "percentage": 0.007640300422378872
     },
     "snp": {
-      "value": 6009.38,
-      "change": -18.91,
-      "percentage": -0.31368762949360435
+      "value": 6010.29,
+      "change": -18,
+      "percentage": -0.29859213806900464
     },
-    "turnover": 1014583540.5,
-    "shareVolume": 31422517,
+    "turnover": 1027980492.15,
+    "shareVolume": 32664654,
     "topGainers": [
       {
         "symbol": "BERU.R0000",
@@ -32,8 +32,8 @@
       },
       {
         "symbol": "PARA",
-        "price": 410,
-        "changePercentage": 9.042553191489361
+        "price": 408,
+        "changePercentage": 8.51063829787234
       },
       {
         "symbol": "ATLL",

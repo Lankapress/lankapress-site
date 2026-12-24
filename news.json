@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T06:52:42.336Z",
+  "updatedAt": "2026-12-24T06:54:44.483Z",
   "articles": [
     {
       "title": "Sri Lanka manufacturing growth slows in November amid apparel contraction",
@@ -262,10 +262,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Archive | Sri Lanka News | Ada Derana | Truth First - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aa3NtZktvbW1oa05UemtaaVp4bXlLNjJnb1VMaFA3RXFlNFJfLTlWeUJfVk5nQUYxdVo5SkxqLUQ4VldzNFJTUTA2dmQ4S3pzYXFFSnhTMnluaEZSNnFGQU5HUXcxUzQ?oc=5",
+      "title": "Nearly 63% of 2026 A/L candidates qualify for university admission – Exams Chief - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVAxWllPRUlwUU5lV0JtaHNEaVBRTk9fdkI0MkxVZGNLZkNMMTc0Tmt6Ymd4eG9leG5ZQUV2WVZzVkcteF9V?oc=5",
       "summary": "Latest report from Ada Derana.",
-      "date": "Tue, 22 Dec 2026 06:46:00 GMT",
+      "date": "Tue, 22 Dec 2026 03:48:48 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
@@ -352,6 +352,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "‘He wants to tell stories again’: How reading sessions help Gaza children",
+      "link": "https://www.aljazeera.com/news/2026/12/24/he-wants-to-tell-stories-again-how-reading-sessions-help-gaza-children?traffic_source=rss",
+      "summary": "Gaza reading campaing gives children space to express themselves, reconnect with learning and find moments of joy.",
+      "date": "Thu, 24 Dec 2026 06:29:52 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Anthony Albanese and Angus Taylor acknowledge cost-of-living pressures in Christmas messages",
       "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
       "summary": "Prime minister also thanks emergency services, military, healthcare and charity workers Get our breaking news email , free app or daily news podcast Anthony Albanese has acknowledged people will be doing it ...",
@@ -374,7 +384,7 @@
     {
       "title": "Russia, Ukraine begin Christmas ceasefire after a day of deadly strikes",
       "link": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes?traffic_source=rss",
-      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honor their commitments'.",
+      "summary": "Trump calls the 48-hour truce a step towards peace and urges both sides to 'fully honour their commitments'.",
       "date": "Thu, 24 Dec 2026 05:45:04 +0000",
       "image": "",
       "source": "aljazeera.com",
@@ -459,16 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a281/live/d1aacf00-ff43-11f1-8330-bdc32ca227b5.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Finland shoots down flying object, probes suspected airspace violation",
-      "link": "https://www.aljazeera.com/news/2026/12/24/finland-shoots-down-flying-object-probes-suspected-airspace-violation?traffic_source=rss",
-      "summary": "Authorities launch probe into suspected territorial violation after shooting down a possible drone or missile.",
-      "date": "Thu, 24 Dec 2026 03:46:57 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
