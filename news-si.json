@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-24T06:28:01.704Z",
+  "updatedAt": "2026-12-24T06:52:42.336Z",
   "articles": [
+    {
+      "title": "නැෂනල් ඇපරල් ක්ෂේත්‍රයේ ඇකුළීමත් සමඟ නොවැම්බර් මාසයේ ශ්‍රී ලංකාවේ නිෂ්පාදන වර්ධනය මන්දගාමී වේ",
+      "link": "https://economynext.com/sri-lanka-manufacturing-growth-slows-in-november-amid-apparel-contraction-293668/",
+      "summary": "ඔක්තෝබර් මාසයේ 52.2 ක්ව පැවති නිෂ්පාදන උප දර්ශකය නොවැම්බර් මාසයේදී 48.5 දක්වා පහත වැටී ඇති අතර, එයින් පෙන්නුම් කෙරෙන්නේ නිෂ්පාදන ධාරිතාව හැකිළී ඇති බවයි",
+      "date": "Thu, 24 Dec 2026 06:30:15 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "394b997dac069f61"
+    },
     {
       "title": "වියට්නාමයට යන ගුවන් යානයේ ගමන් මලු සොරෙකු යැයි සැක කරන මගී චිත්‍රපට",
       "link": "https://www.newswire.lk/2026/12/24/passenger-films-suspected-luggage-thief-aboard-vietnam-bound-flight/",
@@ -156,17 +167,6 @@
       "_hash": "49338d07692d7416"
     },
     {
-      "title": "ශ්‍රී ලංකාවේ සොෆ්ට්ලොජික් ලයිෆ් ආයතනයට අනුබද්ධ සමාගම් ඒකාබද්ධ කිරීම සඳහා අධිකරණ අනුමැතිය හිමි වේ",
-      "link": "https://economynext.com/sri-lankas-softlogic-life-gets-court-approval-for-subsidiary-merger-293622/",
-      "summary": "සොෆ්ට්ලොජික් ලයිෆ් ඉන්ෂුරන්ස් ලංකා සමාගම එහි මව් සමාගම වෙත පවරා ගැනීමට නියමිතය",
-      "date": "Thu, 24 Dec 2026 04:22:31 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "f3b89314c23d304b"
-    },
-    {
       "title": "ඌව, උතුරු මැද සහ නැගෙනහිර පළාත්වලත් මාතලේ සහ හම්බන්තොට දිස්ත්‍රික්කවලත් විටින් විට වැසි ඇති වේ.",
       "link": "http://island.lk/showers-will-occur-at-times-in-the-uva-north-central-and-eastern-provinces-and-in-matale-and-hambantota-districts/",
       "summary": "කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් 2026 දෙසැම්බර් 24 දින පෙ.ව. 05.30 ට නිකුත් කරන ලද 2026 දෙසැම්බර් 24 දින කාලගුණ අනාවැකිය බස්නාහිර, සබරගමුව සහ මධ්‍යම පළාත්වල මීදුම් සහිත තත්ත්වයක් ඇති විය හැක.",
@@ -222,6 +222,17 @@
       "_hash": "10a7438844ee68dd"
     },
     {
+      "title": "ඉන්දියා ඔයිල් සමාගමට ශ්‍රී ලංකාවේ ත්‍රිමිකුණාමල තෙල් ටැංකි සංකීර්ණය තුළ ලාභදායී ව්‍යාපාරික අවස්ථා නොපෙනේ - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFpvbTdlM1lFMFZzQ2J1N0ZFTFRIQVpKZHFMaTJoN05MekZBUEotSDFGMElaYTNLV3lBdDhqdnI4TmJzbG9MT25KbFp1dkNNZDU2Z0RNNXEtVUpLdDl4TEoxZm5TaVpDLWNYZlZGVTEydk0tZXpRUWRxaEFQSUI3LUhsNUpLUVhaYnBlYUdjZmRlYjJyOGJNaURZX1RaclRmamdadmVrZw?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙබ් අඩවිය මගින් නිකුත් කරන ලද නවතම වාර්තාවක් මෙහි දැක්වේ.",
+      "date": "Wed, 23 Dec 2026 16:50:44 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "67846d895969dd0a"
+    },
+    {
       "title": "ශ්‍රී ලංකාවට ගිනිකොන දෙසින් අඩු පීඩන කලාපය තවදුරටත් තීව්‍ර විය හැක; ධීවරයින්ට අනතුරු ඇඟවීම ඉවත් කර ගනී - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNERwalUySm9lTk5iUnRad2hmZ0U2MU5xSVM4cFhMUXBDTTR0SVBuS0d2RC13R0FIZ2VnSEpZTGNzTmh6NWFj?oc=5",
       "summary": "නවතම වාර්තාව අද දෙරණ.",
@@ -255,6 +266,17 @@
       "_hash": "8d0e7cb2db7ba6df"
     },
     {
+      "title": "ප්‍රංශයේ සිට මාලදිවයින හරහා ශ්‍රී ලංකාවට ප්‍රංශී බී (French Bee) ගුවන් ගමන් ආරම්භ කරයි - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOR1phckZYb3UtUDBEOUlLdkNLbk9GZXl3bmRBRlVLMTluNWYybTJSMjVxNTJBXzhWY2wyWTdzR2FabXgtVE8xUW9fSHZUVWlOTGotVkg3WGk3Y2lwb3ZDTXBicXRuaXNuM2xmTFhtWWJZUGdaSEpkVnRUWkhheFZ3dVhRQno3cjFGQURTSU5GSTlXNUk4N1pUZXMydHoza20zcnpCOFBIZw?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Tue, 22 Dec 2026 19:11:18 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "ffbeb34a7ddb54e1"
+    },
+    {
       "title": "රුසියාවට මිලියන 425ක කාසි සැපයීමේ යුරෝ මිලියන 6.4ක කොන්ත්‍රාත්තුවක් චීන සමාගමකට - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBBMTFiVlNOVk43WDhnc21UMnBHMVdZaEFEWElZUk9WTFZnTDdKaDhLVVBBOEJVcnF1WnJiVncxWnlzUndyN1lF?oc=5",
       "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
@@ -266,15 +288,15 @@
       "_hash": "c0eac14c3ad83338"
     },
     {
-      "title": "2026 උසස් පෙළ අපේක්ෂකයින්ගෙන් 63%කට ආසන්න පිරිසක් විශ්වවිද්‍යාල ප්‍රවේශය සඳහා සුදුසුකම් ලබයි – විභාග ප්‍රධානී - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0ySVAxWllPRUlwUU5lV0JtaHNEaVBRTk9fdkI0MkxVZGNLZkNMMTc0Tmt6Ymd4eG9leG5ZQUV2WVZzVkcteF9V?oc=5",
-      "summary": "නවතම වාර්තාව අද දෙරණ.",
-      "date": "Tue, 22 Dec 2026 03:48:48 GMT",
+      "title": "ලේඛනාගාරය | ශ්‍රී ලංකා ප්‍රවෘත්ති | අද දෙරණ | සත්‍යය පළමුව - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aa3NtZktvbW1oa05UemtaaVp4bXlLNjJnb1VMaFA3RXFlNFJfLTlWeUJfVk5nQUYxdVo5SkxqLUQ4VldzNFJTUTA2dmQ4S3pzYXFFSnhTMnluaEZSNnFGQU5HUXcxUzQ?oc=5",
+      "summary": "අද දෙරණ වෙතින් ගෙන එන නවතම වාර්තාව.",
+      "date": "Tue, 22 Dec 2026 06:46:00 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
-      "_hash": "e9aa522374b99b69"
+      "_hash": "78563b76501055f4"
     },
     {
       "title": "ශ්‍රී ලංකාවේ ජාතික උද්ධමනය 9.8% දක්වා ඉහළට; මහ බැංකු ස්වාධීනත්වය පිළිබඳව ගැටලු - monetabrief.com",
@@ -363,6 +385,17 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "d49734bccc01e158"
+    },
+    {
+      "title": "නත්තල් දේශනවලදී ජීවන වියදම් පීඩන ගැන ඇන්තනි අල්බානීස් සහ ඇන්ගස් ටේලර් පිළිගනිති",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/24/anthony-albanese-and-angus-taylor-acknowledge-cost-of-living-pressures-in-christmas-messages",
+      "summary": "අග්‍රාමාත්‍යවරයා හදිසි සේවා, ත්‍රිවිධ හමුදාව, සෞඛ්‍ය සහ පුණ්‍යායතන සේවකයින්ට ද ස්තූතිය පුද කරයි. අපගේ උණු උණු පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් ලබා ගන්න. ඇන්තනි අල්බානීස් පිළිගත්තේ ජනතාව දැඩි අමාරුවක වැටී සිටින බවයි...",
+      "date": "Thu, 24 Dec 2026 06:17:25 GMT",
+      "image": "https://i.guim.co.uk/img/media/1963204fd1481b524094ed5a5af004120d2f845a/74_0_361_289/master/361.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=23db28d4995cc6f29f8a46bf49914a00",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "18cdfa39c2de95b0"
     },
     {
       "title": "ඩෙන්මාර්කයේ 'ක්‍රියාකාරී' හරිත ඉලක්ක ආර්ථිකයට බාධාවක් වී නැතැයි ඇමතිවරයා පවසයි",
@@ -462,17 +495,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "c771b244bbe01731"
-    },
-    {
-      "title": "සිංගප්පූරු පොලිසියෙන් මහාමාර්ගයේ කලබල ඇති කර පුද්ගලයින් 21 දෙනෙකුට තුවාල සිදුකළ බස් රියදුරෙකුට වෙඩි තබා ඝාතනය කරයි",
-      "link": "https://www.theguardian.com/world/2026/dec/24/singapore-police-fatally-shoot-bus-driver-after-expressway-rampage",
-      "summary": "මහජන ආරක්ෂාව අතින් ඉහළ නමක් දිනා ඇති මෙම නගර-රාජ්‍යයේ සිදුවූ දුර්ලභ සිදුවීමකදී, රියදුරා 'මනෝභාවයේ වෙනසක්' පෙන්නුම් කර ඇති බව පොලිසිය පවසයි. තම සේවායෝජකයාට අයත් හිස් බස් රථයක් මහාමාර්ගයේ අනවසරයෙන් ධාවනය කරමින්...",
-      "date": "Thu, 24 Dec 2026 04:17:18 GMT",
-      "image": "https://i.guim.co.uk/img/media/d3f3daeea52e4bbda650dfb52619ea35c60fcdf9/0_0_3544_2837/master/3544.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e329b3807e0e0927e364b31dc10b9dc",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "fbd8ddb7740a40de"
     },
     {
       "title": "නාට්‍යමය ලෙස අධිවේගී මාර්ගයේ පසුපස හඹා යෑමකින් පසු සිංගප්පූරු බස් රියදුරෙකු පොලිස් වෙඩි පහරින් මරුට",
