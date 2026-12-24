@@ -1,16 +1,46 @@
 {
-  "updatedAt": "2026-12-24T03:43:36.154Z",
+  "updatedAt": "2026-12-24T04:46:27.056Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20810.69,
-      "change": 0,
-      "percentage": 0
+      "value": 20858.86,
+      "change": 48.16,
+      "percentage": 0.23141941405142546
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 6037.68,
+      "change": 9.39,
+      "percentage": 0.15576556535933075
+    },
+    "turnover": 118217622.45,
+    "shareVolume": 12252921,
+    "topGainers": [
+      {
+        "symbol": "UBC.R0000",
+        "price": 0.3,
+        "changePercentage": 50
+      },
+      {
+        "symbol": "SHOT.X0000",
+        "price": 12.9,
+        "changePercentage": 7.5
+      },
+      {
+        "symbol": "MULL",
+        "price": 6.2,
+        "changePercentage": 5.084745762711864
+      },
+      {
+        "symbol": "BERU",
+        "price": 2.1,
+        "changePercentage": 5
+      },
+      {
+        "symbol": "MDL",
+        "price": 21.5,
+        "changePercentage": 4.878048780487805
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
