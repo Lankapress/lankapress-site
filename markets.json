@@ -1,25 +1,20 @@
 {
-  "updatedAt": "2026-12-24T07:58:54.219Z",
+  "updatedAt": "2026-12-24T08:07:40.567Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20799.01,
-      "change": -11.69,
-      "percentage": -0.05617302637585473
+      "value": 20788.86,
+      "change": -21.84,
+      "percentage": -0.10494601334890225
     },
     "snp": {
-      "value": 6006.51,
-      "change": -21.78,
-      "percentage": -0.3612964870634956
+      "value": 6006.41,
+      "change": -21.88,
+      "percentage": -0.3629553322749901
     },
-    "turnover": 1100540033.1,
-    "shareVolume": 38570896,
+    "turnover": 1107852034.3,
+    "shareVolume": 38807599,
     "topGainers": [
-      {
-        "symbol": "UBC.R0000",
-        "price": 0.3,
-        "changePercentage": 50
-      },
       {
         "symbol": "ASPH",
         "price": 0.6,
@@ -39,6 +34,11 @@
         "symbol": "COLO",
         "price": 33.5,
         "changePercentage": 9.477124183006536
+      },
+      {
+        "symbol": "TESS.X0000",
+        "price": 1.5,
+        "changePercentage": 7.142857142857143
       }
     ]
   },
