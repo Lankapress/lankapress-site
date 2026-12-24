@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-24T06:26:44.777Z",
+  "updatedAt": "2026-12-24T06:28:04.053Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20817.84,
-      "change": 7.14,
-      "percentage": 0.03430927359483343
+      "value": 20823.43,
+      "change": 12.73,
+      "percentage": 0.06117045558294531
     },
     "snp": {
-      "value": 6010.58,
-      "change": -17.71,
-      "percentage": -0.2937814869556707
+      "value": 6008.6,
+      "change": -19.69,
+      "percentage": -0.3266266221432612
     },
-    "turnover": 938598223.8,
-    "shareVolume": 27861958,
+    "turnover": 942204650.05,
+    "shareVolume": 28058973,
     "topGainers": [
       {
         "symbol": "UBC.R0000",
@@ -32,8 +32,8 @@
       },
       {
         "symbol": "MULL",
-        "price": 6.6,
-        "changePercentage": 11.864406779661017
+        "price": 6.5,
+        "changePercentage": 10.169491525423728
       },
       {
         "symbol": "COLO",

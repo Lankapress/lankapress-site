@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-24T06:26:41.241Z</lastmod>
+    <lastmod>2026-12-24T06:28:00.304Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-landmark-galadari-hotel-reopens-as-radisson-blu-after-major-overhaul.html</loc>
+    <lastmod>2026-12-24T06:26:20.214Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-pakistan-agree-to-jointly-tackle-terrorism-drug-trafficking-and-cyberc.html</loc>
