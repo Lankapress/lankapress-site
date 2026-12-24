@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-24T05:44:28.275Z",
+  "updatedAt": "2026-12-24T05:57:57.483Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20826.45,
-      "change": 15.75,
-      "percentage": 0.07568222116507374
+      "value": 20826.68,
+      "change": 15.98,
+      "percentage": 0.07678742185510339
     },
     "snp": {
-      "value": 6026.53,
-      "change": -1.76,
-      "percentage": -0.029195675722302677
+      "value": 6018.15,
+      "change": -10.14,
+      "percentage": -0.1682069044455393
     },
-    "turnover": 748781699.35,
-    "shareVolume": 23445083,
+    "turnover": 772741973.2,
+    "shareVolume": 24897763,
     "topGainers": [
-      {
-        "symbol": "ASPH",
-        "price": 0.6,
-        "changePercentage": 20
-      },
       {
         "symbol": "BERU.R0000",
         "price": 0.6,
         "changePercentage": 20
+      },
+      {
+        "symbol": "COLO",
+        "price": 33.5,
+        "changePercentage": 9.477124183006536
       },
       {
         "symbol": "ATLL",
@@ -36,9 +36,9 @@
         "changePercentage": 7.142857142857143
       },
       {
-        "symbol": "MULL",
-        "price": 6.3,
-        "changePercentage": 6.779661016949152
+        "symbol": "SHOT.X0000",
+        "price": 12.8,
+        "changePercentage": 6.666666666666667
       }
     ]
   },
