@@ -34,6 +34,66 @@ function toAbsoluteUrl(path) {
   return `${SITE_URL.replace(/\/+$/, '')}/${path.replace(/^\/+/, '')}`;
 }
 
+function getLocalImageDimensions(relPath) {
+  try {
+    if (!relPath || /^https?:\/\//i.test(relPath)) return null;
+    const cleanPath = relPath.replace(/^\/+/, '');
+    if (!existsSync(cleanPath)) return null;
+    const buf = readFileSync(cleanPath);
+    if (buf.length < 24) return null;
+
+    // PNG
+    if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4E && buf[3] === 0x47) {
+      return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+    }
+
+    // GIF
+    if (buf[0] === 0x47 && buf[1] === 0x49 && buf[2] === 0x46) {
+      return { width: buf.readUInt16LE(6), height: buf.readUInt16LE(8) };
+    }
+
+    // JPEG
+    if (buf[0] === 0xFF && buf[1] === 0xD8) {
+      let offset = 2;
+      while (offset + 9 < buf.length) {
+        if (buf[offset] !== 0xFF) { offset++; continue; }
+        const marker = buf[offset + 1];
+        if (marker === 0xD8 || marker === 0xD9 || marker === 0x01 || (marker >= 0xD0 && marker <= 0xD7)) {
+          offset += 2;
+          continue;
+        }
+        const len = buf.readUInt16BE(offset + 2);
+        if (len < 2) break;
+        const isSof = (marker >= 0xC0 && marker <= 0xC3) || (marker >= 0xC5 && marker <= 0xC7) ||
+                      (marker >= 0xC9 && marker <= 0xCB) || (marker >= 0xCD && marker <= 0xCF);
+        if (isSof && offset + 8 < buf.length) {
+          return { height: buf.readUInt16BE(offset + 5), width: buf.readUInt16BE(offset + 7) };
+        }
+        offset += 2 + len;
+      }
+    }
+
+    // WebP
+    if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+      const chunk = buf.toString('ascii', 12, 16);
+      if (chunk === 'VP8 ' && buf.length >= 30) {
+        return { width: buf.readUInt16LE(26) & 0x3FFF, height: buf.readUInt16LE(28) & 0x3FFF };
+      }
+      if (chunk === 'VP8L' && buf.length >= 25) {
+        const b0 = buf[21], b1 = buf[22], b2 = buf[23], b3 = buf[24];
+        return { width: (b0 | ((b1 & 0x3F) << 8)) + 1, height: ((b1 >> 6) | (b2 << 2) | ((b3 & 0x0F) << 10)) + 1 };
+      }
+      if (chunk === 'VP8X' && buf.length >= 30) {
+        return {
+          width: (buf[24] | (buf[25] << 8) | (buf[26] << 16)) + 1,
+          height: (buf[27] | (buf[28] << 8) | (buf[29] << 16)) + 1
+        };
+      }
+    }
+  } catch {}
+  return null;
+}
+
 function renderEmbedHtml(rawUrl, flags) {
   const url = String(rawUrl || '').trim();
   if (!/^https?:\/\//i.test(url) || isUnsafeUri(url)) return '';
@@ -178,12 +238,12 @@ function renderWithdrawnHtml(item) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Story Withdrawn — Lankapress</title>
   <meta name="robots" content="noindex, nofollow" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <style>
     body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#fffff8;color:#1f2937;margin:0;padding:0;line-height:1.6}
     .masthead{background:#fff;border-bottom:3px solid #5577cb;padding:12px 16px}
@@ -241,7 +301,18 @@ function renderArticleHtml(item, slug, allItems) {
     for (const src of item.videos) { if (src && !allVideos.includes(src)) allVideos.push(src); }
   }
 
-  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${baseSite}/w.svg`;
+  const ogCandidates = [...allImages];
+  if (!ogCandidates.length && item.fullText) {
+    const inlineImg = String(item.fullText).match(/\[image:\s*(https?:\/\/[^\]|\s]+)/i);
+    if (inlineImg) ogCandidates.push(inlineImg[1]);
+  }
+
+  const primaryOgRel = ogCandidates[0] || 'w.svg';
+  const ogImage = toAbsoluteUrl(primaryOgRel) || `${baseSite}/w.svg`;
+  const ogDims = getLocalImageDimensions(primaryOgRel);
+  const ogDimsHtml = ogDims
+    ? `\n  <meta property="og:image:width" content="${ogDims.width}" />\n  <meta property="og:image:height" content="${ogDims.height}" />`
+    : '';
   const absoluteImages = allImages.map((src) => toAbsoluteUrl(src)).filter(Boolean);
 
   const imagesHtml = allImages.map((src) => toRelativeFromArticles(src)).filter(Boolean)
@@ -297,8 +368,6 @@ function renderArticleHtml(item, slug, allItems) {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(seoTitle)} — Lankapress</title>
@@ -310,12 +379,16 @@ function renderArticleHtml(item, slug, allItems) {
   <meta property="og:title" content="${escapeHtml(seoTitle)}" />
   <meta property="og:description" content="${escapeHtml(seoDescription)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
-  <meta property="og:image" content="${escapeHtml(ogImage)}" />
+  <meta property="og:image" content="${escapeHtml(ogImage)}" />${ogDimsHtml}
+  <meta property="og:image:alt" content="${escapeHtml(seoTitle)}" />
   <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${modifiedMetaHtml}${ogTagsHtml}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(seoTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+  <meta name="twitter:image:alt" content="${escapeHtml(seoTitle)}" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <script type="application/ld+json">
   ${safeSchemaJson}
   </script>
