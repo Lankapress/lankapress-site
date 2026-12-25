@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-25T16:37:46.669Z</lastmod>
+    <lastmod>2026-12-25T17:27:09.237Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lankan-leaders-call-for-unity-and-national-rebuilding-in-christmas-messages.html</loc>
+    <lastmod>2026-12-25T17:26:48.780Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/western-province-accounts-for-42-5-of-sri-lanka-s-rs-32-75-trillion-economy-in-2.html</loc>
