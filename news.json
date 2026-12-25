@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T01:19:50.074Z",
+  "updatedAt": "2026-12-25T01:20:40.567Z",
   "articles": [
     {
       "title": "Today’s weather: Heavy rains of around 100 mm expected in several areas",
@@ -9,6 +9,16 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-rain-3.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "'He assessed the wicket': Shreyas Iyer explains how Ishan Kishan turned the game around against Sri Lanka - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNWThNZkVxbUw5ZUtkSDFRTnYzUF9TZ3VHN1pLUzlVeFM4Zk1HZUJNTmNoQnd3TGQ4Smszcnk4X0JmX0lPM2p0WC1NQ0xZbGhQRTk3MFRwdExqWGttWU1OdDZNVXQ2UHl5Qm50QXFTT1VtdlptOGhtajVJeWY5QkhycWF4d25vN1RwcGROS25rNzlvd25zRzZublcxV0hQU0otUWxhY25CYjBzbll4OXZXNERDc2JyS3NmS0d0TE1OOGRjYVRjVjVyNTB2UzI2aTNyam9TWUNEQm5IbHlURGdfX1F2VWVNMWVaTmMyQ2ZFSUhlZ0lGZktUOTcxTTVRVDdhT0FSWjc3Y3g5czJkbnUtVWVFZXdacUpWUUZ6Sk1qS0ZhcmpSa2t0djBVaTZCZEZndElUWTc5Y3BfcUhXQmlkSENrcmZaLTQ1ZlpWUDFxejluNERYWUI0R3M1N3k4Z2t0RDZUenJjMkpjX1dtMzFZeC1GX3bSAaoCQVVfeXFMTUh1U2lnNW85TG9Jck83b3NnY1dndUJOZ1JIb0h3QjNMS1U0S2JYbWUwNnZHNXlmTnkteVduTldnVjkxNE1OMnBpcVVRcTBBV2NqNTJFREF4aHJPTkNhMDZSU0s3Y080XzE4V1MtczFITjYwMmdPUUJ3Q2g1emdmSGZyN01FT25hNDJYbFlaS0FxY2hhaTJLWldiSXV0bS1wZnRSbGhvOTlZS3k0VGJtRVJxN1BGNFJHOEtiOGtMdTlwNmJ5eklGUU9GYlZyWmxRaUlMaGtsdjE3T2RCVE5IV0ZEZGlHd3RxRHdEYkpSd3piZE5ieUJ4OW1DRHdnRE5TOFNSZ0g5bTZXY0laeHNlaUx3bkZ5YnNPdFBHX3o3dGlKdUZCN3VOOVNCQQ?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Fri, 25 Dec 2026 01:10:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -212,16 +222,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka and India Eye Sharing 'Dark Shipping' Information - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOW5CVEd2ZUNZbkhRZ3hwS2dQTGRNMXA4WTlKdzVleHBlTEFwS0JEUl9wTlBoMGJGTUFOUGhNdllwYldmRjBTNG82UGlGZ3REZHFVR1d1QVhXdE5VM05UeXJNRWVXdUhpZ0RZTmgxT29xX203NTF5bm5RUXdXT3d6blNLOWlNYThEWW5TVzdPbVBLejI1QlE?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Thu, 24 Dec 2026 07:12:15 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Low-pressure area over Southwest Bay of Bengal expected to weaken gradually – Met. Dept. - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1paG9oZkpWV3RGMm1DNlFaWVRYemlMeG1NaW85SjJpbzFUQWVnMWJORlJjVUpySV9fYnNtdTFmS3NEeTY3WlFn?oc=5",
       "summary": "Latest report from Ada Derana.",
@@ -296,6 +296,16 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmJNVENiRlhPcjF5NXFhNHE1NmhZaFRTMUhhbG1lanA4ZldmRV9BcUVuejE3bU1uQnNFNWc2SzFMT0Y4azN0b0pWRjBzVXZ5X3BZbXpvb21BME9nQ09OU0FlbE1EOF90WDA0bEVOLWM1NDFIa19MTkhfX2ZWN3IwV3hsVHQwR0tISDRzOU5QU1V3UmN0aUJYVjhpQVdXaWxFOEtnNDBYQVBoM2VqTm9xLXZybzZvVHpZQkZTVg?oc=5",
       "summary": "Latest report from MonetaBrief.",
       "date": "Tue, 22 Dec 2026 02:11:26 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Rupee Weakens to 333.35/45 to US dollar, Bonds Flat - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2gwNHN3a2lPZmVhclh2SFhSa09ueXhmamRtQ1I5MG1Rc1dKaUVFTW92RWVQNEVSbXJZLXFKRkRmWDJ4aTB0ZjBGMHRmdWhOOGdxSkpuN09qbFhCZ3FWc0E4eTBkZDRPQ2dvNk1JYXNubFZlRTY2UmlUNHdmYTRDdzJocWFFX2RWRmdfX3FkM0t1M2FxVlQw?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Tue, 22 Dec 2026 01:38:48 GMT",
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
