@@ -1,6 +1,56 @@
 {
-  "updatedAt": "2026-12-25T02:48:34.315Z",
+  "updatedAt": "2026-12-25T03:18:14.442Z",
   "articles": [
+    {
+      "title": "Low-pressure area to weaken; fairly rough seas expected off parts of Sri Lanka",
+      "link": "https://www.newswire.lk/2026/12/25/low-pressure-area-to-weaken-fairly-rough-seas-expected-off-parts-of-sri-lanka/",
+      "summary": "By Newswire Editorial The Department of Meteorology says the low-pressure area over the southwest Bay of Bengal is currently located Continue Reading The post Low-pressure area to weaken; fairly rough seas e...",
+      "date": "Fri, 25 Dec 2026 03:13:00 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-sea-3.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Bomb kills at least 27 people at funeral ceremony in northwestern Pakistan",
+      "link": "http://island.lk/bomb-kills-at-least-27-people-at-funeral-ceremony-in-northwestern-pakistan/",
+      "summary": "A suicide attack has killed at least 27 people and wounded dozens during funeral prayers in northwestern Pakistan. The attack took place on Thursday in the village of Qambar Khel in the Bara subdivision of K...",
+      "date": "Fri, 25 Dec 2026 03:09:12 +0000",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2d20b4c3fc-1798119604.jpg?w=770&resize=770%2C513&quality=80",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "PM launches ‘Pinnawala Diriya Uyana’ housing project for families displaced by cyclone Ditwah in Kegalle",
+      "link": "http://island.lk/pm-launches-pinnawala-diriya-uyana-housing-project-for-families-displaced-by-cyclone-ditwah-in-kegalle/",
+      "summary": "Prime Minister Dr. Harini Amarasuriya stated that the Government’s objective is to create an environment where people can live safely and with dignity, rather than merely providing a house enclosed by four w...",
+      "date": "Fri, 25 Dec 2026 03:01:25 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Shreyas Iyer Running Out Of Form, Should BCCI Press Panic Button? Sunil Gavaskar Responds - NDTV Sports",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQcThZajdJTjlXMU1PM0x0UjhuUzN4N2JJeENfeUoxcGtaS3NqUm1KTkFRM3d6ZDUySGZsd3VqUFozOG91QnVVd0xjaFFVU2k2X3dpNmhzU1RLTlN0bzdQcDdhYzRpS2NiSzBjMnJvVEE4dzVOd01vU21jYTlSOUpDcGN3Q0F0MS1mSUxkRUl5SkpZcTlmWkJZSFdXd0lyalhKS3J0N04zcUViSWltZ1U4MW5DdXJRR2JtRkF2Tm9XMUtIcDZYS2Y2LXpXdkE1c25MOVEzQ3RteVU5ZUZKaUx2ag?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Fri, 25 Dec 2026 02:52:31 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "May the light of compassion, peace, harmony, and hope for the future shine into every home and every heart – PM",
+      "link": "http://island.lk/may-the-light-of-compassion-peace-harmony-and-hope-for-the-future-shine-into-every-home-and-every-heart-pm/",
+      "summary": "Prime Minister Dr Harini Amarrasuriya in her Christmas Day message wished that the light of compassion, peace, harmony, and hope for the future shine into every home and every heart. The PM’s message: “I ext...",
+      "date": "Fri, 25 Dec 2026 02:48:36 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
     {
       "title": "Shah Rukh Khan mania hits India as ‘King of Bollywood’ returns to screens",
       "link": "https://www.newswire.lk/2026/12/25/shah-rukh-khan-mania-hits-india-as-king-of-bollywood-returns-to-screens/",
@@ -72,16 +122,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Today’s weather: Heavy rains of around 100 mm expected in several areas",
-      "link": "https://www.newswire.lk/2026/12/25/todays-weather-heavy-rains-of-around-100-mm-expected-in-several-areas/",
-      "summary": "The Department of Meteorology has warned of enhanced rainfall in several parts of Sri Lanka today (25) due to active Continue Reading The post Today’s weather: Heavy rains of around 100 mm expected in severa...",
-      "date": "Fri, 25 Dec 2026 01:10:29 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-rain-3.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "'He assessed the wicket': Shreyas Iyer explains how Ishan Kishan turned the game around against Sri Lanka - The Times of India",
       "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQT09ZTmhkU0NEZW5BTjlxSE80dWZFRHpjYUpDSVlpQ1lLWG9LTGFFamZFcTNaMHItM3pKYkxjZ3E4LTVNU043Qkh0X0JoYU1nOEtZTmdEc1hTdW90eWZqWVJuaWJxR3hNN0EycEJWVFlWQ0xHWi1CaW1VdVhOWWhRVUptNHJfU285V05RU0V6aGNwYWxjZUlBQUFvczVOc3AtSDc5TVBuOThNMTY3Y0U3Y0pZamRBX1BGNmw4OHdvdG9pMzRMTFVycE5kckhrdmlpN3BXcERDM1pYS2tSYUdzWXl0SExwMF94VzBJNFdtQ3Z5ZVZxSVZ1NEREd3JSNUx6WDZpMmx6NUlmcndrdkl4TlQtTF84WEF0UHJabnJ5NGgyLXBI0gGqAkFVX3lxTE1IdVNpZzVvOUxvSXJPN29zZ2NXZ3VCTmdSSG9Id0IzTEtVNEtiWG1lMDZ2RzV5Zk55LXlXbk5XZ1Y5MTRNTjJwaXFVUXEwQVdjajUyRURBeGhyT05DYTA2UlNLN2NPNF8xOFdTLXMxSE42MDJnT1FCd0NoNXpnZkhmcjdNRU9uYTQyWGxZWktBcWNoYWkyS1pXYkl1dG0tcGZ0Umxobzk5WUt5NFRibUVScTdQRjRSRzhLYjhrTHU5cDZieXpJRlFPRmJWclpsUWlJTGhrbHYxN09kQlROSFdGRGRpR3d0cUR3RGJKUnd6YmROYnlCeDltQ0R3Z0ROUzhTUmdIOW02V2NJWnhzZWlMd25GeWJzT3RQR196N3RpSnVGQjd1TjlTQkE?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
@@ -92,50 +132,20 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Misinformation in public health: A growing challenge in digital age",
-      "link": "http://island.lk/misinformation-in-public-health-a-growing-challenge-in-digital-age/",
-      "summary": "by Prof. M.W. Amarasiri de Silva Public health protects and improves the health of the population through disease prevention, health promotion, education, policy, and the delivery of health services. From th...",
-      "date": "Thu, 24 Dec 2026 23:58:14 +0000",
+      "title": "Showery weather condition in the Eastern, Uva and North-central provinces and eastern slopes of the central hills is expected to enhance today.",
+      "link": "http://island.lk/showery-weather-condition-in-the-eastern-uva-and-north-central-provinces-and-eastern-slopes-of-the-central-hills-is-expected-to-enhance-today/",
+      "summary": "WEATHER FORECAST FOR 25 December 2026 Issued at 05.30 a.m. on 25 December 2026 by the Depa4tment of Meteorology Due to the active North-east Monsoon condition, showery weather condition in the Eastern, Uva a...",
+      "date": "Fri, 25 Dec 2026 00:54:37 +0000",
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka"
     },
     {
-      "title": "Once opposed, now under study: Sri Lanka government faces political test over India bridge",
-      "link": "http://island.lk/once-opposed-now-under-study-sri-lanka-government-faces-political-test-over-india-bridge/",
-      "summary": "By Sanath Nanayakkare Sri Lanka’s proposed land connection with India has returned to the political spotlight, presenting the National People’s Power (NPP) government with a potentially delicate choice betwe...",
-      "date": "Thu, 24 Dec 2026 23:55:36 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sakith’s stellar feat and others’ dream",
-      "link": "http://island.lk/sakiths-stellar-feat-and-others-dream/",
-      "summary": "Friday, 25 December 2026 A sixteen-year-old student of Sevanagala Somadevi Vidyalaya, Sakith Nalindika, has attracted considerable media attention for an outstanding feat. He sat the GCE A/L examination abou...",
-      "date": "Thu, 24 Dec 2026 23:50:11 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Fishers protest outside T’mannar Navy base demanding action against TN trawlers",
-      "link": "http://island.lk/fishers-protest-outside-tmannar-navy-base-demanding-action-against-tn-trawlers/",
-      "summary": "A group of fishermen protested on Tuesday (22) outside the Navy camp near the Talaimannar Pier demanding tangible measures to prevent Indian fishing vessels from entering Sri Lankan territorial waters. Membe...",
-      "date": "Thu, 24 Dec 2026 23:45:56 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Myth, Mystery and Message",
-      "link": "http://island.lk/myth-mystery-and-message/",
-      "summary": "Christmas: by Rev. Fr. Leopold Ratnasekera OMI As the curtain comes down on the passing year at every December’s end, the world takes on an aura of joy, cheer and glitter signaling the celebration of the fes...",
-      "date": "Thu, 24 Dec 2026 23:45:55 +0000",
+      "title": "Opposition turns to IPU, CPA over rejection of no-confidence motion against Speaker",
+      "link": "http://island.lk/opposition-turns-to-ipu-cpa-over-rejection-of-no-confidence-motion-against-speaker/",
+      "summary": "SJB frontliner and MP Ajith P. Perera yesterday (24) said that Opposition MPs had submitted complaints to the IPU and CPA over the rejection of no-faith motion against Speaker Dr. Jagath Wickremaratne. Perer...",
+      "date": "Fri, 25 Dec 2026 00:06:44 +0000",
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
@@ -152,13 +162,13 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Kusal Mendis: 'Batters not taking responsibility' as India seal 2-0 series with 30-run win - 懂球帝",
-      "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE00YkpjU0FtT29Yc2J6SUNTb3M5bW1wMlFwc09kbFNCUTNtbG9hNndleWFiRDZkRjdwcXdEbjR3UDJNdnJZaWNINWJvcGFJblE?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Thu, 24 Dec 2026 23:18:00 GMT",
+      "title": "Foreign Minister Vijitha Herath concludes official visit to Rwanda - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBWOE1tUWZLczBhaVgyUUtiaUZXOWpnUWhXTmlLcGtELXQ1NzlUSXA5d0hpOEs1MXYxS3FhM2hhX1hCTGo5Q3ZR?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Thu, 24 Dec 2026 14:59:46 GMT",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
       "category": "sri-lanka"
     },
     {
@@ -212,10 +222,30 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka and India Eye Sharing 'Dark Shipping' Information - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOW5CVEd2ZUNZbkhRZ3hwS2dQTGRNMXA4WTlKdzVleHBlTEFwS0JEUl9wTlBoMGJGTUFOUGhNdllwYldmRjBTNG82UGlGZ3REZHFVR1d1QVhXdE5VM05UeXJNRWVXdUhpZ0RZTmgxT29xX203NTF5bm5RUXdXT3d6blNLOWlNYThEWW5TVzdPbVBLejI1QlE?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Thu, 24 Dec 2026 07:12:15 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Low-pressure area over Southwest Bay of Bengal expected to weaken gradually – Met. Dept. - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1paG9oZkpWV3RGMm1DNlFaWVRYemlMeG1NaW85SjJpbzFUQWVnMWJORlJjVUpySV9fYnNtdTFmS3NEeTY3WlFn?oc=5",
       "summary": "Latest report from Ada Derana.",
       "date": "Thu, 24 Dec 2026 06:07:01 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Special circular issued for state employees to mark commencement of duties in 2027 - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFB6N0ZnRm9hcTQyZVJKRC1Oenc2VWZiYmZ6TUlIMV9TYVFKMEhkclAzbnhnNGxrRUdfNmxadGQxU2JLZU5FR1ZV?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Thu, 24 Dec 2026 02:31:16 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
@@ -236,26 +266,6 @@
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUNERwalUySm9lTk5iUnRad2hmZ0U2MU5xSVM4cFhMUXBDTTR0SVBuS0d2RC13R0FIZ2VnSEpZTGNzTmh6NWFj?oc=5",
       "summary": "Latest report from Ada Derana.",
       "date": "Wed, 23 Dec 2026 16:42:25 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Low-pressure area over Bay of Bengal likely to intensify further; showers expected in parts of the island - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yZVpvMk11ZWxOeS1ZWDZ3NC1yUXJ6UGZsVUFJVnVORGt1YjJJYkpoM2t3VVFvR01jdVRIaDVTbkZVblBHeWJr?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Wed, 23 Dec 2026 16:08:11 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Inland Revenue Dept. exceeds revised 2026 revenue target - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1UVTktZmpoS3ZRZGFKblJIeHJ3OHZKaUVnanREY2E3a2QtemVEWmpBLVU5QXMzS2lqa04wZWl4N1F1c19EVmZF?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Wed, 23 Dec 2026 16:08:10 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
@@ -286,16 +296,6 @@
       "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPcmJNVENiRlhPcjF5NXFhNHE1NmhZaFRTMUhhbG1lanA4ZldmRV9BcUVuejE3bU1uQnNFNWc2SzFMT0Y4azN0b0pWRjBzVXZ5X3BZbXpvb21BME9nQ09OU0FlbE1EOF90WDA0bEVOLWM1NDFIa19MTkhfX2ZWN3IwV3hsVHQwR0tISDRzOU5QU1V3UmN0aUJYVjhpQVdXaWxFOEtnNDBYQVBoM2VqTm9xLXZybzZvVHpZQkZTVg?oc=5",
       "summary": "Latest report from MonetaBrief.",
       "date": "Tue, 22 Dec 2026 02:11:26 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Rupee Weakens to 333.35/45 to US dollar, Bonds Flat - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQd2gwNHN3a2lPZmVhclh2SFhSa09ueXhmamRtQ1I5MG1Rc1dKaUVFTW92RWVQNEVSbXJZLXFKRkRmWDJ4aTB0ZjBGMHRmdWhOOGdxSkpuN09qbFhCZ3FWc0E4eTBkZDRPQ2dvNk1JYXNubFZlRTY2UmlUNHdmYTRDdzJocWFFX2RWRmdfX3FkM0t1M2FxVlQw?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Tue, 22 Dec 2026 01:38:48 GMT",
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
@@ -352,6 +352,56 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Zelenskyy and European leaders call for Russia-Ukraine ceasefire extension",
+      "link": "https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia",
+      "summary": "Proposal for two-week Christmas ceasefire comes as Kyiv and Moscow accuse each other of violating initial truce The Ukrainian president, Volodymyr Zelenskyy, and European leaders have called for a series of ...",
+      "date": "Fri, 25 Dec 2026 02:59:32 GMT",
+      "image": "https://i.guim.co.uk/img/media/afba0e0df84953fd0bf9971fabd7a07e84b98f46/205_0_4641_3712/master/4641.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=845d25b252622c10bf7e7eb0c184fdc1",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
+      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have w...",
+      "date": "Fri, 25 Dec 2026 02:43:10 GMT",
+      "image": "https://i.guim.co.uk/img/media/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/master/3725.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3bfbc3ef510669898a4d2b8304cd59bd",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Crowds block city entrances amid threat of protest at Arab lawmaker’s home",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/crowds-block-city-entrances-amid-threat-of-protest-at-arab-lawmakers-home?traffic_source=rss",
+      "summary": "Crowds blocked entrances to the Israeli city of Taybeh after a protest was allegedly planned outside Ahmad Tibi's home.",
+      "date": "Fri, 25 Dec 2026 02:37:00 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "‘You’ve arrested Santa,’ man dressed up as Santa Claus says after arrest",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-santaclausarrested?traffic_source=rss",
+      "summary": "A man dressed up as Santa Claus found himself on the naughty list after allegedly driving under the influence.",
+      "date": "Fri, 25 Dec 2026 02:30:55 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Can Libya overcome its divisions and build a unified army?",
+      "link": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army?traffic_source=rss",
+      "summary": "Saddam Haftar's appointment raises new questions about Washington's push to unite the country's rival forces.",
+      "date": "Fri, 25 Dec 2026 02:30:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Two men found dead after bodies of three children located in search for missing boat off Tasmania",
       "link": "https://www.theguardian.com/australia-news/2026/dec/25/brothers-dead-bodies-of-three-children-located-search-missing-boat-bicheno-tasmania-ntwnfb",
       "summary": "The men, aged 62 and 57, were among a group of five which set out from Bicheno to check cray pots on 23 December Get our breaking news email , free app or daily news podcast Authorities have found the bodies...",
@@ -392,26 +442,6 @@
       "category": "international"
     },
     {
-      "title": "‘People should stay well away’: strong winds, dangerous surf and high tides usher in a wet Christmas for south-east Australia",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/25/christmas-day-warnings-issued-to-avoid-dangerous-surf-on-nsw-beaches-amid-windy-wet-weather",
-      "summary": "Unseasonal conditions dampen festivities in Australia’s south-east but WA is hot and dry with potential for extreme fire danger Get our breaking news email , free app or daily news podcast Australians have w...",
-      "date": "Fri, 25 Dec 2026 00:36:33 GMT",
-      "image": "https://i.guim.co.uk/img/media/fd8d59534c47c5a5d247c09609fdd2f14bbe61dd/748_0_3725_2981/master/3725.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3bfbc3ef510669898a4d2b8304cd59bd",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "A Christmas message from the International Space Station",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/25/25-12-clip-christmasinspace?traffic_source=rss",
-      "summary": "Crew members from Expedition 75 aboard the International Space Station shared their favourite Christmas traditions.",
-      "date": "Fri, 25 Dec 2026 00:36:09 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Trump says he will approve crackdown on Chinese access to advanced AI chips",
       "link": "https://www.theguardian.com/us-news/2026/dec/24/trump-china-chip-crackdown-cuba-military",
       "summary": "President said he will not veto Congress-approved bill and decision on military action in Cuba will come in few weeks Donald Trump said on Thursday that he would approve a crackdown on Chinese access to sens...",
@@ -419,26 +449,6 @@
       "image": "https://i.guim.co.uk/img/media/d3a7866cee00d701a5d12b00ded213298af4ce35/1492_1554_4937_3950/master/4937.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d7c2747d00c45c31ded8bbf476b5eb53",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Trump says Rubio talks to Cuba ‘a lot’, calls island a ‘failed nation’",
-      "link": "https://www.aljazeera.com/news/2026/12/25/trump-says-rubio-talks-to-cuba-a-lot-calls-island-a-failed-nation?traffic_source=rss",
-      "summary": "US president does not rule out seeking regime change during remarks on Christmas Eve.",
-      "date": "Fri, 25 Dec 2026 00:21:25 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Iran war live: US says Iran ‘lying’ about tankers hitting mines in Hormuz",
-      "link": "https://www.aljazeera.com/news/liveblog/2026/12/25/iran-war-live-us-says-iran-lying-about-tankers-hitting-mines-in-hormuz?traffic_source=rss",
-      "summary": "Iran says 14 tankers have hit mines near the Strait of Hormuz in two days, but the US calls the reports false.",
-      "date": "Fri, 25 Dec 2026 00:00:00 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -457,16 +467,6 @@
       "summary": "Princess of Wales hails ‘greatest gift’ of supporting others during television broadcast of her annual carol service The Princess of Wales has said the “need for genuine human connection has never been great...",
       "date": "Thu, 24 Dec 2026 23:31:04 GMT",
       "image": "https://i.guim.co.uk/img/media/bb5bb34392ce1cb583bc35c33139aaaf043fb3d4/155_0_2472_1977/master/2472.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=47a20f4184589599d57405e66c7ffdd2",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Hegseth reportedly approves Pentagon support for ICE deportation flights",
-      "link": "https://www.theguardian.com/us-news/2026/dec/24/hegseth-pentagon-support-for-ice-deportation-flights",
-      "summary": "Internal memo said military brass had approved 800 flight mission hours for support for next year Pete Hegseth , the US defense secretary, has approved Pentagon support of US Immigration and Customs Enforcem...",
-      "date": "Thu, 24 Dec 2026 22:56:45 GMT",
-      "image": "https://i.guim.co.uk/img/media/3b65f122c5e856a40b84727f1cae8d4063c5dac6/520_0_3659_2929/master/3659.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c259a6612ab68292451041e4e5fa42b9",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
