@@ -1,13 +1,6 @@
 <!DOCTYPE html>
 <html lang="si">
 <head>
-  <!-- Google tag -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lankapress සිංහල — ශ්‍රී ලංකා හා ජාත්‍යන්තර නවතම පුවත්</title>
@@ -23,6 +16,16 @@
   <meta property="og:description" content="ශ්‍රී ලංකාවේ හා ලෝකයේ නවතම පුවත් සිංහලෙන්." />
   <meta property="og:url" content="https://www.lankapress.com/si.html" />
   <meta property="og:image" content="https://www.lankapress.com/w.svg" />
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2770513090551938"
+     crossorigin="anonymous"></script>
   <style>
     :root { --bg-page:#fffff8; --bg-card:#fff; --brand-dark:#003366; --brand-primary:#5577cb; --brand-light:#6699cc; --link-blue:#054bbb; --text-main:#1f2937; --text-muted:#556070; --border-color:#d6dfed; --accent-red:#c81e1e; }
     * { box-sizing:border-box; margin:0; padding:0; }
@@ -281,15 +284,9 @@
         .replace(/\[(?:image|embed):[^\]]+\]/gi, ' ')
         .replace(/\*\*(.+?)\*\*/g, '$1');
       return [
-        item.title,
-        item.summary,
-        bodyClean,
-        item.seoTitle,
-        item.seoDescription,
-        kw,
-        item.slug,
-        item.source,
-        item.sourceLabel
+        item.title, item.summary, bodyClean,
+        item.seoTitle, item.seoDescription, kw,
+        item.slug, item.source, item.sourceLabel
       ].filter(Boolean).join(' ').toLowerCase();
     }
 
