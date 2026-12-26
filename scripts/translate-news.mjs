@@ -4,25 +4,47 @@ import { createHash } from 'node:crypto';
 const SITE_URL = 'https://www.lankapress.com';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
 const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+const ORIGINAL_ONLY = process.argv.includes('--original-only');
 
 function escapeHtml(str) {
-  return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&#39;');
 }
 
 function cleanText(str) {
   return String(str || '')
     .replace(/&amp;nbsp;|&nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ')
-    .replace(/&rsquo;|&lsquo;/gi, "'").replace(/&rdquo;|&ldquo;/gi, '"')
-    .replace(/&mdash;/gi, '—').replace(/&ndash;/gi, '–').replace(/&hellip;/gi, '...')
-    .replace(/[ \t]{2,}/g, ' ').trim();
+    .replace(/&rsquo;|&lsquo;/gi, "'")
+    .replace(/&rdquo;|&ldquo;/gi, '"')
+    .replace(/&mdash;/gi, '—')
+    .replace(/&ndash;/gi, '–')
+    .replace(/&hellip;/gi, '...')
+    .replace(/[ \t]{2,}/g, ' ')
+    .trim();
 }
 
-function hasSinhala(str) { return /[\u0D80-\u0DFF]/.test(String(str || '')); }
-function hashText(str) { return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16); }
-function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
+function hasSinhala(str) {
+  return /[\u0D80-\u0DFF]/.test(String(str || ''));
+}
+
+function hashText(str) {
+  return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16);
+}
+
+function sleep(ms) {
+  return new Promise((resolve) => setTimeout(resolve, ms));
+}
 
 function makeSlug(item) {
-  const base = String(item.slug || item.title || 'story').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
+  const base = String(item.slug || item.title || 'story')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 80);
   return base || 'story';
 }
 
@@ -33,8 +55,13 @@ function isPublished(item) {
   return Number.isNaN(ts) || ts <= Date.now();
 }
 
-function isUnsafeUri(path) { return /^(javascript|data|vbscript):/i.test(String(path || '').trim()); }
-function isVideoPath(path) { return /\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(String(path || '')); }
+function isUnsafeUri(path) {
+  return /^(javascript|data|vbscript):/i.test(String(path || '').trim());
+}
+
+function isVideoPath(path) {
+  return /\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(String(path || ''));
+}
 
 function toRelativeFromArticles(path) {
   if (!path || isUnsafeUri(path)) return '';
@@ -58,7 +85,14 @@ function formatDate(dateStr) {
   if (!dateStr) return '';
   const d = new Date(dateStr);
   if (Number.isNaN(d.getTime())) return dateStr;
-  return d.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }) + ' IST';
+  return d.toLocaleString('en-US', {
+    month: 'short',
+    day: 'numeric',
+    year: 'numeric',
+    hour: '2-digit',
+    minute: '2-digit',
+    timeZone: 'Asia/Colombo'
+  }) + ' IST';
 }
 
 function getKeywords(item) {
@@ -66,6 +100,61 @@ function getKeywords(item) {
   if (typeof item.keywords === 'string') return item.keywords.split(',').map((k) => cleanText(k)).filter(Boolean);
   return [];
 }
+
+function getLocalImageDimensions(relPath) {
+  try {
+    if (!relPath || /^https?:\/\//i.test(relPath)) return null;
+    const cleanPath = relPath.replace(/^\/+/, '');
+    if (!existsSync(cleanPath)) return null;
+    const buf = readFileSync(cleanPath);
+    if (buf.length < 24) return null;
+
+    if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4E && buf[3] === 0x47) {
+      return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
+    }
+    if (buf[0] === 0x47 && buf[1] === 0x49 && buf[2] === 0x46) {
+      return { width: buf.readUInt16LE(6), height: buf.readUInt16LE(8) };
+    }
+    if (buf[0] === 0xFF && buf[1] === 0xD8) {
+      let offset = 2;
+      while (offset + 9 < buf.length) {
+        if (buf[offset] !== 0xFF) { offset++; continue; }
+        const marker = buf[offset + 1];
+        if (marker === 0xD8 || marker === 0xD9 || marker === 0x01 || (marker >= 0xD0 && marker <= 0xD7)) {
+          offset += 2;
+          continue;
+        }
+        const len = buf.readUInt16BE(offset + 2);
+        if (len < 2) break;
+        const isSof = (marker >= 0xC0 && marker <= 0xC3) || (marker >= 0xC5 && marker <= 0xC7) ||
+                      (marker >= 0xC9 && marker <= 0xCB) || (marker >= 0xCD && marker <= 0xCF);
+        if (isSof && offset + 8 < buf.length) {
+          return { height: buf.readUInt16BE(offset + 5), width: buf.readUInt16BE(offset + 7) };
+        }
+        offset += 2 + len;
+      }
+    }
+    if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
+      const chunk = buf.toString('ascii', 12, 16);
+      if (chunk === 'VP8 ' && buf.length >= 30) {
+        return { width: buf.readUInt16LE(26) & 0x3FFF, height: buf.readUInt16LE(28) & 0x3FFF };
+      }
+      if (chunk === 'VP8L' && buf.length >= 25) {
+        const b0 = buf[21], b1 = buf[22], b2 = buf[23], b3 = buf[24];
+        return { width: (b0 | ((b1 & 0x3F) << 8)) + 1, height: ((b1 >> 6) | (b2 << 2) | ((b3 & 0x0F) << 10)) + 1 };
+      }
+      if (chunk === 'VP8X' && buf.length >= 30) {
+        return {
+          width: (buf[24] | (buf[25] << 8) | (buf[26] << 16)) + 1,
+          height: (buf[27] | (buf[28] << 8) | (buf[29] << 16)) + 1
+        };
+      }
+    }
+  } catch {}
+  return null;
+}
+
+// --- Multi-Provider Translation ---
 
 async function translateViaClients5(text) {
   const res = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=si', {
@@ -81,13 +170,17 @@ async function translateViaClients5(text) {
     if (typeof first === 'string') return first.trim();
     if (Array.isArray(first) && typeof first[0] === 'string') return first[0].trim();
   }
-  if (data && Array.isArray(data.sentences)) return data.sentences.map((s) => s.trans || '').join('').trim();
+  if (data && Array.isArray(data.sentences)) {
+    return data.sentences.map((s) => s.trans || '').join('').trim();
+  }
   throw new Error('Unexpected clients5 response');
 }
 
 async function translateViaGtx(text) {
-  const res = await fetch(`https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(text)}`, {
-    headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(12000)
+  const url = `https://translate.googleapis.com/translate_a/single?client=gtx&sl=en&tl=si&dt=t&q=${encodeURIComponent(text)}`;
+  const res = await fetch(url, {
+    headers: { 'User-Agent': 'Mozilla/5.0' },
+    signal: AbortSignal.timeout(12000)
   });
   if (!res.ok) throw new Error(`gtx HTTP ${res.status}`);
   const data = await res.json();
@@ -100,17 +193,24 @@ async function translateViaMyMemory(text) {
   const smallChunks = [];
   let buf = '';
   for (const s of sentences) {
-    if ((buf + s).length > 380 && buf) { smallChunks.push(buf.trim()); buf = s; }
-    else buf += s;
+    if ((buf + s).length > 380 && buf) {
+      smallChunks.push(buf.trim());
+      buf = s;
+    } else {
+      buf += s;
+    }
   }
   if (buf.trim()) smallChunks.push(buf.trim());
 
   const parts = [];
   for (const part of smallChunks) {
-    const res = await fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(part.slice(0, 420))}&langpair=en|si&de=editor@lankapress.com`, { signal: AbortSignal.timeout(12000) });
+    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(part.slice(0, 420))}&langpair=en|si&de=editor@lankapress.com`;
+    const res = await fetch(url, { signal: AbortSignal.timeout(12000) });
     if (!res.ok) throw new Error(`MyMemory HTTP ${res.status}`);
     const data = await res.json();
-    if (data?.responseStatus !== 200 || !data?.responseData?.translatedText) throw new Error(`MyMemory status ${data?.responseStatus}`);
+    if (data?.responseStatus !== 200 || !data?.responseData?.translatedText) {
+      throw new Error(`MyMemory status ${data?.responseStatus}`);
+    }
     parts.push(data.responseData.translatedText);
     await sleep(150);
   }
@@ -123,7 +223,9 @@ async function translateChunk(chunk) {
     try {
       const out = await fn(chunk);
       if (out && hasSinhala(out)) return out;
-    } catch (err) { lastErr = err; }
+    } catch (err) {
+      lastErr = err;
+    }
   }
   throw lastErr || new Error('All free translation providers failed');
 }
@@ -137,8 +239,12 @@ async function translateText(text) {
   const chunks = [];
   let current = '';
   for (const p of paragraphs) {
-    if ((current + '\n\n' + p).length > 1100 && current) { chunks.push(current); current = p; }
-    else current = current ? `${current}\n\n${p}` : p;
+    if ((current + '\n\n' + p).length > 1100 && current) {
+      chunks.push(current);
+      current = p;
+    } else {
+      current = current ? `${current}\n\n${p}` : p;
+    }
   }
   if (current) chunks.push(current);
 
@@ -155,16 +261,26 @@ async function translateBodyPreservingEmbeds(bodyText) {
   const lines = String(bodyText || '').replace(/\r\n/g, '\n').split('\n');
   const segments = [];
   let textBuffer = [];
+
   const isSpecial = (line) => {
     const t = line.trim();
-    return /^\[(?:image|embed):[^\]]+\]$/i.test(t) || /^!\[[^\]]*\]\(https?:\/\/[^)\s]+\)$/.test(t) || /^https?:\/\/\S+$/i.test(t);
+    return (
+      /^\[(?:image|embed):[^\]]+\]$/i.test(t) ||
+      /^!\[[^\]]*\]\(https?:\/\/[^)\s]+\)$/.test(t) ||
+      /^https?:\/\/\S+$/i.test(t)
+    );
   };
 
   for (const line of lines) {
     if (isSpecial(line)) {
-      if (textBuffer.length) { segments.push({ type: 'text', value: textBuffer.join('\n') }); textBuffer = []; }
+      if (textBuffer.length) {
+        segments.push({ type: 'text', value: textBuffer.join('\n') });
+        textBuffer = [];
+      }
       segments.push({ type: 'raw', value: line.trim() });
-    } else textBuffer.push(line);
+    } else {
+      textBuffer.push(line);
+    }
   }
   if (textBuffer.length) segments.push({ type: 'text', value: textBuffer.join('\n') });
 
@@ -187,10 +303,17 @@ async function translateArticleWithGemini(payload) {
 
   const res = await fetch(url, {
     method: 'POST',
-    headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_API_KEY },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
+    headers: {
+      'Content-Type': 'application/json',
+      'x-goog-api-key': GEMINI_API_KEY
+    },
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: 'application/json' }
+    }),
     signal: AbortSignal.timeout(25000)
   });
+
   if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
   const data = await res.json();
   return JSON.parse(data?.candidates?.[0]?.content?.parts?.[0]?.text || '');
@@ -214,8 +337,11 @@ async function translateOriginalItem(item) {
   if (GEMINI_API_KEY) {
     try {
       const translated = await translateArticleWithGemini({
-        title: cleanTitle, summary: cleanSummary, fullText: fullBody,
-        seoTitle: cleanText(item.seoTitle || cleanTitle), seoDescription: cleanText(item.seoDescription || cleanSummary)
+        title: cleanTitle,
+        summary: cleanSummary,
+        fullText: fullBody,
+        seoTitle: cleanText(item.seoTitle || cleanTitle),
+        seoDescription: cleanText(item.seoDescription || cleanSummary)
       });
       await sleep(250);
       if (hasSinhala(translated.title)) {
@@ -227,7 +353,9 @@ async function translateOriginalItem(item) {
           seoDescription: cleanText(translated.seoDescription || translated.summary || cleanSummary)
         };
       }
-    } catch (err) { console.warn(`Gemini fallback for "${cleanTitle}":`, err.message); }
+    } catch (err) {
+      console.warn(`Gemini fallback for "${cleanTitle}":`, err.message);
+    }
   }
 
   const titleSi = await translateText(cleanTitle);
@@ -235,7 +363,9 @@ async function translateOriginalItem(item) {
   const fullTextSi = fullBody ? await translateBodyPreservingEmbeds(fullBody) : summarySi;
 
   return {
-    title: titleSi, summary: summarySi, fullText: fullTextSi,
+    title: titleSi,
+    summary: summarySi,
+    fullText: fullTextSi,
     seoTitle: item.seoTitle ? await translateText(item.seoTitle) : titleSi,
     seoDescription: item.seoDescription ? await translateText(item.seoDescription) : summarySi
   };
@@ -247,42 +377,78 @@ async function translateWireItem(item) {
 
   if (GEMINI_API_KEY) {
     try {
-      const translated = await translateArticleWithGemini({ title: cleanTitle, summary: cleanSummary });
+      const translated = await translateArticleWithGemini({
+        title: cleanTitle,
+        summary: cleanSummary
+      });
       await sleep(200);
-      if (hasSinhala(translated.title)) return { title: cleanText(translated.title), summary: cleanText(translated.summary || cleanSummary) };
-    } catch (err) { console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message); }
+      if (hasSinhala(translated.title)) {
+        return {
+          title: cleanText(translated.title),
+          summary: cleanText(translated.summary || cleanSummary)
+        };
+      }
+    } catch (err) {
+      console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message);
+    }
   }
 
-  return { title: await translateText(cleanTitle), summary: cleanSummary ? await translateText(cleanSummary) : '' };
+  return {
+    title: await translateText(cleanTitle),
+    summary: cleanSummary ? await translateText(cleanSummary) : ''
+  };
 }
 
-function formatInline(str) { return escapeHtml(cleanText(str)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>'); }
+// --- Sinhala Article Page Renderer ---
+
+function formatInline(str) {
+  return escapeHtml(cleanText(str)).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
+}
 
 function renderEmbedHtml(rawUrl, flags) {
   const url = String(rawUrl || '').trim();
   if (!/^https?:\/\//i.test(url) || isUnsafeUri(url)) return '';
 
   const ytMatch = url.match(/^https?:\/\/(?:www\.|m\.)?(?:youtube\.com\/(?:watch\?(?:.*&)?v=|shorts\/|embed\/)|youtu\.be\/)([A-Za-z0-9_-]{6,20})/i);
-  if (ytMatch) return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://www.youtube-nocookie.com/embed/${ytMatch[1]}`)}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  if (ytMatch) {
+    return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://www.youtube-nocookie.com/embed/${ytMatch[1]}`)}" title="YouTube video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>`;
+  }
 
   const vimeoMatch = url.match(/^https?:\/\/(?:www\.)?vimeo\.com\/(\d+)/i);
-  if (vimeoMatch) return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://player.vimeo.com/video/${vimeoMatch[1]}`)}" title="Vimeo video" loading="lazy" allowfullscreen></iframe></div>`;
+  if (vimeoMatch) {
+    return `<div class="embed-responsive"><iframe src="${escapeHtml(`https://player.vimeo.com/video/${vimeoMatch[1]}`)}" title="Vimeo video" loading="lazy" allowfullscreen></iframe></div>`;
+  }
 
-  if (/\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(url)) return `<video class="article-video inline-video" controls preload="metadata"><source src="${escapeHtml(url)}" /></video>`;
+  if (/\.(?:mp4|webm|ogg)(?:\?.*)?$/i.test(url)) {
+    return `<video class="article-video inline-video" controls preload="metadata"><source src="${escapeHtml(url)}" /></video>`;
+  }
 
   const xMatch = url.match(/^https?:\/\/(?:www\.|m\.)?(?:twitter\.com|x\.com)\/([A-Za-z0-9_]+)\/status\/(\d+)/i);
-  if (xMatch) { flags.hasTwitter = true; return `<div class="social-embed"><blockquote class="twitter-tweet" data-dnt="true"><a href="${escapeHtml(`https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`)}">X සටහන බලන්න</a></blockquote></div>`; }
+  if (xMatch) {
+    flags.hasTwitter = true;
+    return `<div class="social-embed"><blockquote class="twitter-tweet" data-dnt="true"><a href="${escapeHtml(`https://twitter.com/${xMatch[1]}/status/${xMatch[2]}`)}">X සටහන බලන්න</a></blockquote></div>`;
+  }
 
   const igMatch = url.match(/^https?:\/\/(?:www\.)?instagram\.com\/(p|reel|tv)\/([A-Za-z0-9_-]+)/i);
-  if (igMatch) { flags.hasInstagram = true; const igUrl = `https://www.instagram.com/${igMatch[1].toLowerCase()}/${igMatch[2]}/`; return `<div class="social-embed"><blockquote class="instagram-media" data-instgrm-permalink="${escapeHtml(igUrl)}" data-instgrm-version="14"><a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener noreferrer">Instagram සටහන බලන්න</a></blockquote></div>`; }
+  if (igMatch) {
+    flags.hasInstagram = true;
+    const igUrl = `https://www.instagram.com/${igMatch[1].toLowerCase()}/${igMatch[2]}/`;
+    return `<div class="social-embed"><blockquote class="instagram-media" data-instgrm-permalink="${escapeHtml(igUrl)}" data-instgrm-version="14"><a href="${escapeHtml(igUrl)}" target="_blank" rel="noopener noreferrer">Instagram සටහන බලන්න</a></blockquote></div>`;
+  }
 
   const ttMatch = url.match(/^https?:\/\/(?:www\.)?tiktok\.com\/@([^/]+)\/video\/(\d+)/i);
-  if (ttMatch) { flags.hasTikTok = true; const ttUrl = `https://www.tiktok.com/@${ttMatch[1]}/video/${ttMatch[2]}`; return `<div class="social-embed"><blockquote class="tiktok-embed" cite="${escapeHtml(ttUrl)}" data-video-id="${escapeHtml(ttMatch[2])}"><section><a href="${escapeHtml(ttUrl)}" target="_blank" rel="noopener noreferrer">TikTok වීඩියෝව බලන්න</a></section></blockquote></div>`; }
+  if (ttMatch) {
+    flags.hasTikTok = true;
+    const ttUrl = `https://www.tiktok.com/@${ttMatch[1]}/video/${ttMatch[2]}`;
+    return `<div class="social-embed"><blockquote class="tiktok-embed" cite="${escapeHtml(ttUrl)}" data-video-id="${escapeHtml(ttMatch[2])}"><section><a href="${escapeHtml(ttUrl)}" target="_blank" rel="noopener noreferrer">TikTok වීඩියෝව බලන්න</a></section></blockquote></div>`;
+  }
 
   if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:facebook\.com|fb\.watch)\//i.test(url)) {
     const isFbPlugin = /\/plugins\/(?:post|video)\.php/i.test(url);
     const isFbVideo = /\/(?:videos|watch|reel)\b|fb\.watch/i.test(url);
-    const pluginSrc = isFbPlugin ? url : `https://www.facebook.com/plugins/${isFbVideo ? 'video' : 'post'}.php?href=${encodeURIComponent(url)}&show_text=${isFbVideo ? 'false' : 'true'}&width=500`;
+    const pluginSrc = isFbPlugin
+      ? url
+      : `https://www.facebook.com/plugins/${isFbVideo ? 'video' : 'post'}.php?href=${encodeURIComponent(url)}&show_text=${isFbVideo ? 'false' : 'true'}&width=500`;
     return `<div class="${isFbVideo ? 'embed-responsive' : 'social-embed fb-embed'}"><iframe src="${escapeHtml(pluginSrc)}" title="Facebook post" loading="lazy" scrolling="no" frameborder="0" allowfullscreen="true" allow="autoplay; clipboard-write; encrypted-media; picture-in-picture; web-share"></iframe></div>`;
   }
 
@@ -294,7 +460,12 @@ function formatBodyHtml(text) {
   const blocks = [];
   let listItems = [];
   const flags = { hasTwitter: false, hasInstagram: false, hasTikTok: false };
-  const flushList = () => { if (listItems.length) { blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`); listItems = []; } };
+  const flushList = () => {
+    if (listItems.length) {
+      blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`);
+      listItems = [];
+    }
+  };
 
   for (const rawLine of lines) {
     const line = cleanText(rawLine);
@@ -306,15 +477,27 @@ function formatBodyHtml(text) {
       flushList();
       const src = imgShortcode ? imgShortcode[1] : mdImg[2];
       const caption = imgShortcode ? (imgShortcode[2] || '') : (mdImg[1] || '');
-      if (!isUnsafeUri(src)) blocks.push(`<figure class="article-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Article image')}" loading="lazy" onerror="this.style.display='none'" />${caption ? `<figcaption>${escapeHtml(caption.trim())}</figcaption>` : ''}</figure>`);
+      if (!isUnsafeUri(src)) {
+        blocks.push(
+          `<figure class="article-figure"><img src="${escapeHtml(src)}" alt="${escapeHtml(caption || 'Article image')}" loading="lazy" onerror="this.style.display='none'" />${caption ? `<figcaption>${escapeHtml(caption.trim())}</figcaption>` : ''}</figure>`
+        );
+      }
       continue;
     }
 
     const embedShortcode = line.match(/^\[embed:\s*(https?:\/\/[^\]\s]+)\]$/i);
-    if (embedShortcode) { flushList(); const html = renderEmbedHtml(embedShortcode[1], flags); if (html) blocks.push(html); continue; }
+    if (embedShortcode) {
+      flushList();
+      const html = renderEmbedHtml(embedShortcode[1], flags);
+      if (html) blocks.push(html);
+      continue;
+    }
 
     if (/^https?:\/\/(?:www\.|m\.|web\.)?(?:youtube\.com|youtu\.be|vimeo\.com|x\.com|twitter\.com|instagram\.com|facebook\.com|fb\.watch|tiktok\.com)\/\S+$/i.test(line) || /^https?:\/\/\S+\.(?:mp4|webm|ogg)(?:\?\S*)?$/i.test(line)) {
-      flushList(); const html = renderEmbedHtml(line, flags); if (html) blocks.push(html); continue;
+      flushList();
+      const html = renderEmbedHtml(line, flags);
+      if (html) blocks.push(html);
+      continue;
     }
 
     const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
@@ -350,12 +533,12 @@ function renderWithdrawnSinhalaHtml(item, slug) {
   return `<!DOCTYPE html>
 <html lang="si">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>පුවත ඉවත් කර ඇත — Lankapress සිංහල</title>
   <meta name="robots" content="noindex, nofollow" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <style>
     body{font-family:"Noto Sans Sinhala",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:#fffff8;color:#1f2937;margin:0;padding:0;line-height:1.65}
     .masthead{background:#fff;border-bottom:3px solid #5577cb;padding:12px 16px}
@@ -388,7 +571,11 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const pageUrl = `${baseSite}/articles-si/${slug}.html`;
   const enUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'ලංකාප්‍රෙස් වාර්තාව');
-  const rawSummary = cleanText(item.summary || '').replace(/\[(?:image|embed):[^\]]+\]/gi, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\s+/g, ' ').trim();
+  const rawSummary = cleanText(item.summary || '')
+    .replace(/\[(?:image|embed):[^\]]+\]/gi, '')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
 
   const seoTitle = cleanText(item.seoTitle || title);
   const seoDescription = cleanText(item.seoDescription || rawSummary);
@@ -403,30 +590,55 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const allImages = [];
   if (item.image && !isVideoPath(item.image)) allImages.push(item.image);
   if (Array.isArray(item.images)) {
-    for (const src of item.images) { if (src && !isVideoPath(src) && !allImages.includes(src)) allImages.push(src); }
+    for (const src of item.images) {
+      if (src && !isVideoPath(src) && !allImages.includes(src)) allImages.push(src);
+    }
   }
 
   const allVideos = [];
   if (item.image && isVideoPath(item.image)) allVideos.push(item.image);
   if (Array.isArray(item.videos)) {
-    for (const src of item.videos) { if (src && !allVideos.includes(src)) allVideos.push(src); }
+    for (const src of item.videos) {
+      if (src && !allVideos.includes(src)) allVideos.push(src);
+    }
   }
 
-  const ogImage = toAbsoluteUrl(allImages[0] || 'w.svg') || `${baseSite}/w.svg`;
+  const ogCandidates = [...allImages];
+  if (!ogCandidates.length && item.fullText) {
+    const inlineImg = String(item.fullText).match(/\[image:\s*(https?:\/\/[^\]|\s]+)/i);
+    if (inlineImg) ogCandidates.push(inlineImg[1]);
+  }
+  const primaryOgRel = ogCandidates[0] || 'w.svg';
+  const ogImage = toAbsoluteUrl(primaryOgRel) || `${baseSite}/w.svg`;
+  const ogDims = getLocalImageDimensions(primaryOgRel);
+  const ogDimsHtml = ogDims
+    ? `\n  <meta property="og:image:width" content="${ogDims.width}" />\n  <meta property="og:image:height" content="${ogDims.height}" />`
+    : '';
   const absoluteImages = allImages.map((src) => toAbsoluteUrl(src)).filter(Boolean);
 
-  const imagesHtml = allImages.map((src) => toRelativeFromArticles(src)).filter(Boolean)
-    .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`).join('\n      ');
-  const videosHtml = allVideos.map((src) => toRelativeFromArticles(src)).filter(Boolean)
-    .map((src) => `<video class="article-video" controls preload="metadata"><source src="${escapeHtml(src)}" /></video>`).join('\n      ');
+  const imagesHtml = allImages
+    .map((src) => toRelativeFromArticles(src))
+    .filter(Boolean)
+    .map((src) => `<img class="article-image" src="${escapeHtml(src)}" alt="${escapeHtml(title)}" onerror="this.style.display='none'" />`)
+    .join('\n      ');
+  const videosHtml = allVideos
+    .map((src) => toRelativeFromArticles(src))
+    .filter(Boolean)
+    .map((src) => `<video class="article-video" controls preload="metadata"><source src="${escapeHtml(src)}" /></video>`)
+    .join('\n      ');
 
   const { html: bodyHtml, flags } = formatBodyHtml(item.fullText || item.summary || '');
   const encodedUrl = encodeURIComponent(pageUrl);
   const encodedTitle = encodeURIComponent(title);
 
   const newsSchema = {
-    '@context': 'https://schema.org', '@type': 'NewsArticle', inLanguage: 'si',
-    headline: seoTitle, description: seoDescription, datePublished: isoDate, dateModified: isoModified,
+    '@context': 'https://schema.org',
+    '@type': 'NewsArticle',
+    inLanguage: 'si',
+    headline: seoTitle,
+    description: seoDescription,
+    datePublished: isoDate,
+    dateModified: isoModified,
     mainEntityOfPage: { '@type': 'WebPage', '@id': pageUrl },
     image: absoluteImages.length ? absoluteImages : [ogImage],
     ...(keywords.length ? { keywords: keywords.join(', ') } : {}),
@@ -468,8 +680,6 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   return `<!DOCTYPE html>
 <html lang="si">
 <head>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>${escapeHtml(seoTitle)} — Lankapress සිංහල</title>
@@ -484,12 +694,16 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   <meta property="og:title" content="${escapeHtml(seoTitle)}" />
   <meta property="og:description" content="${escapeHtml(seoDescription)}" />
   <meta property="og:url" content="${escapeHtml(pageUrl)}" />
-  <meta property="og:image" content="${escapeHtml(ogImage)}" />
+  <meta property="og:image" content="${escapeHtml(ogImage)}" />${ogDimsHtml}
+  <meta property="og:image:alt" content="${escapeHtml(seoTitle)}" />
   <meta property="article:published_time" content="${escapeHtml(isoDate)}" />${modifiedMetaHtml}${ogTagsHtml}
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="${escapeHtml(seoTitle)}" />
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
+  <meta name="twitter:image:alt" content="${escapeHtml(seoTitle)}" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
   <script type="application/ld+json">
   ${safeSchemaJson}
   </script>
@@ -621,7 +835,10 @@ async function run() {
             try { noteSi = await translateText(cleanText(item.withdrawalNote)); } catch {}
           }
           wSi = {
-            ...item, slug, withdrawn: true, withdrawalNote: noteSi,
+            ...item,
+            slug,
+            withdrawn: true,
+            withdrawalNote: noteSi,
             _hash: hasSinhala(noteSi) ? wHash : ''
           };
         }
@@ -629,15 +846,28 @@ async function run() {
         continue;
       }
 
-      const sourceHash = hashText(JSON.stringify([item.title, item.summary, item.fullText, item.seoTitle, item.seoDescription, item.titleSi, item.summarySi, item.fullTextSi]));
+      const sourceHash = hashText(
+        JSON.stringify([
+          item.title, item.summary, item.fullText,
+          item.seoTitle, item.seoDescription,
+          item.titleSi, item.summarySi, item.fullTextSi
+        ])
+      );
+
       let siFields = prevOriginalMap.get(sourceHash);
       if (!siFields) {
         try {
           console.log(`Translating original report: ${slug}`);
           const translated = await translateOriginalItem(item);
           siFields = {
-            ...item, slug, title: translated.title, summary: translated.summary, fullText: translated.fullText,
-            seoTitle: translated.seoTitle, seoDescription: translated.seoDescription, sourceLabel: 'ලංකාප්‍රෙස්',
+            ...item,
+            slug,
+            title: translated.title,
+            summary: translated.summary,
+            fullText: translated.fullText,
+            seoTitle: translated.seoTitle,
+            seoDescription: translated.seoDescription,
+            sourceLabel: 'ලංකාප්‍රෙස්',
             _hash: hasSinhala(translated.title) ? sourceHash : ''
           };
         } catch (err) {
@@ -647,9 +877,16 @@ async function run() {
       } else {
         siFields = {
           ...siFields,
-          pinned: Boolean(item.pinned), mostRead: Boolean(item.mostRead), views: item.views,
-          keywords: item.keywords, image: item.image, images: item.images, videos: item.videos,
-          date: item.date, publishedAt: item.publishedAt, updatedAt: item.updatedAt
+          pinned: Boolean(item.pinned),
+          mostRead: Boolean(item.mostRead),
+          views: item.views,
+          keywords: item.keywords,
+          image: item.image,
+          images: item.images,
+          videos: item.videos,
+          date: item.date,
+          publishedAt: item.publishedAt,
+          updatedAt: item.updatedAt
         };
       }
 
@@ -664,11 +901,17 @@ async function run() {
 
   writeFileSync('my-news-si.json', JSON.stringify(translatedOriginals, null, 2));
 
+  if (ORIGINAL_ONLY) {
+    console.log(`Sinhala original build complete: ${translatedOriginals.length} original(s). Skipped wire (--original-only).`);
+    return;
+  }
+
   const wireRaw = readJsonSafe('news.json', { updatedAt: new Date().toISOString(), articles: [] });
   const prevWireSi = readJsonSafe('news-si.json', { articles: [] });
   const prevWireMap = new Map(
     (Array.isArray(prevWireSi.articles) ? prevWireSi.articles : [])
-      .filter((a) => a && a._hash && hasSinhala(a.title)).map((a) => [a._hash, a])
+      .filter((a) => a && a._hash && hasSinhala(a.title))
+      .map((a) => [a._hash, a])
   );
 
   const translatedWire = [];
@@ -676,18 +919,29 @@ async function run() {
     if (!item || !item.title) continue;
     const wireHash = hashText(`${item.link}|${item.title}|${item.summary || ''}`);
     const cached = prevWireMap.get(wireHash);
-    if (cached) { translatedWire.push(cached); continue; }
+    if (cached) {
+      translatedWire.push(cached);
+      continue;
+    }
 
     try {
       const tr = await translateWireItem(item);
-      translatedWire.push({ ...item, title: tr.title, summary: tr.summary, _hash: hasSinhala(tr.title) ? wireHash : '' });
+      translatedWire.push({
+        ...item,
+        title: tr.title,
+        summary: tr.summary,
+        _hash: hasSinhala(tr.title) ? wireHash : ''
+      });
     } catch (err) {
       console.warn(`Wire translation fallback for "${item.title}": ${err.message}`);
       translatedWire.push({ ...item, _hash: '' });
     }
   }
 
-  writeFileSync('news-si.json', JSON.stringify({ updatedAt: wireRaw.updatedAt || new Date().toISOString(), articles: translatedWire }, null, 2));
+  writeFileSync(
+    'news-si.json',
+    JSON.stringify({ updatedAt: wireRaw.updatedAt || new Date().toISOString(), articles: translatedWire }, null, 2)
+  );
   console.log(`Sinhala build complete: ${translatedOriginals.length} original(s), ${translatedWire.length} wire story(ies).`);
 }
 
