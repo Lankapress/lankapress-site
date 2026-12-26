@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-26T17:55:14.936Z</lastmod>
+    <lastmod>2026-12-26T17:55:46.552Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lankan-monk-alleges-land-holding-mass-graves-of-world-s-worst-rail-disaster.html</loc>
+    <lastmod>2026-12-26T17:55:03.404Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-allocates-rs-65-billion-to-develop-29-cities-as-government-seeks-to-ea.html</loc>
