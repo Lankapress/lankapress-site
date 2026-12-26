@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-26T10:59:45.479Z",
+  "updatedAt": "2026-12-26T11:32:55.238Z",
   "articles": [
+    {
+      "title": "Mahinda Rajapaksa holds tsunami remembrance ceremony in Colombo",
+      "link": "https://www.newswire.lk/2026/12/26/mahinda-rajapaksa-holds-tsunami-remembrance-ceremony-in-colombo/",
+      "summary": "A remembrance ceremony was held at the Colombo residence of former President Mahinda Rajapaksa on Friday (December 26) to honour Continue Reading The post Mahinda Rajapaksa holds tsunami remembrance ceremony...",
+      "date": "Sat, 26 Dec 2026 11:28:25 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/4C1D870D-5CE2-4AC0-8508-2F3CEB830427.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Packaged eggs are different: Court quashes CAA price order",
+      "link": "https://www.newswire.lk/2026/12/26/packaged-eggs-are-different-court-quashes-caa-price-order/",
+      "summary": "The Court of Appeal has ruled that the Consumer Affairs Authority (CAA) acted unlawfully and beyond its statutory powers when Continue Reading The post Packaged eggs are different: Court quashes CAA price or...",
+      "date": "Sat, 26 Dec 2026 11:07:05 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-6.jpeg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Eight new police OIC residences opened in North Central Province",
       "link": "https://www.newswire.lk/2026/12/26/eight-new-police-oic-residences-opened-in-north-central-province/",
@@ -77,26 +97,6 @@
       "summary": "Tamil Progressive Alliance (TPA) leader and MP Mano Ganesan has said that a land bridge connecting Rameswaram in India and Continue Reading The post Mano Ganesan says Sri Lanka-India bridge will be built one...",
       "date": "Sat, 26 Dec 2026 09:35:01 +0000",
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Zafran-News-4.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "BASL and UK Bar Council agree to expand professional cooperation",
-      "link": "https://www.newswire.lk/2026/12/26/basl-and-uk-bar-council-agree-to-expand-professional-cooperation/",
-      "summary": "The Bar Association of Sri Lanka (BASL) and the Bar Council of England and Wales have agreed to strengthen professional Continue Reading The post BASL and UK Bar Council agree to expand professional cooperat...",
-      "date": "Sat, 26 Dec 2026 08:54:49 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/dda8e631-19e1-493b-b0f7-4f7b70adcd79.jpeg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sheikh Hasina plans to return to Bangladesh on Monday – Report",
-      "link": "https://www.newswire.lk/2026/12/26/sheikh-hasina-plans-to-return-to-bangladesh-on-monday-report/",
-      "summary": "Ousted Bangladesh Prime Minister Sheikh Hasina plans to return to the country on Monday (Dec. 28), more than two years Continue Reading The post Sheikh Hasina plans to return to Bangladesh on Monday – Report...",
-      "date": "Sat, 26 Dec 2026 08:42:54 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5230.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka"
@@ -332,6 +332,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Budget 2027 highlights at a glance - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
       "title": "SOE shake-up targets debt, waste - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemxOTmZ2ZmNwS3ZCV2JqZ1JxRFFHT21kMFVqTXFuejlkazA0UER0Sy1LTnpvYVQyemNHRkFiMTc1d2JYLUY3WXUxSU9BRjctT2loOS03QzFNb2pjd3VKUDhHLUpFZTNnbl85MTdxVnBFbnE4R0RGcUFTekozUzRRVWJkNHJmWjJlMkJQZy1Gc2FETnhLN084?oc=5",
       "summary": "Latest report from Sunday Times.",
@@ -342,14 +352,34 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Correction and Clarification: Sunday Times clarification on article dated April 12, 2026 - TimesOnline - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcjRwajVoX1I4eXpZRTFsXy1jZmk2T21IekhGaWs2QXQ5RVlpY2ZCX1Z5VFIyQy1zakt3TjlUWmJjaU1PR0U1M2F0TWYtQTgxZmU0MTZ4V1NSc1gxbURIWlRGRHg3akt2YkU5NjdEUUlFbWVLSVRSNHotQ21fcVlTb1gwRVozLWcwRGZfRHI5RTFPQmdkdUljZlhLbnJhVUFjQ2ViVzVSYnpiWEczeUZ3WnRkSVpYa1Z1b2t5bzdOd0haTDZhemVF?oc=5",
-      "summary": "Latest report from Sunday Times.",
-      "date": "Tue, 14 Apr 2026 07:00:00 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka"
+      "title": "Water infrastructure upgrade delays holding up 67,000 new homes in England, survey finds",
+      "link": "https://www.theguardian.com/society/2026/dec/26/water-infrastructure-upgrade-delays-holding-up-67000-new-homes-england-survey-finds",
+      "summary": "Home Builders Federation says 90% of members experienced problems with water connections over past three years Delays to water infrastructure upgrades are holding up 67,000 new homes, a survey of homebuilder...",
+      "date": "Sat, 26 Dec 2026 11:15:38 GMT",
+      "image": "https://i.guim.co.uk/img/media/1048578551343dfe2f01d20476f2e4169c594b43/0_0_3344_2677/master/3344.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=6a26c6f68f8b3ab4974ceab1d4dfed36",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Miami’s Cuban exiles pin hopes on Marco Rubio as speculation grows over 2028 run",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/miami-cuban-exiles-marco-rubio",
+      "summary": "Supporters hope secretary of state can help topple Cuban government but intervention would present risks for presidential ambitions Outside Versailles, the Miami restaurant where Cuban exiles have long gathe...",
+      "date": "Sat, 26 Dec 2026 11:00:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/7f49fd5ca4b3b5ddc612d13f9f65c65f3cffac73/325_0_3251_2600/master/3251.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8169d89dbedace477b1490b120dd979b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Effects of ‘Godzilla’ El Niño could revive US interest in climate crisis, experts say",
+      "link": "https://www.theguardian.com/environment/2026/dec/26/el-nino-climate-crisis",
+      "summary": "Series of extraordinary storms and temperature changes could sharpen minds in country where political will has been lacking One of the strongest El Niño events ever recorded has already brought extraordinary...",
+      "date": "Sat, 26 Dec 2026 11:00:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/bac062193ee849371b05aa92c2e2cf6d0dc7ff69/504_0_5040_4032/master/5040.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=220ef2023f3f034741dcbd1cb22015c5",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
     },
     {
       "title": "‘The fish almost disappeared’: At the Aral Sea’s edge, a fight for survival",
@@ -402,16 +432,6 @@
       "category": "international"
     },
     {
-      "title": "China hopes boosting childcare will address looming demographic crisis",
-      "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-      "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek delightedly as their minders...",
-      "date": "Sat, 26 Dec 2026 10:00:18 GMT",
-      "image": "https://i.guim.co.uk/img/media/09cab49fdf5b95c2531dc7d2c2e664d54e248a54/126_0_3780_3024/master/3780.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=779522d704e7c3cd46008fbb1811f40c",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "What’s happening along the Sudan-Ethiopia border?",
       "link": "https://www.aljazeera.com/news/2026/12/26/declaration-of-war-whats-happening-along-the-sudan-ethiopia-border?traffic_source=rss",
       "summary": "Sudan accuses Ethiopia of targeting its territory through the RSF. Addis Ababa rejects the claim, calling for ceasefire.",
@@ -442,16 +462,6 @@
       "category": "international"
     },
     {
-      "title": "Unregulated gambling firms to be banned from sponsoring Premier League clubs",
-      "link": "https://www.theguardian.com/society/2026/dec/26/unregulated-gambling-firms-to-be-banned-from-sponsoring-premier-league-clubs",
-      "summary": "Crackdown closes loophole that allows companies with no UK licence to work with top-tier football clubs Unregulated gambling companies will be banned from sponsoring Premier League clubs as part of a governm...",
-      "date": "Sat, 26 Dec 2026 09:00:17 GMT",
-      "image": "https://i.guim.co.uk/img/media/7fc95924cb3f2346b172436743cc7ee5c97fc952/217_0_3949_3160/master/3949.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=090971c2f0a79223a28579d82c15ca47",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
       "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
       "summary": "The attack, in the Lake Chad region, comes amid a resurgence of jihadist violence affecting several West African nations.",
@@ -459,16 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "‘This is going to take longer than Christmas’: how homelessness charities met Burnham’s rough-sleeper challenge",
-      "link": "https://www.theguardian.com/society/2026/dec/26/this-is-going-to-take-longer-than-christmas-tracking-the-impact-of-burnhams-rough-sleeper-programme",
-      "summary": "The Guardian has been shadowing outreach workers since September. Here’s what they think of PM’s effort to help people find beds – and what needs to be done in the longer term Ten days before Christmas in We...",
-      "date": "Sat, 26 Dec 2026 08:16:12 GMT",
-      "image": "https://i.guim.co.uk/img/media/44dad67b435a85f09343ab528f0ad3d514ec8cb8/454_0_4535_3628/master/4535.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1b235bbab3d5722ceeb7ffb98eff328b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
       "category": "international"
     }
   ]
