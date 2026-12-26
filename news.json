@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T23:25:07.518Z",
+  "updatedAt": "2026-12-26T23:56:45.789Z",
   "articles": [
     {
       "title": "Sri Lanka still bars foreign research ships nearly two years after ban expired; China voyage awaits clearance - CASRAI",
@@ -352,6 +352,76 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Pro-Netanyahu protesters clash with Israeli police leaving 31 officers injured",
+      "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+      "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+      "date": "Sat, 26 Dec 2026 23:50:12 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d244/live/4299d980-017f-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+      "summary": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwan...",
+      "date": "Sat, 26 Dec 2026 23:44:34 GMT",
+      "image": "https://i.guim.co.uk/img/media/dfe97c971e8e8b12f21ca5193771f1f2f98c1f0f/379_0_2997_2398/master/2997.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d7d5e9e9d3106ca3e023bbbdbc0f729a",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Netanyahu rallies thousands against Israel’s new government in Tel Aviv",
+      "link": "https://www.aljazeera.com/news/2026/12/26/netanyahu-rallies-thousands-against-israels-new-government-in-tel-aviv?traffic_source=rss",
+      "summary": "According to police, five officers hurt and three 'rioters' arrested after protesters clashed with security forces.",
+      "date": "Sat, 26 Dec 2026 23:26:07 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Man City beat Newcastle despite Donnarumma howler, while Brighton win again",
+      "link": "https://www.aljazeera.com/sports/2026/12/26/man-city-beat-newcastle-despite-donnarumma-howler-while-brighton-win-again?traffic_source=rss",
+      "summary": "Manchester City close on Arsenal with 2-1 win against Newcastle, while Brighton beat Fulham, but Liverpool held by Hull.",
+      "date": "Sat, 26 Dec 2026 23:25:44 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Electrolux online payments restored on Australian websites after ‘malicious script’ discovered in cyber-attack",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/27/electrolux-online-payments-restored-on-australian-websites-after-malicious-script-discovered-in-cyber-attack",
+      "summary": "Swedish manufacturer markets appliances in Australia under Westinghouse, AEG, Vintec, BeefEater and Chef brands Get our breaking news email , free app or daily news podcast Five Australian retail websites of...",
+      "date": "Sat, 26 Dec 2026 23:24:00 GMT",
+      "image": "https://i.guim.co.uk/img/media/332e39bb545e4db46aa7b03110b5b106d3468faa/0_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5a0e16d402e5f3e869fcd5980e01e4d7",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
+      "link": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Jake Kwon makes Korean dishes, as he explains why traditional restaurants are slowly disappearing across the country.",
+      "date": "Sat, 26 Dec 2026 23:06:43 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d622/live/21b5d0e0-fda9-11f1-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Korean food is having a global moment - but is struggling at home",
+      "link": "https://www.bbc.co.uk/news/articles/ck987736p3v4o?at_medium=RSS&at_campaign=rss",
+      "summary": "The unique culinary traditions that have long defined Korean food are becoming harder to keep alive.",
+      "date": "Sat, 26 Dec 2026 23:05:52 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/376a/live/21750000-f9c7-11f1-857b-116d6e26972c.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
       "title": "How Europe’s security organisation narrowly avoided a breakdown",
       "link": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown?traffic_source=rss",
       "summary": "An eleventh-hour diplomatic compromise in Vienna has pulled the OSCE back from the brink of institutional paralysis.",
@@ -399,76 +469,6 @@
       "image": "https://i.guim.co.uk/img/media/bd2c415501aa44ce4115c61958549fd40258d372/411_291_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aab97a4a7f1d5bf0b19a1dd927337993",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Halal butchery in France faces online Islamophobic attacks",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/halal-butchery-in-france-faces-online-islamophobic-attacks?traffic_source=rss",
-      "summary": "A halal butchery in Bordeaux, France, has been the target of online anti-Muslim attacks.",
-      "date": "Sat, 26 Dec 2026 21:44:53 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Hezbollah's top military commander targeted in air strike, Israel says",
-      "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-      "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-      "date": "Sat, 26 Dec 2026 21:38:10 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f5a1/live/602de760-0171-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/israel-says-it-targeted-hezbollahs-chief-of-staff-in-lebanon?traffic_source=rss",
-      "summary": "Israel says it targeted Hezbollah’s chief of staff ‌in Lebanon",
-      "date": "Sat, 26 Dec 2026 21:37:24 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Poland and Finland report new Russian military airspace violations",
-      "link": "https://www.aljazeera.com/news/2026/12/26/poland-and-finland-report-new-russian-military-airspace-violations?traffic_source=rss",
-      "summary": "The latest incidents raise more concerns that Russia’s war in Ukraine could spread to NATO countries",
-      "date": "Sat, 26 Dec 2026 21:25:48 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
-      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
-      "summary": "The incident comes a day after at least 19 people died in similar incidents in southern Nigeria.",
-      "date": "Sat, 26 Dec 2026 20:45:16 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Watch: Landslide captured on CCTV in Indonesia",
-      "link": "https://www.bbc.co.uk/news/videos/c32lldq57wppo?at_medium=RSS&at_campaign=rss",
-      "summary": "The landslide in the Mandeh area caused power outages and damage to roads and vehicles.",
-      "date": "Sat, 26 Dec 2026 20:33:37 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/489e/live/5fa1e2c0-016b-11f2-9787-4bd962d8d534.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-      "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-      "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-      "date": "Sat, 26 Dec 2026 19:03:59 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eac0/live/bf189e20-015b-11f2-bc13-2bdd798e3731.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     }
   ]
