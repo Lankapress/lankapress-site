@@ -1,4 +1,3 @@
-
 name: Update & Deploy Lankapress
 
 on:
@@ -71,8 +70,11 @@ jobs:
             fi
           fi
 
-      - name: Clean non-public files before upload
-        run: rm -rf .git .github scripts
+      - name: Prepare public site folder
+        run: |
+          rm -rf _site
+          mkdir -p _site
+          rsync -a --exclude='.git' --exclude='.github' --exclude='scripts' --exclude='node_modules' --exclude='_site' ./ _site/
 
       - name: Deploy to Cloudflare Pages
         uses: cloudflare/wrangler-action@v4
@@ -80,4 +82,4 @@ jobs:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           wranglerVersion: 'latest'
-          command: pages deploy . --project-name=lankapress-site --branch=main
+          command: pages deploy _site --project-name=lankapress-site --branch=main
