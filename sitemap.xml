@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-26T18:08:45.770Z</lastmod>
+    <lastmod>2026-12-26T18:09:30.874Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/maldives-walks-back-christmas-ban-circular-amid-stark-contradiction-with-resort.html</loc>
+    <lastmod>2026-12-26T18:08:34.981Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lankan-monk-alleges-land-holding-mass-graves-of-world-s-worst-rail-disaster.html</loc>
