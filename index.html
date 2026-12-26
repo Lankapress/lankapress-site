@@ -1,13 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <!-- Google tag -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Lankapress — Latest Sri Lanka News, Economy &amp; World Updates</title>
@@ -27,6 +20,16 @@
   <meta name="twitter:title" content="Lankapress — Latest Sri Lanka News" />
   <meta name="twitter:description" content="Original Sri Lanka news reports plus live economic, national, and breaking international updates." />
   <meta name="twitter:image" content="https://www.lankapress.com/w.svg" />
+  <!-- Google tag -->
+  <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2770513090551938"
+     crossorigin="anonymous"></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -329,15 +332,9 @@
         .replace(/\[(?:image|embed):[^\]]+\]/gi, ' ')
         .replace(/\*\*(.+?)\*\*/g, '$1');
       return [
-        item.title,
-        item.summary,
-        bodyClean,
-        item.seoTitle,
-        item.seoDescription,
-        kw,
-        item.slug,
-        item.source,
-        item.sourceLabel
+        item.title, item.summary, bodyClean,
+        item.seoTitle, item.seoDescription, kw,
+        item.slug, item.source, item.sourceLabel
       ].filter(Boolean).join(' ').toLowerCase();
     }
 
@@ -546,9 +543,7 @@
     async function fetchCustomNews() {
       try {
         let res = await fetch('./my-news-published.json?t=' + Date.now(), { cache: 'no-store' });
-        if (!res.ok) {
-          res = await fetch('./my-news.json?t=' + Date.now(), { cache: 'no-store' });
-        }
+        if (!res.ok) res = await fetch('./my-news.json?t=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) return [];
         const list = await res.json();
         if (!Array.isArray(list)) return [];
