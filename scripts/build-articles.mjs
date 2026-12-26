@@ -42,17 +42,12 @@ function getLocalImageDimensions(relPath) {
     const buf = readFileSync(cleanPath);
     if (buf.length < 24) return null;
 
-    // PNG
     if (buf[0] === 0x89 && buf[1] === 0x50 && buf[2] === 0x4E && buf[3] === 0x47) {
       return { width: buf.readUInt32BE(16), height: buf.readUInt32BE(20) };
     }
-
-    // GIF
     if (buf[0] === 0x47 && buf[1] === 0x49 && buf[2] === 0x46) {
       return { width: buf.readUInt16LE(6), height: buf.readUInt16LE(8) };
     }
-
-    // JPEG
     if (buf[0] === 0xFF && buf[1] === 0xD8) {
       let offset = 2;
       while (offset + 9 < buf.length) {
@@ -72,8 +67,6 @@ function getLocalImageDimensions(relPath) {
         offset += 2 + len;
       }
     }
-
-    // WebP
     if (buf.toString('ascii', 0, 4) === 'RIFF' && buf.toString('ascii', 8, 12) === 'WEBP') {
       const chunk = buf.toString('ascii', 12, 16);
       if (chunk === 'VP8 ' && buf.length >= 30) {
@@ -387,8 +380,12 @@ function renderArticleHtml(item, slug, allItems) {
   <meta name="twitter:description" content="${escapeHtml(seoDescription)}" />
   <meta name="twitter:image" content="${escapeHtml(ogImage)}" />
   <meta name="twitter:image:alt" content="${escapeHtml(seoTitle)}" />
+  <!-- Google tag -->
   <script async src="https://www.googletagmanager.com/gtm.js?id=G-VMSPY4RV3Q"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+  <!-- Google AdSense -->
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-2770513090551938"
+     crossorigin="anonymous"></script>
   <script type="application/ld+json">
   ${safeSchemaJson}
   </script>
