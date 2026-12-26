@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T07:47:43.465Z",
+  "updatedAt": "2026-12-26T07:54:00.505Z",
   "articles": [
     {
       "title": "දිස්ත්‍රික්ක දෙකක ප්‍රදේශ කිහිපයක් සඳහා දෙවන මට්ටමේ නායයෑම් අනතුරු ඇඟවීම් නිකුත් කෙරේ",
@@ -332,6 +332,17 @@
       "_hash": "e539bae1634b8f59"
     },
     {
+      "title": "මුද්රිත සංස්කරණය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් (Sunday Times) වෙතින් මැතින් ප්‍රொචාරය කරන ලද නවතම ව්‍රාප්තය.",
+      "date": "Sun, 20 Dec 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "8c63ef663a679261"
+    },
+    {
       "title": "වැලිගම මුහුද පසුබැසීම: 2004 සුනාමි බිය ඇතිවීමට හේතු වූ දේ විශේෂඥයෝ පැහැදිලි කරති - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdllEemVuTl85a203WGpmZkhMSGh0cTFlNm5PcHlUY2Q0Nk1LLVpTeEh5bHFtWDFXaEIxQlYxd1JhR3Q0YWJTZ2VYRVB6ZU9tZk1WblJremZuWkFqUDIxZWh6X0JTNC1lQ25CUWtQQ0dZVmJkVTlFSUgyck53cTVkczVQdDFZOFQzWTgxZXRROWppYUp5X3VlQ2VNLWp4MVF0Y1BsVE1lZXdGMHFYaFhZZjRQYjZHS0QtM2NuWnp3?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
@@ -374,17 +385,6 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "1ea211b5fe72847c"
-    },
-    {
-      "title": "වැරදි නිවැරදි කිරීම සහ පැහැදිලි කිරීම: 2026 අප්‍රේල් 12 දිනැති ලිපිය සම්බන්ධයෙන් සන්ඩේ ටයිම්ස් (Sunday Times) පුවත්පතේ පැහැදිලි කිරීම - ටයිම්ස් ඔන්ලයින් - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQcjRwajVoX1I4eXpZRTFsXy1jZmk2T21IekhGaWs2QXQ5RVlpY2ZCX1Z5VFIyQy1zakt3TjlUWmJjaU1PR0U1M2F0TWYtQTgxZmU0MTZ4V1NSc1gxbURIWlRGRHg3akt2YkU5NjdEUUlFbWVLSVRSNHotQ21fcVlTb1gwRVozLWcwRGZfRHI5RTFPQmdkdUljZlhLbnJhVUFjQ2ViVzVSYnpiWEczeUZ3WnRkSVpYa1Z1b2t5bzdOd0haTDZhemVF?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Tue, 14 Apr 2026 07:00:00 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "c487f857a1201ae7"
     },
     {
       "title": "නත්තල් සටන් විරාමය අවසන් වීමෙන් පසු රුසියාවේ වැඩ වර්ජන හේතුවෙන් කියෙව්හි බොහෝ ප්‍රදේශ ජලය නොමැතිව පවතින බව නගරාධිපති පවසයි",
