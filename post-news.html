@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -18,7 +19,15 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif; background: var(--bg-page); color: var(--text-main); line-height: 1.5; padding-bottom: 48px; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
     .top-bar { background: var(--brand-dark); color: #ffffff; padding: 10px 16px; font-size: 13px; }
     .top-bar-inner { max-width: 820px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 12px; }
     .top-bar a { color: #dbeafe; text-decoration: none; font-weight: 600; }
@@ -26,9 +35,11 @@
 
     .container { max-width: 820px; margin: 24px auto 0; padding: 0 16px; }
     .composer-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08); overflow: hidden; }
+
     .composer-header { background: var(--brand-primary); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
     .composer-header.editing-mode { background: var(--brand-dark); }
     .composer-header h1 { font-size: 17px; font-weight: 700; }
+
     .settings-toggle { background: rgba(255, 255, 255, 0.2); color: #ffffff; border: none; padding: 6px 12px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .settings-toggle:hover { background: rgba(255, 255, 255, 0.3); }
 
@@ -38,10 +49,10 @@
     .gh-field.full { grid-column: 1 / -1; }
     .gh-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
     .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
+
     .remember-row { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--text-muted); }
     .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
 
-    /* Edit & Search Bar */
     .edit-bar { background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 10px 20px; display: flex; flex-direction: column; gap: 8px; }
     .edit-bar-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
     .edit-bar-label { font-size: 12.5px; font-weight: 700; color: var(--brand-dark); white-space: nowrap; }
@@ -123,11 +134,9 @@
     .kill-body textarea { width: 100%; padding: 8px 10px; border: 1px solid #fca5a5; border-radius: 5px; font-size: 13.5px; font-family: inherit; background: #ffffff; }
     .kill-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; }
     .btn-warn { background: var(--warn-amber); color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
-    .btn-warn:hover { opacity: 0.9; }
     .btn-danger { background: var(--danger-red); color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
-    .btn-danger:hover { opacity: 0.9; }
     .btn-restore { background: #059669; color: #ffffff; border: none; padding: 8px 14px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
-    .btn-restore:hover { opacity: 0.9; }
+    .btn-warn:hover, .btn-danger:hover, .btn-restore:hover { opacity: 0.9; }
 
     .composer-footer { padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; background: #ffffff; }
     .footer-checks { display: flex; flex-wrap: wrap; gap: 14px 18px; align-items: center; }
@@ -182,15 +191,11 @@
           <input type="password" id="gh-token" placeholder="github_pat_..." required />
         </div>
         <div class="remember-row">
-          <label>
-            <input type="checkbox" id="remember-gh" checked />
-            Remember on this device (saved only in your browser)
-          </label>
+          <label><input type="checkbox" id="remember-gh" checked /> Remember on this device (saved only in your browser)</label>
           <span>Settings collapse automatically once saved</span>
         </div>
       </div>
 
-      <!-- Edit / Search / Withdraw Published Story Bar -->
       <div class="edit-bar">
         <div class="edit-bar-top">
           <span class="edit-bar-label">Edit / Withdraw:</span>
@@ -282,10 +287,7 @@
       </div>
 
       <div class="schedule-area">
-        <label class="pin-label">
-          <input type="checkbox" id="schedule-enable" />
-          Schedule publish for later
-        </label>
+        <label class="pin-label"><input type="checkbox" id="schedule-enable" /> Schedule publish for later</label>
         <div class="schedule-controls" id="schedule-controls">
           <input type="datetime-local" id="schedule-datetime" aria-label="Scheduled date and time" />
           <select id="schedule-tz" aria-label="Schedule timezone">
@@ -314,24 +316,11 @@
 
       <div class="composer-footer">
         <div class="footer-checks">
-          <label class="pin-label">
-            <input type="checkbox" id="pin-story" />
-            Pin to top
-          </label>
-          <label class="pin-label">
-            <input type="checkbox" id="most-read-story" />
-            Feature in Most Read
-          </label>
-          <label class="pin-label" id="republish-top-wrap" style="display:none;">
-            <input type="checkbox" id="republish-top" />
-            Republish on top of feed
-          </label>
-          <label class="pin-label" id="update-timestamp-wrap" style="display:none;">
-            <input type="checkbox" id="update-timestamp" checked />
-            Mark as Updated
-          </label>
+          <label class="pin-label"><input type="checkbox" id="pin-story" /> Pin to top</label>
+          <label class="pin-label"><input type="checkbox" id="most-read-story" /> Feature in Most Read</label>
+          <label class="pin-label" id="republish-top-wrap" style="display:none;"><input type="checkbox" id="republish-top" /> Republish on top of feed</label>
+          <label class="pin-label" id="update-timestamp-wrap" style="display:none;"><input type="checkbox" id="update-timestamp" checked /> Mark as Updated</label>
         </div>
-
         <button type="submit" class="btn-primary" id="publish-btn">Publish to Lankapress</button>
       </div>
     </form>
@@ -428,9 +417,7 @@
       }
     } catch {}
 
-    settingsToggle.addEventListener('click', () => {
-      settingsPanel.classList.toggle('hidden');
-    });
+    settingsToggle.addEventListener('click', () => settingsPanel.classList.toggle('hidden'));
 
     function toSlug(str) {
       return String(str || '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, 80);
@@ -453,14 +440,9 @@
     });
 
     slugInput.addEventListener('blur', () => {
-      if (slugInput.value.trim()) {
-        slugInput.value = toSlug(slugInput.value);
-      } else if (!editingTarget) {
-        slugManuallyEdited = false;
-        slugInput.value = toSlug(headerInput.value);
-      } else {
-        slugInput.value = editingTarget.originalSlug;
-      }
+      if (slugInput.value.trim()) slugInput.value = toSlug(slugInput.value);
+      else if (!editingTarget) { slugManuallyEdited = false; slugInput.value = toSlug(headerInput.value); }
+      else slugInput.value = editingTarget.originalSlug;
       updateSlugPreview();
     });
 
@@ -481,31 +463,23 @@
 
     function updateSubmitButtonLabel() {
       const isSched = scheduleEnableInput.checked;
-      if (editingTarget) {
-        publishBtn.textContent = isSched ? 'Save Scheduled Story' : 'Save Story Update';
-      } else {
-        publishBtn.textContent = isSched ? 'Schedule Story' : 'Publish to Lankapress';
-      }
+      if (editingTarget) publishBtn.textContent = isSched ? 'Save Scheduled Story' : 'Save Story Update';
+      else publishBtn.textContent = isSched ? 'Schedule Story' : 'Publish to Lankapress';
     }
 
     function updateScheduleUi() {
       const enabled = scheduleEnableInput.checked;
       scheduleControls.classList.toggle('open', enabled);
-
       if (enabled && !scheduleDtInput.value) {
         const defaultFuture = new Date(Date.now() + 60 * 60 * 1000);
         scheduleTzSelect.value = 'Asia/Colombo';
         scheduleDtInput.value = toIstDatetimeLocalValue(defaultFuture.toISOString());
       }
-
       if (enabled) {
         const dt = getScheduledDateObj();
-        if (!dt) {
-          schedulePreview.textContent = 'Pick a date and time.';
-        } else {
-          const istText = dt.toLocaleString('en-US', {
-            month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
-          }) + ' IST';
+        if (!dt) schedulePreview.textContent = 'Pick a date and time.';
+        else {
+          const istText = dt.toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }) + ' IST';
           const localText = dt.toLocaleString('en-US', { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
           schedulePreview.textContent = dt.getTime() <= Date.now()
             ? `Time is in the past (${istText}) — will publish immediately.`
@@ -514,12 +488,10 @@
       } else {
         schedulePreview.textContent = '';
       }
-
       if (editingTarget) {
         republishTopWrap.style.display = enabled ? 'none' : 'inline-flex';
         updateTimestampWrap.style.display = enabled ? 'none' : 'inline-flex';
       }
-
       updateSubmitButtonLabel();
     }
 
@@ -528,19 +500,9 @@
     scheduleDtInput.addEventListener('input', updateScheduleUi);
     scheduleTzSelect.addEventListener('change', updateScheduleUi);
 
-    function showStatus(type, html) {
-      statusMsg.className = 'status-msg ' + type;
-      statusMsg.innerHTML = html;
-    }
-
-    function escapeHtml(str) {
-      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;');
-    }
-
-    function cleanInputText(str) {
-      return String(str || '').replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ').replace(/\r\n/g, '\n');
-    }
-
+    function showStatus(type, html) { statusMsg.className = 'status-msg ' + type; statusMsg.innerHTML = html; }
+    function escapeHtml(str) { return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;').replace(/'/g, '&#39;'); }
+    function cleanInputText(str) { return String(str || '').replace(/(?:&amp;)*nbsp;|&#160;|&#xa0;|\u00a0/gi, ' ').replace(/\r\n/g, '\n'); }
     function formatBytes(bytes) {
       if (bytes < 1024) return bytes + ' B';
       if (bytes < 1024 * 1024) return Math.round(bytes / 1024) + ' KB';
@@ -586,10 +548,7 @@
       renderPreviews();
       updateSlugPreview();
 
-      if (!keepStatus) {
-        statusMsg.className = 'status-msg';
-        statusMsg.innerHTML = '';
-      }
+      if (!keepStatus) { statusMsg.className = 'status-msg'; statusMsg.innerHTML = ''; }
     }
 
     function loadStoryIntoForm(item) {
@@ -659,9 +618,7 @@
       }
 
       composerHeader.classList.add('editing-mode');
-      composerTitle.textContent = isWithdrawn
-        ? 'Editing Withdrawn Story'
-        : (isFutureScheduled ? 'Editing Scheduled Story' : 'Editing Published Story');
+      composerTitle.textContent = isWithdrawn ? 'Editing Withdrawn Story' : (isFutureScheduled ? 'Editing Scheduled Story' : 'Editing Published Story');
       newStoryBtn.style.display = 'inline-block';
 
       ensureWriteMode();
@@ -673,13 +630,9 @@
     }
 
     newStoryBtn.addEventListener('click', () => resetToNewStoryMode(false));
-
     editStorySelect.addEventListener('change', () => {
       const idx = editStorySelect.value;
-      if (idx === '') {
-        resetToNewStoryMode(false);
-        return;
-      }
+      if (idx === '') { resetToNewStoryMode(false); return; }
       const item = loadedStories[Number(idx)];
       if (item) loadStoryIntoForm(item);
     });
@@ -692,16 +645,9 @@
         ? new Date(story.date).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'Asia/Colombo' })
         : '';
       return [
-        story.title,
-        story.slug,
-        story.summary,
-        story.fullText,
-        story.seoTitle,
-        story.seoDescription,
-        kw,
-        dateStr,
-        story.withdrawn ? 'withdrawn' : '',
-        isSched ? 'scheduled' : ''
+        story.title, story.slug, story.summary, story.fullText,
+        story.seoTitle, story.seoDescription, kw, dateStr,
+        story.withdrawn ? 'withdrawn' : '', isSched ? 'scheduled' : ''
       ].filter(Boolean).join(' ').toLowerCase();
     }
 
@@ -720,13 +666,9 @@
       editStorySelect.innerHTML = '';
       const placeholder = document.createElement('option');
       placeholder.value = '';
-      if (!loadedStories.length) {
-        placeholder.textContent = '-- No stories found in my-news.json --';
-      } else if (terms.length) {
-        placeholder.textContent = `-- ${matches.length} matching stor${matches.length === 1 ? 'y' : 'ies'} (of ${loadedStories.length}) --`;
-      } else {
-        placeholder.textContent = `-- Select a story (${loadedStories.length} loaded) to edit, withdraw, or kill --`;
-      }
+      if (!loadedStories.length) placeholder.textContent = '-- No stories found in my-news.json --';
+      else if (terms.length) placeholder.textContent = `-- ${matches.length} matching stor${matches.length === 1 ? 'y' : 'ies'} (of ${loadedStories.length}) --`;
+      else placeholder.textContent = `-- Select a story (${loadedStories.length} loaded) to edit, withdraw, or kill --`;
       editStorySelect.appendChild(placeholder);
 
       matches.forEach(({ story, originalIndex }) => {
@@ -767,33 +709,17 @@
       const repo = repoInput.value.trim();
       const branch = branchInput.value.trim() || 'main';
       const token = tokenInput.value.trim();
-
-      if (!owner || !repo || !token) {
-        settingsPanel.classList.remove('hidden');
-        showStatus('error', 'Please fill in your GitHub Setup details first to load published stories.');
-        return;
-      }
+      if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Please fill in your GitHub Setup details first.'); return; }
 
       loadStoriesBtn.disabled = true;
       loadStoriesBtn.textContent = 'Loading...';
 
       try {
         const baseApi = `https://api.github.com/repos/${encodeURIComponent(owner)}/${encodeURIComponent(repo)}/contents`;
-        const { res, data } = await githubRequest(
-          `${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`,
-          token
-        );
-
-        if (res.status === 404) {
-          showStatus('info', 'No published stories found yet in my-news.json.');
-          return;
-        }
-        if (!res.ok || !data.content) {
-          throw new Error((data && data.message) || `Failed to load my-news.json (HTTP ${res.status})`);
-        }
-
-        const parsed = JSON.parse(base64ToUtf8(data.content) || '[]');
-        populateStoryDropdown(parsed);
+        const { res, data } = await githubRequest(`${baseApi}/my-news.json?ref=${encodeURIComponent(branch)}&t=${Date.now()}`, token);
+        if (res.status === 404) { showStatus('info', 'No published stories found yet in my-news.json.'); return; }
+        if (!res.ok || !data.content) throw new Error((data && data.message) || `Failed to load my-news.json (HTTP ${res.status})`);
+        populateStoryDropdown(JSON.parse(base64ToUtf8(data.content) || '[]'));
         showStatus('success', `Loaded ${loadedStories.length} stor${loadedStories.length === 1 ? 'y' : 'ies'}. Type in the search box or pick from the dropdown.`);
       } catch (err) {
         showStatus('error', 'Error loading stories: ' + err.message);
@@ -805,10 +731,7 @@
 
     function compressImageFile(file) {
       return new Promise((resolve) => {
-        if (!file.type.startsWith('image/') || file.type === 'image/gif') {
-          resolve(file);
-          return;
-        }
+        if (!file.type.startsWith('image/') || file.type === 'image/gif') { resolve(file); return; }
         const objectUrl = URL.createObjectURL(file);
         const img = new Image();
         img.onload = () => {
@@ -816,36 +739,24 @@
             const origW = img.naturalWidth || img.width;
             const origH = img.naturalHeight || img.height;
             const needsResize = origW > MAX_IMAGE_DIM || origH > MAX_IMAGE_DIM;
-            if (!needsResize && file.size <= SKIP_COMPRESS_BYTES) {
-              URL.revokeObjectURL(objectUrl);
-              resolve(file);
-              return;
-            }
+            if (!needsResize && file.size <= SKIP_COMPRESS_BYTES) { URL.revokeObjectURL(objectUrl); resolve(file); return; }
             const scale = needsResize ? Math.min(MAX_IMAGE_DIM / origW, MAX_IMAGE_DIM / origH) : 1;
             const targetW = Math.max(1, Math.round(origW * scale));
             const targetH = Math.max(1, Math.round(origH * scale));
             const canvas = document.createElement('canvas');
-            canvas.width = targetW;
-            canvas.height = targetH;
+            canvas.width = targetW; canvas.height = targetH;
             const ctx = canvas.getContext('2d');
             if (!ctx) { URL.revokeObjectURL(objectUrl); resolve(file); return; }
-            ctx.fillStyle = '#ffffff';
-            ctx.fillRect(0, 0, targetW, targetH);
-            ctx.drawImage(img, 0, 0, targetW, targetH);
+            ctx.fillStyle = '#ffffff'; ctx.fillRect(0, 0, targetW, targetH); ctx.drawImage(img, 0, 0, targetW, targetH);
             canvas.toBlob((blob) => {
               URL.revokeObjectURL(objectUrl);
               if (!blob) { resolve(file); return; }
               if (blob.size < file.size || needsResize) {
                 const baseName = file.name.replace(/\.[^.]+$/, '') || 'image';
                 resolve(new File([blob], `${baseName}.jpg`, { type: 'image/jpeg', lastModified: Date.now() }));
-              } else {
-                resolve(file);
-              }
+              } else resolve(file);
             }, 'image/jpeg', IMAGE_QUALITY);
-          } catch {
-            URL.revokeObjectURL(objectUrl);
-            resolve(file);
-          }
+          } catch { URL.revokeObjectURL(objectUrl); resolve(file); }
         };
         img.onerror = () => { URL.revokeObjectURL(objectUrl); resolve(file); };
         img.src = objectUrl;
@@ -885,10 +796,7 @@
       embedUrlInput.focus();
     }
 
-    function closeEmbedDrawer() {
-      embedDrawer.classList.remove('open');
-      embedMode = null;
-    }
+    function closeEmbedDrawer() { embedDrawer.classList.remove('open'); embedMode = null; }
 
     function insertAtCursor(snippet, addBlankLines = true) {
       const val = bodyInput.value;
@@ -920,9 +828,7 @@
       if (embedMode === 'image') {
         const cap = embedCaptionInput.value.trim();
         insertAtCursor(cap ? `[image: ${extracted} | ${cap}]` : `[image: ${extracted}]`);
-      } else {
-        insertAtCursor(`[embed: ${extracted}]`);
-      }
+      } else insertAtCursor(`[embed: ${extracted}]`);
       closeEmbedDrawer();
     });
 
@@ -943,11 +849,7 @@
           continue;
         }
         const embedMatch = line.match(/^\[embed:\s*(https?:\/\/[^\]\s]+)\]$/i);
-        if (embedMatch) {
-          flushList();
-          blocks.push(`<div class="preview-embed-box"><strong>Embedded Media:</strong> ${escapeHtml(embedMatch[1])}</div>`);
-          continue;
-        }
+        if (embedMatch) { flushList(); blocks.push(`<div class="preview-embed-box"><strong>Embedded Media:</strong> ${escapeHtml(embedMatch[1])}</div>`); continue; }
         const bulletMatch = line.match(/^[-*•]\s+(.+)$/);
         if (bulletMatch) listItems.push(`<li>${formatInline(bulletMatch[1])}</li>`);
         else { flushList(); blocks.push(`<p>${formatInline(line)}</p>`); }
@@ -973,24 +875,20 @@
       const end = bodyInput.selectionEnd;
       if (start === end) {
         bodyInput.value = val.slice(0, start) + '**bold text**' + val.slice(end);
-        bodyInput.focus();
-        bodyInput.setSelectionRange(start + 2, start + 11);
+        bodyInput.focus(); bodyInput.setSelectionRange(start + 2, start + 11);
         return;
       }
       const selected = val.slice(start, end);
       if (selected.startsWith('**') && selected.endsWith('**') && selected.length > 4) {
         const inner = selected.slice(2, -2);
         bodyInput.value = val.slice(0, start) + inner + val.slice(end);
-        bodyInput.focus();
-        bodyInput.setSelectionRange(start, start + inner.length);
+        bodyInput.focus(); bodyInput.setSelectionRange(start, start + inner.length);
       } else if (val.slice(start - 2, start) === '**' && val.slice(end, end + 2) === '**') {
         bodyInput.value = val.slice(0, start - 2) + selected + val.slice(end + 2);
-        bodyInput.focus();
-        bodyInput.setSelectionRange(start - 2, end - 2);
+        bodyInput.focus(); bodyInput.setSelectionRange(start - 2, end - 2);
       } else {
         bodyInput.value = val.slice(0, start) + '**' + selected + '**' + val.slice(end);
-        bodyInput.focus();
-        bodyInput.setSelectionRange(start + 2, end + 2);
+        bodyInput.focus(); bodyInput.setSelectionRange(start + 2, end + 2);
       }
     }
 
@@ -1002,23 +900,17 @@
       const lineStart = val.lastIndexOf('\n', start - 1) + 1;
       let lineEnd = val.indexOf('\n', end);
       if (lineEnd === -1) lineEnd = val.length;
-      const block = val.slice(lineStart, lineEnd);
-      const lines = block.split('\n');
+      const lines = val.slice(lineStart, lineEnd).split('\n');
       if (lines.length === 1 && !lines[0].trim()) {
         bodyInput.value = val.slice(0, lineStart) + '- ' + val.slice(lineEnd);
-        bodyInput.focus();
-        bodyInput.setSelectionRange(lineStart + 2, lineStart + 2);
+        bodyInput.focus(); bodyInput.setSelectionRange(lineStart + 2, lineStart + 2);
         return;
       }
       const nonEmpty = lines.filter((l) => l.trim().length > 0);
       const allBulleted = nonEmpty.length > 0 && nonEmpty.every((l) => /^\s*[-*•]\s+/.test(l));
-      const transformed = lines.map((l) => {
-        if (!l.trim()) return l;
-        return allBulleted ? l.replace(/^\s*[-*•]\s+/, '') : (/^\s*[-*•]\s+/.test(l) ? l : '- ' + l.trimStart());
-      }).join('\n');
+      const transformed = lines.map((l) => !l.trim() ? l : (allBulleted ? l.replace(/^\s*[-*•]\s+/, '') : (/^\s*[-*•]\s+/.test(l) ? l : '- ' + l.trimStart()))).join('\n');
       bodyInput.value = val.slice(0, lineStart) + transformed + val.slice(lineEnd);
-      bodyInput.focus();
-      bodyInput.setSelectionRange(lineStart, lineStart + transformed.length);
+      bodyInput.focus(); bodyInput.setSelectionRange(lineStart, lineStart + transformed.length);
     }
 
     btnBold.addEventListener('click', toggleBold);
@@ -1059,10 +951,7 @@
       }
     });
 
-    function resolveSavedMediaSrc(path) {
-      if (/^https?:\/\//i.test(path)) return path;
-      return './' + String(path || '').replace(/^\/+/, '');
-    }
+    function resolveSavedMediaSrc(path) { return /^https?:\/\//i.test(path) ? path : './' + String(path || '').replace(/^\/+/, ''); }
 
     function renderPreviews() {
       previewGrid.innerHTML = '';
@@ -1072,13 +961,11 @@
         const item = document.createElement('div');
         item.className = 'preview-item';
         const img = document.createElement('img');
-        img.src = resolveSavedMediaSrc(imgPath);
-        img.alt = imgPath;
+        img.src = resolveSavedMediaSrc(imgPath); img.alt = imgPath;
         item.appendChild(img);
         const badge = document.createElement('span');
         badge.className = 'cover-badge';
-        if (!coverAssigned) { coverAssigned = true; badge.textContent = 'Cover • Saved'; }
-        else badge.textContent = 'Saved';
+        if (!coverAssigned) { coverAssigned = true; badge.textContent = 'Cover • Saved'; } else badge.textContent = 'Saved';
         item.appendChild(badge);
         const removeBtn = document.createElement('button');
         removeBtn.type = 'button'; removeBtn.className = 'remove-pic'; removeBtn.title = 'Remove saved image'; removeBtn.textContent = '×';
@@ -1116,16 +1003,11 @@
           item.appendChild(badge);
         } else {
           const reader = new FileReader();
-          reader.onload = (e) => {
-            const img = document.createElement('img');
-            img.src = e.target.result; img.alt = file.name;
-            item.insertBefore(img, item.firstChild);
-          };
+          reader.onload = (e) => { const img = document.createElement('img'); img.src = e.target.result; img.alt = file.name; item.insertBefore(img, item.firstChild); };
           reader.readAsDataURL(file);
           const badge = document.createElement('span');
           badge.className = 'cover-badge';
-          if (!coverAssigned) { coverAssigned = true; badge.textContent = `Cover • ${formatBytes(file.size)}`; }
-          else badge.textContent = formatBytes(file.size);
+          if (!coverAssigned) { coverAssigned = true; badge.textContent = `Cover • ${formatBytes(file.size)}`; } else badge.textContent = formatBytes(file.size);
           item.appendChild(badge);
         }
         const removeBtn = document.createElement('button');
@@ -1142,10 +1024,7 @@
       if (!files.length) return;
       for (const f of files) {
         if (f.type.startsWith('video/')) {
-          if (f.size > 20 * 1024 * 1024) {
-            alert(`${f.name} is over 20 MB. Please upload a smaller MP4/WebM or use "+ Video / Social" with a YouTube/X/Facebook link.`);
-            continue;
-          }
+          if (f.size > 20 * 1024 * 1024) { alert(`${f.name} is over 20 MB. Please upload a smaller MP4/WebM or use "+ Video / Social".`); continue; }
           selectedFiles.push(f);
         } else if (f.type.startsWith('image/')) {
           selectedFiles.push(await compressImageFile(f));
@@ -1163,18 +1042,13 @@
     }
 
     function base64ToUtf8(b64) {
-      const bytes = Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0));
-      return new TextDecoder().decode(bytes);
+      return new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0)));
     }
 
     function readFileAsBase64(file) {
       return new Promise((resolve, reject) => {
         const reader = new FileReader();
-        reader.onload = () => {
-          const result = String(reader.result || '');
-          const idx = result.indexOf(',');
-          resolve(idx >= 0 ? result.slice(idx + 1) : result);
-        };
+        reader.onload = () => { const r = String(reader.result || ''); const idx = r.indexOf(','); resolve(idx >= 0 ? r.slice(idx + 1) : r); };
         reader.onerror = () => reject(new Error('Failed to read ' + file.name));
         reader.readAsDataURL(file);
       });
@@ -1183,12 +1057,7 @@
     async function githubRequest(url, token, options = {}) {
       const res = await fetch(url, {
         ...options,
-        headers: {
-          'Accept': 'application/vnd.github+json',
-          'Authorization': 'Bearer ' + token,
-          'X-GitHub-Api-Version': '2022-11-28',
-          ...(options.headers || {})
-        }
+        headers: { 'Accept': 'application/vnd.github+json', 'Authorization': 'Bearer ' + token, 'X-GitHub-Api-Version': '2022-11-28', ...(options.headers || {}) }
       });
       const data = await res.json().catch(() => ({}));
       return { res, data };
@@ -1222,17 +1091,10 @@
     btnWithdrawNote.addEventListener('click', async () => {
       if (!editingTarget) return;
       const note = cleanInputText(withdrawalNoteInput.value).trim();
-      if (!note) {
-        alert('Please enter a Withdrawal / Editor\'s Note first (or click "Kill Without Note" to delete the story completely).');
-        withdrawalNoteInput.focus();
-        return;
-      }
+      if (!note) { alert('Please enter a Withdrawal / Editor\'s Note first (or click "Kill Without Note" to delete completely).'); withdrawalNoteInput.focus(); return; }
       if (!confirm('Withdraw this story from the homepage and display your withdrawal notice at its article URL?')) return;
 
-      const owner = ownerInput.value.trim();
-      const repo = repoInput.value.trim();
-      const branch = branchInput.value.trim() || 'main';
-      const token = tokenInput.value.trim();
+      const owner = ownerInput.value.trim(), repo = repoInput.value.trim(), branch = branchInput.value.trim() || 'main', token = tokenInput.value.trim();
       if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
 
       setActionButtonsDisabled(true);
@@ -1248,34 +1110,19 @@
         if (idx < 0) throw new Error('Story not found in my-news.json');
 
         const updatedList = [...existingList];
-        updatedList[idx] = {
-          ...updatedList[idx],
-          withdrawn: true,
-          withdrawalNote: note,
-          withdrawnAt: new Date().toISOString(),
-          pinned: false,
-          mostRead: false
-        };
+        updatedList[idx] = { ...updatedList[idx], withdrawn: true, withdrawalNote: note, withdrawnAt: new Date().toISOString(), pinned: false, mostRead: false };
 
         const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: `Withdraw story: ${editingTarget.originalTitle.slice(0, 55)}`,
-            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
-            sha: getRes.data.sha,
-            branch
-          })
+          body: JSON.stringify({ message: `Withdraw story: ${editingTarget.originalTitle.slice(0, 55)}`, content: utf8ToBase64(JSON.stringify(updatedList, null, 2)), sha: getRes.data.sha, branch })
         });
         if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to update my-news.json');
 
         populateStoryDropdown(updatedList);
         const slug = editingTarget.originalSlug;
         resetToNewStoryMode(true);
-        showStatus(
-          'success',
-          `Story withdrawn! It is removed from the homepages and will show your note at <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>articles/${slug}.html &rarr;</strong></a> within ~30–60 seconds.`
-        );
+        showStatus('success', `Story withdrawn! Removed from homepages; notice will appear at <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>articles/${slug}.html &rarr;</strong></a> within ~30–40 seconds.`);
       } catch (err) {
         showStatus('error', 'Error: ' + err.message);
       } finally {
@@ -1287,10 +1134,7 @@
       if (!editingTarget) return;
       if (!confirm('Permanently KILL and DELETE this story without a note? This removes it from the homepage and deletes its English & Sinhala article pages.')) return;
 
-      const owner = ownerInput.value.trim();
-      const repo = repoInput.value.trim();
-      const branch = branchInput.value.trim() || 'main';
-      const token = tokenInput.value.trim();
+      const owner = ownerInput.value.trim(), repo = repoInput.value.trim(), branch = branchInput.value.trim() || 'main', token = tokenInput.value.trim();
       if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
 
       setActionButtonsDisabled(true);
@@ -1308,20 +1152,15 @@
         const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: `Kill story: ${editingTarget.originalTitle.slice(0, 55)}`,
-            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
-            sha: getRes.data.sha,
-            branch
-          })
+          body: JSON.stringify({ message: `Kill story: ${editingTarget.originalTitle.slice(0, 55)}`, content: utf8ToBase64(JSON.stringify(updatedList, null, 2)), sha: getRes.data.sha, branch })
         });
         if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to update my-news.json');
 
         const slugsToDelete = Array.from(new Set([editingTarget.originalSlug, toSlug(slugInput.value)].filter(Boolean)));
         for (const sl of slugsToDelete) {
           showStatus('info', `Deleting article pages for ${sl}...`);
-          await deleteFileIfExists(baseApi, `articles/${sl}.html`, branch, token, `Delete killed article: ${sl}`);
-          await deleteFileIfExists(baseApi, `articles-si/${sl}.html`, branch, token, `Delete killed Sinhala article: ${sl}`);
+          await deleteFileIfExists(baseApi, `articles/${sl}.html`, branch, token, `Delete killed article: ${sl} [skip ci]`);
+          await deleteFileIfExists(baseApi, `articles-si/${sl}.html`, branch, token, `Delete killed Sinhala article: ${sl} [skip ci]`);
         }
 
         populateStoryDropdown(updatedList);
@@ -1338,10 +1177,7 @@
       if (!editingTarget) return;
       if (!confirm('Restore this withdrawn story back to live?')) return;
 
-      const owner = ownerInput.value.trim();
-      const repo = repoInput.value.trim();
-      const branch = branchInput.value.trim() || 'main';
-      const token = tokenInput.value.trim();
+      const owner = ownerInput.value.trim(), repo = repoInput.value.trim(), branch = branchInput.value.trim() || 'main', token = tokenInput.value.trim();
       if (!owner || !repo || !token) { settingsPanel.classList.remove('hidden'); showStatus('error', 'Missing GitHub settings.'); return; }
 
       setActionButtonsDisabled(true);
@@ -1357,9 +1193,7 @@
         if (idx < 0) throw new Error('Story not found in my-news.json');
 
         const restored = { ...existingList[idx] };
-        delete restored.withdrawn;
-        delete restored.withdrawalNote;
-        delete restored.withdrawnAt;
+        delete restored.withdrawn; delete restored.withdrawalNote; delete restored.withdrawnAt;
         restored.updatedAt = new Date().toISOString();
 
         const updatedList = [...existingList];
@@ -1368,12 +1202,7 @@
         const putRes = await githubRequest(`${baseApi}/my-news.json`, token, {
           method: 'PUT',
           headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify({
-            message: `Restore story: ${editingTarget.originalTitle.slice(0, 55)}`,
-            content: utf8ToBase64(JSON.stringify(updatedList, null, 2)),
-            sha: getRes.data.sha,
-            branch
-          })
+          body: JSON.stringify({ message: `Restore story: ${editingTarget.originalTitle.slice(0, 55)}`, content: utf8ToBase64(JSON.stringify(updatedList, null, 2)), sha: getRes.data.sha, branch })
         });
         if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to restore story');
 
@@ -1391,10 +1220,7 @@
     form.addEventListener('submit', async (e) => {
       e.preventDefault();
 
-      const owner = ownerInput.value.trim();
-      const repo = repoInput.value.trim();
-      const branch = branchInput.value.trim() || 'main';
-      const token = tokenInput.value.trim();
+      const owner = ownerInput.value.trim(), repo = repoInput.value.trim(), branch = branchInput.value.trim() || 'main', token = tokenInput.value.trim();
       const title = cleanInputText(headerInput.value).replace(/[ \t]+/g, ' ').trim();
       const slug = toSlug(slugInput.value) || toSlug(title) || 'story';
       const body = cleanInputText(bodyInput.value).trim();
@@ -1437,7 +1263,7 @@
           const { res, data } = await githubRequest(`${baseApi}/${filePath}`, token, {
             method: 'PUT',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ message: `Upload news media: ${uniqueName}`, content: base64Content, branch })
+            body: JSON.stringify({ message: `Upload news media: ${uniqueName} [skip ci]`, content: base64Content, branch })
           });
           if (!res.ok) throw new Error(data.message || `Failed to upload ${file.name} (HTTP ${res.status})`);
           if (file.type.startsWith('video/')) uploadedVideos.push(filePath);
@@ -1471,9 +1297,8 @@
         if (scheduledDateObj) {
           articleDate = scheduledDateObj.toISOString();
         } else if (isEditing) {
-          if (editingTarget.wasScheduled) {
-            articleDate = nowIso;
-          } else if (isRepublishTop) {
+          if (editingTarget.wasScheduled) articleDate = nowIso;
+          else if (isRepublishTop) {
             articleDate = nowIso;
             publishedAtField = { publishedAt: editingTarget.originalPublishedAt };
             updatedAtField = { updatedAt: nowIso };
@@ -1488,24 +1313,13 @@
 
         const isFutureSchedule = Date.parse(articleDate) > Date.now();
         const articlePayload = {
-          title,
-          slug,
-          summary,
-          fullText: body,
-          date: articleDate,
-          ...publishedAtField,
-          ...updatedAtField,
-          image: finalImages[0] || '',
-          images: finalImages,
-          videos: finalVideos,
-          pinned: pinInput.checked,
-          mostRead: mostReadInput.checked,
-          sourceLabel: 'Lankapress',
+          title, slug, summary, fullText: body, date: articleDate,
+          ...publishedAtField, ...updatedAtField,
+          image: finalImages[0] || '', images: finalImages, videos: finalVideos,
+          pinned: pinInput.checked, mostRead: mostReadInput.checked, sourceLabel: 'Lankapress',
           ...(isFutureSchedule ? { scheduled: true } : {}),
           ...(isEditing && editingTarget.wasWithdrawn ? {
-            withdrawn: true,
-            withdrawalNote: editingTarget.originalWithdrawalNote,
-            withdrawnAt: editingTarget.originalWithdrawnAt
+            withdrawn: true, withdrawalNote: editingTarget.originalWithdrawalNote, withdrawnAt: editingTarget.originalWithdrawnAt
           } : {}),
           ...(isEditing && editingTarget.originalViews !== undefined ? { views: editingTarget.originalViews } : {}),
           ...(seoTitle ? { seoTitle } : {}),
@@ -1527,10 +1341,7 @@
           updatedList = [articlePayload, ...existingList];
         }
 
-        const commitMsg = isFutureSchedule
-          ? `Schedule news: ${title.slice(0, 60)}`
-          : (isEditing ? `Update news: ${title.slice(0, 60)}` : `Publish news: ${title.slice(0, 60)}`);
-
+        const commitMsg = isFutureSchedule ? `Schedule news: ${title.slice(0, 60)}` : (isEditing ? `Update news: ${title.slice(0, 60)}` : `Publish news: ${title.slice(0, 60)}`);
         const jsonPayload = { message: commitMsg, content: utf8ToBase64(JSON.stringify(updatedList, null, 2)), branch };
         if (existingSha) jsonPayload.sha = existingSha;
 
@@ -1546,14 +1357,12 @@
         settingsPanel.classList.add('hidden');
 
         if (isFutureSchedule) {
-          const istText = new Date(articleDate).toLocaleString('en-US', {
-            month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo'
-          }) + ' IST';
+          const istText = new Date(articleDate).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit', timeZone: 'Asia/Colombo' }) + ' IST';
           showStatus('success', `Story scheduled for <strong>${escapeHtml(istText)}</strong>! It stays hidden until then.`);
         } else {
           showStatus(
             'success',
-            `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} Rebuilds in ~30–60s. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
+            `${isEditing ? 'Story updated on GitHub!' : 'Published to GitHub!'} Usually live in ~30–40s. <a href="./articles/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Open Article Page &rarr;</strong></a> &bull; <a href="./articles-si/${slug}.html" target="_blank" rel="noopener noreferrer"><strong>Sinhala Page &rarr;</strong></a> &bull; <a href="./index.html"><strong>Go to Lankapress &rarr;</strong></a>`
           );
         }
       } catch (err) {
