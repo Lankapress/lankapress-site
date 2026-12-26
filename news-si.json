@@ -1,72 +1,6 @@
 {
-  "updatedAt": "2026-12-26T17:57:00.355Z",
+  "updatedAt": "2026-12-26T18:36:18.075Z",
   "articles": [
-    {
-      "title": "සජීවී ක්‍රිකට් ලකුණු, කාලසටහන, මෑත කාලීන පුවත්, සංඛ්‍යාලේඛන සහ වීඩියෝ - Cricbuzz",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlpzbmI1Tk1HX1ZzcmhGNzE3QW9UcGFQOWEwaGpXdS1FbGRYVDFxQkFsYi1fZlQzNWFoN1dBa19sS3VHaWJ1cU15OTI1LW1ETHZpVDh6SzBHUUk3VXlnbDdpYUR4RWNwcXJTZmQyaEFFamxvREJjcm82cXd2ZVdJOWMzODhKUFVZR2Nn?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාව.",
-      "date": "Sat, 26 Dec 2026 17:35:50 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "2bcad6cf6d5461e7"
-    },
-    {
-      "title": "ශ්‍රී ලංකා විදේශ සේවා නියුක්ති කාර්යාංශය විසින් සේවකයන්ට මෙතෙක් ඉහළම වාර්ෂික බෝනස් මුදල ප්‍රදානය කෙරේ - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rUWdCbVJmak1rVUVZTTlaTHlocEtHOUhaaTF4b0tPN05uTDRtRjE3d0NvRko2MjNDYy1Qa1hWY0QyTy00enFB?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Fri, 25 Dec 2026 06:49:43 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "d7ea23511de28aea"
-    },
-    {
-      "title": "මුහුදේ ගිරෙමින් තිබූ අලියෙකු ශ්‍රී ලංකා නාවික හමුදාව විසින් බේරා ගනී - ගල්ෆ් ටුඩේ",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOTnVYb1B3Wi0zUHpCeEV6bkExNnhPYXdZSEpRNjNONFRlTHg3alQwWGlhSHlEVzVEVUtWRGR4NHQ1VHRjMlZYT3VIVE0walh1c29tSnlaaU1SR1ZENHB3YU9SRGNObDcyMFlsUlRMRFlGY0lVS3ZMNExsWWdXM0N4bGJqU3R3SVdzenBNTS1UaU5sLVFXdGc?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 26 Dec 2026 17:02:40 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "19131c70f8e79c87"
-    },
-    {
-      "title": "ඉන්දියාව සහ ශ්‍රී ලංකාව අතර තෙවැනි විස්සයි20 තරගය සඳහා අනාවැකි, ඉඟි සහ ඔට්ටු තේරීම් - news.bet365.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQTE9Pbm5XQ2x2bV9HUGV4WFdGcUNJNklST2RGNWR0MUk0VEwwekUteFF0Z0R3WnJTRS1xVUVwb2JqZUpoWFM1ZURKNVU0WU4wR0N6eU0zeFp3bUNsQ0ZhN3pjWk1zN2Jvd0N4MWtXeE9XR2lEVEM2WHRBWEdWNWtQVGt2amlLRmtlWENZZHRUZGhtaGN0aEJxSjBEOWthaWZ2T0JLSVBFQ2FuWHZCdmJsUDV3?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Sat, 26 Dec 2026 16:45:59 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "fe17daa8ad5a50f7"
-    },
-    {
-      "title": "මැලේසියාවේ පැවති ලෝක යෞවන නායකත්ව සමුළුවකදී ශ්‍රී ලංකාවේ රයිකා සහ නිකොලා දස්කම් දක්වති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXBZMTNzMVh5a01DanJwbE84bnY0QmJYR1RRWWxNNVFockwzN3ZSUkRwTlV2VEFvVlR3RlpDV3hiSUMtdmEzZFllbC1qY3Rqc0c2a00ycVNfb1lUTWNuVnk1UG15ZDQ5Ymw2SjRvSk5FcEtnRktmZGx1eUQ1NzVWN1BHdnRFcGFCdWk0MEVlbGFnRlRaVGVyd3Y2NWh4UHhRczVyS1dwSUx0bE02VmhpbklNeFFJck9qa1FTQ2tzQWh5UnRkZUN5U0xxNmtMUQ?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 26 Dec 2026 16:11:35 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "4ff5e104ad758a8f"
-    },
-    {
-      "title": "ආයෝජනයේ සිට ආරක්‍ෂාව දක්වා, ඉන්දීය වාර්තාව ලංකාව සමඟ සබඳතාවල ගුණාත්මක වෙනසක් සටහන් කරයි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Sat, 26 Dec 2026 16:10:47 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "b3ef90c55a9cb552"
-    },
     {
       "title": "කලුබෝවිලදී මත්පෙති 500ක් සමඟ පුද්ගලයෙක් විශේෂ කාර්ය බලකාය අත්අඩංගුවට ගනියි",
       "link": "https://www.newswire.lk/2026/12/26/stf-arrests-man-with-500-narcotic-pills-in-kalubowila/",
@@ -156,28 +90,6 @@
       "_hash": "a6fc7dddf69006fa"
     },
     {
-      "title": "අධිකරණ නියෝගයක් මත අරිසිමලේ හි මතභේදයට ලක් වූ කටුකම්බි වැට පොලිසිය විසින් ඉවත් කරයි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5qRG5qSXJtVjVmdzRnMEc0UjZNV0RDeVBibzVocWRUX0hWaFRfVzBtTjdjaEFKdWpkOE9xcERPS3BCaWU0ODBN?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවයි.",
-      "date": "Sat, 26 Dec 2026 11:43:18 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "690da47e296e7a85"
-    },
-    {
-      "title": "බෙත්ලෙහෙම නත්තල සමරද්දී ගෝලීය සාමය වෙනුවෙන් ලියෝ පාප්තුමාගෙන් ඇරයුමක් - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBUaUl5RHhXUUtiaGpXU3B3ZldVeHA5LXp0SUUyd0s0VmIzd0RVS1o5U3ZCMy1TdU5xN3RBQXRrSnFZQXlDRFBN?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 26 Dec 2026 11:42:28 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "288c0960bf5bc448"
-    },
-    {
       "title": "මහින්ද රාජපක්ෂ මහතා කොළඹදී සුනාමි අস্মරණ සැමරුම් උත්සවයක් පවත්වයි",
       "link": "https://www.newswire.lk/2026/12/26/mahinda-rajapaksa-holds-tsunami-remembrance-ceremony-in-colombo/",
       "summary": "හිටපු ජනාධිපති මහින්ද රාජපක්ෂ මහතාගේ කොළඹ නිල නිවසේදී දෙසැම්බර් 26 වන සිකුරාදා සුනාමියෙන් මියගිය අය සිስታ කිරීමේ අস্মරණ සැමරුම් උත්සවයක් පවත්වන ලදී Continue Reading The post මහින්ද රාජපක්ෂ මහතා කොළඹදී සුනාමි අস্মරණ සැමරුම් උත්සවයක් පවත්වයි...}",
@@ -187,28 +99,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "15908479558f7f38"
-    },
-    {
-      "title": "ප්‍රදේශ කිහිපයක් සඳහා ජාතික ගොඩනැගිලි පර්යේෂණ සංවිධානයෙන් නායයෑම් පූර්ව අනතුරු ඇඟවීමක් - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9wUmxsTUM5bkVjMHpQeVFURXk1R2NBSUVZNDdQdnZ4UzZ2RENqdTNtaUZlYWJraUZyTzNpdVVDSDlURkw5LVhN?oc=5",
-      "summary": "අද දෙරණ වෙත ලැබුණු නවතම වාර්තාවක්.",
-      "date": "Sat, 26 Dec 2026 08:47:39 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "1a24546c916a5e06"
-    },
-    {
-      "title": "නව හැරී පොටර් ටෙලිමාලා මාලාව සහ එහි නළුවන් ජේ.කේ. රෝලිංගේ පැසසුමට - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ZQlpaSE13aVZNbFFncFNrSmhuNnlpZWpLdmYzVjAwWjVWNjgtSTVqR3pzZk02RGNPdXVFQmYwX3YtcGJzYld3?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 26 Dec 2026 05:11:51 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "d0b88c62ccfb4aaa"
     },
     {
       "title": "උතුරු, උතුරු-මැද, නැගෙනහිර, ඌව සහ මධ්‍යම පළාත්වලත් හම්බන්තොට දිස්ත්‍රික්කයේත් විටින් විට වැසි",
@@ -222,169 +112,37 @@
       "_hash": "59b0b53953868fa2"
     },
     {
-      "title": "Vietjet සති දෙකකින් ගුවන් යානා 14ක් එකතු කරයි, ආසියානු මාර්ග පුළුල් කරයි",
-      "link": "https://economynext.com/vietjet-to-add-14-aircraft-in-two-weeks-expand-asian-routes-293683/",
-      "summary": "ශ්‍රී ලංකාව වියට්නාමය හා සම්බන්ධ කරන සේවාවන් ද ඇතුළත් බව ගුවන් සමාගම පවසයි.",
-      "date": "Fri, 25 Dec 2026 08:30:23 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "ceb7e6497d4b001d"
+      "title": "බේරූට්හි නත්තල් විරාමයෙන් පසු හිස්බුල්ලා විරෝධතා යළිත් ගුවන්තොටුපළ වෙත",
+      "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+      "summary": "හිස්බුල්ලා සංවිධානය සහ රජය අතර මෑත වසරවල ඇති වූ බරපතළම ගැටුම හේතුවෙන් මාර්ග අවහිර වීම නිසා මගීන්ට යළිත් වතාවක් සිය බෑග බර අදිමින් ගමන් කිරීමට සිදුව තිබේ.",
+      "date": "Sat, 26 Dec 2026 18:27:47 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6073/live/48b2de40-0150-11f2-857b-116d6e26972c.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "eb0b81732a50e96a"
     },
     {
-      "title": "නව යුරෝපා සංගම් ඇසුරුම් නීතිවලට අනුකූල වීම සඳහා ශ්‍රී ලංකීය අපනයනකරුවන් පුහුණු කරයි",
-      "link": "https://economynext.com/sri-lanka-trains-exporters-to-comply-with-new-eu-packaging-rules-293728/",
-      "summary": "නිල වශයෙන් (EU) 2025/40 නියාමනය ලෙස හැඳින්වෙන යුරෝපා සංගමයේ ඇසුරුම් සහ ඇසුරුම් අපද්‍රව්‍ය නියාමනය (PPWR) අගෝස්තු මාසයේ සිට ක්‍රියාත්මක වේ",
-      "date": "Fri, 25 Dec 2026 02:30:49 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "885d8f9033690458"
+      "title": "නයිජීරියාවේ ආහාර සහ නත්තල් තෑගි ලබා ගැනීමට රැස්ව සිටි පිරිසක් තෙරපී මියයෑමෙන් 21 දෙනෙක් ජීවිතක්ෂයට",
+      "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+      "summary": "දකුණු නයිජීරියාවේ සිදු වූ මෙවැනිම තෙරපීමකින් අවම වශයෙන් පුද්ගලයින් 19 දෙනෙකු මිය ගොස් දිනකට පසු මෙම අනතුර සිදුව තිබේ.",
+      "date": "Sat, 26 Dec 2026 18:18:43 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a752/live/b306f180-0143-11f2-a84a-8b8cbb0ee789.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "b8d10f18da48b8f6"
     },
     {
-      "title": "ශ්‍රී ලංකා ජනාධිපති නත්තලේදී යහපත් සිතින් සහ සාමයෙන් ලෝකයට ආරාධනා කරයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWFseTI4YWtGbTlBWTBhUlJDaGd4MWtGRExwN3Q4SDQybGFyLUJKak54YWcycGduZHpXWkw5X2JkLXBjT0RkUTVobTlrV01QNUdBSXAzMUVJQzRmcDFOZWkzMm0tM0hGZGNwR3ZjY3BzV0h3NVF5YmZNa2dHbUR0ZXVUb3ZMZjZreWc1QnVlQ2ZwT0JkdEg4dWxtN2Y5UWJPZzRRSm44U1lCUQ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Fri, 25 Dec 2026 02:14:18 GMT",
+      "title": "යේමනයේ ගැටුම් උග්‍රවීමත් සමඟ රියාද් නගරයට පතිත වූ මිසයිල සුන්බුන් කාන්තාවන් දෙදෙනෙකුගේ ජීවිත බිලිගනියි",
+      "link": "https://www.aljazeera.com/news/2026/12/26/missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-intensifies?traffic_source=rss",
+      "summary": "යේමනයේ අලුත් වූ සටන්කාමී ගැටුම් හේතුවෙන් එරට මානුෂීය අර්බුදය තවත් ගැඹුරු වී ඇති පසුබිමක් තුළ, ඔක්තෝබර් මාසයෙන් පසු රියාද් නගරයෙන් වාර්තා වූ පළමු යුධ-සම්බන්ධිත මරණ මෙය වේ.",
+      "date": "Sat, 26 Dec 2026 17:54:47 +0000",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "cc6d47b44ab1e3b8"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ බැංකුවලට උද්ධමන අවදානම් පිළිබඳව මහ බැංකුව අනතුරු අඟවයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWW11SmJuWGFUYWtGUXJZeFF5Sm9ReTlrVS1GWVpRVmpiLVZvMTRwOGducG5pQTJGclVlVjd3cnFoWVJ5ODdnOWduNERaYmtRak9sdUVSNTZ2NHI2blM5NGRhRTF0WlRlcWxnb3VaTGgySlE3X2stb08wZEpXUVJLY1ZIWTFIOFk4MkJJTmpFdm5BMURwMENZdg?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 24 Dec 2026 14:14:36 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "f3a7bc346a53dcd5"
-    },
-    {
-      "title": "ශ්‍රී ලංකා බැංකුවේ ROE 3Q හි පහත වැටේ, ණය වර්ධනය මධ්‍යයේ ද්‍රවශීලතාවය, ප්‍රාග්ධන වැටීම - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWFYyZUg2bHZKUTdJb2xmc3VlS09maUZ0VFlMeENlYWxyWjBNWEJTZ3JFSnFqYWlJQ3pDLUdqZjJZOE1NeU84X2VfXzcwX1FaSG5GWVN4WFp4WWQ4UFVDR09nOUk2djN1VzJqZHk5VnR5TFdQM29hMXRKcUJ6cGdxZEJ5VXRwUTNjeElLS184WEpzanBhZ0JsMWJTTktkeHNiVTFzQkxGbmk?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 24 Dec 2026 13:24:31 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "67bc225e8afb59ed"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව සහ ඉන්දියාව 'අඳුරු නාවික ගමනාගමනය' (Dark Shipping) පිළිබඳ තොරතුරු හුවමාරු කර ගැනීමට සූදානම් - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWGN0UEwycW1rM0ljTlIxUFE2UGFVeTN4OUNkVlNkZmdHdWxGWTRLYlA1M1p4WE5VcFBBNkF0Snk2YVdod2gzR3VCTnZpcTVlT3JxQnRKQUhLOUtLOEhvekV0cUJrWW8xbzdJRE9OOWZBdkVFbXRHWUhaXzRoeHhReDdkUEJKR2h2aFZoU1J0dGd6QQ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාවක්.",
-      "date": "Thu, 24 Dec 2026 12:34:37 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "edd38757ca2bba53"
-    },
-    {
-      "title": "ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට එරෙහිව 335.60/90 දක්වා පහළට; බැඳුම්කර ප්‍රතිශත ස්ථාවරව",
-      "link": "https://economynext.com/sri-lanka-rupee-weaker-at-335-60-90-to-us-dollar-spot-bond-yields-steady-293791/",
-      "summary": "බැඳුම්කර ප්‍රතිශත ස්ථාවර මට්ටමක හෝ සුළු ඉහළ යාමක් පෙන්නුම් කළ බව වෙළඳපල නියෝජිතයෝ පවසති.",
-      "date": "Thu, 24 Dec 2026 11:53:48 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "7e9598c3b25d6225"
-    },
-    {
-      "title": "වාණිජ මට්ටමින් තණකොළ වගා කිරීමට එරෙහිව දේශීය විරෝධතා මතු වන බව ශ්‍රී ලංකා අමාත්‍යවරයෙක් පවසයි",
-      "link": "https://economynext.com/sri-lanka-minister-flags-local-resistance-to-commercial-grass-cultivation-293497/",
-      "summary": "අස්වැන්න අඩු කුඹුරු බිම්වල වාණිජ මට්ටමින් තණකොළ සහ ඉරිඟු වගා කිරීමට දැරෙන උත්සාහය",
-      "date": "Thu, 24 Dec 2026 11:36:40 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "b83817d07a9c0e5a"
-    },
-    {
-      "title": "2027-2030 ඩිජිටල් මූල්‍ය ප්‍රවර්ධනය සඳහා මහ බැංකු මූලිකත්වයෙන් යුතු කමිටුවකට ශ්‍රී ලංකාවේ අනුමැතිය",
-      "link": "https://economynext.com/sri-lanka-approves-central-bank-led-panel-for-2027-2030-digital-finance-push-293561/",
-      "summary": "ශ්‍රී ලංකා මහ බැංකු අධිපතිවරයා මෙම කමිටුවේ සභාපතිත්වය දරනු ඇත.",
-      "date": "Thu, 24 Dec 2026 10:32:07 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "1609e6854b0b142c"
-    },
-    {
-      "title": "'අඳුරු නැව්' තොරතුරු හුවමාරු කර ගැනීමට ශ්‍රී ලංකාව සහ ඉන්දියාව අවධානයෙන් - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOW5CVEd2ZUNZbkhRZ3hwS2dQTGRNMXA4WTlKdzVleHBlTEFwS0JEUl9wTlBoMGJGTUFOUGhNdllwYldmRjBTNG82UGlGZ3REZHFVR1d1QVhXdE5VM05UeXJNRWVXdUhpZ0RZTmgxT29xX203NTF5bm5RUXdXT3d6blNLOWlNYThEWW5TVzdPbVBLejI1QlE?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 24 Dec 2026 07:12:15 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "6d35a06aab5fe257"
-    },
-    {
-      "title": "වැලිගම මුහුද පසුබැසීම: 2004 සුනාමි බිය ඇතිවීමට හේතු වූ දේ විශේෂඥයෝ පැහැදිලි කරති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOdllEemVuTl85a203WGpmZkhMSGh0cTFlNm5PcHlUY2Q0Nk1LLVpTeEh5bHFtWDFXaEIxQlYxd1JhR3Q0YWJTZ2VYRVB6ZU9tZk1WblJremZuWkFqUDIxZWh6X0JTNC1lQ25CUWtQQ0dZVmJkVTlFSUgyck53cTVkczVQdDFZOFQzWTgxZXRROWppYUp5X3VlQ2VNLWp4MVF0Y1BsVE1lZXdGMHFYaFhZZjRQYjZHS0QtM2NuWnp3?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාවක්.",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "c2bce500d515301e"
-    },
-    {
-      "title": "සුන්දර අවිනිශ්චිතතා - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEZlekdJZ3FrcWpmVWxiS2hpdmRxT3QzN1dwN1lVeGVwcmVySFRKYXhHOXdIMzByMjJzblVZQ0lrbV85M1hhZTU0VWpUZnVwRU9JWGtUVXd2VVJfLWpoS0tNczY1WG83YVFEMlZmQ1AzU0RXMmVMdE9Lejlfa01YLUZn?oc=5",
-      "summary": "සුන්දර අවිනිශ්චිතතා සහ ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "a59abafd2512b123"
-    },
-    {
-      "title": "කොහ්ලී සහ ගිල් තරගය ජය ගනිති - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQbl82NXdOZUhxcDZKSjBqTnpXZ0dHYVEtMWNhOE1TMDNlWlZvLTdGTFRXTzRldW0yWXVQTGMzdEFuWlJrV0tCaXd4U25aeS1XQTk5Vy1leWhhQ3JuWVJVeHZhV04wRmJha0hUb3A1N2t2Ykx3ajFxeGUzSm0tTWlvWWd1eUw0Umpt?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
-      "date": "Sun, 20 Dec 2026 02:25:48 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "d49734bccc01e158"
-    },
-    {
-      "title": "2027 අයවැය විශේෂාංග එක බැල්මකට - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
-      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "2ac78c17ae415a28"
-    },
-    {
-      "title": "රාජ්‍ය ව්‍යුහයන්හි ණය සහ නාස්තිය මැඩලීම සඳහා නව ප්‍රතිසංස්කරණ - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemxOTmZ2ZmNwS3ZCV2JqZ1JxRFFHT21kMFVqTXFuejlkazA0UER0Sy1LTnpvYVQyemNHRkFiMTc1d2JYLUY3WXUxSU9BRjctT2loOS03QzFNb2pjd3VKUDhHLUpFZTNnbl85MTdxVnBFbnE4R0RGcUFTekozUzRRVWJkNHJmWjJlMkJQZy1Gc2FETnhLN084?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් පුවත්පතේ නවතම වාර්තාවක්.",
-      "date": "Sun, 01 Nov 2026 07:00:00 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "1ea211b5fe72847c"
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "8cef0a3ef41818c5"
     },
     {
       "title": "වැඩිදුර එප්ස්ටීන් ලේඛන මුදාහරින ලෙස ඩිමොක්‍රටික් පාක්ෂිකයන්ගෙන් යුක්ති අමාත්‍යාංශයට දැඩි පීඩනයක්",
@@ -484,39 +242,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "d642e4a18c7a4f67"
-    },
-    {
-      "title": "යේමනයේ තායිස් නගරයේ පාසලකට හූති ඩ්‍රෝන ප්‍රහාරයක්: 7ක් මියගොස් ඇතැයි වාර්තා වේ",
-      "link": "https://www.theguardian.com/world/2026/dec/26/houthi-drone-strike-reportedly-kills-seven-at-school-in-yemeni-city-of-taiz",
-      "summary": "වටලනු ලැබූ නගරය දෙසට දිස්ස්ක්ක වන උපායමාර්ගික අල්-අරූස් කන්දේ පාලනය ඉරාන ගැති කණ්ඩායම විසින් අල්ලා ගැනීමත් සමඟ ජනතාව රාත්‍රියේදී පලා යති. අවතැන් වූවන් රඳවා සිටි පාසලකට එල්ල වූ හූති ඩ්‍රෝන ප්‍රහාරයකින් සිවිල් වැසියන් හත් දෙනෙකු මියගොස් තවත් 60 දෙනෙකු තුවාල ලබා ඇත...",
-      "date": "Sat, 26 Dec 2026 16:23:08 GMT",
-      "image": "https://i.guim.co.uk/img/media/9891ce70e9f80f65074ded66062c735a7f2fd3b8/331_0_3308_2647/master/3308.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=ee249fcca8a24de6e2ceade0bf910137",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "c4c8582b3e3a92ec"
-    },
-    {
-      "title": "ෂේක් හසීනාගේ අපේක්ෂිත ආපසු පැමිණීම හමුවේ බංග්ලාදේශ දේශසීමා නගරයේ නොසන්සුන්තාව වැඩි වෙයි",
-      "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-      "summary": "හිටපු අග්‍රාමාත්‍යවරියගේ අපේක්ෂිත පැමිණීම හේතුවෙන් පොලිස් ආරක්ෂාව තර කර ඇති අතර, ආවාමි ලීග ක්‍රියාකාරීහු මාර්ග අවහිර කරති.",
-      "date": "Sat, 26 Dec 2026 16:14:23 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7863/live/ff0de870-0136-11f2-a84a-8b8cbb0ee789.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "ed9477b9b941950e"
-    },
-    {
-      "title": "පාකිස්තානය සිය ඉස්ලාමාබාද් කාර්යාංශය වසා දැමීමට අල් ජසීරා ප්‍රතිචාර දක්වයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/al-jazeera-responds-to-pakistans-closure-of-its-islamabad-bureau?traffic_source=rss",
-      "summary": "පාකිස්තානය සිය ඉස්ලාමාබාද් කාර්යාංශය වසා දැමීමට අල් ජසීරා ප්‍රතිචාර දක්වයි",
-      "date": "Sat, 26 Dec 2026 15:46:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "3c035d9c66025249"
     }
   ]
 }
