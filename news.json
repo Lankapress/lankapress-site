@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-26T17:25:28.101Z",
+  "updatedAt": "2026-12-26T17:57:00.355Z",
   "articles": [
+    {
+      "title": "Live Cricket Score, Schedule, Latest News, Stats & Videos - Cricbuzz",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPVlpzbmI1Tk1HX1ZzcmhGNzE3QW9UcGFQOWEwaGpXdS1FbGRYVDFxQkFsYi1fZlQzNWFoN1dBa19sS3VHaWJ1cU15OTI1LW1ETHZpVDh6SzBHUUk3VXlnbDdpYUR4RWNwcXJTZmQyaEFFamxvREJjcm82cXd2ZVdJOWMzODhKUFVZR2Nn?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Sat, 26 Dec 2026 17:35:50 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "SLBFE awards highest-ever annual bonus to employees - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5rUWdCbVJmak1rVUVZTTlaTHlocEtHOUhaaTF4b0tPN05uTDRtRjE3d0NvRko2MjNDYy1Qa1hWY0QyTy00enFB?oc=5",
@@ -46,16 +56,6 @@
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPd2ZKaG10V0J5bFdKSWxwVzlHQ2t5M3VKVHRZc05KWGRFRTl4THgxYjFWSXVadlF3NkpmSnRUQXprSUFkVWEwZXI4cDd1TmdaV1NJN0Z2RmxTM05GWk1mSnNEV3BncU1fOFJPbFhsV2hzRUxkM3JqcHZYTy1NQk5wN0c0amNjRkl5OS1BcEtWRVNLbFdQNVJseFM1VkZ0Uk9NVzhJX1BNU2RQTVRzb0ZfdENLZlJTNlJYMHd0VTBDQ0huUlhEQ1M1SkxabWpnUHFm?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Sat, 26 Dec 2026 16:10:47 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "India vs. Sri Lanka third T20I: Men in Blue look to end the year in style - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbTV2ZXdobDRiVXZwWUpJdThxUFRfbG8zT3dvcU1Gd01RQVVkemlWcGVnM3drbVBuVVlOZlNQM01TX01iX3BzMWRENmpUTlhTdk56NVJkZUl1QlFOQ3djTHJJN1pmWlRPMjRwTzdyaVR1bHA3MVZoYUljRExCa2h1bEVyOVRwcWJlN1pxS2M1SDVQRklxazJsWFJvdVhnVk5qd3otT0RlSUJGSGl3MFNuN1JHb1F4YjVpTUh2U0Nlak5SOVgzS1BaNnln0gHQAUFVX3lxTE5SSi1XTFZfUzFuaEhGN1I3UnJRWndtcERMRm5yR0s4cmpGeFJqNkhuRjZ5aWx2Tk5FRHdITFhaZlpCR2M0NjQzT1daMlhDZUNQX1FNZ1FCT19tekJwaFBIZFU2WUtnSzdYNnVKLV9QcHRmeXM4aWU4RnJUc0lkSU9mWEJOaW42el9ZZHRmbVdHSUwxUjA2NEhndWVuUTk1YnYwZklZdXVyUnNqWHA0N19zbERUNjI2QWRWT3B2MGNVRHE1OWNLbUk0WnkwQnVIV0c?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Sat, 26 Dec 2026 15:57:57 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -352,6 +352,26 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
+      "link": "https://www.theguardian.com/us-news/2026/dec/26/democrats-doj-epstein-documents",
+      "summary": "Robert Garcia accuses Trump administration of ‘clear intent to double down on its illegal White House cover-up’ Prominent Democratic lawmakers are ramping up pressure on the justice department to release add...",
+      "date": "Sat, 26 Dec 2026 17:24:42 GMT",
+      "image": "https://i.guim.co.uk/img/media/3443ceb43a905725bdcb505c9896b8253144582c/295_0_6459_5170/master/6459.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=590f1025e2d4bef4640bd8f6ac7f79ce",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Peruvians fight on Christmas Day to settle disputes",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/26/aje-onl-nf_peruvians-fight-on-christmas-day-to-settle-disputes-261226?traffic_source=rss",
+      "summary": "Members of Peru’s Chumbivilcas community celebrated Takanakuy on Christmas Day with voluntary fights to settle disputes.",
+      "date": "Sat, 26 Dec 2026 17:24:30 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Why are tensions high between the US and Cuba right now?",
       "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
       "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
@@ -449,26 +469,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "At least 20 dead as Nigeria suffers second Christmas crush in two days",
-      "link": "https://www.aljazeera.com/news/2026/12/26/at-least-20-dead-as-nigeria-suffers-second-christmas-crush-in-two-days?traffic_source=rss",
-      "summary": "A crowd surged through a gate at an event in Bauchi state, a day after 19 people are killed in a crush in Calabar.",
-      "date": "Sat, 26 Dec 2026 15:43:43 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "King Charles wins Christmas Day TV ratings battle",
-      "link": "https://www.theguardian.com/media/2026/dec/26/king-charles-wins-christmas-day-tv-ratings-battle",
-      "summary": "Address to the nation was most watched programme, beating Michael McIntyre and Emma Willis to top spot King Charles has narrowly won the Christmas Day TV ratings battle, though Michael McIntyre and Emma Will...",
-      "date": "Sat, 26 Dec 2026 15:41:59 GMT",
-      "image": "https://i.guim.co.uk/img/media/41c7e9cf34ca898a850c0807824a29e2d17278ec/677_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d82b05f8442d013d148b1cf2cb4a0919",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
       "category": "international"
     }
   ]
