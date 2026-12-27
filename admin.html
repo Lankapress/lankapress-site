@@ -51,6 +51,13 @@
     .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
     .remember-row { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--text-muted); margin-top: 2px; }
     .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
+    .login-action-group { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .login-inline-msg { font-size: 12.5px; font-weight: 600; color: var(--brand-dark); }
+
+    .status-msg { padding: 11px 20px; font-size: 13.5px; display: none; border-bottom: 1px solid var(--border-color); }
+    .status-msg.info { display: block; background: #eef3fb; color: var(--brand-dark); }
+    .status-msg.success { display: block; background: #ecfdf5; color: #065f46; border-bottom-color: #a7f3d0; }
+    .status-msg.error { display: block; background: #fef2f2; color: #991b1b; border-bottom-color: #fecaca; }
 
     .tab-bar { display: flex; background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 0 16px; gap: 4px; flex-wrap: wrap; }
     .tab-btn { background: none; border: none; border-bottom: 3px solid transparent; padding: 11px 16px; font-size: 13.5px; font-weight: 700; color: var(--text-muted); cursor: pointer; font-family: inherit; }
@@ -106,11 +113,6 @@
     .banner-preview.show { display: block; }
     .hint { font-size: 12px; color: var(--text-muted); }
 
-    .status-msg { margin-top: 16px; padding: 12px 16px; border-radius: 6px; font-size: 14px; display: none; }
-    .status-msg.info { display: block; background: #eef3fb; border: 1px solid var(--border-color); color: var(--brand-dark); }
-    .status-msg.success { display: block; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
-    .status-msg.error { display: block; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
-
     @media (max-width: 700px) {
       .github-settings, .config-grid { grid-template-columns: 1fr; }
     }
@@ -147,9 +149,14 @@
         <div class="gh-field full"><label for="gh-token">GitHub Personal Access Token (starts with github_pat_... or ghp_...)</label><input type="password" id="gh-token" placeholder="github_pat_..." /></div>
         <div class="remember-row">
           <label><input type="checkbox" id="remember-gh" checked /> Remember on this device (shared with News Desk)</label>
-          <button type="button" class="btn btn-primary" id="login-connect-btn">Verify &amp; Login</button>
+          <div class="login-action-group">
+            <span class="login-inline-msg" id="login-inline-msg"></span>
+            <button type="button" class="btn btn-primary" id="login-connect-btn">Verify &amp; Login</button>
+          </div>
         </div>
       </div>
+
+      <div class="status-msg" id="status-msg"></div>
 
       <div class="tab-bar" role="tablist">
         <button type="button" class="tab-btn active" data-tab="code-tab">Edit Site Pages (index.html / si.html)</button>
@@ -235,8 +242,6 @@
         </div>
       </section>
     </div>
-
-    <div class="status-msg" id="status-msg"></div>
   </div>
 
   <script>
@@ -246,6 +251,7 @@
     const settingsToggle = document.getElementById('settings-toggle');
     const connBadge = document.getElementById('conn-badge');
     const loginConnectBtn = document.getElementById('login-connect-btn');
+    const loginInlineMsg = document.getElementById('login-inline-msg');
     const ownerInput = document.getElementById('gh-owner');
     const repoInput = document.getElementById('gh-repo');
     const branchInput = document.getElementById('gh-branch');
@@ -349,6 +355,7 @@
       if (!owner || !repo || !token) {
         settingsPanel.classList.remove('hidden');
         setConnectedState(false, 'Not connected');
+        loginInlineMsg.textContent = 'Missing username, repo, or token';
         showStatus('error', 'Please enter your GitHub Username, Repository Name, and GitHub Personal Access Token.');
         return null;
       }
@@ -371,6 +378,7 @@
       if (!cfg) return;
       loginConnectBtn.disabled = true;
       loginConnectBtn.textContent = 'Checking...';
+      loginInlineMsg.textContent = 'Verifying with GitHub...';
 
       try {
         const { res, data } = await githubRequest(
@@ -384,10 +392,12 @@
           throw new Error('Token only has Read access—enable Contents: Read & Write on this token.');
         }
         settingsPanel.classList.add('hidden');
+        loginInlineMsg.textContent = '';
         setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
         showStatus('success', `Logged in and connected to <strong>${escapeHtml(cfg.owner)}/${escapeHtml(cfg.repo)}</strong>! Click <strong>Load File</strong> to edit.`);
       } catch (err) {
         setConnectedState(false, 'Login failed');
+        loginInlineMsg.textContent = err.message;
         showStatus('error', 'GitHub login error: ' + escapeHtml(err.message) + ' (Make sure you are using a GitHub Personal Access Token, not a Cloudflare token.)');
       } finally {
         loginConnectBtn.disabled = false;
