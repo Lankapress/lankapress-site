@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-27T21:02:40.464Z</lastmod>
+    <lastmod>2026-12-27T21:30:35.841Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/india-thrash-sri-lanka-in-pune-winning-by-17-runs-to-sweep-t20i-series-3-0.html</loc>
+    <lastmod>2026-12-27T21:30:20.868Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/central-bank-of-sri-lanka-bans-fees-on-12-core-banking-services-from-june-2027.html</loc>
