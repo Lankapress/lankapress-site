@@ -37,6 +37,9 @@
 
     .admin-header { background: var(--brand-dark); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     .admin-header h1 { font-size: 17px; font-weight: 700; }
+    .header-right { display: flex; align-items: center; gap: 10px; }
+    .conn-badge { font-size: 12px; font-weight: 700; padding: 4px 10px; border-radius: 999px; background: rgba(255, 255, 255, 0.16); color: #dbeafe; }
+    .conn-badge.connected { background: #10b981; color: #ffffff; }
     .settings-toggle { background: rgba(255, 255, 255, 0.18); color: #ffffff; border: none; padding: 6px 12px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
     .settings-toggle:hover { background: rgba(255, 255, 255, 0.3); }
 
@@ -46,10 +49,9 @@
     .gh-field.full { grid-column: 1 / -1; }
     .gh-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
     .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
-    .remember-row { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--text-muted); }
+    .remember-row { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; font-size: 12px; color: var(--text-muted); margin-top: 2px; }
     .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
 
-    /* Tabs */
     .tab-bar { display: flex; background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 0 16px; gap: 4px; flex-wrap: wrap; }
     .tab-btn { background: none; border: none; border-bottom: 3px solid transparent; padding: 11px 16px; font-size: 13.5px; font-weight: 700; color: var(--text-muted); cursor: pointer; font-family: inherit; }
     .tab-btn:hover { color: var(--brand-dark); }
@@ -92,7 +94,6 @@
     .preview-bar { background: #eef3fb; padding: 8px 12px; font-size: 12.5px; font-weight: 700; color: var(--brand-dark); display: flex; justify-content: space-between; align-items: center; }
     .preview-frame { width: 100%; height: 480px; border: none; background: #ffffff; }
 
-    /* Visual Settings Grid */
     .config-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
     .config-box { background: #f8fafd; border: 1px solid var(--border-color); border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
     .config-box.full { grid-column: 1 / -1; }
@@ -133,17 +134,20 @@
     <div class="admin-card">
       <div class="admin-header">
         <h1>Lankapress Admin Console</h1>
-        <button type="button" class="settings-toggle" id="settings-toggle">GitHub Setup</button>
+        <div class="header-right">
+          <span class="conn-badge" id="conn-badge">Not connected</span>
+          <button type="button" class="settings-toggle" id="settings-toggle">GitHub Setup</button>
+        </div>
       </div>
 
       <div class="github-settings" id="github-settings">
         <div class="gh-field"><label for="gh-owner">GitHub Username</label><input type="text" id="gh-owner" placeholder="Lankapress" /></div>
         <div class="gh-field"><label for="gh-repo">Repository Name</label><input type="text" id="gh-repo" placeholder="lankapress-site" /></div>
         <div class="gh-field"><label for="gh-branch">Branch</label><input type="text" id="gh-branch" value="main" placeholder="main" /></div>
-        <div class="gh-field full"><label for="gh-token">GitHub Personal Access Token (Contents: Read &amp; Write)</label><input type="password" id="gh-token" placeholder="github_pat_..." /></div>
+        <div class="gh-field full"><label for="gh-token">GitHub Personal Access Token (starts with github_pat_... or ghp_...)</label><input type="password" id="gh-token" placeholder="github_pat_..." /></div>
         <div class="remember-row">
           <label><input type="checkbox" id="remember-gh" checked /> Remember on this device (shared with News Desk)</label>
-          <span>Settings collapse automatically once saved</span>
+          <button type="button" class="btn btn-primary" id="login-connect-btn">Verify &amp; Login</button>
         </div>
       </div>
 
@@ -152,7 +156,6 @@
         <button type="button" class="tab-btn" data-tab="config-tab">Homepage &amp; Sponsor Settings</button>
       </div>
 
-      <!-- TAB 1: Direct Page Code Editor -->
       <section class="tab-panel active" id="code-tab">
         <div class="toolbar-row">
           <select id="file-select" aria-label="Select file to edit">
@@ -188,7 +191,6 @@
         </div>
       </section>
 
-      <!-- TAB 2: Visual Sponsor & Homepage Config (site-config.json) -->
       <section class="tab-panel" id="config-tab">
         <div class="toolbar-row" style="justify-content:space-between;">
           <span class="hint">Manage sponsor banners and homepage settings via <code>site-config.json</code>.</span>
@@ -242,6 +244,8 @@
 
     const settingsPanel = document.getElementById('github-settings');
     const settingsToggle = document.getElementById('settings-toggle');
+    const connBadge = document.getElementById('conn-badge');
+    const loginConnectBtn = document.getElementById('login-connect-btn');
     const ownerInput = document.getElementById('gh-owner');
     const repoInput = document.getElementById('gh-repo');
     const branchInput = document.getElementById('gh-branch');
@@ -252,7 +256,6 @@
     const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
     const statusMsg = document.getElementById('status-msg');
 
-    // Tab 1 Elements
     const fileSelect = document.getElementById('file-select');
     const loadFileBtn = document.getElementById('load-file-btn');
     const findInput = document.getElementById('find-in-file');
@@ -265,7 +268,6 @@
     const previewFrame = document.getElementById('preview-frame');
     const closePreviewBtn = document.getElementById('close-preview-btn');
 
-    // Tab 2 Elements
     const loadConfigBtn = document.getElementById('load-config-btn');
     const saveConfigBtn = document.getElementById('save-config-btn');
     const cfgFxEnabled = document.getElementById('cfg-fx-enabled');
@@ -287,7 +289,11 @@
     let lastFindIndex = 0;
     let pendingBannerFile = null;
 
-    // Load saved GitHub credentials shared with post-news.html
+    function setConnectedState(isConnected, labelText) {
+      connBadge.classList.toggle('connected', isConnected);
+      connBadge.textContent = labelText || (isConnected ? 'Connected' : 'Not connected');
+    }
+
     try {
       const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
       if (saved && saved.owner && saved.repo && saved.token) {
@@ -296,6 +302,7 @@
         branchInput.value = saved.branch || 'main';
         tokenInput.value = saved.token;
         settingsPanel.classList.add('hidden');
+        setConnectedState(true, `Saved: ${saved.owner}/${saved.repo}`);
       }
     } catch {}
 
@@ -310,14 +317,8 @@
       });
     });
 
-    function showStatus(type, html) {
-      statusMsg.className = 'status-msg ' + type;
-      statusMsg.innerHTML = html;
-    }
-
-    function escapeHtml(str) {
-      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
-    }
+    function showStatus(type, html) { statusMsg.className = 'status-msg ' + type; statusMsg.innerHTML = html; }
+    function escapeHtml(str) { return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 
     function utf8ToBase64(str) {
       const bytes = new TextEncoder().encode(str);
@@ -347,7 +348,8 @@
       const token = tokenInput.value.trim();
       if (!owner || !repo || !token) {
         settingsPanel.classList.remove('hidden');
-        showStatus('error', 'Please enter your GitHub Username, Repository Name, and Personal Access Token.');
+        setConnectedState(false, 'Not connected');
+        showStatus('error', 'Please enter your GitHub Username, Repository Name, and GitHub Personal Access Token.');
         return null;
       }
       if (rememberInput.checked) localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
@@ -364,7 +366,34 @@
       return { res, data };
     }
 
-    // --- Tab 1: Direct File Editor ---
+    loginConnectBtn.addEventListener('click', async () => {
+      const cfg = getGhConfig();
+      if (!cfg) return;
+      loginConnectBtn.disabled = true;
+      loginConnectBtn.textContent = 'Checking...';
+
+      try {
+        const { res, data } = await githubRequest(
+          `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}?t=${Date.now()}`,
+          cfg.token
+        );
+        if (!res.ok) {
+          throw new Error((data && data.message) || `GitHub login failed (HTTP ${res.status})`);
+        }
+        if (data.permissions && data.permissions.push === false) {
+          throw new Error('Token only has Read access—enable Contents: Read & Write on this token.');
+        }
+        settingsPanel.classList.add('hidden');
+        setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
+        showStatus('success', `Logged in and connected to <strong>${escapeHtml(cfg.owner)}/${escapeHtml(cfg.repo)}</strong>! Click <strong>Load File</strong> to edit.`);
+      } catch (err) {
+        setConnectedState(false, 'Login failed');
+        showStatus('error', 'GitHub login error: ' + escapeHtml(err.message) + ' (Make sure you are using a GitHub Personal Access Token, not a Cloudflare token.)');
+      } finally {
+        loginConnectBtn.disabled = false;
+        loginConnectBtn.textContent = 'Verify & Login';
+      }
+    });
 
     loadFileBtn.addEventListener('click', async () => {
       const cfg = getGhConfig();
@@ -385,6 +414,8 @@
           codeEditor.value = '';
           commitMsgInput.value = `Create ${filePath}`;
           saveFileBtn.disabled = false;
+          settingsPanel.classList.add('hidden');
+          setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
           showStatus('info', `<strong>${escapeHtml(filePath)}</strong> does not exist yet—paste content and click Save to create it.`);
           return;
         }
@@ -398,8 +429,11 @@
         commitMsgInput.value = `Update ${filePath} via Admin Console`;
         lastFindIndex = 0;
         saveFileBtn.disabled = false;
+        settingsPanel.classList.add('hidden');
+        setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
         showStatus('success', `Loaded <strong>${escapeHtml(filePath)}</strong> (${codeEditor.value.length.toLocaleString()} chars).`);
       } catch (err) {
+        setConnectedState(false, 'Auth / Load error');
         showStatus('error', 'Error: ' + escapeHtml(err.message));
       } finally {
         loadFileBtn.disabled = false;
@@ -413,10 +447,7 @@
       const text = codeEditor.value.toLowerCase();
       let idx = text.indexOf(query, lastFindIndex);
       if (idx === -1 && lastFindIndex > 0) idx = text.indexOf(query, 0);
-      if (idx === -1) {
-        showStatus('info', `No match found for "${escapeHtml(findInput.value)}".`);
-        return;
-      }
+      if (idx === -1) { showStatus('info', `No match found for "${escapeHtml(findInput.value)}".`); return; }
       codeEditor.focus();
       codeEditor.setSelectionRange(idx, idx + query.length);
       lastFindIndex = idx + query.length;
@@ -499,8 +530,6 @@
       }
     });
 
-    // --- Tab 2: Visual Sponsor & Homepage Settings ---
-
     cfgSbFile.addEventListener('change', () => {
       const f = cfgSbFile.files?.[0];
       if (!f) return;
@@ -530,6 +559,8 @@
         const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents`;
         const { res, data } = await githubRequest(`${baseApi}/site-config.json?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
         if (res.status === 404) {
+          settingsPanel.classList.add('hidden');
+          setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
           showStatus('info', 'No <code>site-config.json</code> yet—fill in the fields below and click Save to create it.');
           return;
         }
@@ -551,6 +582,8 @@
         cfgNotice.value = obj.announcement || '';
         cfgOrigLimit.value = obj.originalLimit || 10;
         cfgSlLimit.value = obj.slWireLimit || 5;
+        settingsPanel.classList.add('hidden');
+        setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
         showStatus('success', 'Loaded <code>site-config.json</code>.');
       } catch (err) {
         showStatus('error', 'Error: ' + escapeHtml(err.message));
@@ -591,25 +624,12 @@
           announcement: cfgNotice.value.trim(),
           originalLimit: Math.max(2, Number(cfgOrigLimit.value) || 10),
           slWireLimit: Math.max(2, Number(cfgSlLimit.value) || 5),
-          fxSponsor: {
-            enabled: cfgFxEnabled.checked,
-            text: cfgFxText.value.trim(),
-            url: cfgFxUrl.value.trim()
-          },
-          sidebarSponsor: {
-            enabled: cfgSbEnabled.checked,
-            image: bannerPath,
-            url: cfgSbUrl.value.trim(),
-            alt: cfgSbAlt.value.trim()
-          }
+          fxSponsor: { enabled: cfgFxEnabled.checked, text: cfgFxText.value.trim(), url: cfgFxUrl.value.trim() },
+          sidebarSponsor: { enabled: cfgSbEnabled.checked, image: bannerPath, url: cfgSbUrl.value.trim(), alt: cfgSbAlt.value.trim() }
         };
 
         const getRes = await githubRequest(`${baseApi}/site-config.json?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
-        const payload = {
-          message: 'Update site-config.json via Admin Console',
-          content: utf8ToBase64(JSON.stringify(configObj, null, 2)),
-          branch: cfg.branch
-        };
+        const payload = { message: 'Update site-config.json via Admin Console', content: utf8ToBase64(JSON.stringify(configObj, null, 2)), branch: cfg.branch };
         if (getRes.res.ok && getRes.data?.sha) payload.sha = getRes.data.sha;
 
         const putRes = await githubRequest(`${baseApi}/site-config.json`, cfg.token, {
@@ -619,6 +639,7 @@
         });
         if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to save site-config.json');
 
+        setConnectedState(true, `Connected: ${cfg.owner}/${cfg.repo}`);
         showStatus('success', 'Saved <code>site-config.json</code> to GitHub!');
       } catch (err) {
         showStatus('error', 'Error: ' + escapeHtml(err.message));
