@@ -480,19 +480,21 @@
         try { JSON.parse(content); } catch (e) { return 'Invalid JSON: ' + e.message; }
       }
       if (filePath.endsWith('.html')) {
-        if (!/<\/body>/i.test(content) || !/<\/html>/i.test(content)) {
-          return 'Missing </body> or </html> closing tag! Save cancelled to protect your live site from going blank.';
+        const hasEndBody = new RegExp('<' + '/body>', 'i').test(content);
+        const hasEndHtml = new RegExp('<' + '/html>', 'i').test(content);
+        if (!hasEndBody || !hasEndHtml) {
+          return 'Missing closing body or html tag! Save cancelled to protect your live site from going blank.';
         }
         const styleOpens = (content.match(/<style\b/gi) || []).length;
-        const styleCloses = (content.match(/<\/style>/gi) || []).length;
+        const styleCloses = (content.match(new RegExp('<' + '/style>', 'gi')) || []).length;
         if (styleOpens !== styleCloses) {
-          return `Mismatched <style> (${styleOpens}) and </style> (${styleCloses}) tags! Save cancelled.`;
+          return `Mismatched opening style (${styleOpens}) and closing style (${styleCloses}) tags! Save cancelled.`;
         }
         const scriptOpens = (content.match(/<script\b/gi) || []).length;
-        const scriptCloses = (content.match(/<\/script>/gi) || []).length;
+        const scriptCloses = (content.match(new RegExp('<' + '/script>', 'gi')) || []).length;
         if (scriptOpens !== scriptCloses) {
-          if (!confirm(`Warning: Found ${scriptOpens} <script> tags and ${scriptCloses} </script> tags. Save anyway?`)) {
-            return 'Save cancelled due to mismatched <script> tags.';
+          if (!confirm(`Warning: Found ${scriptOpens} opening script tags and ${scriptCloses} closing script tags. Save anyway?`)) {
+            return 'Save cancelled due to mismatched script tags.';
           }
         }
       }
