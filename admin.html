@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Site Admin Console — Lankapress</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <style>
+    :root {
+      --bg-page: #fffff8;
+      --bg-card: #ffffff;
+      --brand-dark: #003366;
+      --brand-primary: #5577cb;
+      --text-main: #1f2937;
+      --text-muted: #556070;
+      --border-color: #d6dfed;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Verdana, Arial, sans-serif;
+      background: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.5;
+      padding-bottom: 48px;
+    }
+
+    .top-bar { background: var(--brand-dark); color: #ffffff; padding: 10px 16px; font-size: 13px; }
+    .top-bar-inner { max-width: 1040px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px; }
+    .top-bar-nav { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .top-bar a { color: #dbeafe; text-decoration: none; font-weight: 600; }
+    .top-bar a:hover { color: #ffffff; text-decoration: underline; }
+
+    .container { max-width: 1040px; margin: 22px auto 0; padding: 0 16px; }
+    .admin-card { background: var(--bg-card); border: 1px solid var(--border-color); border-radius: 8px; box-shadow: 0 4px 16px rgba(0, 51, 102, 0.08); overflow: hidden; }
+
+    .admin-header { background: var(--brand-dark); color: #ffffff; padding: 14px 20px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .admin-header h1 { font-size: 17px; font-weight: 700; }
+    .settings-toggle { background: rgba(255, 255, 255, 0.18); color: #ffffff; border: none; padding: 6px 12px; border-radius: 5px; font-size: 12px; font-weight: 600; cursor: pointer; }
+    .settings-toggle:hover { background: rgba(255, 255, 255, 0.3); }
+
+    .github-settings { background: #f4f7fc; border-bottom: 1px solid var(--border-color); padding: 14px 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+    .github-settings.hidden { display: none; }
+    .gh-field { display: flex; flex-direction: column; gap: 4px; }
+    .gh-field.full { grid-column: 1 / -1; }
+    .gh-field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .gh-field input { padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13px; background: #ffffff; }
+    .remember-row { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; font-size: 12px; color: var(--text-muted); }
+    .remember-row label { display: inline-flex; align-items: center; gap: 6px; font-weight: 600; color: var(--text-main); cursor: pointer; }
+
+    /* Tabs */
+    .tab-bar { display: flex; background: #eef3fb; border-bottom: 1px solid var(--border-color); padding: 0 16px; gap: 4px; flex-wrap: wrap; }
+    .tab-btn { background: none; border: none; border-bottom: 3px solid transparent; padding: 11px 16px; font-size: 13.5px; font-weight: 700; color: var(--text-muted); cursor: pointer; font-family: inherit; }
+    .tab-btn:hover { color: var(--brand-dark); }
+    .tab-btn.active { color: var(--brand-dark); border-bottom-color: var(--brand-primary); background: #ffffff; }
+
+    .tab-panel { display: none; padding: 20px; }
+    .tab-panel.active { display: block; }
+
+    .toolbar-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-bottom: 12px; }
+    .toolbar-row select, .toolbar-row input { padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13.5px; font-family: inherit; background: #ffffff; color: var(--text-main); }
+    .toolbar-row select { min-width: 210px; font-weight: 600; }
+    .find-input { flex: 1; min-width: 190px; }
+
+    .btn { background: #ffffff; border: 1px solid var(--border-color); color: var(--brand-dark); padding: 8px 13px; border-radius: 5px; font-size: 13px; font-weight: 700; cursor: pointer; font-family: inherit; }
+    .btn:hover { background: #e8effb; }
+    .btn-primary { background: var(--brand-dark); color: #ffffff; border-color: var(--brand-dark); }
+    .btn-primary:hover { background: var(--brand-primary); border-color: var(--brand-primary); }
+    .btn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+    .code-editor {
+      width: 100%;
+      min-height: 460px;
+      padding: 12px;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #111827;
+      background: #fbfcff;
+      resize: vertical;
+      tab-size: 2;
+    }
+
+    .editor-footer { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; margin-top: 12px; }
+    .commit-input { flex: 1; min-width: 220px; padding: 8px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13.5px; font-family: inherit; }
+
+    .preview-frame-wrap { display: none; margin-top: 16px; border: 1px solid var(--border-color); border-radius: 6px; overflow: hidden; }
+    .preview-frame-wrap.open { display: block; }
+    .preview-bar { background: #eef3fb; padding: 8px 12px; font-size: 12.5px; font-weight: 700; color: var(--brand-dark); display: flex; justify-content: space-between; align-items: center; }
+    .preview-frame { width: 100%; height: 480px; border: none; background: #ffffff; }
+
+    /* Visual Settings Grid */
+    .config-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .config-box { background: #f8fafd; border: 1px solid var(--border-color); border-radius: 6px; padding: 14px; display: flex; flex-direction: column; gap: 10px; }
+    .config-box.full { grid-column: 1 / -1; }
+    .config-box h2 { font-size: 14px; color: var(--brand-dark); border-left: 3px solid var(--brand-primary); padding-left: 8px; }
+    .field { display: flex; flex-direction: column; gap: 4px; }
+    .field label { font-size: 12px; font-weight: 700; color: var(--text-muted); }
+    .field input, .field textarea { width: 100%; padding: 7px 10px; border: 1px solid var(--border-color); border-radius: 5px; font-size: 13.5px; font-family: inherit; background: #ffffff; }
+    .check-row { display: inline-flex; align-items: center; gap: 8px; font-size: 13.5px; font-weight: 600; color: var(--text-main); cursor: pointer; }
+    .banner-preview { max-width: 240px; max-height: 140px; border-radius: 5px; border: 1px solid var(--border-color); display: none; object-fit: contain; background: #ffffff; }
+    .banner-preview.show { display: block; }
+    .hint { font-size: 12px; color: var(--text-muted); }
+
+    .status-msg { margin-top: 16px; padding: 12px 16px; border-radius: 6px; font-size: 14px; display: none; }
+    .status-msg.info { display: block; background: #eef3fb; border: 1px solid var(--border-color); color: var(--brand-dark); }
+    .status-msg.success { display: block; background: #ecfdf5; border: 1px solid #a7f3d0; color: #065f46; }
+    .status-msg.error { display: block; background: #fef2f2; border: 1px solid #fecaca; color: #991b1b; }
+
+    @media (max-width: 700px) {
+      .github-settings, .config-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar">
+    <div class="top-bar-inner">
+      <strong>Lankapress Site Admin</strong>
+      <nav class="top-bar-nav">
+        <a href="./post-news.html">News Desk</a>
+        <a href="./index.html" target="_blank" rel="noopener noreferrer">English Home</a>
+        <a href="./si.html" target="_blank" rel="noopener noreferrer">Sinhala Home</a>
+        <a href="https://github.com/Lankapress/lankapress-site/actions" target="_blank" rel="noopener noreferrer">GitHub Actions</a>
+      </nav>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="admin-card">
+      <div class="admin-header">
+        <h1>Lankapress Admin Console</h1>
+        <button type="button" class="settings-toggle" id="settings-toggle">GitHub Setup</button>
+      </div>
+
+      <div class="github-settings" id="github-settings">
+        <div class="gh-field"><label for="gh-owner">GitHub Username</label><input type="text" id="gh-owner" placeholder="Lankapress" /></div>
+        <div class="gh-field"><label for="gh-repo">Repository Name</label><input type="text" id="gh-repo" placeholder="lankapress-site" /></div>
+        <div class="gh-field"><label for="gh-branch">Branch</label><input type="text" id="gh-branch" value="main" placeholder="main" /></div>
+        <div class="gh-field full"><label for="gh-token">GitHub Personal Access Token (Contents: Read &amp; Write)</label><input type="password" id="gh-token" placeholder="github_pat_..." /></div>
+        <div class="remember-row">
+          <label><input type="checkbox" id="remember-gh" checked /> Remember on this device (shared with News Desk)</label>
+          <span>Settings collapse automatically once saved</span>
+        </div>
+      </div>
+
+      <div class="tab-bar" role="tablist">
+        <button type="button" class="tab-btn active" data-tab="code-tab">Edit Site Pages (index.html / si.html)</button>
+        <button type="button" class="tab-btn" data-tab="config-tab">Homepage &amp; Sponsor Settings</button>
+      </div>
+
+      <!-- TAB 1: Direct Page Code Editor -->
+      <section class="tab-panel active" id="code-tab">
+        <div class="toolbar-row">
+          <select id="file-select" aria-label="Select file to edit">
+            <option value="index.html">index.html (English Homepage)</option>
+            <option value="si.html">si.html (Sinhala Homepage)</option>
+            <option value="about.html">about.html</option>
+            <option value="contact.html">contact.html</option>
+            <option value="advertise.html">advertise.html</option>
+            <option value="privacy-policy.html">privacy-policy.html</option>
+            <option value="terms.html">terms.html</option>
+            <option value="ads.txt">ads.txt</option>
+            <option value="my-news.json">my-news.json (Raw Stories JSON)</option>
+          </select>
+          <button type="button" class="btn btn-primary" id="load-file-btn">Load File</button>
+          <input type="search" class="find-input" id="find-in-file" placeholder="Find text in loaded file..." aria-label="Find in file" />
+          <button type="button" class="btn" id="find-next-btn">Find Next</button>
+          <button type="button" class="btn" id="preview-html-btn">Preview</button>
+        </div>
+
+        <textarea class="code-editor" id="code-editor" spellcheck="false" placeholder="Select a file above and click Load File to edit..."></textarea>
+
+        <div class="editor-footer">
+          <input type="text" class="commit-input" id="commit-msg-input" placeholder="Commit message (e.g. Update index.html layout)" />
+          <button type="button" class="btn btn-primary" id="save-file-btn" disabled>Save &amp; Deploy Changes</button>
+        </div>
+
+        <div class="preview-frame-wrap" id="preview-wrap">
+          <div class="preview-bar">
+            <span>HTML Preview (scripts disabled in preview for safety)</span>
+            <button type="button" class="btn" id="close-preview-btn" style="padding:3px 9px;font-size:12px;">Close</button>
+          </div>
+          <iframe class="preview-frame" id="preview-frame" sandbox=""></iframe>
+        </div>
+      </section>
+
+      <!-- TAB 2: Visual Sponsor & Homepage Config (site-config.json) -->
+      <section class="tab-panel" id="config-tab">
+        <div class="toolbar-row" style="justify-content:space-between;">
+          <span class="hint">Manage sponsor banners and homepage settings via <code>site-config.json</code>.</span>
+          <button type="button" class="btn" id="load-config-btn">Load Current Settings</button>
+        </div>
+
+        <div class="config-grid">
+          <div class="config-box">
+            <h2>FX Ticker Sponsor (Remittance / Bank)</h2>
+            <label class="check-row"><input type="checkbox" id="cfg-fx-enabled" /> Enable FX Bar Sponsor</label>
+            <div class="field"><label for="cfg-fx-text">Sponsor Label / CTA Text</label><input type="text" id="cfg-fx-text" placeholder="e.g. Send CAD to LKR with RemitBee &rarr;" /></div>
+            <div class="field"><label for="cfg-fx-url">Sponsor / Affiliate Link URL</label><input type="url" id="cfg-fx-url" placeholder="https://..." /></div>
+          </div>
+
+          <div class="config-box">
+            <h2>Sidebar Sponsor Banner</h2>
+            <label class="check-row"><input type="checkbox" id="cfg-sb-enabled" /> Enable Sidebar Banner</label>
+            <div class="field"><label for="cfg-sb-img">Banner Image Path or URL</label><input type="text" id="cfg-sb-img" placeholder="uploads/sponsor.jpg or https://..." /></div>
+            <div class="toolbar-row" style="margin-bottom:0;">
+              <label class="btn" for="cfg-sb-file" style="display:inline-block;">Upload Banner Image</label>
+              <input type="file" id="cfg-sb-file" accept="image/jpeg,image/png,image/webp,image/gif" style="display:none;" />
+            </div>
+            <img class="banner-preview" id="cfg-sb-preview" alt="Sponsor banner preview" />
+            <div class="field"><label for="cfg-sb-url">Click-Through Link URL</label><input type="url" id="cfg-sb-url" placeholder="https://..." /></div>
+            <div class="field"><label for="cfg-sb-alt">Banner Title / Alt Text</label><input type="text" id="cfg-sb-alt" placeholder="Sponsored by ..." /></div>
+          </div>
+
+          <div class="config-box full">
+            <h2>Homepage Display &amp; Announcement</h2>
+            <div class="config-grid" style="gap:10px;">
+              <div class="field"><label for="cfg-tagline">Masthead Tagline (English)</label><input type="text" id="cfg-tagline" placeholder="Sri Lanka News &amp; Current Affairs Portal" /></div>
+              <div class="field"><label for="cfg-notice">Optional Top Announcement (leave blank to hide)</label><input type="text" id="cfg-notice" placeholder="e.g. Special Coverage: Budget 2027" /></div>
+              <div class="field"><label for="cfg-orig-limit">Initial Lankapress Reports Count</label><input type="number" id="cfg-orig-limit" min="2" max="50" value="10" /></div>
+              <div class="field"><label for="cfg-sl-limit">Initial Sri Lanka Wire Count</label><input type="number" id="cfg-sl-limit" min="2" max="30" value="5" /></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="editor-footer">
+          <span class="hint">Saves to <code>site-config.json</code> on GitHub and triggers deploy.</span>
+          <button type="button" class="btn btn-primary" id="save-config-btn">Save Homepage &amp; Sponsor Settings</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="status-msg" id="status-msg"></div>
+  </div>
+
+  <script>
+    const STORAGE_KEY = 'lankapress_gh_config_v1';
+
+    const settingsPanel = document.getElementById('github-settings');
+    const settingsToggle = document.getElementById('settings-toggle');
+    const ownerInput = document.getElementById('gh-owner');
+    const repoInput = document.getElementById('gh-repo');
+    const branchInput = document.getElementById('gh-branch');
+    const tokenInput = document.getElementById('gh-token');
+    const rememberInput = document.getElementById('remember-gh');
+
+    const tabBtns = Array.from(document.querySelectorAll('.tab-btn'));
+    const tabPanels = Array.from(document.querySelectorAll('.tab-panel'));
+    const statusMsg = document.getElementById('status-msg');
+
+    // Tab 1 Elements
+    const fileSelect = document.getElementById('file-select');
+    const loadFileBtn = document.getElementById('load-file-btn');
+    const findInput = document.getElementById('find-in-file');
+    const findNextBtn = document.getElementById('find-next-btn');
+    const previewHtmlBtn = document.getElementById('preview-html-btn');
+    const codeEditor = document.getElementById('code-editor');
+    const commitMsgInput = document.getElementById('commit-msg-input');
+    const saveFileBtn = document.getElementById('save-file-btn');
+    const previewWrap = document.getElementById('preview-wrap');
+    const previewFrame = document.getElementById('preview-frame');
+    const closePreviewBtn = document.getElementById('close-preview-btn');
+
+    // Tab 2 Elements
+    const loadConfigBtn = document.getElementById('load-config-btn');
+    const saveConfigBtn = document.getElementById('save-config-btn');
+    const cfgFxEnabled = document.getElementById('cfg-fx-enabled');
+    const cfgFxText = document.getElementById('cfg-fx-text');
+    const cfgFxUrl = document.getElementById('cfg-fx-url');
+    const cfgSbEnabled = document.getElementById('cfg-sb-enabled');
+    const cfgSbImg = document.getElementById('cfg-sb-img');
+    const cfgSbFile = document.getElementById('cfg-sb-file');
+    const cfgSbPreview = document.getElementById('cfg-sb-preview');
+    const cfgSbUrl = document.getElementById('cfg-sb-url');
+    const cfgSbAlt = document.getElementById('cfg-sb-alt');
+    const cfgTagline = document.getElementById('cfg-tagline');
+    const cfgNotice = document.getElementById('cfg-notice');
+    const cfgOrigLimit = document.getElementById('cfg-orig-limit');
+    const cfgSlLimit = document.getElementById('cfg-sl-limit');
+
+    let loadedFilePath = '';
+    let loadedFileSha = null;
+    let lastFindIndex = 0;
+    let pendingBannerFile = null;
+
+    // Load saved GitHub credentials shared with post-news.html
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+      if (saved && saved.owner && saved.repo && saved.token) {
+        ownerInput.value = saved.owner;
+        repoInput.value = saved.repo;
+        branchInput.value = saved.branch || 'main';
+        tokenInput.value = saved.token;
+        settingsPanel.classList.add('hidden');
+      }
+    } catch {}
+
+    settingsToggle.addEventListener('click', () => settingsPanel.classList.toggle('hidden'));
+
+    tabBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        tabBtns.forEach((b) => b.classList.remove('active'));
+        tabPanels.forEach((p) => p.classList.remove('active'));
+        btn.classList.add('active');
+        document.getElementById(btn.dataset.tab).classList.add('active');
+      });
+    });
+
+    function showStatus(type, html) {
+      statusMsg.className = 'status-msg ' + type;
+      statusMsg.innerHTML = html;
+    }
+
+    function escapeHtml(str) {
+      return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+    }
+
+    function utf8ToBase64(str) {
+      const bytes = new TextEncoder().encode(str);
+      let bin = '';
+      const chunkSize = 0x8000;
+      for (let i = 0; i < bytes.length; i += chunkSize) bin += String.fromCharCode(...bytes.subarray(i, i + chunkSize));
+      return btoa(bin);
+    }
+
+    function base64ToUtf8(b64) {
+      return new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\s/g, '')), (c) => c.charCodeAt(0)));
+    }
+
+    function readFileAsBase64(file) {
+      return new Promise((resolve, reject) => {
+        const reader = new FileReader();
+        reader.onload = () => { const r = String(reader.result || ''); const idx = r.indexOf(','); resolve(idx >= 0 ? r.slice(idx + 1) : r); };
+        reader.onerror = () => reject(new Error('Failed to read ' + file.name));
+        reader.readAsDataURL(file);
+      });
+    }
+
+    function getGhConfig() {
+      const owner = ownerInput.value.trim();
+      const repo = repoInput.value.trim();
+      const branch = branchInput.value.trim() || 'main';
+      const token = tokenInput.value.trim();
+      if (!owner || !repo || !token) {
+        settingsPanel.classList.remove('hidden');
+        showStatus('error', 'Please enter your GitHub Username, Repository Name, and Personal Access Token.');
+        return null;
+      }
+      if (rememberInput.checked) localStorage.setItem(STORAGE_KEY, JSON.stringify({ owner, repo, branch, token }));
+      else localStorage.removeItem(STORAGE_KEY);
+      return { owner, repo, branch, token };
+    }
+
+    async function githubRequest(url, token, options = {}) {
+      const res = await fetch(url, {
+        ...options,
+        headers: { 'Accept': 'application/vnd.github+json', 'Authorization': 'Bearer ' + token, 'X-GitHub-Api-Version': '2022-11-28', ...(options.headers || {}) }
+      });
+      const data = await res.json().catch(() => ({}));
+      return { res, data };
+    }
+
+    // --- Tab 1: Direct File Editor ---
+
+    loadFileBtn.addEventListener('click', async () => {
+      const cfg = getGhConfig();
+      if (!cfg) return;
+
+      const filePath = fileSelect.value;
+      loadFileBtn.disabled = true;
+      loadFileBtn.textContent = 'Loading...';
+      saveFileBtn.disabled = true;
+
+      try {
+        const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents`;
+        const { res, data } = await githubRequest(`${baseApi}/${filePath}?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
+
+        if (res.status === 404) {
+          loadedFilePath = filePath;
+          loadedFileSha = null;
+          codeEditor.value = '';
+          commitMsgInput.value = `Create ${filePath}`;
+          saveFileBtn.disabled = false;
+          showStatus('info', `<strong>${escapeHtml(filePath)}</strong> does not exist yet—paste content and click Save to create it.`);
+          return;
+        }
+        if (!res.ok || typeof data.content !== 'string') {
+          throw new Error((data && data.message) || `Failed to load ${filePath} (HTTP ${res.status})`);
+        }
+
+        loadedFilePath = filePath;
+        loadedFileSha = data.sha;
+        codeEditor.value = base64ToUtf8(data.content);
+        commitMsgInput.value = `Update ${filePath} via Admin Console`;
+        lastFindIndex = 0;
+        saveFileBtn.disabled = false;
+        showStatus('success', `Loaded <strong>${escapeHtml(filePath)}</strong> (${codeEditor.value.length.toLocaleString()} chars).`);
+      } catch (err) {
+        showStatus('error', 'Error: ' + escapeHtml(err.message));
+      } finally {
+        loadFileBtn.disabled = false;
+        loadFileBtn.textContent = 'Load File';
+      }
+    });
+
+    function findNextInEditor() {
+      const query = findInput.value.trim().toLowerCase();
+      if (!query || !codeEditor.value) return;
+      const text = codeEditor.value.toLowerCase();
+      let idx = text.indexOf(query, lastFindIndex);
+      if (idx === -1 && lastFindIndex > 0) idx = text.indexOf(query, 0);
+      if (idx === -1) {
+        showStatus('info', `No match found for "${escapeHtml(findInput.value)}".`);
+        return;
+      }
+      codeEditor.focus();
+      codeEditor.setSelectionRange(idx, idx + query.length);
+      lastFindIndex = idx + query.length;
+    }
+
+    findNextBtn.addEventListener('click', findNextInEditor);
+    findInput.addEventListener('keydown', (e) => { if (e.key === 'Enter') { e.preventDefault(); findNextInEditor(); } });
+    findInput.addEventListener('input', () => { lastFindIndex = 0; });
+
+    previewHtmlBtn.addEventListener('click', () => {
+      if (!codeEditor.value.trim()) return;
+      previewFrame.srcdoc = codeEditor.value;
+      previewWrap.classList.add('open');
+    });
+    closePreviewBtn.addEventListener('click', () => previewWrap.classList.remove('open'));
+
+    function validateBeforeSave(filePath, content) {
+      if (!content.trim()) return 'File content cannot be empty.';
+      if (filePath.endsWith('.json')) {
+        try { JSON.parse(content); } catch (e) { return 'Invalid JSON: ' + e.message; }
+      }
+      if (filePath.endsWith('.html')) {
+        if (!/<\/body>/i.test(content) || !/<\/html>/i.test(content)) {
+          return 'Missing </body> or </html> closing tag! Save cancelled to protect your live site from going blank.';
+        }
+        const styleOpens = (content.match(/<style\b/gi) || []).length;
+        const styleCloses = (content.match(/<\/style>/gi) || []).length;
+        if (styleOpens !== styleCloses) {
+          return `Mismatched <style> (${styleOpens}) and </style> (${styleCloses}) tags! Save cancelled.`;
+        }
+        const scriptOpens = (content.match(/<script\b/gi) || []).length;
+        const scriptCloses = (content.match(/<\/script>/gi) || []).length;
+        if (scriptOpens !== scriptCloses) {
+          if (!confirm(`Warning: Found ${scriptOpens} <script> tags and ${scriptCloses} </script> tags. Save anyway?`)) {
+            return 'Save cancelled due to mismatched <script> tags.';
+          }
+        }
+      }
+      return null;
+    }
+
+    saveFileBtn.addEventListener('click', async () => {
+      const cfg = getGhConfig();
+      if (!cfg) return;
+
+      const filePath = loadedFilePath || fileSelect.value;
+      const content = codeEditor.value;
+      const errMsg = validateBeforeSave(filePath, content);
+      if (errMsg) { showStatus('error', escapeHtml(errMsg)); return; }
+
+      saveFileBtn.disabled = true;
+      saveFileBtn.textContent = 'Saving...';
+
+      try {
+        const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents`;
+        const getLatest = await githubRequest(`${baseApi}/${filePath}?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
+        const latestSha = getLatest.res.ok && getLatest.data?.sha ? getLatest.data.sha : loadedFileSha;
+
+        const payload = {
+          message: commitMsgInput.value.trim() || `Update ${filePath} via Admin Console`,
+          content: utf8ToBase64(content),
+          branch: cfg.branch
+        };
+        if (latestSha) payload.sha = latestSha;
+
+        const { res, data } = await githubRequest(`${baseApi}/${filePath}`, cfg.token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!res.ok) throw new Error((data && data.message) || `Save failed (HTTP ${res.status})`);
+
+        loadedFileSha = data.content?.sha || null;
+        showStatus('success', `Saved <strong>${escapeHtml(filePath)}</strong> to GitHub! Cloudflare Pages will deploy in ~30–40 seconds.`);
+      } catch (err) {
+        showStatus('error', 'Error: ' + escapeHtml(err.message));
+      } finally {
+        saveFileBtn.disabled = false;
+        saveFileBtn.textContent = 'Save & Deploy Changes';
+      }
+    });
+
+    // --- Tab 2: Visual Sponsor & Homepage Settings ---
+
+    cfgSbFile.addEventListener('change', () => {
+      const f = cfgSbFile.files?.[0];
+      if (!f) return;
+      pendingBannerFile = f;
+      cfgSbPreview.src = URL.createObjectURL(f);
+      cfgSbPreview.classList.add('show');
+      cfgSbImg.value = `(Will upload ${f.name})`;
+      cfgSbFile.value = '';
+    });
+
+    cfgSbImg.addEventListener('input', () => {
+      const v = cfgSbImg.value.trim();
+      if (v && !v.startsWith('(Will upload')) {
+        pendingBannerFile = null;
+        cfgSbPreview.src = /^https?:\/\//i.test(v) ? v : './' + v.replace(/^\/+/, '');
+        cfgSbPreview.classList.add('show');
+      }
+    });
+
+    loadConfigBtn.addEventListener('click', async () => {
+      const cfg = getGhConfig();
+      if (!cfg) return;
+      loadConfigBtn.disabled = true;
+      loadConfigBtn.textContent = 'Loading...';
+
+      try {
+        const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents`;
+        const { res, data } = await githubRequest(`${baseApi}/site-config.json?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
+        if (res.status === 404) {
+          showStatus('info', 'No <code>site-config.json</code> yet—fill in the fields below and click Save to create it.');
+          return;
+        }
+        if (!res.ok || !data.content) throw new Error(data?.message || 'Failed to load site-config.json');
+
+        const obj = JSON.parse(base64ToUtf8(data.content) || '{}');
+        cfgFxEnabled.checked = Boolean(obj.fxSponsor?.enabled);
+        cfgFxText.value = obj.fxSponsor?.text || '';
+        cfgFxUrl.value = obj.fxSponsor?.url || '';
+        cfgSbEnabled.checked = Boolean(obj.sidebarSponsor?.enabled);
+        cfgSbImg.value = obj.sidebarSponsor?.image || '';
+        cfgSbUrl.value = obj.sidebarSponsor?.url || '';
+        cfgSbAlt.value = obj.sidebarSponsor?.alt || '';
+        if (cfgSbImg.value) {
+          cfgSbPreview.src = /^https?:\/\//i.test(cfgSbImg.value) ? cfgSbImg.value : './' + cfgSbImg.value.replace(/^\/+/, '');
+          cfgSbPreview.classList.add('show');
+        }
+        cfgTagline.value = obj.tagline || '';
+        cfgNotice.value = obj.announcement || '';
+        cfgOrigLimit.value = obj.originalLimit || 10;
+        cfgSlLimit.value = obj.slWireLimit || 5;
+        showStatus('success', 'Loaded <code>site-config.json</code>.');
+      } catch (err) {
+        showStatus('error', 'Error: ' + escapeHtml(err.message));
+      } finally {
+        loadConfigBtn.disabled = false;
+        loadConfigBtn.textContent = 'Load Current Settings';
+      }
+    });
+
+    saveConfigBtn.addEventListener('click', async () => {
+      const cfg = getGhConfig();
+      if (!cfg) return;
+      saveConfigBtn.disabled = true;
+      saveConfigBtn.textContent = 'Saving...';
+
+      const baseApi = `https://api.github.com/repos/${encodeURIComponent(cfg.owner)}/${encodeURIComponent(cfg.repo)}/contents`;
+
+      try {
+        let bannerPath = cfgSbImg.value.trim();
+        if (pendingBannerFile) {
+          showStatus('info', 'Uploading sponsor banner image...');
+          const cleanName = pendingBannerFile.name.toLowerCase().replace(/[^a-z0-9.\-_]+/g, '-');
+          bannerPath = `uploads/sponsor-${Date.now()}-${cleanName}`;
+          const b64 = await readFileAsBase64(pendingBannerFile);
+          const upRes = await githubRequest(`${baseApi}/${bannerPath}`, cfg.token, {
+            method: 'PUT',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({ message: `Upload sponsor banner: ${cleanName} [skip ci]`, content: b64, branch: cfg.branch })
+          });
+          if (!upRes.res.ok) throw new Error(upRes.data?.message || 'Banner upload failed');
+          cfgSbImg.value = bannerPath;
+          pendingBannerFile = null;
+        }
+
+        const configObj = {
+          updatedAt: new Date().toISOString(),
+          tagline: cfgTagline.value.trim(),
+          announcement: cfgNotice.value.trim(),
+          originalLimit: Math.max(2, Number(cfgOrigLimit.value) || 10),
+          slWireLimit: Math.max(2, Number(cfgSlLimit.value) || 5),
+          fxSponsor: {
+            enabled: cfgFxEnabled.checked,
+            text: cfgFxText.value.trim(),
+            url: cfgFxUrl.value.trim()
+          },
+          sidebarSponsor: {
+            enabled: cfgSbEnabled.checked,
+            image: bannerPath,
+            url: cfgSbUrl.value.trim(),
+            alt: cfgSbAlt.value.trim()
+          }
+        };
+
+        const getRes = await githubRequest(`${baseApi}/site-config.json?ref=${encodeURIComponent(cfg.branch)}&t=${Date.now()}`, cfg.token);
+        const payload = {
+          message: 'Update site-config.json via Admin Console',
+          content: utf8ToBase64(JSON.stringify(configObj, null, 2)),
+          branch: cfg.branch
+        };
+        if (getRes.res.ok && getRes.data?.sha) payload.sha = getRes.data.sha;
+
+        const putRes = await githubRequest(`${baseApi}/site-config.json`, cfg.token, {
+          method: 'PUT',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        });
+        if (!putRes.res.ok) throw new Error(putRes.data?.message || 'Failed to save site-config.json');
+
+        showStatus('success', 'Saved <code>site-config.json</code> to GitHub!');
+      } catch (err) {
+        showStatus('error', 'Error: ' + escapeHtml(err.message));
+      } finally {
+        saveConfigBtn.disabled = false;
+        saveConfigBtn.textContent = 'Save Homepage & Sponsor Settings';
+      }
+    });
+  </script>
+</body>
+</html>
