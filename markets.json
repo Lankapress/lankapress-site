@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-28T02:22:43.996Z",
+  "updatedAt": "2026-12-28T03:17:41.467Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Pre Trading",
     "aspi": {
       "value": 20790.95,
-      "change": -19.75,
-      "percentage": -0.09490310273080675
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 5999.43,
-      "change": -28.86,
-      "percentage": -0.48
-    },
-    "turnover": 1332931630.5,
-    "shareVolume": 50700428,
-    "topGainers": [
-      {
-        "symbol": "UBC.R0000",
-        "price": 0.3,
-        "changePercentage": 50
-      },
-      {
-        "symbol": "BERU.R0000",
-        "price": 0.6,
-        "changePercentage": 20
-      },
-      {
-        "symbol": "PARA",
-        "price": 417.5,
-        "changePercentage": 11.037234042553191
-      },
-      {
-        "symbol": "COLO",
-        "price": 33.5,
-        "changePercentage": 9.477124183006536
-      },
-      {
-        "symbol": "MULL",
-        "price": 6.4,
-        "changePercentage": 8.474576271186441
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
