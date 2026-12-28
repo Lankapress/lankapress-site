@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-28T13:57:30.382Z",
+  "updatedAt": "2026-12-28T14:51:04.175Z",
   "articles": [
+    {
+      "title": "Cuba warns of forceful response following US military strikes",
+      "link": "https://www.newswire.lk/2026/12/28/cuba-warns-of-forceful-response-following-us-military-strikes/",
+      "summary": "Cuba has warned that it will respond forcefully to any further US military aggression following airstrikes on military facilities in Continue Reading The post Cuba warns of forceful response following US mil...",
+      "date": "Mon, 28 Dec 2026 14:47:37 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028130.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Health Ministry issues appointments to 69 new dental surgeons",
+      "link": "https://www.newswire.lk/2026/12/28/health-ministry-issues-appointments-to-69-new-dental-surgeons/",
+      "summary": "The Ministry of Health has appointed 69 new dental surgeons to strengthen dental health services across Sri Lanka’s hospital system. Continue Reading The post Health Ministry issues appointments to 69 new de...",
+      "date": "Mon, 28 Dec 2026 14:11:05 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/986132709_2452105802195587_2968702183551519640_n.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Govt to establish disability inclusion units across all state institutions",
+      "link": "https://www.newswire.lk/2026/12/28/govt-to-establish-disability-inclusion-units-across-all-state-institutions/",
+      "summary": "A discussion on the effective and productive utilisation of funds allocated in the 2027 Budget for persons with disabilities was Continue Reading The post Govt to establish disability inclusion units across ...",
+      "date": "Mon, 28 Dec 2026 13:57:24 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028108.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka reports nearly 150% increase in dengue in 2026 - Outbreak News Today",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNVWlSZHluZWFKd2xNWmUteGVIUHI0NE5IZGVreS13SDU0SHZmRXlPczhKbmlwSGxXdEtldi1TM2FRbDBJV1dlQjhhdGtIR0FLQU8wRWxUZnNBRy0zMl9fWnNJa2RzNmluZ2FmZlFicTJuVE53aHZFdDk0T3hUMnhoZGp3OEk?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 13:56:09 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Watch: Swimming elephant rescued from the sea in Sri Lanka - Yahoo",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTzB1eFk3dDhUZjgxRWZJTHNPei1CU1JsXzBEenFLOE01MFpCbzJBUTNkNE1BZG5saDVGd0d2aHhiTDVxRHNyOFBZd3JyVmJybjFYYmNEUUtIeUgwYm9Hc01xWldzRElad0dKdkVZQTJaRXJpbXJkamlTcFIxbzZpMWNEQ05QTlkwaUJPSTkxR2JGZkZ3cm5z?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 13:52:13 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Watch: Swimming elephant rescued from the sea in Sri Lanka - UPI.com",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcGVyRXpoS1Q3NkZvVHFIaXR3MmVtYVJXMnR4dnM3Tzh0NWlabVhmRzJzRi1vc1JCYTIzMTBud3p1Wk5ZbmpJRlJaS3QyR1pmMlpkcVVfU3BvRldaVThhbWdKcmI1LU82M25yLWFFM3gtXzdRYW1ZNUZReUUwV3ZHenlMQnZmdnZIeDc2NVhNdUFaUmkteXdkbGFn?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 13:52:13 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Navy, Coast Guard help evacuate residents amid flooding in Valaichchenai",
       "link": "https://www.newswire.lk/2026/12/28/navy-coast-guard-help-evacuate-residents-amid-flooding-in-valaichchenai/",
@@ -13,7 +73,7 @@
     },
     {
       "title": "IND vs SL ODIs: The future is bright for Sri Lankan cricket, says Shanaka - The Hindu",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMk9qSmxHOWtRSWdaX3FtbkRFS1dBZFY4dTVWUmZkWTIwSV9EbjRwd0NscVNCczJFUFR1Vk1oM2hVSGYwTkNFWm5vRmlaYlZIdk1CdjVEUVVIaXF1UlMzT0hBNlVHMHVmV1U4VjZqU0d3Xzh6ejhPSlA2dlVkaGU1NVl2RWVGdGt3LTEtMkM4dmdkOWc0bU5manMzb2laRDZKdFVORnV4UEVMbGd4NDZiOGZKczE3allqSzZlUHhTUkVUQUVQVkdzUkx3?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQMk9qSmxHOWtRSWdaX3FtbkRFS1dBZFY4dTVWUmZkWTIwSV9EbjRwd0NscVNCczJFUFR1Vk1oM2hVSGYwTkNFWm5vRmlaYlZIdk1CdjVEUVVIaXF1UlMzT0hBNlVHMHVmV1U4VjZqU0d3Xzh6ejhPSlA2dlVkaGU1NVl2RWVGdGt3LTEtMkM4dmdkOWc0bU5manMzb2laRDZKdFVORnV4UEVMbGd4NDZiOGZKczE3allqSzZlUHhTUkVUQUVQVkdzUkx30gHQAUFVX3lxTE1lU21qYVlzOTJ1Q3BHQXdzUnpHbmMyejRUUW53Ti1hWTA0QWx1VlRydEMyTGpfQ3RIdlZoYnJGWVE0N1J6OXpTaGJua05zdDB2VWZwTXl2NHo3Y004NDdqTTlmNXVRa0wxVXJaaVQtU0RxRHZPZW1ZWXdTTXZkaDRZQXlWVXdEQl95SUQ4SzcxMHFMZUJkM0cybVY3ZU9FY1VCVTd3SXE0RHhPOFhLM1JROGN1cnZXZjBEUzlxcFdRaWNYUC1MaVlGYm5oeGpzX3k?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Mon, 28 Dec 2026 13:41:42 GMT",
       "image": "",
@@ -32,16 +92,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Indian visitors help Sri Lanka beat 2025 tourism record - BusinessLine",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQalo2UV9NeXFzbWxaMjZfVUM5MlNGeGdINXI2Y3FteFpKbnc1R0ZHdXpMV3gtZmF6MVl6bnVJczJDTFRXRmROajdvbFZ0NFY1bzRzTDZKNlVOUzRUVXZIeDgtbnQ3dEswNWtjUnBiVDdUd09oc0JFQTJjWjBYa2xvWjF0aVpoZVk0SnZDeDJMdTdWbnpiWVdiU1BOZV9YQ0NDajA2STZGOEZaLXdtcGM2LXI5UDlLZWct0gG_AUFVX3lxTE9YNkUyVGwyaFlLaXo1NHhUcE1XMFdaem45aGRjQTRGLWNUX2NVLXpsUzRqQndxVU4wUkJtTkFqMTVZRU8zNV92dXlCa1VPbWZmTTkxcVBqWXJzQlpaUEN2MEQ3MEU1YVlVV2xHdEs2UE9iZzdjdVJaS3NCRXE0b3hBcVVSUmhneHVpSzJldENOVGNtSnNGTHg2WER2dTdXVjZBaHVmeXNWODE2dVI5UjVxdDJGVTZTd3hzQmt6TGU4?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 13:11:15 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "JVP condemns US military attack on Cuba",
       "link": "https://www.newswire.lk/2026/12/28/jvp-condemns-us-military-attack-on-cuba/",
       "summary": "The Janatha Vimukthi Peramuna (JVP) has condemned the US military attack on Cuba, expressing solidarity with the Cuban government and Continue Reading The post JVP condemns US military attack on Cuba appeare...",
@@ -49,66 +99,6 @@
       "image": "https://www.newswire.lk/wp-content/uploads/2026/12/IMG_5309.jpeg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Apparel exports fall 4.63% and tea drops 5.95% in Jan-Nov 2026",
-      "link": "https://www.newswire.lk/2026/12/28/apparel-exports-fall-4-63-and-tea-drops-5-95-in-jan-nov-2026/",
-      "summary": "Sri Lanka’s earnings from apparel and textile exports declined by 4.63%, while tea export earnings fell by 5.95% during the Continue Reading The post Apparel exports fall 4.63% and tea drops 5.95% in Jan-Nov...",
-      "date": "Mon, 28 Dec 2026 12:47:43 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-28T181718.046.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Cabin crew TU action : Govt gives update on SriLankan Airlines operations",
-      "link": "https://www.newswire.lk/2026/12/28/cabin-crew-tu-action-govt-gives-update-on-srilankan-airlines-operations/",
-      "summary": "Deputy Minister of Ports and Civil Aviation Janitha Ruwan Kodithuwakku says SriLankan Airlines continues to operate without disruption despite industrial Continue Reading The post Cabin crew TU action : Govt...",
-      "date": "Mon, 28 Dec 2026 12:44:37 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261228_204202_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Frontline Socialist Party condemns US attack on Cuba",
-      "link": "https://www.newswire.lk/2026/12/28/frontline-socialist-party-condemns-us-attack-on-cuba/",
-      "summary": "Sri Lanka’s Frontline Socialist Party (FSP) has condemned what it described as a US military attack on Cuba, calling on Continue Reading The post Frontline Socialist Party condemns US attack on Cuba appeared...",
-      "date": "Mon, 28 Dec 2026 12:44:24 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/03/Frontline-Socialist-Party-FSP.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka sees fresh record high tourist arrivals in 2026; but revenue falls",
-      "link": "https://economynext.com/sri-lanka-sees-fresh-record-high-tourist-arrivals-in-2026-but-revenue-falls-293898/",
-      "summary": "ECONOMYNEXT – Sri Lanka recorded an all-time high tourist arrival this year, surpassing the historical high number of foreign visitors who arrived in the country in 2025, the government said. However, touris...",
-      "date": "Mon, 28 Dec 2026 12:26:19 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Why Did Vaibhav Sooryavanshi Smash A Six Off The First Ball Against Sri Lanka? 15-Year-Old Reveals - Outlook India",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdWVPNnF4WndNOXhOaFR2TEtPRkYzRnRxdjRHcGlTNVlybjJlWXlSVFltcXFwTDlXbHBMSFJJd25NQVNCbVp0OVFRbUhRaVdqZU1XbzBERnMybWxrbi10ZzFTRmhERld5QTEyc3ZmbVAtVFVrY05TdXhqS24wYXFPUU1WX1hEeWp5TTFOMVhNUjlZRkdUYzYwcW5rcy1PQjNTU0ljVkhPc3otOXVQdnhKZkxVQ08zamlpNTBr0gHIAUFVX3lxTE5DRWxSd3o4NVEwMkF3SU5fS3FCQ1owRDRzSGN3QWhnelN2N05JVVdaal9yOV94WjY0UjhQdU1Ba0N4WS1pa3dpNkx1THk1V2hJZFNvN1BrdjNjUHFIR2JiZjFtYlRGckxENzFPWGx1RjY2b1pMejNVd1ZFUE14eG1BM0hhSzU3RVpuNlY3U2hIUlUtOGF0bVNyYVE5ME56UlpYbjBuangyZUtVcnR5bE9rWkk3MDJUWG41TG0zU0FmbEZ6RVVJRkt4?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 12:17:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka raises concerns over US military action on Cuban soil - Newswire",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcFZBQktMcDRtRlU2ZTRDNXBwdi1tOWo1aVVLbWstaGRIbXJ6dkxIMVZNRXBJQW43d3lqYTB6U3luMTJSTWNKNUZ6ZjYweFprZ19aOWp2OXQ2c1gtTVZmSGxhY0paeXZkYVNvMGg0Y2pFMFA4UmptOG1ySVB6NVp1eGRXbFAxNTdUeTVXbWhrWnFxRW1OSUlvdFFFaWpMLXE5?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 12:13:09 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -122,26 +112,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka rupee weaker at 334.00/20 to US dollar spot, bond yields steady",
-      "link": "https://economynext.com/sri-lanka-rupee-weaker-at-334-00-20-to-us-dollar-spot-bond-yields-steady-293894/",
-      "summary": "Weaker from 333.60/90 on Friday",
-      "date": "Mon, 28 Dec 2026 10:46:45 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka’s exports pass US$17bn in 11 months; garments, tea dip",
-      "link": "https://economynext.com/sri-lankas-exports-pass-us17bn-in-11-months-garments-tea-dip-293884/",
-      "summary": "ECONOMYNEXT – Sri Lanka earned US$17 billion from selling goods and services abroad in the first 11 months of 2026, up 7.8 percent from a year earlier, official Export Development Board figures show. The ris...",
-      "date": "Mon, 28 Dec 2026 09:37:31 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Japan executes two death-row inmates",
       "link": "http://island.lk/japan-executes-two-death-row-inmates/",
       "summary": "Japan has executed two death-row prisoners, including a man who killed 19 people in a 2016 stabbing rampage at a care home for people with disabilities. Satoshi Uematsu was hanged along with another prisoner...",
@@ -152,16 +122,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "High mortgage rates to dampen global housing markets: Fitch Ratings",
-      "link": "https://economynext.com/high-mortgage-rates-to-dampen-global-housing-markets-fitch-ratings-293863/",
-      "summary": "Fitch expects home price growth to remain subdued across most markets covered in the report next year,",
-      "date": "Mon, 28 Dec 2026 09:32:04 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
       "link": "http://island.lk/sheikh-hasina-says-not-allowed-to-enter-bangladesh/",
       "summary": "Ousted and exiled Prime Minister Sheikh Hasina says she was not allowed to enter Bangladesh from India, and that she will “try again next month”. Hasina, 79, faces a death sentence for the killing of an esti...",
@@ -169,16 +129,6 @@
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka stocks close lower, ASPI down 8.6 percent in 2026",
-      "link": "https://economynext.com/sri-lanka-stocks-close-lower-aspi-down-8-6-percent-in-2026-293886/",
-      "summary": "The ASPI has declined 8.60 percent so far in 2026, while the S&P SL20 has fallen 2.93 percent, according to CSE data.",
-      "date": "Mon, 28 Dec 2026 09:30:05 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -232,16 +182,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Five spill gates of Senanayake Samudraya to be opened today - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jd1hwNzdMdEtHUVcySTdqX0VIWWtiaUlVZms0aHN0RmlUZFM1bkN0UlNZeHlVemFnNVoxOEF2NlhhWlNnYWJR?oc=5",
-      "summary": "Latest report from Ada Derana.",
-      "date": "Sun, 27 Dec 2026 18:21:49 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Rare The Hobbit book found in Oxfam sells for £5,200 - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBtR2NrUnh3NGlKNFlhOVVjSVdZeDdqbTRCODhVeW5zaXB5d1Fxdjg0QnU3b3FycGdOTXlQbHJyRWh0THVmRi1Z?oc=5",
       "summary": "Latest report from Ada Derana.",
@@ -272,53 +212,13 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Indian Oil Corp Sees No Viable Business in Sri Lanka's Trinco Tank Farm - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeFpvbTdlM1lFMFZzQ2J1N0ZFTFRIQVpKZHFMaTJoN05MekZBUEotSDFGMElaYTNLV3lBdDhqdnI4TmJzbG9MT25KbFp1dkNNZDU2Z0RNNXEtVUpLdDl4TEoxZm5TaVpDLWNYZlZGVTEydk0tZXpRUWRxaEFQSUI3LUhsNUpLUVhaYnBlYUdjZmRlYjJyOGJNaURZX1RaclRmamdadmVrZw?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Wed, 23 Dec 2026 16:50:44 GMT",
+      "title": "Eight clubs set for battle as Clifford Club Knockout Tournament begins today - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1DRUphSWNwMU9PaVBuQkRQbG9raHJzdE9KT3g0SERlWTJKaVJiaEhRUFhSbFRfSUtBWDhZX2UzalFWU2tGTTh3?oc=5",
+      "summary": "Latest report from Ada Derana.",
+      "date": "Sun, 27 Dec 2026 02:48:51 GMT",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka's Hayleys-China JV Wins 100MW/100MWh BESS Contract - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOVDBuWF95TmhiMThGQ3JkeUUwaENudUt3dDlKbU9YSnJnQUVWZmEzMWJzTnpUR2NJWEtPSmN2VDNZcnpoajhlWV9FTmFoUDA3Um5NRGczbkhTTzc4UnA0bFN2d3V0RGI5YTFkRGxKWFVQT1MxbS1pcE9wSjk4NjBPcmF1YmxoQjRPWDFMcWZwU1NVUzVvczBR?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Wed, 23 Dec 2026 00:52:05 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Sells 81-Pct of Offered Bills At Auction - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlgtQThxUVRnR0ZPSGRoZGEwdks3X0EtVjNZMTdPdnplRzF1bHVvcFF3QWxOQ1o5bHlQU0s4N1E0NmZ4NkZidnNFV3hoM0VmNDJFOWVXU3hWSzdMYTA0WkFfMzZiT1FSVTluZGk5WTJ2REtIbTctTUx2ekNwSWJ1UDRHaU12LWhwLVphSQ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Tue, 22 Dec 2026 14:22:25 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Western Province Generates 42.5-Pct of Sri Lanka GDP, Central Declines - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVnE0WEFkdXB4NVVCZGR0QnZreUJYcEdzYjFHTnlmS0g5RXdXODQ2U25FeVF0SjRYZ2szODhMa3VHanhVZjhVdnQtVUxLSUJaZEQ5bWR1NWs4QWZ0aXRyTEc2MHE3NlNPcmUyNGFrbGJHWnFJUm9SbGZOVTRTN25GWlZkQzBOcVAxekw0SkV6XzI1MEdrNmVpNkJtUmNSdFJzSGhMeQ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Tue, 22 Dec 2026 12:24:30 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka On the Warpath Against Foreign Guides and Tourists In Business - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOY0VrV3E3TFVVSjh1bW0ta0l4cW9JcjN2aHB2NmpCMUJvZVRrc0lVb2NDSG1BWmpfQUFSQk9WdHNJZXlfalZXR05kQS1XanFybkppQmVwY2pBcHZuLUFKeTBYT1pkUW5SMUJjdW5rdzBJUWg5MWNWU0lDeWtTUFdNb1JqTG1pWk9FZ0c2RU85OFh5YVJvNXIwM09aMkFBdFdOeGwtUmdkWTViZw?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Tue, 22 Dec 2026 12:04:16 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
       "category": "sri-lanka"
     },
     {
@@ -352,50 +252,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Labour’s Darren Jones creates ‘apocalypse app’ to help people stockpile",
-      "link": "https://www.theguardian.com/society/2026/dec/28/labour-darren-jones-apocalypse-app-stockpile-be-ready",
-      "summary": "Ex-minister says government’s Be Ready campaign was motivation for app but he also wants to show potential of AI The former cabinet minister Darren Jones has built an “apocalypse app” that lists preparations...",
-      "date": "Mon, 28 Dec 2026 13:41:11 GMT",
-      "image": "https://i.guim.co.uk/img/media/c84a9dbf79be2c6eb6c9862be7de75e668d851cc/0_0_4860_3888/master/4860.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d06dd287877282bcc1fd36018e82cee2",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "UK expresses ‘concern’ over US strike on Cuba without condemning Trump’s actions",
-      "link": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-mps-us-strike-cuba",
-      "summary": "Labour MPs and Lib Dem leader Ed Davey call on PM to condemn strike as breach of international law US attacks Cuba – latest updates Why has US attacked Cuba and what might happen next? The UK government has ...",
-      "date": "Mon, 28 Dec 2026 13:32:24 GMT",
-      "image": "https://i.guim.co.uk/img/media/ff042518b45d8e80ee8998174ee93bbab7c9728e/1294_0_6471_5176/master/6471.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=21d8e82a5cdb8fac5f1174e75a739bc6",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "London has had biggest exodus of residents among big global capitals, says OECD",
-      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "summary": "Economist calls for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrial...",
-      "date": "Mon, 28 Dec 2026 13:14:12 GMT",
-      "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dd045da62928b8f0d08f02a0d1fc4d2a",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Tribeca Loyal wins line honours in the Sydney-Hobart yacht race in Australia",
-      "link": "https://www.aljazeera.com/sports/2026/12/28/tribeca-loyal-wins-line-honours-in-the-sydney-hobart-yacht-race-in-australia?traffic_source=rss",
-      "summary": "Olympic champion Tom Slingsby helps Tribeca Loyal take line honours in one of the world's toughest ocean races.",
-      "date": "Mon, 28 Dec 2026 13:12:47 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "China warns of countermeasures over proposed US AI chip restrictions",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/china-warns-of-countermeasures-over-proposed-us-ai-chip-restrictions?traffic_source=rss",
-      "summary": "China has warned of ‘resolute countermeasures’ if the US implements proposed restrictions on AI chip exports.",
-      "date": "Mon, 28 Dec 2026 13:11:35 +0000",
+      "title": "‘No joy’: Russia steps up attacks on Ukrainians, economy",
+      "link": "https://www.aljazeera.com/news/2026/12/28/no-joy-russia-steps-up-attacks-on-ukrainians-economy?traffic_source=rss",
+      "summary": "In 2026, civilians across Ukraine bore the brunt of intensifying attacks amid mounting economic woes.",
+      "date": "Mon, 28 Dec 2026 14:25:55 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -405,70 +265,110 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "date": "Mon, 28 Dec 2026 13:10:17 GMT",
+      "date": "Mon, 28 Dec 2026 14:23:43 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/472e/live/0e9d24c0-029c-11f2-857b-116d6e26972c.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
     },
     {
-      "title": "Ousted prime minister Sheikh Hasina denied entry into Bangladesh",
-      "link": "https://www.theguardian.com/world/2026/dec/28/ousted-prime-minister-sheikh-hasina-denied-entry-into-bangladesh",
-      "summary": "Former leader attempts to return from India despite facing death sentence, as fresh political violence erupts in Bangladesh Bangladesh’s ousted prime minister Sheikh Hasina has been turned back at the countr...",
-      "date": "Mon, 28 Dec 2026 13:06:30 GMT",
-      "image": "https://i.guim.co.uk/img/media/253c42d03d8e93f63b85633e37a86d8d6884a0d7/0_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=52d82a76c2445c81795528e29d1fa52e",
+      "title": "Bayer to resume early UK access to cancer drugs after VAT lifted",
+      "link": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "summary": "Treasury decision to lift tax on free ‘innovative treatments’ comes as UK seeks to attract pharma investment The drug company Bayer has said it will start accepting new patients again on a scheme to give fre...",
+      "date": "Mon, 28 Dec 2026 14:22:56 GMT",
+      "image": "https://i.guim.co.uk/img/media/62054d64e9f984a6463baa547a6b139bf15be537/451_0_3908_3126/master/3908.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0e5b77778f3dbbd1298a6a72401cdb65",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "Cuba warns it will respond forcefully to any further US attacks",
-      "link": "https://www.aljazeera.com/news/2026/12/28/cuba-warns-it-will-respond-forcefully-to-any-further-us-attacks?traffic_source=rss",
-      "summary": "Cuba's President Miguel Diaz-Canel says 'completely unjustified' US attack on Havana injured one person.",
-      "date": "Mon, 28 Dec 2026 13:03:58 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Israeli court upholds detention of Palestinian peace activist without trial",
-      "link": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
-      "summary": "Civil society groups have criticised arrest of Mahdi Tounsi, who will remain in jail in harsh conditions A judge in Israel has rejected an attempt to overturn a six-month administrative detention order again...",
-      "date": "Mon, 28 Dec 2026 13:02:52 GMT",
-      "image": "https://i.guim.co.uk/img/media/34c1d5bee5056f33533a686d90568377eef013d6/312_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5529f3baff7226a81a82a9593949536a",
+      "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
+      "summary": "Cuban exile community in Miami takes to the streets with Trump banners and chants to celebrate the US attack US attacks Cuba – live updates The Cuban exile community in Miami’s neighborhood known as Little H...",
+      "date": "Mon, 28 Dec 2026 14:22:05 GMT",
+      "image": "https://i.guim.co.uk/img/media/c3311b74a4eb9731396acaffee32cd67796de3c9/720_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9a4627f763a78e47eef20ff985bf6ada",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
-      "title": "The slow death of media freedom in Pakistan",
-      "link": "https://www.aljazeera.com/opinions/2026/12/28/the-slow-death-of-media-freedom-in-pakistan?traffic_source=rss",
-      "summary": "Growing censorship is stifling Pakistan’s media and hurting its democracy.",
-      "date": "Mon, 28 Dec 2026 13:01:22 +0000",
+      "title": "Sikh temple shooting in California leaves multiple injured",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/sikh-temple-shooting-in-california-leaves-multiple-injured?traffic_source=rss",
+      "summary": "Six people have been injured after a shooting occurred at a Sikh temple in California’s San Joaquin County.",
+      "date": "Mon, 28 Dec 2026 14:19:38 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "US strikes Cuba: What we know so far",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/us-strikes-cuba-what-we-know-so-far?traffic_source=rss",
-      "summary": "US strikes Cuba: What we know so far",
-      "date": "Mon, 28 Dec 2026 12:30:11 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "'Everyone woke up': Witnesses in Havana say they saw drones and felt explosions",
-      "link": "https://www.bbc.co.uk/news/videos/c6evvem420gro?at_medium=RSS&at_campaign=rss",
-      "summary": "Two witnesses describe hearing drones and impacts from Havana after Donald Trump said the US had carried out a 'precision strike' on the country.",
-      "date": "Mon, 28 Dec 2026 12:07:00 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4b68/live/50c85150-02b8-11f2-83aa-1be806eb3ef7.jpg",
+      "title": "Why has the US launched an attack on Cuba?",
+      "link": "https://www.bbc.co.uk/news/videos/ckr553070prvo?at_medium=RSS&at_campaign=rss",
+      "summary": "BBC security correspondent Frank Gardner analyses why the US attacked Cuba and what comes next.",
+      "date": "Mon, 28 Dec 2026 14:19:07 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c124/live/67ca5480-02c6-11f2-b462-6bbda1ac84cb.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Was 2026 the year that bitcoin ran out of hype? | Nils Pratley",
+      "link": "https://www.theguardian.com/technology/nils-pratley-on-finance/2026/dec/28/was-2026-the-year-that-bitcoin-ran-out-of-hype",
+      "summary": "Conditions were ostensibly great for the cryptocurrency, and yet it lost almost half of its value in dollar terms Financial conditions, you might think, were terrific for bitcoin in 2026. If the cryptocurren...",
+      "date": "Mon, 28 Dec 2026 14:15:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/93a9369842df1323be8b777415e963d56dee0139/509_0_3885_3110/master/3885.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=32921ba349f55deb3e38bd5ea4b4dcd0",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Protesters demolish party office of ousted Bangladeshi PM Sheikh Hasina",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/protesters-demolish-party-office-of-ousted-bangladeshi-pm-sheikh-hasina?traffic_source=rss",
+      "summary": "Protesters used an excavator to demolish an Awami League office in Bangladesh’s capital, Dhaka.",
+      "date": "Mon, 28 Dec 2026 14:11:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Sheikh Hasina denied Bangladesh entry in first attempt since 2024 exile",
+      "link": "https://www.aljazeera.com/news/2026/12/28/sheikh-hasina-denied-entry-into-bangladesh-in-first-attempt-since-2024-exile?traffic_source=rss",
+      "summary": "Ousted leader facing a death sentence says she will 'try again next month' after she was refused entry to Bangladesh.",
+      "date": "Mon, 28 Dec 2026 14:06:41 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction",
+      "summary": "US lawmakers respond with bipartisan dismay after the attack was launched without congressional authorization US attacks Cuba – live updates US lawmakers were reacting to US airstrikes on Cuba with initial b...",
+      "date": "Mon, 28 Dec 2026 14:04:17 GMT",
+      "image": "https://i.guim.co.uk/img/media/8b0c068f81de0267a791791db766d1625fd5dc06/437_0_4371_3497/master/4371.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d0c0aa8ee7add16e37f0fdae235de4eb",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "First Thing: Trump says US has attacked Cuba",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/first-thing-trump-says-us-has-attacked-cuba",
+      "summary": "President claimed strike to eliminate ‘offensive drone and missile program’ was ‘completely successful’. Plus: powerful storm poised to hit US east coast Good morning. Donald Trump has said the ⁠US ​military...",
+      "date": "Mon, 28 Dec 2026 14:01:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/0fcb3f7cbb9c03b8a9aab7e2fa2e5eb35a23f9c7/853_0_6467_5174/master/6467.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7023ea3866f0e29ca1b4397978f74e1a",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "CAF President Motsepe to lead AFCON inspection amid readiness concerns",
+      "link": "https://www.aljazeera.com/sports/2026/12/28/caf-president-motsepe-to-lead-afcon-inspection-amid-readiness-concerns?traffic_source=rss",
+      "summary": "The ​24-team Africa Cup of Nations is scheduled ⁠⁠to kick off in June, with fixtures in Kenya, Tanzania and Uganda.",
+      "date": "Mon, 28 Dec 2026 13:33:10 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     }
   ]
