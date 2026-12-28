@@ -1,24 +1,29 @@
 {
-  "updatedAt": "2026-12-28T05:54:07.644Z",
+  "updatedAt": "2026-12-28T07:09:05.357Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20761.63,
-      "change": -29.32,
-      "percentage": -0.1410228969816194
+      "value": 20720.94,
+      "change": -70.01,
+      "percentage": -0.33673304971634294
     },
     "snp": {
-      "value": 5989.5,
-      "change": -9.93,
-      "percentage": -0.1655157239937794
+      "value": 5984.74,
+      "change": -14.69,
+      "percentage": -0.24485659470983076
     },
-    "turnover": 838615317.85,
-    "shareVolume": 26222437,
+    "turnover": 1537803329.2,
+    "shareVolume": 41885261,
     "topGainers": [
       {
-        "symbol": "ASPH",
-        "price": 0.6,
-        "changePercentage": 20
+        "symbol": "MULL",
+        "price": 7.5,
+        "changePercentage": 17.1875
+      },
+      {
+        "symbol": "BERU.R0000",
+        "price": 0.7,
+        "changePercentage": 16.666666666666668
       },
       {
         "symbol": "CALU.U0000",
@@ -31,14 +36,9 @@
         "changePercentage": 11.764705882352942
       },
       {
-        "symbol": "SEMB",
-        "price": 1,
-        "changePercentage": 11.11111111111111
-      },
-      {
-        "symbol": "MULL",
-        "price": 7.1,
-        "changePercentage": 10.9375
+        "symbol": "CFI",
+        "price": 295.5,
+        "changePercentage": 9.343200740055504
       }
     ]
   },
