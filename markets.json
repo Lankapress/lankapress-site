@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-28T07:09:05.357Z",
+  "updatedAt": "2026-12-28T08:42:21.700Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20720.94,
-      "change": -70.01,
-      "percentage": -0.33673304971634294
+      "value": 20694.92,
+      "change": -96.03,
+      "percentage": -0.46188365610999016
     },
     "snp": {
-      "value": 5984.74,
-      "change": -14.69,
-      "percentage": -0.24485659470983076
+      "value": 5968.37,
+      "change": -31.06,
+      "percentage": -0.5177158496723856
     },
-    "turnover": 1537803329.2,
-    "shareVolume": 41885261,
+    "turnover": 1955303624.45,
+    "shareVolume": 56314668,
     "topGainers": [
       {
         "symbol": "MULL",
-        "price": 7.5,
-        "changePercentage": 17.1875
+        "price": 7.4,
+        "changePercentage": 15.625
       },
       {
-        "symbol": "BERU.R0000",
-        "price": 0.7,
-        "changePercentage": 16.666666666666668
+        "symbol": "SHAW",
+        "price": 260,
+        "changePercentage": 7.772020725388601
       },
       {
-        "symbol": "CALU.U0000",
-        "price": 11,
-        "changePercentage": 12.244897959183673
+        "symbol": "ODEL",
+        "price": 12.9,
+        "changePercentage": 7.5
       },
       {
         "symbol": "TESS",
-        "price": 1.9,
-        "changePercentage": 11.764705882352942
+        "price": 1.8,
+        "changePercentage": 5.882352941176471
       },
       {
-        "symbol": "CFI",
-        "price": 295.5,
-        "changePercentage": 9.343200740055504
+        "symbol": "RCH",
+        "price": 203,
+        "changePercentage": 5.181347150259067
       }
     ]
   },
