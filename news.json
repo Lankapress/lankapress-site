@@ -1,51 +1,101 @@
 {
-  "updatedAt": "2026-12-28T22:33:03.961Z",
+  "updatedAt": "2026-12-28T23:33:07.428Z",
   "articles": [
+    {
+      "title": "Why could Sri Lanka turn out to be Indian bureaucrats’ top winter escape? - Whispers in the Corridors",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWEx2bUNpdi1lYlRNTTc0aDU2dVlxSkZsVUg1NkhFUEFFd2I4c1pxUHIweGl0SlJyb1FwaUowZ1M5V1ZuVmxUa1NkZFlfSkRWTFlaN1BwaldUOHpVR3lxTW1BdmdlV1hfbThobHY1WmVxb0hNdlBYM0FfcVU2T2stMmx5cTA1SGYwTkVPbXdPTFprOHJGN0Z5Q3NScllHYThFb0xOcGFGczlaOHd4dlR4NQ?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 22:49:02 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka in 2027: The year of hard truths - Island.lk",
+      "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HZnU2bW9kMUllSGEtd0prZGhqalQ5cmt6eGFGdFNDcEpOd1JGZDk3T0c4QVJ4Y1Mwd3JUb21BX0MxMmUwdzFnbzhUMi1tLXkwNncxaldzdWVtTGNnYUItRThhTTVVaE5JU3NEUA?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 22:45:13 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Building a more connected Sri Lanka - Island.lk",
+      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE00eVZsa0JEVFpYZl94bFN6bUhWOHlIa0s5MHBnRzBNUFRiYnlqWmUycnZFNWczN182bUlNZk8xVVFaMWROS2xzRVQ4d1VnakROWFZxM283M1lUd3VjUERfT1ZPUEg?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 22:44:16 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "3 Indians arrested in Sri Lanka for tourist visa violations - The Pioneer",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYTlLdHIzeThqa0w2SW9WVm1YZkc1eVY4UW9ab2FOUUFBSElrSEhpX1hDWEZTQ3FKcGNKVnhHeHVweWtVbjlkMkU3RElqRlpuSm5DX3ZJRklVTE1FVWFMTkZ0RU01c2tPeGxBZXhzakYyZkd2TktTMFlDbGF4cXhsMWNwY1h5Y0lvZUsyWUJ0MjhJRHQx0gGiAUFVX3lxTE5wc1FGa2F5ZVQ2ZWdNWUdkVDctMGh2V3ZiT1JIajJ1aEdHMmVSQjc1SnRVeTdfNmx4dkhpTk5rZmhTQ2YtcmZGWXZBNjVWVHdmZ2ZucnRCX0M2TVl4NnVSdTY4ekdmVnN0d0tRNTdUSHJhQk1kTS1ibzVzczdrWDZKZkFlekRJQzNyTmxwc2N3eWhqWkJSVnBNRzc2cE1jSHhOQQ?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Mon, 28 Dec 2026 22:36:10 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "March 12 Movement slams govt. over bid to ‘take control of RTIC’",
+      "link": "http://island.lk/march-12-movement-slams-govt-over-bid-to-take-control-of-rtic/",
+      "summary": "The March 12 Movement has strongly condemned what it describes as the Mass Media Ministry’s attempt to interfere in the appointment of the Director General of the Right to Information Commission (RTIC). In a...",
+      "date": "Mon, 28 Dec 2026 22:35:57 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "CPSL condemns US attack",
+      "link": "http://island.lk/cpsl-condemns-us-attack/",
+      "summary": "The Communist Party of Sri Lanka (CPSL) has condemned, in the strongest possible terms, the US attack on Cuba. General Secretary CPSL Dr. G. Weerasinghe said that the bombing of Havana is a naked act of impe...",
+      "date": "Mon, 28 Dec 2026 22:33:18 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Governor orders prompt action to demolish illegal constructions in Akurana blamed for record floods",
+      "link": "http://island.lk/governor-orders-prompt-action-to-demolish-illegal-constructions-in-akurana-blamed-for-record-floods/",
+      "summary": "By S.K. Samaranayake Central Province Governor Dr. Harsha Suranga Fernando has directed the Chairman of the Akurana Pradeshiya Sabha to take legal action against the owners of 100 structures identified as un...",
+      "date": "Mon, 28 Dec 2026 22:32:54 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Doctors lodge complaint with CID over hackers",
+      "link": "http://island.lk/doctors-lodge-complaint-with-cid-over-hackers/",
+      "summary": "Specialist Dr. Chamal Sanjeewa, President of the Trade Union Alliance of Doctors for Medical and Civil Rights, has lodged a complaint with the Criminal Investigation Department (CID) requesting an investigat...",
+      "date": "Mon, 28 Dec 2026 22:31:27 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Building a more connected Sri Lanka",
+      "link": "http://island.lk/building-a-more-connected-sri-lanka/",
+      "summary": "by Jehan Perera The government faces the challenge of developing the economy and maintaining social stability in a society where ethnic and religious identities remain politically sensitive. In nationally si...",
+      "date": "Mon, 28 Dec 2026 22:30:59 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rajapaksas’ SLPP seizes on India raids to warn of ‘LTTE revival’ - Tamil Guardian",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZHJsck10eVRrM1BzdXRGSUdRcHY1aDNvR2FvZjlzbktiRmlhMHlleW4xMUtiN1QtVjZBTm13SGFtTzRWVmE3LXliMTVQTzdGTk1OaXlVMUFXSXpmZ29LMUdJVk0xV1N0UFo4UTJkVTBtTjBvOEMtdG1rdnB4SlQyZkxlYUsyUFlIeUJWRFhQT3JvSzdN?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Mon, 28 Dec 2026 22:15:18 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka’s African opportunity: Why Foreign Minister Vijitha Herath’s Rwanda visit matters - Daily FT",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNUGV4U3U5SHpWUVlqUnl0MHlXYklsT2hqenhaWUFyNXZWMHVoZlJjbmVUUU5ibk9qQ0lYcnMyT19GOGRWaTVaM29qV3h1RzVBT3hjcVdUaTFaNjVqbkNXa0hZbTBRSnNCVUJhZEozVWRCclpSZzM3R29lSHJ4X1hmWmZjVDAzbXNwUERvZlZpWVg4Y0FBNks5ZDA1V3ZNLUtubFZHZjlodTRNaHQ3NW81WEtwVzdaUzJMYXR4TlhXNE9vZnM?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 21:17:39 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lankan police thank Sinhala Buddhist monk on bail over alleged Pulmoddai assault - Tamil Guardian",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSzMxckliYzY3RjBYZ1AzME5TWEtZOWItSGxoS1A0TUxwc3dtMTFvemplNUxrUFJLVGsxeXo5Y2lKRUdkRUc1dmhORmlYWDFqQWQyaGxPQTRSdHBRQWxtQ1lpWWN0UFFzekFERFBRTG83WXRNVVppNEhaMzBHMk9oMDUxSTZ5NVNpNU9WQklCXy1oTXhhUFlEbVRFRTJ1cEV6Vi1ITXczV05uUUM2QXpQWjl0VzNmU2tlcmhN?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 20:19:39 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "British barristers agree closer ties with Sri Lankan lawyers - Tamil Guardian",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPYnJGdS1oRWFzdjNhUlE5QVNaN3RUaThrSVVJcC1DNTBQOXVjNjJscm45cV9kRS1FUnFjV0JQNFprS3AwdUVrNFpVd3hWbjlnaWNqTEducHctTXhQZ2VYWGxSc012WVd5TzJUVGppSFQySUx6RlA3b21sdkVfbGZLNy1VN0Z3alpUMDl4SW1BTUdURVJfSmV1TElpRUQzWjZpekhOQjJGNEE1QXNp?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 19:07:30 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "'Be Fair With Her': Sri Lanka's Rajapaksa Family Backs Hasina's Return to Bangladesh - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQT1ZBcW9peF9nSkRweFM2QVd0ck0tdXQxRVRnRTl5M2dYVm90WlY0WGlxTDU1SHZUdjFtNkFJLUpYOWF4OV9mb3Y3MTNtQTE1am1RRkNvYmFYcnhSVnZlMDFGdUptaEk2TjROM2xUZjNfdk5VY3BrU0t5c2FYSkVUbTE4bnI2cGwzYXhRZ25kT1oyZy1wODZ3UW9hMjVEN1ZqQ0twWExKTWprTk9IY0lRbDN2VkNxZFFMWlMxSzJZdmlGRUpOXzBnb1NGdmJrRldFbkxXZjJhVkU3VXc?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Mon, 28 Dec 2026 18:26:08 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -112,16 +162,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka’s Export Earnings surpass US$ 17 Billion during January–November 2026, Recording 7.81% Growth",
-      "link": "http://island.lk/sri-lankas-export-earnings-surpass-us-17-billion-during-january-november-2026-recording-7-81-growth/",
-      "summary": "Sri Lanka’s total exports, comprising both merchandise and services, reached US$ 17 billion during January–November 2026, recording a year-on-year growth of 7.81% compared with US$ 15.77 billion in the corre...",
-      "date": "Mon, 28 Dec 2026 13:46:42 +0000",
-      "image": "http://island.lk/wp-content/uploads/2026/12/Screenshot_20261228_190634_M365-Copilot.jpg",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka sees fresh record high tourist arrivals in 2026; but revenue falls",
       "link": "https://economynext.com/sri-lanka-sees-fresh-record-high-tourist-arrivals-in-2026-but-revenue-falls-293898/",
       "summary": "ECONOMYNEXT – Sri Lanka recorded an all-time high tourist arrival this year, surpassing the historical high number of foreign visitors who arrived in the country in 2025, the government said. However, touris...",
@@ -162,16 +202,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Japan executes two death-row inmates",
-      "link": "http://island.lk/japan-executes-two-death-row-inmates/",
-      "summary": "Japan has executed two death-row prisoners, including a man who killed 19 people in a 2016 stabbing rampage at a care home for people with disabilities. Satoshi Uematsu was hanged along with another prisoner...",
-      "date": "Mon, 28 Dec 2026 09:36:58 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
       "title": "High mortgage rates to dampen global housing markets: Fitch Ratings",
       "link": "https://economynext.com/high-mortgage-rates-to-dampen-global-housing-markets-fitch-ratings-293863/",
       "summary": "Fitch expects home price growth to remain subdued across most markets covered in the report next year,",
@@ -179,16 +209,6 @@
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sheikh Hasina says ‘not allowed’ to enter Bangladesh",
-      "link": "http://island.lk/sheikh-hasina-says-not-allowed-to-enter-bangladesh/",
-      "summary": "Ousted and exiled Prime Minister Sheikh Hasina says she was not allowed to enter Bangladesh from India, and that she will “try again next month”. Hasina, 79, faces a death sentence for the killing of an esti...",
-      "date": "Mon, 28 Dec 2026 09:30:29 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
       "category": "sri-lanka"
     },
     {
@@ -209,26 +229,6 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Former Bangladeshi Prime Minister Sheikh Hasina arrives at India border",
-      "link": "http://island.lk/former-bangladeshi-prime-minister-sheikh-hasina-arrives-at-india-border/",
-      "summary": "Former Bangladeshi PM Sheikh Hasina has reached India’s Petrapole border crossing, where she plans to cross into Bangladesh. Ousted in a student-led uprising in 2024, Hasina faces a death sentence and immedi...",
-      "date": "Mon, 28 Dec 2026 07:37:58 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Trump says US launched strike against Cuba",
-      "link": "http://island.lk/trump-says-us-launched-strike-against-cuba/",
-      "summary": "President Donald Trump says the US military has launched a strike against Cuba. “At my direction, the United States Military and the United States Southern Command have launched a precision strike against Cu...",
-      "date": "Mon, 28 Dec 2026 07:34:15 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
       "category": "sri-lanka"
     },
     {
@@ -352,6 +352,76 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Hawthorn AFL player Jarman Impey missing after boat capsizes on Murray River",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
+      "summary": "Hawks confirm All-Australian defender involved in ‘serious’ accident AFL working with club and relevant authorities to find 31-year-old Hawthorn AFL footballer Jarman Impey is missing after a boating acciden...",
+      "date": "Mon, 28 Dec 2026 23:14:29 GMT",
+      "image": "https://i.guim.co.uk/img/media/a7d4fa91fafaa251142ba0889e4ef243d1f610a5/500_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=97a5a899f5ea7f1a08f4f4375287e86b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Gunmen kill at least 21 in Nigeria’s northwest ahead of election rally",
+      "link": "https://www.aljazeera.com/news/2026/12/28/gunmen-kill-at-least-21-in-nigerias-northwest-ahead-of-election-rally?traffic_source=rss",
+      "summary": "A wave of recent attacks in Nigeria's Zamfara State has killed dozens of people.",
+      "date": "Mon, 28 Dec 2026 23:01:08 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Trump signs law to boost retirement benefits for combat-injured veterans",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-veterans-law",
+      "summary": "Changes allow medically retired veterans to receive retirement pay and disability pay simultaneously Donald Trump signed a major veterans benefits package into law on Monday that will extend benefits and com...",
+      "date": "Mon, 28 Dec 2026 22:58:25 GMT",
+      "image": "https://i.guim.co.uk/img/media/d63818f191640d580f5f3b89760d417f3d7b34d6/654_0_4611_3689/master/4611.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=aed3476b7d49b7ad65d15dfead610cd1",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest ...",
+      "date": "Mon, 28 Dec 2026 22:54:30 GMT",
+      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53d54177472a31c0ff8bdfb69afbb38d",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "One person killed and others injured in California Sikh temple shooting",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/sikh-temple-shooting-northern-california",
+      "summary": "Police say one suspect arrested after shooting at busy temple in French Camp on Sunday A shooting at a Sikh temple in central California has left one man dead and five others in the hospital, authorities sai...",
+      "date": "Mon, 28 Dec 2026 22:39:27 GMT",
+      "image": "https://i.guim.co.uk/img/media/778f7afcec00ad0acbe981eba98c12ba790ea141/522_0_6096_4877/master/6096.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c658de8cd8f0245c83e53c2a2e499527",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Two arrested after man and teenage girl die in jetski incident at Melbourne beach",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/28/arrest-made-after-man-and-girl-die-in-jetski-collision-at-melbourne-beach-ntnfb",
+      "summary": "Premier Jess Wilson says deaths are ‘devastating’ and promises to look at restrictions on the use of jetskis Get our breaking news email , free app or daily news podcast Police are investigating the deaths o...",
+      "date": "Mon, 28 Dec 2026 22:36:53 GMT",
+      "image": "https://i.guim.co.uk/img/media/7cc8a2e9bd490ff53ad5ca5243c8e75edbf0d979/0_0_3468_2777/master/3468.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b6bf7db2d2ed7b60b568c69b60c61920",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Why did Trump strike Cuba now?",
+      "link": "https://www.aljazeera.com/news/2026/12/28/why-did-trump-strike-cuba-now?traffic_source=rss",
+      "summary": "The Trump administration's latest move builds on an ongoing US campaign against Havana.",
+      "date": "Mon, 28 Dec 2026 22:34:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "75,000 Palestinians killed in Israel’s genocidal war on Gaza",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/28/75000-palestinians-killed-in-israels-genocidal-war-on-gaza?traffic_source=rss",
       "summary": "The killing of Anwar Abu Rayala brings the death toll in Israel’s war on Gaza to 75,000 Palestinians since October 2023.",
@@ -382,46 +452,6 @@
       "category": "international"
     },
     {
-      "title": "US family killed in crash while driving wrongfully accused son home from jail",
-      "link": "https://www.theguardian.com/us-news/2026/dec/27/new-york-family-killed-car-crash-son-released-jail",
-      "summary": "New York officials reveal man’s brother, also killed alongside their parents, had reportedly impersonated him in rape case A community in Brooklyn, New York , is mourning after a car crash killed a man who h...",
-      "date": "Mon, 28 Dec 2026 21:47:30 GMT",
-      "image": "https://i.guim.co.uk/img/media/a1225d03b7216b578338afc7e58024247d885c2f/244_0_1830_1465/master/1830.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d5233ee37b206e6ebd64f91647dae54f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic ...",
-      "date": "Mon, 28 Dec 2026 21:19:55 GMT",
-      "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7184d171b1466168c1effee31f3f14c2",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "US ‘may go all the way’ says Trump as world leaders condemn strikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all th...",
-      "date": "Mon, 28 Dec 2026 21:19:24 GMT",
-      "image": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=265abe4f204e9a940791cdaf56172d43",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Who are January’s top 10 transfer window targets? Vinicius, Nusa, Rashford?",
-      "link": "https://www.aljazeera.com/sports/2026/12/28/who-are-the-top-ten-transfer-targets-in-the-january-transfer-window?traffic_source=rss",
-      "summary": "Manchester United expected to dominate the transfer window, but Real Madrid, Barcelona and Arsenal are also on the move.",
-      "date": "Mon, 28 Dec 2026 20:42:01 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
@@ -429,36 +459,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
-      "summary": "Ousted prime minister seeks to return despite facing death sentence at home.",
-      "date": "Mon, 28 Dec 2026 20:28:14 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Pro-Cuba rallies planned across Australia and calls to end Aukus after US strikes on Havana",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/28/pro-cuba-rallies-planned-across-australia-after-us-strikes-on-havana-amid-calls-to-end-aukus-in-retaliation",
-      "summary": "Greens leader David Shoebridge condemns ‘criminal’ attack as protests set for Sydney, Melbourne, Brisbane and Perth US attacks Cuba – live updates Why has the US attacked Cuba? Get our breaking news email , ...",
-      "date": "Mon, 28 Dec 2026 20:02:43 GMT",
-      "image": "https://i.guim.co.uk/img/media/3c30d0ead2ec3e5b912bb305f84e647766bb6ff1/799_0_4285_3430/master/4285.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0d5852dc417f3e7471777dfc1e8c3552",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Trump claims Cuba posed ‘direct threat’ to US as he defends airstrikes",
-      "link": "https://www.theguardian.com/us-news/2026/dec/28/trump-cuba-press-conference",
-      "summary": "US president says ‘all options’ are on the table after he launched military attacks on naval shipyard in Havana Why has the US attacked Cuba, and what might happen next? US attacks Cuba - live updates Donald...",
-      "date": "Mon, 28 Dec 2026 19:50:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/1d793026c3ea309ac4e5240f1243528a1d1fd6a0/458_0_4583_3667/master/4583.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=826fc2c91026f09e29ef14eed11b008c",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
       "category": "international"
     },
     {
