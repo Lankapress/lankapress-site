@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-28T04:34:39.478Z",
+  "updatedAt": "2026-12-28T05:54:07.644Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20781.69,
-      "change": -9.26,
-      "percentage": -0.044538609346855246
+      "value": 20761.63,
+      "change": -29.32,
+      "percentage": -0.1410228969816194
     },
     "snp": {
-      "value": 5998.19,
-      "change": -1.24,
-      "percentage": -0.02066863018653439
+      "value": 5989.5,
+      "change": -9.93,
+      "percentage": -0.1655157239937794
     },
-    "turnover": 92945038.7,
-    "shareVolume": 4635948,
+    "turnover": 838615317.85,
+    "shareVolume": 26222437,
     "topGainers": [
       {
         "symbol": "ASPH",
@@ -21,24 +21,24 @@
         "changePercentage": 20
       },
       {
+        "symbol": "CALU.U0000",
+        "price": 11,
+        "changePercentage": 12.244897959183673
+      },
+      {
+        "symbol": "TESS",
+        "price": 1.9,
+        "changePercentage": 11.764705882352942
+      },
+      {
         "symbol": "SEMB",
         "price": 1,
         "changePercentage": 11.11111111111111
       },
       {
-        "symbol": "CFI",
-        "price": 296,
-        "changePercentage": 9.528214616096207
-      },
-      {
-        "symbol": "UBC",
-        "price": 11.5,
-        "changePercentage": 6.481481481481482
-      },
-      {
-        "symbol": "HUNA",
-        "price": 14,
-        "changePercentage": 6.0606060606060606
+        "symbol": "MULL",
+        "price": 7.1,
+        "changePercentage": 10.9375
       }
     ]
   },
