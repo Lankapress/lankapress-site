@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-28T08:42:21.700Z",
+  "updatedAt": "2026-12-28T09:52:44.690Z",
   "cse": {
-    "status": "Regular Trading",
+    "status": "Market Close (Statistics Being Finalized)",
     "aspi": {
-      "value": 20694.92,
-      "change": -96.03,
-      "percentage": -0.46188365610999016
+      "value": 20678.81,
+      "change": -112.14,
+      "percentage": -0.5393692928894543
     },
     "snp": {
-      "value": 5968.37,
-      "change": -31.06,
-      "percentage": -0.5177158496723856
+      "value": 5976.81,
+      "change": -22.62,
+      "percentage": -0.37703581840274825
     },
-    "turnover": 1955303624.45,
-    "shareVolume": 56314668,
+    "turnover": 2058446479.2,
+    "shareVolume": 60825620,
     "topGainers": [
       {
         "symbol": "MULL",
-        "price": 7.4,
-        "changePercentage": 15.625
+        "price": 7.3,
+        "changePercentage": 14.0625
       },
       {
-        "symbol": "SHAW",
-        "price": 260,
-        "changePercentage": 7.772020725388601
+        "symbol": "HUNA",
+        "price": 14.4,
+        "changePercentage": 9.090909090909092
+      },
+      {
+        "symbol": "CFI",
+        "price": 290.25,
+        "changePercentage": 7.400555041628122
       },
       {
         "symbol": "ODEL",
-        "price": 12.9,
-        "changePercentage": 7.5
+        "price": 12.8,
+        "changePercentage": 6.666666666666667
       },
       {
         "symbol": "TESS",
         "price": 1.8,
         "changePercentage": 5.882352941176471
-      },
-      {
-        "symbol": "RCH",
-        "price": 203,
-        "changePercentage": 5.181347150259067
       }
     ]
   },
