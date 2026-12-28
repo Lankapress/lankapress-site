@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-28T15:42:44.249Z</lastmod>
+    <lastmod>2026-12-28T15:46:25.063Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lankan-lawmaker-backs-india-land-bridge-despite-government-denials-of-talks.html</loc>
+    <lastmod>2026-12-28T15:45:52.763Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-ruling-jvp-slams-us-attack-on-cuba-as-unjust-and-inhumane.html</loc>
