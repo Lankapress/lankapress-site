@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-29T01:09:44.739Z",
+  "updatedAt": "2026-12-29T03:22:14.052Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Pre Trading",
     "aspi": {
       "value": 20678.81,
-      "change": -112.14,
-      "percentage": -0.5393692928894543
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 5965.46,
-      "change": -33.97,
-      "percentage": -0.57
-    },
-    "turnover": 2058446479.2,
-    "shareVolume": 60825620,
-    "topGainers": [
-      {
-        "symbol": "MULL",
-        "price": 7.3,
-        "changePercentage": 14.0625
-      },
-      {
-        "symbol": "HUNA",
-        "price": 14.4,
-        "changePercentage": 9.090909090909092
-      },
-      {
-        "symbol": "CFI",
-        "price": 290.25,
-        "changePercentage": 7.400555041628122
-      },
-      {
-        "symbol": "ODEL",
-        "price": 12.8,
-        "changePercentage": 6.666666666666667
-      },
-      {
-        "symbol": "TESS",
-        "price": 1.8,
-        "changePercentage": 5.882352941176471
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
