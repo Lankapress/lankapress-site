@@ -1,51 +1,61 @@
 {
-  "updatedAt": "2026-12-29T16:42:01.221Z",
+  "updatedAt": "2026-12-29T17:38:41.365Z",
   "articles": [
+    {
+      "title": "Death of 14-year-old boy in Wariyapola sparks murder investigation",
+      "link": "https://www.newswire.lk/2026/12/29/death-of-14-year-old-boy-in-wariyapola-sparks-murder-investigation/",
+      "summary": "Police have launched a murder investigation after a 14-year-old boy was found tied to a bed in critical condition at Continue Reading The post Death of 14-year-old boy in Wariyapola sparks murder investigati...",
+      "date": "Tue, 29 Dec 2026 17:34:17 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261230_013347_Chrome.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s UNP demands single government stance on US strike on Cuba - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTndJZ05jcjRLSndPclZLNkd2LXRMdXdxcFVsZlQzLUdMNm9vSURpV1I0T0NDOXJnbVhaS05aVzFLTzczUHpEWG5HRFJzSWZLUDlOVk9WZi13dmJFRWNZeW1vcXdYNU1PblVubVM2VHFDZ0xYenJqZTNXUzVDdDY3dFZrbzFkLUU0Y1pydHhxVENIczNzbVBELUhFOFN5RzdWdVE?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 17:27:53 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Expresses Concern Over US Strikes On Cuba, Ruling Party Condemns Attack - Outlook India",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSHpwV1l0SkhEanNEdWVOOW5qcWxocTl0RVFQeGlQR0xBWnVXWGM3WGFSb1hfN3d3NGdDd3ZCSjFzTmJrRzY1bFNXUDhJQWh4MGZHakxYb09rSHpiNUUwdTVBWTU1VTlRUUIxdDdwYkhfYk9aZWtGb2JWdzhpUVY5NE5vX3FTRVg5RkdBMFBhcGRtRk5ZRTV1MWhUM1J0dkR0bU1yN1BQbDNPd3owY0NON2g1SUNqc1dmZGU4Y1lpVm3SAc4BQVVfeXFMUDlZWXJ2U0N0Y3ppY3dPd1RZTDI5QjVSdlVXSlFTbHR4R2lIdUM1NjlQTEJDRzdmM2RZVUtlazRwcXBVbGdtcmdZNlJUQzFuZ2didmFzZFhFQmM1NUtPQmNpY1JPYjB1SHM5N0RzV2hVR2o3Wk9seUNoQVFrYTJfVjhaaHpKN3F1RHVFN0RvQ25jdHdlbHphazNuUGNTS2ZIWElJTDlyVmhqdWpoWEhPdGh5NUswQldfbkF5amt6M0NFU3JFV2ptalpMWUpkekE?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 17:21:24 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka cricketer Janith Liyanage gets lost wallet back in Pune - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQTmpVMEdMVGlnNjB3c1FJa2prVWRJRXY2RnFWTENlalhpSkNBMzdOOXhJRm9UVnRBYmRhZURxM0F4MlVPNTFKR3plamRLRlZJWWZ5U28yYXJHVUg2aHRXaVVfZDAwUGdVdG1GNVhfdm5ULWlPbVF3d0sxN2xuUFVIczBNTEhFVWtXeVc5cmRsLVV4dW5zc3pVMUk1WndPeGJ5TFhtX292QW9zQTEwUGtv0gG0AUFVX3lxTE04VExDeEVNMGJpWUtydUdRU0Jta3FYSGFXYTVEbkZiUWFNQmlLa3RvdUdwaWVvYUpLa2k2bjlaOFdLOHpIbWNUVi1ORVg2bzR6bHFBLTBUYm80cS11cExCWDFZbV9nOG5oYTVteWpGbFJBMG5GdDFzRHlwNVhJblM0M3dSNHE0TS0ta21mN1BHblNmTDczbHJOMGpobDljQ1gyaUlsWURGRWtWWElfN3c1WE9FUw?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 16:56:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Lost in Rajkot, returned in Pune: Sri Lankan cricketer Janith Liyanage thanks stranger for finding his wa - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQcVJUT25FY1hrZUp0VEZEdmFobEtZeHVCQkRTRzFhcTFhYWh0ckthWV9QSExSdGdWeDJMdkxWNzN1LURMUWZfRWo4d3J1b0NfRThMVU8zMTRfUWFKcGhYNHl5MVdIZkFMNjROS2hZZXN5NmZMNkhXYlVmMjlZQUwwTGFuaXNEdWw5RlQ0bG9tT195NkJubEs2eHVJSmFrVDU1Wm94elM3YUlIeDVFb193QVhFOGw4Z21iQnJsa0FaVzQ0Y0lKaURUVzFEdlhSYjFrQTdZNGZ3UGtVbmNEX1BPbVE5TFdYOW54T1c0bW45NlpyU2x4cm5VcXgzLWRya1VQSF9feS10SzZlRlJHUXpEVmtLZ3FxdFFPM2hydktreVNDbTkya2NkX0hpWdIBsAJBVV95cUxOcW5OUC1Sc21fUDV3d2lNdk9Na29jY0VIVUlhdWxZUV9aZTA2N3BBd29IZlVfTnZ1dE8tcV9fWHdYakdwaXMyY1hEc1V1dUUzYXZ3SGJCbnhUdDQ4VDJMc0NuUnZYcjYxY0VpTHBMQTB5aHVEQmdDV190eFhnZmR3NDNpc1Q0ck9CaVJtSHNXWGswV0pROGZlUDJxYUw5dllqcWh1MlJMQ3BPdDQ2dVNZV0ZiNE1Eb0RUWVBiMVNJUnJOdFRST1RucFNzRHg3MWZTelVSSWhnQ194cEotSUV1WVA3Z3dHTlBla2RlNmczdUN1OUpnaGRDcF9wY2pKNUdUbTlBb0xON3JRY0wzeEdZZzJ6Nk5faDV1MGZJY2o0eWxTX21BZlh4S0hGa3FwRUhk?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 16:51:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Inside the Sri Lankan ‘academy’ running Britain’s AI hate machine - The Times",
       "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNdldIbjRXY29RbkZtZ0xBS3hSdG4tUW52bnpQY3BXX1RZZkFHV0ItN1RqMXZTczZSRWxHRGF0b0dBN3FXTzN3Q1hhREdVSEhKOTZGM3lVb3g1VUFRUjlOV0RsMTU4dFphRWNpclJuSVQzWTN5TXJkWlVKQ1AxTzVLZnJNN1Rua3RyQm0wTzdpeENleWU4RHhLeEFfcGw0anB2VlNB?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Tue, 29 Dec 2026 16:35:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka cricketer gets lost wallet back in Pune | 'Gopal Bhai, I genuinely can't thank you enough' | Inshorts - Inshorts",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQay1ENmN0dHM5clZaejAtWlFPRTluelFXa1lxdmxWNUlBb3BwNmk5MkstSVNlOEE2NlMwX2J2OFNyUWpIU1RsVFBocmhoX2xvQi15VG5NNTk2SFRWUzFzNW1sdVhMWmhBWHI5WUNwNzJGYjBHTTBha1BhaTZRUkdxa1pKTnJyRlA3Szc2N3AwdmtndXJqSS1j0gGcAUFVX3lxTE53b2JOZGswcVVPT1lyalI4cHdNa29abXk4Qm1UZHp2SUVpZWRVaFVZZFI0YnI4d0lERldiOGZ4dkM2dXo3MWtHR1RGZGs5SDQ3WHpSUzVvY3dGTEFOeThxTWxOVWx2R0dMWXlIbGVadERPOWJsTU42Y1g1NFczVGZvM0ZIaXVhS2VZMWNnOXBZeG1IOHpIbk5TTGx0eg?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 16:22:45 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka rupee weaker at 334.00/25 to US dollar spot, bond yields ease - EconomyNext",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb19sWkRhTUkyNGkzZFYwcHA0eGVCX3Q0UzQydjNQMFJSTGRuXzYzNUpmVndUaEgxREE4SWw5dFR6b1NHdGJ0NVNRN0dxZ043QVZnRFFKMVJjRXBQWktSRHVYLVdfM3ZJN1VOOHVKYUhfdEltRmYxYTFEaDM1R2xMX2xxem96LWhfVUNmbTh6T29lOWhDSUo0dWoyRndKeTJjYjhHWA?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 16:12:35 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Cash and IDs Intact as Sri Lanka Cricketer Thanks Good Samaritan Gopal Bhai - Oherald",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaldXWlRiUm95Vk1sM0R4VkNLRkIwN1h1SV9IQUJ0TVJuZ0RwcXBRRER4NzFKMGdVQzFIbFg0T01LRURma1NzMjFQUkc4VTZteXd5TkloaVBLZXdWQ2xJNkw0V3dsVHJ4dl9hNUxQLWdMZkxsTjJpNE5IbjNzUk5NQ3ozcUdFb05SckJjTERpZ1VjZldOaUxfc3pYdUxqVEJONGlDZE4xVzRkY0J3Q0J2SzJn?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 15:48:56 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Star Gets Lost Wallet Back In Pune, Shares Heartwarming Message - NDTV Sports",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQa2djUEp0TEl6VmJ1OHlVWkNGQWxwbldQelpWRzhRNklubTh2V0VTQkJxck9QMzFIcndycE5HTDhGR1daS2JOOHdUNm4tMnFjdjYwNHFiMXJGc196MnJUQkRSNW8zU0N1WUl0dXY4YTZRRlp3QUltZlRoYVZCV0hfNG5TenFLOHg0RDhkb1lKWU1LZTUyZ05FVkNrOTlRTWo1VG9qbkhLXy1wSE5hVk03ZTdXdEU1MDBWa2dsWWs1OXZBdGRUYmlkb0JCQWQ?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 15:26:07 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -92,13 +102,13 @@
       "category": "sri-lanka"
     },
     {
-      "title": "ICC World Test Championship 2025-2027 Points Table & Team Standings",
-      "link": "https://www.newswire.lk/2026/12/29/icc-world-test-championship-2025-2027-points-table-team-standings-12/",
-      "summary": "South Africa have strengthened their position at the top of the ICC World Test Championship (WTC) standings following their latest Continue Reading The post ICC World Test Championship 2025-2027 Points Table...",
-      "date": "Tue, 29 Dec 2026 14:41:48 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261229_224041_X.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
+      "title": "Foreign exit continues from Sri Lanka rupee bonds for 10th straight week",
+      "link": "https://economynext.com/foreign-exit-continues-from-sri-lanka-rupee-bonds-for-10th-straight-week-294063/",
+      "summary": "Foreigners dumped Rs. 53.1 billion (US$160.9 million) worth rupee bonds in the last 12 weeks",
+      "date": "Tue, 29 Dec 2026 14:13:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -122,6 +132,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka aims for ambitious 3.5 mn arrival, US$5bn revenue in tourism",
+      "link": "https://economynext.com/sri-lanka-aims-for-ambitious-3-5-mn-arrival-us5bn-revenue-in-tourism-294059/",
+      "summary": "The island nation expected to earn around US$3.2 billion in revenue for this year. Sri Lanka missed its original targets",
+      "date": "Tue, 29 Dec 2026 11:57:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Mashrafe Mortaza arrested by Dhaka police",
       "link": "http://island.lk/mashrafe-mortaza-arrested-by-dhaka-police/",
       "summary": "Mashrafe Morzata the former Bangladesh captain, was arrested by the Dhaka Metropolitan Police (DMP) on Monday. Sonahar Ali, additional deputy commissioner of the DMP, confirmed to Dhaka-based newspaper Proth...",
@@ -139,6 +159,56 @@
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka stocks close lower, turnover at Rs2.69bn",
+      "link": "https://economynext.com/sri-lanka-stocks-close-lower-turnover-at-rs2-69bn-294036/",
+      "summary": "With both indices falling",
+      "date": "Tue, 29 Dec 2026 10:29:22 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka regulator names NICE Marketing Corp as prohibited pyramid scheme",
+      "link": "https://economynext.com/sri-lanka-regulator-names-nice-marketing-corp-as-prohibited-pyramid-scheme-294024/",
+      "summary": "NICE Marketing Corp is the 28th entity to be added to the central bank's list of ascertained prohibited pyramid schemes.",
+      "date": "Tue, 29 Dec 2026 09:18:20 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka presses on with diaspora voting despite unresolved hurdles",
+      "link": "https://economynext.com/sri-lanka-presses-on-with-diaspora-voting-despite-unresolved-hurdles-293990/",
+      "summary": "Extending the franchise to expatriates — a contentious proposal debated since the 1990s — carries fiscal constraints",
+      "date": "Tue, 29 Dec 2026 08:40:06 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka Removes PAL Border Tax From Some Batteries, Newsrprint - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFR4YThoS05qNVVwYmhjREdTTDVJa2pEYURXQVV3V1hRVHhraFZ1eGpWdjhkaGh4eUVZOEw4ZW9ZOGpxT0FKT3IzTm5JZnQ2a0VXc1Z6YlFmQ2xZdzZkdEpwaFVKX09VQWU5MXNQZkxobTNyTTBxaktVcFRMZVhydndDN2l6RHBkaFBlTm1MRE5FRktzTnhpR21od3hlUQ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Tue, 29 Dec 2026 02:09:36 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "No Flights Cancelled at SriLankan Airlines Despite Cabin Crew Strike: Minister - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcS1uYVFuMlJUSUVROFV0dVJRNnlmQUhWajlkajJvTFI2c3BxWWdxbE5kR2RSdDgzNEJZYXpuSGdIWXBINV9kTEs4bGt6RWI5UWFLU00xZU8zemhzUGdEYjM5RWRWRnJ5QXVxV1plQk9FZWgzUTFtUXJlMmhpWDFHZmR1a19wU3B4bG5jdU5CejNmQm1ueE93RWFLMFF6Q3lsTFNDWU8zOVZJOVJxc09abQ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Tue, 29 Dec 2026 02:09:35 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
       "category": "sri-lanka"
     },
     {
@@ -166,6 +236,16 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNjd3SF9YcGdHVmlLN20tVUg1THg1Tl9DVG1LXzlENjFVMndXMkE5WHk2TnVUdjZGclNkYWoyeWNTWWo5dHdKczJfUjdiaU0xZWlhS2pmMWFiNG9aTzZpQ3JOS1d4ZEpDRTlISHQxXzRMbkJOS2VCbm5nWm5rUXdlMVZaRS1yMlM4NkIzT0tmREZzSE9mU1dla1QtYjlaVUxtTFE?oc=5",
       "summary": "Latest report from MonetaBrief.",
       "date": "Mon, 28 Dec 2026 12:44:21 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "US Strikes Cuba Naval Base, Trump Claims Drone and Missile Elimination - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWE1rRHZYaDBySkZKQ2pMR1ZxU0ZZOU1Sc2phQnp0cTdOTWpQLTZXZTYtbTNvWEU3ZzZGZC1oc05PbkxQYXVkNjgybFVLNnd2d0QtLTFhZ3ZhNWlvaWcwMFU1aXVRTENYUGRLUmtlQmtDb2x0TUd3eWFzZlRvc183bGpTbDE2aFBNV3N5NTJtQUc5amdicm5SVWJOMmhteWdKbTJXWW5n?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Mon, 28 Dec 2026 12:22:04 GMT",
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
@@ -202,30 +282,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "India Urged Not to Seek 'Strict Reciprocity' with Sri Lanka in ECTA Trade Talks - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLXZhOEFtMGdEWGJLcTJGbE9Wb3dlQllfWDRYaVRFZ2hoMlNPaXNMMklUQWg2Z1VRQXhLTUJadGN0MDdwdXlDd19MTnpHQ0Q3UXBKMjFBdnBsbFFkSi0xZVNlcF9TZ0dwN3gwazZfYXU4S1BNWkNib1VOWGV3d1F0SGduZjA0bUZYWnZvLVJCLTdXMEQ3Z05yNHRTTVNqTDBYN0k3QWtCMFFnbjVhcVA4eQ?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 28 Dec 2026 04:45:21 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka to Hit New Tourism Arrival Record on Dec 28 Topping 2.36 Million - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTzhqcHhBbnZUaXY0dzhsUzVDTzl1dlZBTlByeXBaUk8wVDYyTVRpNWU2aFdQekN6TjZIV0s4cmRjdmdBSEFyN0w2WXdpajQ0bnZlY2t1Y2JmZjVEXzFHYU42OE5ZRjhUdHVhbG9vNVpWcWM0Z0FuN3V0RF9HSl9rekNobXlYYW9aWFpySDJzSjVxdHlpZk1oQlNQVG5lZ2p2R1Zodkdsamx6cFU?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 28 Dec 2026 01:53:37 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Five spill gates of Senanayake Samudraya to be opened today - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9jd1hwNzdMdEtHUVcySTdqX0VIWWtiaUlVZms0aHN0RmlUZFM1bkN0UlNZeHlVemFnNVoxOEF2NlhhWlNnYWJR?oc=5",
+      "title": "UN Deputy Force Commander visits Sri Lankan Army contingent bases in Haiti - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WQjZOTkR1bXZoRklEMjFnc09nVDVrSzNESUpqXy1XeWlYel9VUzlpTndPRUdVZDQ2MzZyUFdRU1BHM1VsOFdN?oc=5",
       "summary": "Latest report from Ada Derana.",
-      "date": "Sun, 27 Dec 2026 18:21:49 GMT",
+      "date": "Sun, 27 Dec 2026 13:48:23 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
@@ -242,23 +302,143 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Jumbo Rescue: Sri Lanka Navy Hauls Elephant From Deep Water - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMEZXQlpEeWdMV0Fuc3pGOWRFRnBOblRPWWNTTEhCWERvbG95WEFrVFR4LWowOTZ6ZGdrbW13cWhRa1pzbXJ4cXBuRVBOLXFNbzA2cTQzeUo3U0NpaTNxWmo0T1dkX3hid1Q1b2pOQlJ1c3VGRlpHSzZvdjZjYm9hVzZmRGJmdGNYZEN2VHBNSjU0bk95c2ZN?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Sat, 26 Dec 2026 09:09:39 GMT",
+      "title": "Print Edition - The Sunday Times, Sri Lanka - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Sun, 27 Dec 2026 08:00:00 GMT",
       "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
     },
     {
-      "title": "UN chief condemns US strikes on Cuba and warns of ‘real’ risk of escalation – live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "summary": "UN secretary general Antonio Guterres says Trump’s use of military force against Cuba is ‘a violation of international law’ Explainer: what next for Cuba’s government? Are you Cuban? Tell us about the impact...",
-      "date": "Tue, 29 Dec 2026 16:30:12 GMT",
-      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0386e7d70daf8bbf151c0676c6e6abf5",
+      "title": "Sri Lanka’s Raiqa and Nicola shine at world youth leadership summit in Malaysia - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNeXBZMTNzMVh5a01DanJwbE84bnY0QmJYR1RRWWxNNVFockwzN3ZSUkRwTlV2VEFvVlR3RlpDV3hiSUMtdmEzZFllbC1qY3Rqc0c2a00ycVNfb1lUTWNuVnk1UG15ZDQ5Ymw2SjRvSk5FcEtnRktmZGx1eUQ1NzVWN1BHdnRFcGFCdWk0MEVlbGFnRlRaVGVyd3Y2NWh4UHhRczVyS1dwSUx0bE02VmhpbklNeFFJck9qa1FTQ2tzQWh5UnRkZUN5U0xxNmtMUQ?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Sun, 27 Dec 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Budget 2027 highlights at a glance - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Thu, 12 Nov 2026 08:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "SOE shake-up targets debt, waste - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPemxOTmZ2ZmNwS3ZCV2JqZ1JxRFFHT21kMFVqTXFuejlkazA0UER0Sy1LTnpvYVQyemNHRkFiMTc1d2JYLUY3WXUxSU9BRjctT2loOS03QzFNb2pjd3VKUDhHLUpFZTNnbl85MTdxVnBFbnE4R0RGcUFTekozUzRRVWJkNHJmWjJlMkJQZy1Gc2FETnhLN084?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Sun, 01 Nov 2026 07:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Back to reading: Inside the Colombo Literary Festival - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTi1IYzEwZGxjTDZJc2x2QW1ucTN5ZU9rdWVRcGdaZ254SFktblE5YS1VcVd3RmJMY29GQVRISURxRi1hN21sT21McGJvWDdOVlpNR0VtRlQ2VmhHZ05MdGlCUmxack5mYUswRW9VMGkySmhfaGEzVHYzQW0tZ1N4SmQtWGM5dC1fNURGWmtnWjlwNFJZc0xEYUotM091QVV3T1l2V3l3?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Sun, 09 Aug 2026 07:00:00 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Three dead after storms in US northeast as West Coast braces for more severe weather",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "After already being hit by severe storms last week, parts of the eastern US are struggling with power outages and flooded roads with the latest bad weather.",
+      "date": "Tue, 29 Dec 2026 17:09:57 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "New AI tool spots heart inflammation years before it can cause heart attack",
+      "link": "https://www.theguardian.com/society/2026/dec/29/new-ai-tool-spots-heart-inflammation-years-before-it-can-cause-heart-attack",
+      "summary": "Exclusive: Breakthrough technology using low-radiation CT heart scans used to measure calcium score could be ‘game-changer’ Scientists have developed a simple AI tool that spots hidden heart inflammation in ...",
+      "date": "Tue, 29 Dec 2026 17:00:03 GMT",
+      "image": "https://i.guim.co.uk/img/media/0c20456ee5a1003997702736244263af745416d5/405_0_5000_4000/master/5000.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7c8d66cb4de3a630aa9da826401efa7f",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Trump administration asks supreme court to allow overhaul of $4bn homelessness program",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/trump-administration-supreme-court-homelessness-program",
+      "summary": "Lower court had earlier denied housing department’s push to reassign funds within the ‘Continuum of Care’ program The Trump administration is asking the supreme court for permission to overhaul a more than $...",
+      "date": "Tue, 29 Dec 2026 16:59:41 GMT",
+      "image": "https://i.guim.co.uk/img/media/b86cf5e8fefa7e59ccead46dea02cc56c32aa3b0/1205_0_6025_4820/master/6025.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=fee59a41b1bc6d4ae22091e9b3762ecb",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Death toll keeps rising in Gaza despite Israel’s change of leadership",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "summary": "About 85 people have been killed in airstrikes, bombardments and shootings since Gadi Eisenkot took power More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 people dying in airs...",
+      "date": "Tue, 29 Dec 2026 16:58:14 GMT",
+      "image": "https://i.guim.co.uk/img/media/3ac05992266094b0bfba72bcf7d0f70607a9051b/480_0_4800_3840/master/4800.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3e75ba2b629aae60e6b1509fa2a96fce",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "US doubles down on claim Cuba attack was ‘to protect American homeland’ as UN chief, Russia and China condemn strikes – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "US envoy to the UN claims Cuba presented ‘growing offensive military threat’ as UN chief says Trump’s use of military force violates international law Explainer: what next for Cuba’s government? Are you Cuba...",
+      "date": "Tue, 29 Dec 2026 16:53:44 GMT",
+      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=054229a673cf148a2f04729b59214a0b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Why is Trump doubling down on the Monroe Doctrine now?",
+      "link": "https://www.aljazeera.com/news/2026/12/29/why-is-trump-doubling-down-on-the-monroe-doctrine-now?traffic_source=rss",
+      "summary": "Trump imposed the presidential policy in justifying US strikes on Cuba.",
+      "date": "Tue, 29 Dec 2026 16:47:17 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Russian attack on Ukraine kills three people",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/russian-attack-on-ukraine-kills-three-people?traffic_source=rss",
+      "summary": "At least three people were killed and four injured in Russian attacks on Ukraine's Zaporizhzhia Tuesday morning.",
+      "date": "Tue, 29 Dec 2026 16:44:59 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+      "link": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+      "summary": "Alexander Stubb said it is \"quite rare\" for Vladimir Putin to issue such an apology.",
+      "date": "Tue, 29 Dec 2026 16:44:33 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ec6b/live/bec1b310-03a1-11f2-857b-116d6e26972c.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "10-year-old Palestinian girl killed by Israeli gunfire in Gaza",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/10-year-old-palestinian-girl-killed-by-israeli-gunfire-in-gaza?traffic_source=rss",
+      "summary": "A 10-year-old Palestinian girl, Rawan al-Marnakh, has been killed by Israeli gunfire in northern Gaza.",
+      "date": "Tue, 29 Dec 2026 16:39:01 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -282,16 +462,6 @@
       "category": "international"
     },
     {
-      "title": "More than 18,000 cases of children attacking parents recorded by police in England last year",
-      "link": "https://www.theguardian.com/society/2026/dec/29/child-on-parent-violence-police-figures-england",
-      "summary": "Exclusive: Expert says sense of entitlement among young people is adding to surge in violent incidents Police recorded more than 18,000 incidents of children violently attacking their parents last year, it c...",
-      "date": "Tue, 29 Dec 2026 16:00:01 GMT",
-      "image": "https://i.guim.co.uk/img/media/9d05b9985e3530001e7ff7c67c8d2302aaa60497/0_0_4176_3341/master/4176.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=8f0173e46204233349015c8a3baa1be3",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Finland boosts air defences after shooting down Russian missile",
       "link": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
       "summary": "NATO member Finland buys $85m advanced drone detection radar after intercepting Russian missile.",
@@ -299,76 +469,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Chile orders Anglo American to clear spill residue at Los Bronces mine",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/chile-orders-anglo-american-to-clear-spill-residue-at-los-bronces-mine?traffic_source=rss",
-      "summary": "Chile's environment regulator has also reaffirmed a work stoppage of operations at the site until January 15.",
-      "date": "Tue, 29 Dec 2026 15:52:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Gaza photographer: Wedding photos become reminders of life cut short",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/gaza-photographer-wedding-photos-become-reminders-of-life-cut-short?traffic_source=rss",
-      "summary": "Gaza photographer Lina al-Agha’s wedding photos have become memorials to lives cut short.",
-      "date": "Tue, 29 Dec 2026 15:50:54 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Brush fire on Hawaii’s Big Island threatens homes and forces evacuations",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/brush-fire-hawaii-big-island-evacuation",
-      "summary": "Fire grew to more than 400 acres overnight and flames reached several hundred feet of residences An out-of-control brush fire that grew to more than 400 acres (162 hectares) overnight on Hawaii’s Big Island ...",
-      "date": "Tue, 29 Dec 2026 15:40:13 GMT",
-      "image": "https://i.guim.co.uk/img/media/911684dd98baf9d11920cf86915301063aeaa291/0_285_1600_1280/master/1600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9edeb6c035db1695d029d411ebdfbc9b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Iran sees ‘misunderstandings’ with Baghdad on militia control",
-      "link": "https://www.aljazeera.com/news/2026/12/29/iran-sees-misunderstandings-with-baghdad-on-militia-control?traffic_source=rss",
-      "summary": "Tensions have risen as Iraq attempts to disarm powerful Iran-backed armed groups, including Kataib Hezbollah.",
-      "date": "Tue, 29 Dec 2026 15:32:13 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "London has had biggest exodus of residents among global capitals, says OECD",
-      "link": "https://www.theguardian.com/business/2026/dec/28/london-exodus-of-residents-oecd-andy-burnham",
-      "summary": "Economists call for Andy Burnham to back city’s revival after net loss of 1.8 million people to other parts of UK London has experienced the largest exodus of residents among capital cities in the industrial...",
-      "date": "Tue, 29 Dec 2026 15:24:45 GMT",
-      "image": "https://i.guim.co.uk/img/media/7b0efe78b39588cb9db9363a5b80f8aa5f8840d3/216_0_4426_3543/master/4426.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=dd045da62928b8f0d08f02a0d1fc4d2a",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "How the rivalry between the US and Cuba began",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx7wv07e7o?at_medium=RSS&at_campaign=rss",
-      "summary": "The US \"precision strike\" on Havana marks a new escalation in a rivalry that has lasted more than six decades.",
-      "date": "Tue, 29 Dec 2026 15:02:48 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a15/live/dd561510-1cc4-11f1-a77f-65f2fdb37c23.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "One dead and five injured after California Sikh temple shooting",
-      "link": "https://www.bbc.co.uk/news/articles/c63ee4ne5k4wo?at_medium=RSS&at_campaign=rss",
-      "summary": "Police say Sunday's incident appears to have been isolated and there is currently nothing to indicate the Sikh community was intentionally targeted.",
-      "date": "Tue, 29 Dec 2026 14:27:41 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/79ba/live/c453a850-0384-11f2-9b86-01c10af872fa.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     }
   ]
