@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-29T20:37:37.465Z",
+  "updatedAt": "2026-12-29T21:33:54.962Z",
   "articles": [
+    {
+      "title": "11-year-old boy becomes Mongolia’s highest Buddhist spiritual leader",
+      "link": "https://www.newswire.lk/2026/12/30/11-year-old-boy-becomes-mongolias-highest-buddhist-spiritual-leader/",
+      "summary": "An 11-year-old boy was formally enthroned as Mongolia’s highest Buddhist spiritual leader on Tuesday (29), marking a historic moment for Continue Reading The post 11-year-old boy becomes Mongolia’s highest B...",
+      "date": "Tue, 29 Dec 2026 21:00:24 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/newindianexpress_2026-12-29_eeb4ls53_A.-AltannarAP.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Rare sight as two wild elephants clash in the middle of a road in Sri Lanka (Video)",
       "link": "https://www.newswire.lk/2026/12/30/rare-sight-as-two-wild-elephants-clash-in-the-middle-of-a-road-in-sri-lanka-video/",
@@ -89,16 +99,6 @@
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Indian man wins praise from Sri Lankan cricketer after returning lost wallet",
-      "link": "https://www.newswire.lk/2026/12/29/indian-man-wins-praise-from-sri-lankan-cricketer-after-returning-lost-wallet/",
-      "summary": "### Indian man wins praise from Sri Lankan cricketer after returning lost wallet Sri Lankan cricketer Janith Liyanage has Continue Reading The post Indian man wins praise from Sri Lankan cricketer after retu...",
-      "date": "Tue, 29 Dec 2026 15:20:31 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261229_231922_Editor-Lite.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
       "category": "sri-lanka"
     },
     {
@@ -352,6 +352,86 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Number of Palestinians killed in Gaza passes 75,000 as girl, 10, is latest victim",
+      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
+      "summary": "Death toll still rising since Gadi Eisenkot took power, with about 85 killed in airstrikes and shootings since 10 December More than 75,000 Palestinians have been killed in Gaza since 2023, with about 85 peo...",
+      "date": "Tue, 29 Dec 2026 21:16:47 GMT",
+      "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9de1ee59769fb26328c27770f9526193",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack o...",
+      "date": "Tue, 29 Dec 2026 21:07:15 GMT",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a1d74d8504a8afdb96b09594585d114f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Over 5,700 people died trying to reach Spain this year, aid group says",
+      "link": "https://www.aljazeera.com/news/2026/12/29/over-5700-people-died-trying-to-reach-spain-this-year-aid-group-says?traffic_source=rss",
+      "summary": "The Atlantic crossing has long stood as one of the world’s most lethal migration corridors.",
+      "date": "Tue, 29 Dec 2026 21:06:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Astronauts restore ISS functionality on third spacewalk to repair station’s cooling system",
+      "link": "https://www.theguardian.com/science/2026/dec/29/international-space-station-repairs-spacewalk",
+      "summary": "American Anil Menon and Canadian Joshua Kutryk spent six and a half hours finishing repair work to restore cooling Nasa and the Canadian Space Agency (CSA) conducted a third and final spacewalk outside the I...",
+      "date": "Tue, 29 Dec 2026 21:03:34 GMT",
+      "image": "https://i.guim.co.uk/img/media/1b93b3eea4238d2af601bf8931fd074deea796c1/457_0_1782_1426/master/1782.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=28518a5e1146f37a2c5cb96c8ac1d8f5",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "US isolated as UN security council members condemn attack on Cuba",
+      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
+      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as alli...",
+      "date": "Tue, 29 Dec 2026 20:52:58 GMT",
+      "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb557a00144c20ed8ec1886c79a8361b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Why a white man is fighting to keep a Caribbean island Black",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/why-a-white-man-is-fighting-to-keep-a-caribbean-island-black?traffic_source=rss",
+      "summary": "A Bitcoin billionaire wants to build a private city covering almost 12% of the Caribbean island of Nevis.",
+      "date": "Tue, 29 Dec 2026 20:45:22 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Why has Trump attacked Cuba now?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/29/why-has-trump-attacked-cuba-now?traffic_source=rss",
+      "summary": "Western allies say the US strike violates international law.",
+      "date": "Tue, 29 Dec 2026 20:42:46 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
+      "date": "Tue, 29 Dec 2026 20:40:58 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
       "title": "Hakeem Jeffries and incoming Democrats prepare to press White House over Cuba strikes",
       "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
       "summary": "‘Resolute’ Democrats have several options at their disposal once they take control of both chambers of Congress The Trump administration ’s military strikes on the port of Havana in Cuba have led to a deluge...",
@@ -372,26 +452,6 @@
       "category": "international"
     },
     {
-      "title": "US and Cuba trade verbal blows in tense UN security council meeting amid widespread condemnation of strikes on Havana – live",
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "summary": "Cuba responds furiously to US envoy at emergency meeting where US use of military force is condemned as violation of international law Full report: US isolated as UN security council members condemn attack o...",
-      "date": "Tue, 29 Dec 2026 20:09:57 GMT",
-      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a1d74d8504a8afdb96b09594585d114f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Heavy snow and ice across Scotland forecast to cause travel disruption",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
-      "summary": "High pressure building in Canada and Greenland expected to push polar air mass south across the UK by Thursday Heavy snow and ice are expected to trigger travel disruption across much of Scotland on Wednesda...",
-      "date": "Tue, 29 Dec 2026 20:07:37 GMT",
-      "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50299cd5e6cd358157c1a9cb00ee9a28",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "‘Hands off Cuba’: Protests continue over US air strikes",
       "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
       "summary": "From Japan to Canada, protesters have rallied against US air strikes on Cuba.",
@@ -402,36 +462,6 @@
       "category": "international"
     },
     {
-      "title": "MSF suspends South Sudan clinics after staff attacks",
-      "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
-      "summary": "MSF suspends operations at two clinics in South Sudan after staff faced armed threats and harassment.",
-      "date": "Tue, 29 Dec 2026 20:01:23 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US defends attack on Cuba after fierce criticism from China and Russia at emergency UN meeting",
-      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
-      "summary": "UN Secretary General António Guterres accused the US of breaching international law with the strike.",
-      "date": "Tue, 29 Dec 2026 19:53:33 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "San Francisco officials release autopsy of educator fatally shot by off-duty CBP officer",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
-      "summary": "Autopsy reveals the officer fired a single deadly shot that hit Olivia Kim Quinn, 50, in the shoulder and chest San Francisco officials have released the autopsy of Olivia Kim Quinn, the educator killed by a...",
-      "date": "Tue, 29 Dec 2026 19:33:41 GMT",
-      "image": "https://i.guim.co.uk/img/media/890625385e381fdcd3e4c5341ab9e45bc79fec86/336_0_3130_2504/master/3130.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=39fe083b936f41ab7f49db5ae41d103c",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
@@ -439,36 +469,6 @@
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "UN Security Council members spar over US strike on Cuba, international law",
-      "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-      "summary": "China and Russia were among members warning that the US was destabilising the international order with the Cuba attack.",
-      "date": "Tue, 29 Dec 2026 19:15:05 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Israel joining UNICEF board despite killing over 20,000 children",
-      "link": "https://www.aljazeera.com/news/2026/12/29/israel-joining-unicef-board-despite-killing-over-20000-children?traffic_source=rss",
-      "summary": "The Israeli military remains on the UN blacklist for grave violations against children.",
-      "date": "Tue, 29 Dec 2026 19:13:28 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US isolated as UN security council members condemn attack on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "summary": "Allies and other world powers at emergency meeting denounce Havana strikes as breach of international law US attack on Cuba – latest updates The United States stood diplomatically isolated on Tuesday as alli...",
-      "date": "Tue, 29 Dec 2026 19:06:27 GMT",
-      "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb557a00144c20ed8ec1886c79a8361b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
       "category": "international"
     }
   ]
