@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:29:06.383Z",
+  "updatedAt": "2026-12-29T23:04:39.736Z",
   "articles": [
     {
       "title": "හිටපු එංගලන්ත ක්‍රිකට් ක්‍රීඩකයෙකුට ලිංගික අතවර සහ මත්පැන් පානය කිරීමේ චෝදනා එල්ල විය හැකියි",
@@ -398,6 +398,17 @@
       "_hash": "9534ede1cd185cf0"
     },
     {
+      "title": "පළාත් කිහිපයකට දැඩි හිම කුණාටු සහ සුළි කුණාටු තත්ත්වයන් බලපෑම හේතුවෙන් ඇමෙරිකාවේ තිදෙනෙකු ජීවිතක්ෂයට",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
+      "summary": "ඇමෙරිකාවේ නැගෙනහිර වෙරළ තීරයට දැඩි හිම කුණාටු තත්ත්වයක් බලපෑම හේතුවෙන් වර්ජීනියා සහ නිව්යෝර්ක් හි ගස් බිම වැටීමෙන් ජීවිත හානි සිදුව ඇති අතර, කැලිෆෝනියා ප්‍රාන්තය දැඩි ගංවතුර තත්ත්වයකට මුහුණ දීමට සූදානම් වේ.",
+      "date": "Tue, 29 Dec 2026 22:34:50 GMT",
+      "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5f378b0781f97b2bb8364d6ce57ec181",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "7cf0cf56accc2804"
+    },
+    {
       "title": "තමන්ගේ මංගල වර්ෂයේදී සාහිත්‍ය සම්මාන රැසක් දිනාගත් ඕස්ට්‍රේලියානු ලේඛකයාට ජනක කෘත්‍රිම බුද්ධිය (Generative AI) අනිසි ලෙස භාවිතා කළ බවට චෝදනා",
       "link": "https://www.theguardian.com/technology/2026/dec/30/australian-writer-who-won-multiple-literary-prizes-in-his-debut-year-accused-of-wholesale-use-of-generative-ai",
       "summary": "2026 වසරේදී අවම වශයෙන් සම්මාන අටක්වත් දිනාගත් කයිලුම් ග්‍රේව්ස් (Kailum Graves), කෘත්‍රිම බුද්ධිය භාවිත කළ බවට එල්ල වන චෝදනා ප්‍රතික්ෂේප කර ඇත. එහෙත් ඇතැම් සම්මාන ප්‍රදානය කළ ආයතන පවසන්නේ මේ සම්බන්ධයෙන් තමන්ට දැඩි සැකයක් පවතින බවයි...",
@@ -484,17 +495,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "0f9a6cbda3859f95"
-    },
-    {
-      "title": "ගාසා තීරු මරණ සංඛ්‍යාව 75,000 ඉක්මවයි: 10 හැවිරිදි දැරියක් නවතම ගොදුර බවට පත්වෙයි",
-      "link": "https://www.theguardian.com/world/2026/dec/29/death-toll-rising-gaza-despite-change-israel-change-of-government",
-      "summary": "ගාඩි අයිසෙන්කොට් බලයට පත්වීමෙන් පසු මරණ සංඛ්‍යාව තවදුරටත් ඉහළ යමින් පවතින අතර, දෙසැම්බර් 10 වැනි දින සිට ගුවන් ප්‍රහාර සහ වෙඩි තැබීම් නිසා 85 දෙනෙකු පමණ ජීවිතක්ෂයට පත්ව ඇත. 2023 වසරේ සිට ගාසා තීරු හි පලස්තීනුවන් 75,000කට වැඩි පිරිසක් මියගොස් ඇති අතර, පුද්ගලයින් 85 දෙනෙකු පමණ...",
-      "date": "Tue, 29 Dec 2026 21:16:47 GMT",
-      "image": "https://i.guim.co.uk/img/media/59d950df6de16ea1d95151d808a5f653b4586da4/1336_385_5500_4402/master/5500.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9de1ee59769fb26328c27770f9526193",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "a9d2da3d7e7685fd"
     },
     {
       "title": "මෙs වසරේ ස්පාඤ්ඤයට ළඟැ වීමට උත්සාහ කිරීමේදී පුද්ගලයින් 5,700කට අධික සංඛ්‍යාවක් ජීවිතක්ෂයට පත්ව ඇතැයි ආධාර සංවිධානයක් පවසයි",
