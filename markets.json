@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-29T06:49:15.602Z",
+  "updatedAt": "2026-12-29T08:05:39.882Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20680.05,
-      "change": 1.24,
-      "percentage": 0.005996476586418657
+      "value": 20666.41,
+      "change": -12.4,
+      "percentage": -0.05996476586418657
     },
     "snp": {
-      "value": 5962.37,
-      "change": -3.09,
-      "percentage": -0.05179818488431739
+      "value": 5960.35,
+      "change": -5.11,
+      "percentage": -0.08565978147535983
     },
-    "turnover": 1021401589.9,
-    "shareVolume": 51137749,
+    "turnover": 2017651483.55,
+    "shareVolume": 79808095,
     "topGainers": [
       {
         "symbol": "TESS",
@@ -26,19 +26,19 @@
         "changePercentage": 21.428571428571427
       },
       {
-        "symbol": "SING",
-        "price": 184,
-        "changePercentage": 12.883435582822086
+        "symbol": "ASPH",
+        "price": 0.6,
+        "changePercentage": 20
       },
       {
-        "symbol": "HSIG",
-        "price": 71.1,
-        "changePercentage": 8.384146341463415
+        "symbol": "SEMB",
+        "price": 1,
+        "changePercentage": 11.11111111111111
       },
       {
-        "symbol": "TSML",
-        "price": 33.9,
-        "changePercentage": 6.269592476489028
+        "symbol": "INME",
+        "price": 2780,
+        "changePercentage": 10.16445413116703
       }
     ]
   },
