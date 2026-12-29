@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-29T01:09:41.552Z</lastmod>
+    <lastmod>2026-12-29T02:57:27.714Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-dengue-cases-surpass-125-000-in-2026-as-deaths-triple.html</loc>
+    <lastmod>2026-12-29T02:57:13.396Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-objects-to-us-military-action-in-cuba-urges-diplomatic-restraint.html</loc>
@@ -15,6 +21,12 @@
   <url>
     <loc>https://www.lankapress.com/articles/srilankan-airlines-denies-flight-cancellations-amid-cabin-crew-strike-claim.html</loc>
     <lastmod>2026-12-28T16:18:06.837Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/saddles-without-horses-legal-battle-leaves-sri-lanka-police-mounted-division-sho.html</loc>
+    <lastmod>2026-12-29T01:58:00.000Z</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
