@@ -1,28 +1,58 @@
 {
-  "updatedAt": "2026-12-29T03:22:14.052Z",
+  "updatedAt": "2026-12-29T05:25:35.675Z",
   "cse": {
-    "status": "Pre Trading",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20678.81,
-      "change": 0,
-      "percentage": 0
+      "value": 20692.31,
+      "change": 13.5,
+      "percentage": 0.06528422090052571
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 5961.56,
+      "change": -3.9,
+      "percentage": -0.06537634985399282
+    },
+    "turnover": 339788028.85,
+    "shareVolume": 10943338,
+    "topGainers": [
+      {
+        "symbol": "UCAR",
+        "price": 2375.75,
+        "changePercentage": 11.57684630738523
+      },
+      {
+        "symbol": "MULL",
+        "price": 8,
+        "changePercentage": 9.58904109589041
+      },
+      {
+        "symbol": "HSIG",
+        "price": 71.1,
+        "changePercentage": 8.384146341463415
+      },
+      {
+        "symbol": "SHAW",
+        "price": 260,
+        "changePercentage": 7.772020725388601
+      },
+      {
+        "symbol": "INME",
+        "price": 2690,
+        "changePercentage": 6.597978997424212
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "rates": {
-      "USD": 333.57,
-      "EUR": 356.59,
-      "GBP": 426.1,
-      "AUD": 216.69,
-      "CAD": 232.47,
-      "SGD": 256.59,
-      "INR": 3.59
+      "USD": 333.95,
+      "EUR": 356.46,
+      "GBP": 426.86,
+      "AUD": 217.5,
+      "CAD": 232.6,
+      "SGD": 256.71,
+      "INR": 3.57
     }
   }
 }

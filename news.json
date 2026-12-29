@@ -1,14 +1,134 @@
 {
-  "updatedAt": "2026-12-29T03:22:13.520Z",
+  "updatedAt": "2026-12-29T05:25:33.725Z",
   "articles": [
     {
-      "title": "Suspect arrested over Rs. 11.1 million Telegram financial scam",
-      "link": "https://www.newswire.lk/2026/12/29/suspect-arrested-over-rs-11-1-million-telegram-financial-scam/",
-      "summary": "By Newswire Editorial A suspect has been arrested in connection with a financial fraud involving over Rs. 11.1 million carried Continue Reading The post Suspect arrested over Rs. 11.1 million Telegram financ...",
-      "date": "Tue, 29 Dec 2026 03:13:19 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/online-fraud.jpg",
+      "title": "Back-to-school shopping: CAA raids Pettah shops selling substandard school supplies",
+      "link": "https://www.newswire.lk/2026/12/29/back-to-school-shopping-caa-raids-pettah-shops-selling-substandard-school-supplies/",
+      "summary": "By Newswire Editorial The Consumer Affairs Authority (CAA) has launched special inspections targeting traders selling substandard school supplies ahead of Continue Reading The post Back-to-school shopping: C...",
+      "date": "Tue, 29 Dec 2026 05:25:09 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/CAA_-school-supplies.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Dollar Rate today: Sri Lankan Rupee depreciates further against USD",
+      "link": "https://www.newswire.lk/2026/12/29/dollar-rate-today-sri-lankan-rupee-depreciates-further-against-usd-8/",
+      "summary": "By Newswire Editorial The Sri Lankan Rupee has depreciated further against the US Dollar at commercial banks in Sri Lanka Continue Reading The post Dollar Rate today: Sri Lankan Rupee depreciates further aga...",
+      "date": "Tue, 29 Dec 2026 05:13:38 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/10/Dollar-1.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "722 new apartments coming up in Colombo for middle-income earners",
+      "link": "https://www.newswire.lk/2026/12/29/722-new-apartments-coming-up-in-colombo-for-middle-income-earners/",
+      "summary": "By Newswire Editorial Minister of Transport, Highways and Urban Development Bimal Rathnayake and Deputy Minister of Urban Development Eranga Gunasekara Continue Reading The post 722 new apartments coming up ...",
+      "date": "Tue, 29 Dec 2026 05:01:45 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/housing_projects.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "‘Widowmaker’ heart attack at 39: Survivor shares four warning signs you should never ignore",
+      "link": "https://www.newswire.lk/2026/12/29/widowmaker-heart-attack-at-39-survivor-shares-four-warning-signs-you-should-never-ignore/",
+      "summary": "By Newswire Editorial A British musician who survived a life-threatening “widowmaker” heart attack at the age of 39 has shared Continue Reading The post ‘Widowmaker’ heart attack at 39: Survivor shares four ...",
+      "date": "Tue, 29 Dec 2026 04:55:20 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/heart-attack.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka stocks trend higher, turnover at Rs146.33mn",
+      "link": "https://economynext.com/sri-lanka-stocks-trend-higher-turnover-at-rs146-33mn-293945/",
+      "summary": "Positive contributors to the ASPI were LOLC Holdings, Browns Investments, Central Finance Company, and Sampath Bank",
+      "date": "Tue, 29 Dec 2026 04:51:30 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Japan appeals compensation ruling over death of Sri Lankan woman in immigration detention",
+      "link": "https://www.newswire.lk/2026/12/29/japan-appeals-compensation-ruling-over-death-of-sri-lankan-woman-in-immigration-detention/",
+      "summary": "By Newswire Editorial The Japanese government has appealed a court ruling ordering it to pay compensation over the treatment of Continue Reading The post Japan appeals compensation ruling over death of Sri L...",
+      "date": "Tue, 29 Dec 2026 04:48:05 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Japan-Wishma-Sandamali.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka sells extra Rs17.29bn Treasury bills after auction",
+      "link": "https://economynext.com/sri-lanka-sells-extra-rs17-29bn-treasury-bills-after-auction-293939/",
+      "summary": "Bringing the total of bills sold in the week to 66 billion rupees.",
+      "date": "Tue, 29 Dec 2026 04:41:23 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s exports pass US$17bn in 11 months; garments, tea dip - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnJhZXN4QmNnREY0SUdKZWI0YVlMYWZaRU4zMHh4aHU1Q1VTdVhFQThQdjl1ajRyNGx2VlAwZXpBc0JoazBtV1hiRHBtZGlvbW1vaUZTVms5TlJpWElkN0hDMFNvN25IQXRRN05MV2lGQXRpbEIxOEpwUGNDMUxGOFVHdzFCb0xqR1NDQjdwcG5kLWlNNnpv?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 04:41:15 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka rupee weaker at 334.00/25 to US dollar spot, bond yields ease - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNb19sWkRhTUkyNGkzZFYwcHA0eGVCX3Q0UzQydjNQMFJSTGRuXzYzNUpmVndUaEgxREE4SWw5dFR6b1NHdGJ0NVNRN0dxZ043QVZnRFFKMVJjRXBQWktSRHVYLVdfM3ZJN1VOOHVKYUhfdEltRmYxYTFEaDM1R2xMX2xxem96LWhfVUNmbTh6T29lOWhDSUo0dWoyRndKeTJjYjhHWA?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 04:29:38 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Finance companies see slower loan growth as gold-backed lending cools",
+      "link": "https://economynext.com/finance-companies-see-slower-loan-growth-as-gold-backed-lending-cools-293910/",
+      "summary": "\"This deceleration in credit growth was mainly driven by the contraction in gold-backed lending during Q3 of 2026,\"",
+      "date": "Tue, 29 Dec 2026 04:27:53 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Official logo unveiled for 75 years of Sri Lanka–Japan diplomatic relations - Newswire",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTGhtOUpLWlI3Rk9QYXJuOWtSUEw0OVphZVlfaDBVYmtaOUtLUXJuQmpSdzdtOV9fem15RVVKcGtleUs0RmI1UWdUNnBqejdtLTFnYkRfZ2stLVQyaVlDOUU3cVpmNzVRaGlCSlJHellHUXpUdHlfQmptNF8zY3AwMGd2RF9RbV8xRHVCZU9kZWFlX0VWNWJvOExyQlhYU1lkc2pTdEhfVjl4SFpmMWthVw?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Tue, 29 Dec 2026 04:19:46 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka rupee weaker at 334.00/25 to US dollar spot, bond yields ease",
+      "link": "https://economynext.com/sri-lanka-rupee-weaker-at-334-00-25-to-us-dollar-spot-bond-yields-ease-293918/",
+      "summary": "Bond yields were quoted lower, dealers said.",
+      "date": "Tue, 29 Dec 2026 04:18:26 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka’s LB Finance lists 13.50-pct debentures",
+      "link": "https://economynext.com/sri-lankas-lb-finance-lists-13-50-pct-debentures-293901/",
+      "summary": "The listed, rated, unsecured, subordinated, redeemable debentures carry a fixed annual coupon rate of 13.50 percent,",
+      "date": "Tue, 29 Dec 2026 04:13:05 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -22,30 +142,10 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Heavy rainfall above 100 mm expected in several areas today",
-      "link": "https://www.newswire.lk/2026/12/29/heavy-rainfall-above-100-mm-expected-in-several-areas-today/",
-      "summary": "By Newswire Editorial The Department of Meteorology says showery weather conditions are expected to intensify across Sri Lanka today Continue Reading The post Heavy rainfall above 100 mm expected in several ...",
-      "date": "Tue, 29 Dec 2026 03:02:59 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/weather-rain-4.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lankan navy confirms island's rise as Indian Ocean drug hub - Nikkei Asia",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQc3FQN1FTel9pdVo4R0NSSU1sa1ZveVEwczBJTDJDVE96cjhobHRLZ2JzRkRPb2lRWUxaeUg4SFNEdDcyblU0S0VNVDBGSXJGXzNfY0F5RWpqRDBvc2VFLTlhMXg3THRBTWNpNGVDenRnc1pXUGJrbE9HNlpCd0c3TDRHVlc0R1Y0eWRieldjYWxlc0t1Y2dlcmJwM3NKY01oaWoyLTZDVE1mbXVDeWZYUw?oc=5",
       "summary": "Latest report from Sri Lanka Wire.",
       "date": "Tue, 29 Dec 2026 02:27:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "From Bodh Gaya to Anuradhapura: Sri Lankan envoy hails shared Buddhist Heritage as 20,000+ unite for Tipitaka chanting - Organiser",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQSThZN3JITFJqX0VvelFsb0RybEl3bHNTWXpjc2NhRWlYYVlrSkkzalktdkU5ZldZSGgxYllkMWNDWk96RGJZNzdDRTZfbjBvRGNGWkp2U0NhellmQ3JhR3NFX1R2OWlOUkFmWmpnUmtVUURKZkNxeTZFM0lwRmREM0hURHA3Z2dCWkVxMkd1dmNmQ0NGeGRrTjhuTTdCYktIenIyWHlOMGI3eF8zdHhLMTFaSTZkNm1iSzVEZEZWWTk3akNYNFZNcUZaS3hYVlg2RW9HSUdZSC0tLUZmMHlVSHFIc0gwTnV0SE5hMmdmMVZvdXgw0gH6AUFVX3lxTE4ycFkwa0JUVXc1a3VyUXN1NDJEb25WTU1yS0RDTWJwZVJCTVRoWjlzeF9PbVl6a196TXZhN09BNk1weUFPdVJudWI3REZKWG1qRFE2VU5hOUVaM2dvR05GNXQ2VjY5SHBJNkJpdDdsWXJXZjhVOXZ6eHBUSzBEZGlpZjcyX1JZOXpTaXMxcnJPdXBkMGx0YjJFQ1piMFBtakVJSTRvNEdObFlBa2hzbkpJcFZadDdHQTlTenBrNkRkWXpxazcwOEJ1QTNud1gybWJ4SmhnNEpFRTZ0RExkQ2JGb0ZoUlRHZnFTZWY2VFNuTFVWWTdvUzZnelE?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 02:06:10 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
@@ -59,36 +159,6 @@
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "SriLankan Airlines says cabin crew strike suspended within hours",
-      "link": "https://www.newswire.lk/2026/12/29/srilankan-airlines-says-cabin-crew-strike-suspended-within-hours/",
-      "summary": "SriLankan Airlines says the Flight Attendants’ Union (FAU) suspended its strike within hours of announcing the industrial action, with no Continue Reading The post SriLankan Airlines says cabin crew strike s...",
-      "date": "Tue, 29 Dec 2026 01:04:02 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261229_090327_ChatGPT.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "KPMG Sri Lanka veteran and IT expert Priyanka Jayatilake joins Seylan Bank Board | Daily FT - newspaper - Magzter",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNQUFYRE4tckVicGQwZ1djRGdMLW1CLTFYb0hTb1VIY25YaU92bENQNG52OEZDaFUzWGtuZUJRR3BoQ1BuWWEtdWpiUndfeUpoQnRqTjJvWWx2SVpaR2ZrLXZiN0QtVEdOUU41VWFXTS1NUTZic3VhUlBjd1B3THZvdDRtYThYV0FybzV1bjFWN2c5ekdQTG5IWm5ucnZWM0dhUkVOS1Z3TVhXcEphUERFcGFrenJTaTRZMUlzcnVCbWFQZEFDZS13bTBRdw?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 00:02:20 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Dr. Anil Jasinghe brings Sri Lanka’s public health legacy to WHO regional leadership bid | Daily FT - newspaper - Magzter",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxORU9YR3dGQWRlZmtCbFpKd29qNWQtMVNXeDk4T2VMUDRYQ2laeGpCM0xSaWlpSloyam9vMG96MEFMeEF1dFZIcDBRMlJiTEdnTklTVUpVNXZRYUYteWhnc0p5QmdBeUNRT09wQWQ3UDNjWkI0NERiR0hDWjBjZEhkSng4V2QyUTg0d1ZMQWJHTTc5RXlHMUFQTnhMLXQwVjI3WDZjT1J4WXE0Rl9uMWRuaS1ueDhneUpkS2ZyRHVTQnljenJBV09BZTJ5T05HVU5kRlBZ?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Tue, 29 Dec 2026 00:02:19 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -142,46 +212,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sri Lanka’s exports to India surpass US$ 1 billion",
-      "link": "https://www.newswire.lk/2026/12/28/sri-lankas-exports-to-india-surpass-us-1-billion/",
-      "summary": "Sri Lanka’s merchandise exports to India surpassed US$ 1 billion during the first 11 months of 2026, recording a Continue Reading The post Sri Lanka’s exports to India surpass US$ 1 billion appeared first on...",
-      "date": "Mon, 28 Dec 2026 15:55:58 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028147.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Seven elephants, two people killed in one week across Sri Lanka",
-      "link": "https://www.newswire.lk/2026/12/28/seven-elephants-two-people-killed-in-one-week-across-sri-lanka/",
-      "summary": "Seven elephant deaths and two human deaths were recorded across Sri Lanka between December 14 and December 20, 2026, Continue Reading The post Seven elephants, two people killed in one week across Sri Lanka ...",
-      "date": "Mon, 28 Dec 2026 15:35:54 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/11/humanelephant-692707.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka Rupee Depreciates to 334.00/20 to US Dollar Amid Inflation - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPNjd3SF9YcGdHVmlLN20tVUg1THg1Tl9DVG1LXzlENjFVMndXMkE5WHk2TnVUdjZGclNkYWoyeWNTWWo5dHdKczJfUjdiaU0xZWlhS2pmMWFiNG9aTzZpQ3JOS1d4ZEpDRTlISHQxXzRMbkJOS2VCbm5nWm5rUXdlMVZaRS1yMlM4NkIzT0tmREZzSE9mU1dla1QtYjlaVUxtTFE?oc=5",
-      "summary": "Latest report from MonetaBrief.",
-      "date": "Mon, 28 Dec 2026 12:44:21 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka sees fresh record high tourist arrivals in 2026; but revenue falls",
-      "link": "https://economynext.com/sri-lanka-sees-fresh-record-high-tourist-arrivals-in-2026-but-revenue-falls-293898/",
-      "summary": "ECONOMYNEXT – Sri Lanka recorded an all-time high tourist arrival this year, surpassing the historical high number of foreign visitors who arrived in the country in 2025, the government said. However, touris...",
-      "date": "Mon, 28 Dec 2026 12:26:19 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
       "title": "'Jumanji: Open World' sets Christmas opening-day record with USD 25.8 million; 'Avengers: Doomsday' leads box office - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkdl8yNHRrU1lBX1FzbDNfcUJKc0NRZjkzZEhPNElOdndLSDRLeVdtcHhGN1hTRlJZTjY3b2xUcGtRQ0JQeGh3?oc=5",
       "summary": "Latest report from Ada Derana.",
@@ -189,46 +219,6 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka rupee weaker at 334.00/20 to US dollar spot, bond yields steady",
-      "link": "https://economynext.com/sri-lanka-rupee-weaker-at-334-00-20-to-us-dollar-spot-bond-yields-steady-293894/",
-      "summary": "Weaker from 333.60/90 on Friday",
-      "date": "Mon, 28 Dec 2026 10:46:45 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka’s exports pass US$17bn in 11 months; garments, tea dip",
-      "link": "https://economynext.com/sri-lankas-exports-pass-us17bn-in-11-months-garments-tea-dip-293884/",
-      "summary": "ECONOMYNEXT – Sri Lanka earned US$17 billion from selling goods and services abroad in the first 11 months of 2026, up 7.8 percent from a year earlier, official Export Development Board figures show. The ris...",
-      "date": "Mon, 28 Dec 2026 09:37:31 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "High mortgage rates to dampen global housing markets: Fitch Ratings",
-      "link": "https://economynext.com/high-mortgage-rates-to-dampen-global-housing-markets-fitch-ratings-293863/",
-      "summary": "Fitch expects home price growth to remain subdued across most markets covered in the report next year,",
-      "date": "Mon, 28 Dec 2026 09:32:04 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Sri Lanka stocks close lower, ASPI down 8.6 percent in 2026",
-      "link": "https://economynext.com/sri-lanka-stocks-close-lower-aspi-down-8-6-percent-in-2026-293886/",
-      "summary": "The ASPI has declined 8.60 percent so far in 2026, while the S&P SL20 has fallen 2.93 percent, according to CSE data.",
-      "date": "Mon, 28 Dec 2026 09:30:05 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
       "category": "sri-lanka"
     },
     {
@@ -322,6 +312,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Sri Lanka President Calls for World With Goodwill and Peace at Christmas - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOdWFseTI4YWtGbTlBWTBhUlJDaGd4MWtGRExwN3Q4SDQybGFyLUJKak54YWcycGduZHpXWkw5X2JkLXBjT0RkUTVobTlrV01QNUdBSXAzMUVJQzRmcDFOZWkzMm0tM0hGZGNwR3ZjY3BzV0h3NVF5YmZNa2dHbUR0ZXVUb3ZMZjZreWc1QnVlQ2ZwT0JkdEg4dWxtN2Y5UWJPZzRRSm44U1lCUQ?oc=5",
+      "summary": "Latest report from MonetaBrief.",
+      "date": "Fri, 25 Dec 2026 02:14:18 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Glorious uncertainties - The Sunday Times, Sri Lanka",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPdEZlekdJZ3FrcWpmVWxiS2hpdmRxT3QzN1dwN1lVeGVwcmVySFRKYXhHOXdIMzByMjJzblVZQ0lrbV85M1hhZTU0VWpUZnVwRU9JWGtUVXd2VVJfLWpoS0tNczY1WG83YVFEMlZmQ1AzU0RXMmVMdE9Lejlfa01YLUZn?oc=5",
       "summary": "Glorious uncertainties & & The Sunday Times, Sri Lanka",
@@ -355,20 +355,100 @@
       "title": "Why has the US struck Cuba and what do we know so far?",
       "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
       "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-      "date": "Tue, 29 Dec 2026 02:58:07 GMT",
+      "date": "Tue, 29 Dec 2026 05:18:53 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/de1f/live/50b622b0-02d5-11f2-abcf-c1c05d62fe1b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
     },
     {
-      "title": "Man charged with murder after body found in freezer in NSW Snowy Mountains",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/cooma-man-charged-murder-body-found-freezer-nsw-police-say-ntwnfb",
-      "summary": "Police forced entry into Cooma home where body of a 92-year-old man was discovered on Sunday Get our breaking news email , free app or daily news podcast A New South Wales man has been charged with domestic ...",
-      "date": "Tue, 29 Dec 2026 02:40:24 GMT",
-      "image": "https://i.guim.co.uk/img/media/b3cfbc8850353cd6bf4cb839a88c2a9c2fd9c241/642_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7184d171b1466168c1effee31f3f14c2",
+      "title": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+      "link": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+      "summary": "UN Humanitarian Chief raises concerns over casualties and thousands of people fleeing fighting near Ethiopia border.",
+      "date": "Tue, 29 Dec 2026 05:11:42 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5e8c/live/11fef7b0-033c-11f2-b462-6bbda1ac84cb.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Burnham should ensure 99% of people live within a mile of free community space, says thinktank",
+      "link": "https://www.theguardian.com/society/2026/dec/29/andy-burnham-10-year-plan-free-community-space",
+      "summary": "People in England hit by ‘double whammy’ of ‘shrinking social worlds’, particularly in deprived areas, say experts Andy Burnham’s pledge to reverse the “social vandalism” of austerity should ensure that 99% ...",
+      "date": "Tue, 29 Dec 2026 05:00:42 GMT",
+      "image": "https://i.guim.co.uk/img/media/b81ee230bc510db32a0f1e55664bc2ac31a0cce0/560_0_5600_4480/master/5600.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=37ee35225d3a729db5717de65f83a3aa",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Millions of UK televisions may stop working in 2038 owing to Y2K-style bug",
+      "link": "https://www.theguardian.com/technology/2026/dec/29/millions-of-uk-televisions-may-stop-working-in-2038-owing-to-y2k-style-bug",
+      "summary": "Issue will affect devices that rely on DTT services such as Freeview, still popular in areas with slow broadband Millions of televisions could stop working in 2038 because of two Y2K-style bugs in them. The ...",
+      "date": "Tue, 29 Dec 2026 05:00:40 GMT",
+      "image": "https://i.guim.co.uk/img/media/0e5926504d31752536ec302df0c3446a872f808c/0_0_3817_3055/master/3817.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=738d952dd58fb4cfe2036b93eea97198",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Storm kills at least three on US East Coast, strands drivers in heavy snow",
+      "link": "https://www.aljazeera.com/news/2026/12/29/storm-kills-at-least-three-on-us-east-coast-strands-drivers-in-heavy-snow?traffic_source=rss",
+      "summary": "A storm knocked down trees and power lines, with falling trees killing two people in Virginia and one in New York.",
+      "date": "Tue, 29 Dec 2026 04:38:17 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Temperatures soar past 40C as Victoria and SA face catastrophic fire conditions ahead of cool change",
+      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
+      "summary": "BoM issues severe weather warnings in both states as Melbourne waits for intense heat to ease later on Tuesday Follow our Australia politics live blog for latest updates Temperatures have climbed above 40C, ...",
+      "date": "Tue, 29 Dec 2026 04:09:26 GMT",
+      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53d54177472a31c0ff8bdfb69afbb38d",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "UK watchdog warns consumers against sharing bank logins with AI agents",
+      "link": "https://www.aljazeera.com/news/2026/12/29/uk-watchdog-warns-consumers-against-sharing-bank-logins-with-ai-agents?traffic_source=rss",
+      "summary": "The Financial Conduct Authority also warned tech firms they could face action if AI agents provide financial services.",
+      "date": "Tue, 29 Dec 2026 03:57:13 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Witnesses describe ‘war zone-like’ moment jetski ploughed into swimmers at Melbourne beach, killing two",
+      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
+      "summary": "Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by a jetski at Altona beach on Monday Get our breaking news email , free app or daily news podcast Witnesses have described the mom...",
+      "date": "Tue, 29 Dec 2026 03:55:55 GMT",
+      "image": "https://i.guim.co.uk/img/media/925a2c71e8196ea0d21a1b39072060c0eb07a120/881_0_4823_3858/master/4823.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1bbe7069118e4f4b67033c4f979b3998",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "At least three killed as powerful storm batters US east coast",
+      "link": "https://www.theguardian.com/us-news/2026/dec/28/us-weather-storm-rain-snow",
+      "summary": "Three people died when trees fell amid the storm, which also disrupted travel and knocked out power to hundreds of thousands of homes and businesses At least three people were killed on Monday in a powerful ...",
+      "date": "Tue, 29 Dec 2026 03:38:53 GMT",
+      "image": "https://i.guim.co.uk/img/media/a309ea23e09424b288107208ad143152f8b154fe/270_0_2700_2160/master/2700.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=69d44a686c5bd8b7af14987237057dfa",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "At least two dead, several missing in western Germany building collapse",
+      "link": "https://www.aljazeera.com/news/2026/12/29/at-least-two-dead-several-missing-in-western-germany-building-collapse?traffic_source=rss",
+      "summary": "Leverkusen fire department believes 16 people were in the building when it collapsed early on Monday.",
+      "date": "Tue, 29 Dec 2026 03:20:50 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -389,86 +469,6 @@
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/eastern-libyas-new-military-commander-saddam-haftar-takes-oath?traffic_source=rss",
-      "summary": "Eastern Libya’s new military commander Saddam Haftar takes oath",
-      "date": "Tue, 29 Dec 2026 01:57:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "What does the US stand to gain from attacking Cuba?",
-      "link": "https://www.aljazeera.com/news/2026/12/29/what-does-the-us-stand-to-gain-from-attacking-cuba?traffic_source=rss",
-      "summary": "Experts question Trump’s security rationale, pointing instead to US political and economic interests in Cuba.",
-      "date": "Tue, 29 Dec 2026 01:54:56 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Body found in search for missing Hawthorn AFL player Jarman Impey after boat capsizes",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/missing-man-boat-capsize-murray-river-torrumbarry-victoria-nsw-border-ntwnfb",
-      "summary": "NSW police locate body of man believed to be 31-year-old player AFL working with club and relevant authorities to support family Warning: This article contains references to an Indigenous Australian believed...",
-      "date": "Tue, 29 Dec 2026 01:35:27 GMT",
-      "image": "https://i.guim.co.uk/img/media/93d708fee27cd65db11ca6642566fee0a27c4295/550_0_2784_2228/master/2784.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1a6fab5e45340022cf39a2ea4be4c9e0",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "‘Loved by everyone’: man and girl killed by jetski at Melbourne beach mourned as police investigate deaths",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "summary": "Dallas man Walid Akoumi, 66, and a 16-year-old Melton West girl were struck and killed by an out-of-control jetski at Altona beach Get our breaking news email , free app or daily news podcast A 66-year-old m...",
-      "date": "Tue, 29 Dec 2026 01:33:04 GMT",
-      "image": "https://i.guim.co.uk/img/media/781395062b01e74cb27b371445b1cb63b079fa3f/481_0_4794_3837/master/4794.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=90a0f01b1c8ccc0187c9598026c51781",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Southern Australia warned of ‘catastrophic’ bushfire risk",
-      "link": "https://www.aljazeera.com/news/2026/12/29/southern-australia-warned-of-catastrophic-bushfire-risk?traffic_source=rss",
-      "summary": "Total fire bans are in force across parts of Victoria and South Australia as heat and strong winds raise fire risk.",
-      "date": "Tue, 29 Dec 2026 00:56:13 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "US ‘may go all the way’, says Trump as world leaders condemn strikes on Cuba",
-      "link": "https://www.theguardian.com/world/2026/dec/28/cuba-president-miguel-diaz-canel-accuses-us-unjustified-attack-world-leaders-condemn-strike",
-      "summary": "President refuses to rule out further action, signalling possible push to topple island’s government US attacks Cuba – live updates Why has the US attacked Cuba? Donald Trump has warned the US “may go all th...",
-      "date": "Tue, 29 Dec 2026 00:42:34 GMT",
-      "image": "https://i.guim.co.uk/img/media/8099853c06e02d649ed570a425ed6cb366efe74b/317_0_3402_2721/master/3402.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=265abe4f204e9a940791cdaf56172d43",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "Catastrophic fire danger in Victoria and South Australia as Melbourne forecast to hit 41C",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "summary": "Total fire ban in place as BoM says hot and windy weather, dry air and high fuel loads contributing to extreme to catastrophic conditions in the two states Follow our Australia politics live blog for latest ...",
-      "date": "Tue, 29 Dec 2026 00:40:40 GMT",
-      "image": "https://i.guim.co.uk/img/media/26b7c32483f8d0bd8e2e12ab518e289469ab0907/824_74_3946_3159/master/3946.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=53d54177472a31c0ff8bdfb69afbb38d",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "How Canada is turning its cultural hits into a soft power play",
-      "link": "https://www.bbc.co.uk/news/articles/ckwy99w40rrjo?at_medium=RSS&at_campaign=rss",
-      "summary": "From Heated Rivalry to You Can See Everything, Canadian storytellers ruled 2026, with the country using culture to assert its sovereignty.",
-      "date": "Tue, 29 Dec 2026 00:08:40 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df7d/live/0e3efce0-fa51-11f1-8842-a7f17367fb32.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     }
   ]
