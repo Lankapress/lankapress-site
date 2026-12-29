@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2026-12-29T19:44:10.408Z",
+  "updatedAt": "2026-12-29T20:37:37.465Z",
   "articles": [
+    {
+      "title": "ශ්‍රී ලංකාවේ මාර්ගයක් මැද වන අලි දෙදෙනෙකු ගැටෙන දුර්ලභ දර්ශනයක් (වීඩියෝව)",
+      "link": "https://www.newswire.lk/2026/12/30/rare-sight-as-two-wild-elephants-clash-in-the-middle-of-a-road-in-sri-lanka-video/",
+      "summary": "දෙසැම්බර් මාතාවේ කුඹුරුපිඩ්ඩි ප්‍රදේශයේ ත්‍රිකුණාමලය - පුල්මුඩේ මාර්ගය මැද වන අලි දෙදෙනෙකු අතර සටනක් හටගෙන තිබේ...",
+      "date": "Tue, 29 Dec 2026 20:04:39 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261230_040240_YouTube.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "d921e90c13c9b861"
+    },
     {
       "title": "ෆයිසර් මුස්තාපා ඉන්දියාව සමඟ ගැඹුරු වෙළඳ සබඳතාවලට සහාය දක්වයි, ආරක්ෂාව සඳහා කැඳවුම් කරයි",
       "link": "https://www.newswire.lk/2026/12/30/faiszer-musthapha-backs-deeper-trade-ties-with-india-calls-for-safeguards/",
@@ -99,17 +110,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "be14d6c2912cfd06"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවෙන් කුරුඳු අපනයනය සඳහා ඩිජිටල් GAP ද්වාරයක් හඳුන්වා දෙයි",
-      "link": "https://www.newswire.lk/2026/12/29/sri-lanka-launches-digital-gap-portal-for-cinnamon-exports/",
-      "summary": "සේලෝන් කුරුඳු අපනයනය සඳහා යහපත් කෘෂිකාර්මික අလေ့සැරුම් (GAP) සහතික කිරීමේ ක්‍රියාවලිය විධිමත් කිරීම පිණිස ශ්‍රී ලංකාව විසින් ඩිජිටල් GAP සහතික කිරීමේ ද්වාරයක් හඳුන්වා දී ඇත, Continue Reading The post Sri Lanka launches digital GAP p...",
-      "date": "Tue, 29 Dec 2026 15:15:50 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-29T204514.760.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "68799ecb3da6f3ca"
     },
     {
       "title": "අඛණ්ඩව 10 වැනි සතියටත් ශ්‍රී ලංකා රුපියල් බැඳුම්කරවලින් විදේශිකයන් පිටවීම දිගටම සිදුවේ",
@@ -387,6 +387,83 @@
       "_hash": "12d1c33217b26b2b"
     },
     {
+      "title": "කියුබානු ප්‍රහාර සම්බන්ධයෙන් শ্বেතාගාරයට බලපෑම් කිරීමට හැකීම් ජෙෆ්රිස් සහ නව ඩිමොක්‍රටික් සාමාජිකයෝ සූදානෙවෙති",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/democrats-congress-question-white-house-cuba-strike",
+      "summary": "කොංග්‍රසයේ සභා දෙකම සිය පාලනයට යටත් කරගත් පසු 'දෘඪ අධිෂ්ඨානගීත' ඩිමොක්‍රටික් පාක්ෂිකයන් සතුව විකල්ප කිහිපයක් පවතියි. කියුබාවේ හවානා වරායට ට්‍රම්ප් පරිපාලනය එල්ල කළ මර්තී ප්‍රහාර හේතුවෙන්...",
+      "date": "Tue, 29 Dec 2026 20:16:21 GMT",
+      "image": "https://i.guim.co.uk/img/media/e0f73c8af45a1d8c850e4c7a468a5b4846b7e4ec/407_0_4169_3334/master/4169.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=30639f4b4e92d82680ded082221577ef",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "cfc0b789ee0abd73"
+    },
+    {
+      "title": "ආයෝජකයින්ට පුරවැසිභාවය ලබා දෙන ආර්ජන්ටිනාවේ 'රන් විදේශ ගමන් බලපත්‍රයේ' මිල ඉහළ යයි",
+      "link": "https://www.aljazeera.com/news/2026/12/29/argentina-raises-price-of-golden-passport-offering-investors-citizenship?traffic_source=rss",
+      "summary": "මෙම වැඩසටහනේ මිල ඩොලර් 350,000 සිට ඩොලර් 500,000 දක්වා ඉහළ නංවා ඇති අතර, රට තුළ පදිංචි වීම සම්බන්ධයෙන් නව කොන්දේසි ද එකතු කර ඇත.",
+      "date": "Tue, 29 Dec 2026 20:10:37 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "6f7e867ea4ce6133"
+    },
+    {
+      "title": "හවානාහි වැඩ වර්ජන පුලුල්ව හෙලා දැකීම මධ්‍යයේ ආතති සහගත එක්සත් ජාතීන්ගේ ආරක්ෂක කවුන්සිල රැස්වීමේදී එක්සත් ජනපදය සහ කියුබාව වෙළඳ වාචික පහරවල් - සජීවීව",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "එක්සත් ජනපදය මිලිටරි බලය යෙදවීම ජාත්‍යන්තර නීතිය උල්ලංඝණය කිරීමක් ලෙස හෙළා දකින හදිසි රැස්වීමකදී කියුබාව එක්සත් ජනපද නියෝජිතයාට කෝපයෙන් ප්‍රතිචාර දක්වයි සම්පූර්ණ වාර්තාව: එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩල සාමාජිකයින් ප්‍රහාරය හෙළා දකින බැවින් එක්සත් ජනපදය හුදෙකලා වේ...",
+      "date": "Tue, 29 Dec 2026 20:09:57 GMT",
+      "image": "https://i.guim.co.uk/img/media/8ee546903a85a7ffa72b3ab23af35d2d6ef6eaff/1442_65_6748_5399/master/6748.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a1d74d8504a8afdb96b09594585d114f",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "9534ede1cd185cf0"
+    },
+    {
+      "title": "ස්කොට්ලන්තය පුරා දැඩි හිම සහ අයිස් පතිත වීම හේතුවෙන් ගමනාගමන බාධා ඇති විය හැකි බවට අනාවැකි",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/29/heavy-snow-ice-scotland-forecast-travel-disruption-uk-weather",
+      "summary": "කැනඩාව සහ ග්‍රීන්ලන්තය හරහා ගොඩනැගෙන අධි පීඩන තත්ත්වයක් හේතුවෙන් බ්‍රහස්පතින්දා වන විට ධ්‍රැවීය වායු ස්කන්ධයක් එක්සත් රාජධානිය දෙසට තල්ලු වනු ඇතැයි අපේක්ෂා කෙරේ. බදාදා දිනයේදී ස්කොට්ලන්තයේ බොහෝ ප්‍රදේශවල දැඩි හිම සහ අයිස් පතිත වීම හේතුවෙන් ගමනාගමන කටයුතුවලට බාධා ඇති වනු ඇතැයි අපේක්ෂා කෙ...",
+      "date": "Tue, 29 Dec 2026 20:07:37 GMT",
+      "image": "https://i.guim.co.uk/img/media/c11456ea075b30f51805b1b3c57331c1926a4e02/493_0_4925_3940/master/4925.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=50299cd5e6cd358157c1a9cb00ee9a28",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "102bacfed690e5ec"
+    },
+    {
+      "title": "‘කියුබාවෙන් අත් ඉවත් කරගනු’: ඇමරිකානු ගුවන් ප්‍රහාරවලට එරෙහිව විරෝධතා අඛණ්ඩව",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/hands-off-cuba-protests-continue-over-us-air-strikes?traffic_source=rss",
+      "summary": "ජපානයේ සිට කැනඩාව දක්වා කියුබාවට එල්ල වූ ඇමරිකානු ගුවන් ප්‍රහාරවලට එරෙහිව විරෝධතාකරුවෝ රොද බැඳගත්හ.",
+      "date": "Tue, 29 Dec 2026 20:01:36 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "3a57cc771b91665f"
+    },
+    {
+      "title": "කාර්ය මණ්ඩලයට එල්ල වූ ප්‍රහාර හේතුවෙන් MSF දකුණු සුඩානයේ සායන අත්හිටුවයි",
+      "link": "https://www.aljazeera.com/news/2026/12/29/msf-suspends-south-sudan-clinics-after-staff-attacks?traffic_source=rss",
+      "summary": "කාර්ය මණ්ඩලය සන්නද්ධ තර්ජන සහ හිරිහැරවලට මුහුණ දීම නිසා, MSF ආයතනය දකුණු සුඩානයේ සායන දෙකක මෙහෙයුම් අත්හිටුවා තිබේ.",
+      "date": "Tue, 29 Dec 2026 20:01:23 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "4a6a4a809a5516bf"
+    },
+    {
+      "title": "එක්සත් ජාතීන්ගේ හදිසි රැස්වීමේදී චීනයෙන් සහ රුසියාවෙන් දැඩි දෝෂදර්ශනයට ලක්වීමෙන් පසු කියුබාවට එල්ල කළ ප්‍රහාරය ඇමරිකාව සාධාරණීකරණය කරයි",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gg0p7ljnyo?at_medium=RSS&at_campaign=rss",
+      "summary": "මෙම ප්‍රහාරය හරහා ඇමරිකාව ජාත්‍යන්තර නීතිය උල්ලංඝනය කර ඇති බවට එක්සත් ජාතීන්ගේ මහලේකම් ඇන්ටونیෝ ගුටරෙස් චෝදනා කළේය.",
+      "date": "Tue, 29 Dec 2026 19:53:33 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e62/live/4c3a4000-03b0-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "71b12c0a3e2d8eed"
+    },
+    {
       "title": "රාජකාරීයෙන් බැහැරව සිටි රේගු නිලධාරියෙකුගේ වෙඩි පහරින් මියගිය ගුරුවරියගේ පශ්චාත් මරණ පරීක්ෂණ වාර්තාව සැන් ෆ්‍රැන්සිස්කෝ බලධාරීන් විසින් නිකුත් කරයි",
       "link": "https://www.theguardian.com/us-news/2026/dec/29/san-francisco-autopsy-educator-fatally-shot-by-officer",
       "summary": "රාජකාරීයෙන් බැහැරව සිටි රේගු සහ දේශසීමා ආරක්ෂක (CBP) නිලධාරියා විසින් එල්ල කරන ලද මාරාන්තික එකම වෙඩි පහරින් 50 හැවිරිදි ඔලිවියා කිම් ක්වින් නැමැති ගුරුවරියගේ උරහිස සහ පපුව ප්‍රදේශයට තුවාල සිදුවී ඇති බව පශ්චාත් මරණ පරීක්ෂණයෙන් හෙළි වී තිබේ. සැන් ෆ්‍රැන්සිස්කෝ බලධාරීන් විසින් මෙම වාර්තාව නිකුත් කර ඇත...",
@@ -409,26 +486,15 @@
       "_hash": "ab762623c84d4480"
     },
     {
-      "title": "හවානා නගරයට එල්ල කළ ප්‍රහාර දැඩි ලෙස கண்டிත්වට ලක්වන පසුබිමක, එක්සත් ජාතීන්ගේ ආරක්ෂක කောင်සිස් රැස්වීමකදී ඇමරිකාව සහ කියුබාව අතර උණුසුම් වචන හුවමාරු වීම් – සජීවී වාර්තාවක්",
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "summary": "ජාත්‍යන්තර නීතිය උල්ලංඝනය කිරීමක් ලෙස ඇමරිකාව හමුදා බලය යොදා ගැනීම හෙළා දකින හදිසි රැස්වීමකදී කියුබාව ඇමරිකානු තානාපතිවරයාට දැඩි ලෙස ප්‍රතිචාර දක්වයි. බෙදී ගිය සහ මගහැර යන ස්ථාවරයක සිටින මිත්‍ර පාක්ෂිකයන්ගේ ප්‍රතිචාරය විශ්වසනීයත්ව පරීක්ෂණයකින් නැවතත් අසමත් වේ...",
-      "date": "Tue, 29 Dec 2026 18:32:35 GMT",
-      "image": "https://i.guim.co.uk/img/media/6a21e5a51ddb990e1e58e55c0ba5b2e359e80aca/566_130_4613_3690/master/4613.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=054229a673cf148a2f04729b59214a0b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "b5c4d0c39d2a7a8b"
-    },
-    {
-      "title": "කියුබාවට එල්ල කළ එක්සත් ජනපද ප්‍රහාරය සහ ජාත්‍යන්තර නීතිය සම්බන්ධයෙන් එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩල සාමාජිකයන් අතර උණුසුම් වාද විවාද",
+      "title": "කියුබාවට එල්ල කළ එක්සත් ජනපද ප්‍රහාරය සහ ජාත්‍යන්තර නීතිය සම්බන්ධයෙන් එක්සත් ජාතීන්ගේ ආරක්‍ෂක මණ්ඩල සාමාජිකයින් අතර උණුසුම් වචන හුවමාරුවක්",
       "link": "https://www.aljazeera.com/news/2026/12/29/un-security-council-members-spar-over-us-strike-on-cuba-international-law?traffic_source=rss",
-      "summary": "කියුබාවට එල්ල කළ ප්‍රහාරය හරහා එක්සත් ජනපදය විසින් ජාත්‍යන්තර සාමය සහ ක්‍රපිළිවෙළ අස්ථාවර කරමින් සිටින බවට චීනය සහ රුසියාව ඇතුළු සාමාජික රටවල් කිහිපයක් අනතුරු ඇඟවීය.",
+      "summary": "කියුබානු ප්‍රහාරය හරහා එක්සත් ජනපදය විසින් ජාත්‍යන්තර සාමය සහ විධිමත්භාවය අಸ್ಥාවර කරමින් සිටින බවට චීනය සහ රුසියාව ඇතුළු සාමාජික රටවල් කිහිපයක් අනතුරු ඇඟවීය.",
       "date": "Tue, 29 Dec 2026 19:15:05 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "bd182e0c303b709e"
+      "_hash": "37d0930715eb2d1c"
     },
     {
       "title": "පලස්තීන දරුවන් 20,000කට අධික සංඛ්‍යාවක් ඝාතනය කර තිබියදීත් ඊශ්‍රායලය යුනිසෙෆ් (UNICEF) විධායක මණ්ඩලයට",
@@ -442,81 +508,15 @@
       "_hash": "f69802a022928c68"
     },
     {
-      "title": "එක්සත් ජාතීන්ගේ ආරක්ෂක කවුන්සිලයේ සාමාජිකයින් කියුබාවට එල්ල කළ ප්‍රහාරය හෙළා දකින බැවින් ඇමරිකාව හුදෙකලා විය",
+      "title": "කියුබානු ප්‍රහාරය එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලය හෙළා දකිමින් ඇමරිකාව හුදකලා වෙයි",
       "link": "https://www.theguardian.com/world/2026/dec/29/us-isolated-un-security-council-condemn-attack-cuba-trump",
-      "summary": "හදිසි රැස්වීමකදී මිත්‍ර රටවල් සහ අනෙකුත් ලෝක බලවතුන් හවානා ප්‍රහාර ජාත්‍යන්තර නීතිය කඩකිරීමක් ලෙස හෙලා දකී",
+      "summary": "හවානා නගරයට එල්ල කළ ප්‍රහාර ජාත්‍යන්තර නීතිය උල්ලංඝනය කිරීමක් ලෙස හදිසි රැස්වීමකදී මිත්‍ර රටවල් සහ අනෙකුත් ලෝක බලවතුන් දැඩි ලෙස හෙළා දකී කියුබාවට එල්ල වූ ඇමරිකානු ප්‍රහාරය – නවතම තොරතුරු...",
       "date": "Tue, 29 Dec 2026 19:06:27 GMT",
       "image": "https://i.guim.co.uk/img/media/00975ea721dd2abb05630c01148a683f76d5c8c3/237_0_6827_5464/master/6827.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=eb557a00144c20ed8ec1886c79a8361b",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "7cde18fe1dee4be0"
-    },
-    {
-      "title": "බර්න්හැම් පවසන්නේ අමාත්‍යවරුන් තීව්‍ර කිරීම අඩු කරන ලෙස ඉල්ලා සිටින විට ට්‍රම්ප් කියුබාවට කරන ප්‍රහාරවලට එක්සත් රාජධානියට 'සහාය දැක්විය නොහැකි' බවයි",
-      "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "summary": "අගමැති එක්සත් ජනපද ප්‍රහාරය හෙළා දැකීමෙන් මදක් නවතියි, එක් හිටපු තානාපතිවරයකු කියා සිටියේ කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාරය ‘පළිගැනීමේ’ ප්‍රතිචාරයක් ඇති කළ හැකි බවයි - සජීවී යාවත්කාලීන කිරීම් ට්‍රම්ප්ගේ ප්‍රහාරය ආපසු හැරවිය හැකිද? ඔබ දැනගත යුතු දේ එක්සත් රාජධානියට \"හැකි...",
-      "date": "Tue, 29 Dec 2026 18:57:39 GMT",
-      "image": "https://i.guim.co.uk/img/media/60c8dc500c0cec892cd0b10d4ce7eea517d8ee1a/314_0_4007_3205/master/4007.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=448bdb703b023f0f2c61d8d30aa608e9",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "70f24dc4507885ba"
-    },
-    {
-      "title": "ඇමරිකාවේ නැගෙනහිර වෙරළට දරුණු හිමිකැටි කුණාටුවක් (nor'easter) බලපෑම් කිරීමෙන් තිදෙනෙක් මිය යති; බටහිර දෙසටද ප්‍රබල කුණාටු අවදානම්",
-      "link": "https://www.theguardian.com/us-news/2026/dec/29/east-coast-severe-storm-weather-deaths",
-      "summary": "කුණාටු තත්ත්වය හේතුවෙන් වර්ජිනියා සහ නිව්යෝර්ක් හි ඇද වැටුණු ගස් නිසා ජීවිතක්ෂයට පත්වීම්; ප්‍රාන්ත කිහිපයකට විදුලිය ඇණහිටී. ඇමරිකාවේ නැගෙනහිර වෙරළ දෙසට බලපෑ දරුණු හිමිකැටි කුණාටුවක් සමඟින් දෙදිගම ප්‍රාන්ත දැඩි අයහපත් කාලගුණ තත්ත්වයකට මුහුණ දෙමින් සිටී...",
-      "date": "Tue, 29 Dec 2026 18:57:36 GMT",
-      "image": "https://i.guim.co.uk/img/media/3d9b3b4800f0ba05aba1a7c8078b3b4f83558bad/297_0_1406_1125/master/1406.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5f378b0781f97b2bb8364d6ce57ec181",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "8b27041da43af763"
-    },
-    {
-      "title": "එක්සත් ජාතීන්ගේ හදිසි රැස්වීමේදී කියුබාව හූතිවරුන්ට සමාන කළ ඇමරිකානු දූතයා",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/29/us-envoy-likens-cuba-to-houthis-at-emergency-un-meeting?traffic_source=rss",
-      "summary": "කියුබාවට එරෙහිව ප්‍රහාර එල්ල කරන ලෙස ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් දුන් නියෝගය එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේදී ඇමරිකානු දූත මයික් වෝල්ට්ස් විසින් සාධාරණීකරණය කරන ලදී.",
-      "date": "Tue, 29 Dec 2026 18:52:52 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "e0aa07e97fa17960"
-    },
-    {
-      "title": "බංග්ලාදේශයෙන් ඉවත් කෙරුණු අගමැති හසීනා ස්වේච්ඡාවෙන් යළි පැමිණීමට අපේක්ෂා කරන බව ඉන්දියාව පවසයි",
-      "link": "https://www.aljazeera.com/news/2026/12/29/india-says-bangladeshs-ousted-pm-hasina-wants-to-return-voluntarily?traffic_source=rss",
-      "summary": "මරණ දණ්ඩනයකට මුහුණ දී සිටියදීත් ඇය යළි පැමිණීමේ තවත් උත්සාහයක් ගන්නා බවට ප්‍රතිඥා දීමත් සමඟ බංග්ලාදේශය පුරා විරෝධතා පුපුරා යයි.",
-      "date": "Tue, 29 Dec 2026 18:51:11 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "a631c74fd48407cb"
-    },
-    {
-      "title": "ටෙස්ලා වාහනවල දොර හැසිරුම් පද්ධති පිළිබඳ පරීක්ෂණය අමෙරිකාව පුරා ඇති සියලුම වාහන ආවරණය වන පරිදි පුළුල් කරයි",
-      "link": "https://www.aljazeera.com/economy/2026/12/29/us-expands-tesla-door-handle-probe-to-almost-all-vehicles-in-the-country?traffic_source=rss",
-      "summary": "විද්‍යුත් දොර හැසිරුම් සහිත ටෙස්ලා මාදිලි පිළිබඳව අමෙරිකානු නියෝජිතායතනයක් විසින් පරීක්ෂණයක් ආරම්භ කර ඇති අතර, එයින් ටෙස්ලා වාහන මිලියන 3.7 කට ආසන්න ප්‍රමාණයකට බලපෑම් එල්ල වී තිබේ.",
-      "date": "Tue, 29 Dec 2026 18:48:27 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "3d208c9e092f93ec"
-    },
-    {
-      "title": "ඇමරිකාවේ ඊසානදිග ප්‍රදේශවලට ඇති වූ අයහපත් කාලගුණයෙන් තිදෙනෙක් මිය යති; බටහිර වෙරළ තීරය ද තවත් දරුණු කාලගුණයකට සූදානමින්",
-      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
-      "summary": "පසුගිය සතියේ දරුණු καλαගුණික තත්ත්වයන්ට මුහුණ දුන් ඇමරිකාවේ නැඟෙනහිර ප්‍රදේශයේ සමහර කොටස්, නවතම අයහපත් කාලගුණය හේතුවෙන් විදුලි බිඳවැටීම් සහ ජලයෙන් යට වූ මාර්ග සමඟ තවදුරටත් අරගල කරමින් සිටී.",
-      "date": "Tue, 29 Dec 2026 17:09:57 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b2e2/live/d4828c10-03a1-11f2-9391-51c9875fea60.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "915ae6624ea78410"
+      "_hash": "b93950b3a144cc42"
     }
   ]
 }
