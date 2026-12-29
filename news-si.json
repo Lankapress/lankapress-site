@@ -1,27 +1,82 @@
 {
-  "updatedAt": "2026-12-29T09:22:09.725Z",
+  "updatedAt": "2026-12-29T10:19:33.909Z",
   "articles": [
     {
-      "title": "ශ්‍රී ලංකා නියාමකයා විසින් NICE Marketing Corp ආයතනය තහනම් පිරමීඩ ජාලයක් ලෙස නම් කරයි",
-      "link": "https://economynext.com/sri-lanka-regulator-names-nice-marketing-corp-as-prohibited-pyramid-scheme-294024/",
-      "summary": "ECONOMYNEXT – කරන ලද පරීක්ෂණයකින් පසු, NICE Marketing Corp ආයතනය තහනම් පිරමීඩ ක්‍රමයක නිරත වී ඇති බවත්, එය පවත්වාගෙන ගොස් ඇති බවත්, ප්‍රවර්ධනය කර ඇති බවත් ශ්‍රී ලංකා මහ බැංකුව පවසයි. මෙම තීරණයට...",
-      "date": "Tue, 29 Dec 2026 09:18:20 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "bd7b9303af33a1e7"
-    },
-    {
-      "title": "2026 උසස් පෙළ ප්‍රතිඵල යළි සමීක්ෂණය: අන්තර්ජාලය හරහා අයදුම් කරන්නේ කෙසේද",
-      "link": "https://www.newswire.lk/2026/12/29/2026-a-l-results-re-scrutiny-how-to-apply-online/",
-      "summary": "2026 වර්ෂයේ අපොස උසස් පෙළ විභාග ප්‍රතිඵල යළි සමීක්ෂණය කිරීම සඳහා අන්තර්ජාලය හරහා අයදුම්පත් භාරගැනීම විභාග දෙපාර්තමේන්තුව විසින් ආරම්භ කර ඇත. වැඩිදුර කියවන්න The post 2026 A/L results re-scrutiny: How to appl...",
-      "date": "Tue, 29 Dec 2026 09:13:05 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028150.jpg",
+      "title": "රෙජිස්ට්‍රාර් ජනරාල් දෙපාර්තමේන්තුව මූලික විමර්ශන නිලධාරීන්ගේ සංචිතයක් පිහිටුවයි",
+      "link": "https://www.newswire.lk/2026/12/29/registrar-generals-department-sets-up-preliminary-investigation-officers-pool/",
+      "summary": "රෙජිස්ට්‍රාර් ජනරාල් දෙපාර්තමේන්තුවේ අලුතින් පිහිටුවන ලද මූලික විමර්ශන නිලධාරීන්ගේ සංචිතයක් සඳහා පුහුණුව ලැබූ නිලධාරීන් සඳහා සහතිකපත් ප්‍රදානය කර ඇත, දිගටම කියවන්න The post රෙජිස්ට්‍රාර් ජනරාල්වරයාගේ නික්මයාම...",
+      "date": "Tue, 29 Dec 2026 10:14:11 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/981505010_2272624843327750_1834695101520338614_n.jpg",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "56ad512a72892248"
+      "_hash": "072a624a66e0c473"
+    },
+    {
+      "title": "හිටපු රාජ්‍ය අමාත්‍ය පිල්ලෙයාන් ජනවාරි 7 වැනිදා දක්වා යළි රක්ෂිත බන්ධනාගාර ගත කෙරුණා",
+      "link": "https://www.newswire.lk/2026/12/29/former-state-minister-pillayan-further-remanded-until-jan-7/",
+      "summary": "පිල්ලෙයාන් නැමැති හිටපු රාජ්‍ය අමාත්‍ය ශිවනේසතුරෙයි චන්ද්‍රකාන්තන් සහ තවත් සැකකරුවන් දෙදෙනෙකු ලබන ජනවාරි 7 වනදා දක්වා තවදුරටත් රක්ෂිත බන්ධනාගාර ගත කර තිබෙනවා Continue Reading The post හිටපු රාජ්‍ය අමාත්‍ය පිල්ලෙයාන් වැඩිදුරටත්...",
+      "date": "Tue, 29 Dec 2026 10:08:47 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/04/Pillayan.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "c72415c2a8df51cd"
+    },
+    {
+      "title": "ඉන්දීය-කටාර ආයතනික ටෝකනීකරණ ආරම්භක ව්‍යාපාරයක් වන Alt DRX ශ්‍රී ලංකාව කෙරෙහි අවධානය යොමු කරයි - PR Newswire",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORVA4bzRzYjlIQkdZRWppdm15Ql96SUdCOXJIOVp4VHhtMUVlUkpfUzROZ1FqQlN3MVQ3T1RrWEdKZzZWd3I5RlZETEhDUld6Yi1MVjFheXRZNmpPbEFpM09qUlBpbDczZDdpU0JhT2RZMWhPYlFfUV85MkkxdVhPMlliMHozS2JYcnBKeHJvbXlQeGhMWVN6c08wQTZna05rb1N6VVpGUUFzbEpDX0V2cmFDaDdDUnJMNkZfQ3pIMVVPNXF1bmo3dG5PLTMtQQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Tue, 29 Dec 2026 10:08:13 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "d1e46de7913cf9c2"
+    },
+    {
+      "title": "ඉන්දියානු-කටාර් වත්කම් ටෝකනීකරණ ආරම්භක ව්‍යාපාරයක් වන Alt DRX, ශ්‍රී ලංකාව කෙරෙහි අවධානය යොමු කරයි - Yahoo Finance UK",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE14NHFfZWR0ZVJrNWthQlFDemVQM01kR3RWR3JpZlFVOFcwS1B4bTN3WlBaTnZPUjE2cTBRX3phWGVyaTZoak5KN0U2MzdSQjU3RVEyckFsdnNxODdvOVU4aEpKOVBRc244SlZzNlREMHFFSUhpYXF1bjdWLWNjazQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Tue, 29 Dec 2026 10:03:00 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "dd069d64deb31d53"
+    },
+    {
+      "title": "איטליהේදී මියගිය ශ්‍රී ලංකා කාන්තාවගේ සිද්ධියට අදාළව 31 හැවිරිදි පුද්ගලයෙකු අත්අඩංගුවට",
+      "link": "https://www.newswire.lk/2026/12/29/31-year-old-man-arrested-over-death-of-sri-lankan-woman-in-italy/",
+      "summary": "איטליהේදී මියගිය 42 හැවිරිදි ශ්‍රී ලංකා කාන්තාවකගේ මරණයට සම්බන්ධව 31 හැවිරිදි ශ්‍රී ලාංකිකයෙකු ඉטලියේදී අත්අඩංගුවට ගෙන ඇත Continue Reading The post 31-year-old man arrested over death of Sri Lankan woman in Italy app...",
+      "date": "Tue, 29 Dec 2026 10:00:29 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Images-2026-12-29T152958.607.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "da1d3ae5eee053df"
+    },
+    {
+      "title": "ශ්‍රී ලංකාවේ ඇඟලුම් අපනයන මාස 11ක් තුළ සියයට 4.63කින් පහළට - ඇපරල් වීව්ස්",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQd3BkNE95bzlsREdYOXFZMW9MWVJSZ1NSRDdtdlBsMEVzZVFic1Q1SlRpdjZzREVJQmxPYzlyRWdPdlk1eW52X2s1eFJ0OU44bFlCU2lpM2FiQ2loeFY0eHl3YkFMbnhYMmRCRG5XWUg5QU9Kc3JjR1dVWUdFVk5aem5n?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Tue, 29 Dec 2026 09:39:53 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "8ee1fe8b57bdff51"
+    },
+    {
+      "title": "යාපනය මුහුදු තීරයේදී ජලයෙන් යටවෙමින් තිබූ යාත්‍රාවක සිටි ෂීවරයන් තිදෙනෙක් නාවික හමුදාව විසින් බේරා ගනියි",
+      "link": "https://www.newswire.lk/2026/12/29/sri-lanka-navy-rescues-three-fishermen-from-flooding-trawler-off-jaffna/",
+      "summary": "එලුවතිව් දූපත් අතර මුහුදු ප්‍රදේශයේ අනතුරට ලක්ව ජලයෙන් යටවෙමින් තිබූ එක්දින යාත්‍රාවක සිටි ෂීවරයන් තිදෙනෙකු ශ්‍රී ලංකා නාවික හමුදාව විසින් බේරා ගන්නා ලදී...",
+      "date": "Tue, 29 Dec 2026 09:35:47 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-29-150441.png",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "26baf37740efcad9"
     },
     {
       "title": "නිරාකරණය නොකළ බාධක මැද විදෙස්ගත ඩයස්පෝරාවට ඡන්දය ප්‍රකාශ කිරීමට ශ්‍රී ලංකාවෙන් අඛණ්ඩ උත්සාහයක් - EconomyNext",
@@ -35,6 +90,39 @@
       "_hash": "e6b1f7543d4f2fad"
     },
     {
+      "title": "ශ්‍රී ලංකා නියාමකයා විසින් NICE Marketing Corp ආයතනය තහනම් පිරමීඩ ජාලයක් ලෙස නම් කරයි - EconomyNext",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOUlndEpDcmpsUTExb09fX0ctUVA5OVFvQWRLNGp3QkF4OVdUaVd0Wk90bWdFemtsVGdKWG9tSHQtU19UbDkxOUxvbUlBbzlmSnM5VmZiaXFITV9FQ3MxdmdTeDB2Und5WlVuNkx0eXpZY1BXbnpxSTRtOWNLTGNrS2t1dW9QTWk3azVMQWF5NTd0VlVsaGFfTVg5STFiTllNeUI3UUphX09MUQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Tue, 29 Dec 2026 09:20:10 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "79aa6957c5032381"
+    },
+    {
+      "title": "ශ්‍රී ලංකා නියාමකයා විසින් 'NICE Marketing Corp' ආයතනය තහනම් පිරමීඩ ජාලයක් ලෙස නම් කරයි",
+      "link": "https://economynext.com/sri-lanka-regulator-names-nice-marketing-corp-as-prohibited-pyramid-scheme-294024/",
+      "summary": "මධ්‍යම බැංකුව විසින් තහවුරු කරන ලද තහනම් පිරමීඩ ජාල ලැයිස්තුවට එකතු කරන ලද 28 වැනි ආයතනය වන්නේ 'NICE Marketing Corp' වේ.",
+      "date": "Tue, 29 Dec 2026 09:18:20 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "b3a159c289a874c4"
+    },
+    {
+      "title": "2026 උසස් පෙළ ප්‍රතිඵල යළි සමීක්ෂණය: අන්තර්ජාලය හරහා අයදුම් කරන්නේ කෙසේද",
+      "link": "https://www.newswire.lk/2026/12/29/2026-a-l-results-re-scrutiny-how-to-apply-online/",
+      "summary": "2026 වර්ෂයේ අපොස උසස් පෙළ විභාග ප්‍රතිඵල යළි සමීක්ෂණය කිරීම සඳහා අන්තර්ජාලය හරහා අයදුම්පත් භාරගැනීම විභාග දෙපාර්තමේන්තුව විසින් ආරම්භ කර ඇත. වැඩිදුර කියවන්න The post 2026 A/L results re-scrutiny: How to appl...",
+      "date": "Tue, 29 Dec 2026 09:13:05 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/1000028150.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "56ad512a72892248"
+    },
+    {
       "title": "විසඳ නොගත් ගැටලු මධ්‍යයේ වුවද විදෙස්ගත ශ්‍රී ලංකා ජනප්‍රිය ඡන්ද බලය සඳහා රජය ඉදිරියට",
       "link": "https://economynext.com/sri-lanka-presses-on-with-diaspora-voting-despite-unresolved-hurdles-293990/",
       "summary": "1990 ගණන්වල සිට කතාබහට ලක්වන, මතභේදාත්මක යෝජනාවක් වන විදේශගත ශ්‍රී ලංකා ජනතාවට ඡන්ද බලය ලබාදීම මූල්‍යමය සීමාවන් සමඟ බැඳී පවතී",
@@ -44,28 +132,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "ffdbf600e4263eae"
-    },
-    {
-      "title": "කාලගුණ අනතුරු ඇඟවීම්: දිස්ත්‍රික්ක 19 කට අද ප්‍රබල ගිගුරුම් සහිත වැසි ගැන අනතුරු අඟවයි",
-      "link": "https://www.newswire.lk/2026/12/29/weather-alert-19-districts-warned-of-severe-thunderstorms-today/",
-      "summary": "නිව්ස්වයර් කතුවැකිය මගින් ප්‍රදේශ කිහිපයක ප්‍රබල ගිගුරුම් සහිත වැසි සහ අකුණු ඇති විය හැකි බවට කාලගුණ විද්‍යා දෙපාර්තමේන්තුව ඇම්බර් අනතුරු ඇඟවීමක් නිකුත් කර තිබේ Continue Reading The post කාලගුණ අනතුරු ඇඟවීම්: දිස්ත්‍රික්ක 19 කට දැඩි ...",
-      "date": "Tue, 29 Dec 2026 08:18:29 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/thunderstorms-1.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "fae915a86e32a3e5"
-    },
-    {
-      "title": "කියුබාවට එල්ල කළ ඇමරිකානු හමුදා ප්‍රහාරය සම්බන්ධයෙන් එක්සත් ජාතික පක්ෂයෙන් (UNP) එක්සත් රජයේ ස්ථාවරයක් ඉල්ලා සිටී - EconomyNext",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNb0hMdEN0T0EzOEVXTllOT1dNUW9ycW9ma0gwVUVRS2lHOXJjS2xlVjV0ZG9iLXQ5OUhlYldhUWRZSzg2cjQyQkp6N0Q4c0FFdVFlbkNUQVcxaEk4cF84THNDcFFpZmNfcW5MM3hMTlpBdXBMSWV3RWR3S3YtTmIyZF9NejJlN2c1djkxM2VUQmphd0JDZmNFUGxGdWt2Wm9XM3FtUERHYjZRNEJ6UFE?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාව.",
-      "date": "Tue, 29 Dec 2026 08:13:09 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "2895581f2b36cedf"
     },
     {
       "title": "කියුබාවට එරෙහි එක්සත් ජනපද මිලිටරි ප්‍රහාරය සම්බන්ධයෙන් ශ්‍රී ලංකාවේ එජාපය තනි ආන්ඩුවේ ස්ථාවරය ඉල්ලා සිටී",
@@ -79,39 +145,6 @@
       "_hash": "699c7f35ddac6158"
     },
     {
-      "title": "සුනිල් ගවස්කාර් ශ්‍රී ලංකාවට එරෙහි පුපුරණ ද්‍රව්‍ය 66 න් පසු වෛභව් සූර්යවංශීට ‘බොක්ස් ඔෆිස්’ යැයි කියයි - මේ දේශයේ සෙන්ටිනල් - එහි ජනතාව වෙනුවෙන්",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQQkdDdkdpdmdidC1Sd0k0M0ppUmpHRXpsNXg5ZlBIeWRMNkZFSFF3Z2k0SktTQnNuSmNxUlE5ejlXOGhmNkdnSXdkSjJ6akdmNDlORmN3bjlEaWd4endFZTdPbGVJVVZRVFZkWk0wM2JWOExadzhvcUNtejRLSWFzamtSb2hqaUw0dVFuQUNPVTg2SlN2d2o0UmtoVmlndkQ3NzhXSUFwZ3RBUjlqWWdJTzNNaHUtTzMyMDJlZTY5NHhnaEZhUDN4WTNwNNIB2AFBVV95cUxQRFNjTUh6RWMwbHNaZFJETjYyOFVpR0JVR2VHVS1HRm83NHV3S3d4QjNlMDhhTERyLVpSalJReWRiUHp3aVhQcXpfYzlCM0FzMjdFTjRVc2xxOXhWLXA2MVdwR25tNnNJLVkxNjUzSDUyMXE3NEhwTGhRSVZHSTlpWWxhU2doUFNEQ21BeGFNTndHMFZ4VXdNemFUcEc0anJtQnFRZElRSVdySnBUclo2Q3ZSNEg5Q1hidFFRejYtZWNaY2FaaGhLWmd5MjhMT05vcFRmOHN3clc?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 29 Dec 2026 08:06:52 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "be10533181e7fa77"
-    },
-    {
-      "title": "ශ්‍රී ලංකා මහ බැංකු විනිමය අනුපාත: अमेरिकी ඩොලරයට එරෙහිව රුපියලේ අගය තවදුරටත් පහතට",
-      "link": "https://www.newswire.lk/2026/12/29/cbsl-rates-today-rupee-depreciates-further-against-us-dollar-3/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි - සඳුදා දිනයට සාපේක්ෂව අද (29) දින ශ්‍රී ලංකා රුපියලේ අගය ඩොලරයට එරෙහිව තවදුරටත් පහත වැටී ඇත. Continue Reading The post CBSL rates today: Rupee depreciates further against US D...",
-      "date": "Tue, 29 Dec 2026 08:03:35 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/08/US-dollar-image.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "a1725bb833d30d8c"
-    },
-    {
-      "title": "ගුවන් ගමන් තුනක් ප්‍රමාදයි, ආරක්ෂක අමාත්‍යාංශයේ සහය පතයි: ශ්‍රී ලංකා ගුවන් සේවයේ කැබින් කාර්ය මණ්ඩලයේ වර්ජනයක් ගැන රජයෙන් පරීක්ෂණයක්",
-      "link": "https://www.newswire.lk/2026/12/29/3-flights-delayed-defence-ministry-support-sought-govt-probes-srilankan-cabin-crew-strike/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි - වරාය හා සිවිල් ගුවන් සේවා නියෝජ්‍ය අමාත්‍ය ජනිත්‍ර රුවන් කොඩිගොඩගේ පවසන්නේ අඛණ්ඩව කියවන්න ලිපිය සහතික කිරීමේ පරීක්ෂණයක් සිදු වෙමින් පවතින බවයි...",
-      "date": "Tue, 29 Dec 2026 07:53:40 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/SriLankan-Janitha-Ruwan.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "e689503ee3279adf"
-    },
-    {
       "title": "සූර්ය බලශක්තිය කප්පාදු කිරීම නිසා ශ්‍රී ලංකාවේ බැංකුවල ණය පැහැර හැරීමේ අවදානම ඉහළට",
       "link": "https://economynext.com/solar-curtailments-raise-loan-default-risk-for-sri-lanka-banks-293970/",
       "summary": "ජාතික විදුලිබල පද්ධතියට සම්බන්ධ කරන ලද සූර්ය බලශක්ති සංවර්ධකයන්ගේ සංගමය පවසන්නේ බිම් මට්ටමේ සහ විශාල වහල මත සථාපිත සූර්ය බලශක්ති පද්ධති දිනපතා විසන්ධි කරන බවයි",
@@ -121,39 +154,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "21db0877e77434b1"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ අපනයන පළමු මාස 11 තුළ ඇමරිකානු ඩොලර් බිලියන 17 ඉක්මවයි; ඇඟලුම් සහ තේ පහළට - EconomyNext",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNUnJhZXN4QmNnREY0SUdKZWI0YVlMYWZaRU4zMHh4aHU1Q1VTdVhFQThQdjl1ajRyNGx2VlAwZXpBc0JoazBtV1hiRHBtZGlvbW1vaUZTVms5TlJpWElkN0hDMFNvN25IQXRRN05MV2lGQXRpbEIxOEpwUGNDMUxGOFVHdzFCb0xqR1NDQjdwcG5kLWlNNnpv?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 29 Dec 2026 07:41:15 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "c8df735ce8076505"
-    },
-    {
-      "title": "හසීනාව දේශසීමාවෙන් හරවා යැවුවේ ඇයි? බංග්ලාදේශයෙන් පිළිතුරක්",
-      "link": "https://www.newswire.lk/2026/12/29/why-was-hasina-turned-away-at-the-border-bangladesh-responds/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් සකස් කරන ලදී - බෙනපෝල්-පෙට්‍රාපෝල් දේශසීමාවේදී හිටපු අග්‍රාමාත්‍ය શેખ හසීනා සම්බන්ධයෙන් මෑතකදී සිදුවූ සිදුවීම බංග්ලාදේශය දැඩි ලෙස හෙළා දැක තිබේ. දිගටම කියවන්න The post Why was Hasina turned awa...",
-      "date": "Tue, 29 Dec 2026 07:40:28 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2024/08/Sheik-hasina.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "e138a67a021c771d"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව පුරා නව ඇඟලුම් කර්මාන්තශාලා: කර්මාන්ත ප්‍රධානීන් සමඟ ජනාධිපතිවරයා සාකච්ඡා පවත්වයි - නිව්ස්වයර්",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeEoxWjBmc2daWTR4WU04eFgyc3QyRUNTV0pZV3kyMUVSVkNvVDloLTJmQ05zamx4X0VaREsxcjlUTDNJWEVvQWdocmFWT0o2N25EdFJuRktrdlQ3dUtmeENOc211UmtFZ005Nm9jZFl3QzVweUZFRzROMFl1ZXRVXy11eTF3eVpteW9Pa3JzVndzTjVtRXRTOHFrLU5IRW4wdmNGR2dDc0NmVXcwbVZNQzhZS1FONktSSkE?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
-      "date": "Tue, 29 Dec 2026 07:30:31 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "2d181bceb833dd38"
     },
     {
       "title": "ශ්‍රී ලංකා ජනාධිපති සහ ඇඟලුම් අපනයනකරුවන් අතර අපනයන පහත වැටීම හමුවේ පවතින අභියෝග පිළිබඳ සාකච්ඡා",
@@ -233,17 +233,6 @@
       "_hash": "22871db5e125651d"
     },
     {
-      "title": "'ජුමන්ජි: ඕපන් වර්ල්ඩ්' නත්තල් ආරම්භක දින වාර්තාව ඇමරිකානු ඩොලර් මිලියන 25.8කින් පිහිටුවයි; 'Avengers: Doomsday' බොක්ස් ඔෆිස් ඉදිරියෙන් - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBkdl8yNHRrU1lBX1FzbDNfcUJKc0NRZjkzZEhPNElOdndLSDRLeVdtcHhGN1hTRlJZTjY3b2xUcGtRQ0JQeGh3?oc=5",
-      "summary": "නවතම වාර්තාව අද දෙරණ.",
-      "date": "Sun, 27 Dec 2026 06:49:10 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "05fdbf1935f6701f"
-    },
-    {
       "title": "රමේෂ්වරම් - තලෙයිමන්නාර් පාලම් ව්‍යාපෘතිය සඳහා ශ්‍රී ලංකාව මින් මතු දිනකදී ඉල්ලීම් කරනු ඇත - මනෝ ගනේෂන් - අද දෙරණ",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBVdEVpQ0lEOXNBOU5KNWw0UE1fOHExaDROMVJJcHJCTXZVNlk0VTBONE9KRXlMOTNJaVU5ZmFINUJ3cnZBbjU0?oc=5",
       "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
@@ -286,6 +275,17 @@
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
       "_hash": "d16ad6c1b8936a67"
+    },
+    {
+      "title": "එක්සත් ජාතීන්ගේ නියෝජ්‍ය බලකා தளபதி හයිටි හි ශ්‍රී ලංකා යුද හමුදා කණ්ඩායම් කඳවුරු වෙත පිවිසෙයි - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1WQjZOTkR1bXZoRklEMjFnc09nVDVrSzNESUpqXy1XeWlYel9VUzlpTndPRUdVZDQ2MzZyUFdRU1BHM1VsOFdN?oc=5",
+      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවයි.",
+      "date": "Sun, 27 Dec 2026 13:48:23 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "1dbff3c597367fcd"
     },
     {
       "title": "මුද්‍රිත සංස්කරණය - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
@@ -387,6 +387,94 @@
       "_hash": "1ea211b5fe72847c"
     },
     {
+      "title": "ගූගල් විහිළුකාරයන් මැන්චෙස්ටර් හි 'පුඩ්ල්' නැරඹීමට සංචාරකයින් රවටා ගනී",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/29/google-pranksters-trick-tourists-levenshulme-waterfall-puddle-manchester",
+      "summary": "ප්‍රබෝධමත් සබැඳි සමාලෝචනවලින් පසුව ලෙවන්ෂුල්ම් දිය ඇල්ල නැරඹීමට පැය ගණනක් ගමන් කිරීමෙන් පසු නරඹන්නන් බලාපොරොත්තු සුන් වී ගිය අතර එය වික්ටෝරියා ප්‍රාන්තයට පහර දිය හැකි දිය ඇල්ලක් ලෙස “ඇදහිය නොහැකි” සහ “හුස්ම ගෙන දෙන” ලෙස විස්තර කර ඇත.",
+      "date": "Tue, 29 Dec 2026 10:04:04 GMT",
+      "image": "https://i.guim.co.uk/img/media/0a100c2d60e72203f7c2df5b5ad0109bce07dfea/663_0_7200_5760/master/7200.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e89ddf58715658d88ed059221f70c8dc",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "741e52b43b999435"
+    },
+    {
+      "title": "කියුබාවෙන් පෙනී යන්නේ 'කොරවී ගිය' ට්‍රම්ප්ගේ සලකුණ යුද්ධය බවයි – ඇමරිකානු ඡන්දදායකයන්ට අවශ්‍ය කුමක් වුවත්",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/cuba-trump-war",
+      "summary": "මහජනතාව 'නිමක් නැති යුද්ධ' ප්‍රතික්ෂේප කර තිබියදීත්, ජනාධිපතිවරයා මේ වසරේ හමුදා මෙහෙයුම් තුනක් මුදාහැර තිබේ. බලතල බෙදීයාම සහ පාලනය කිරීමේ යාන්ත්‍රණයන් සඳහා ප්‍රසිද්ධ ප්‍රජාතන්ත්‍රවාදී රටක විදේශ ප්‍රතිපත්තියක් ලෙස මෙය නොපෙනෙන අතර...",
+      "date": "Tue, 29 Dec 2026 10:00:48 GMT",
+      "image": "https://i.guim.co.uk/img/media/b9fea08c8a81c5e22260754ca4508eff19e19110/408_0_4080_3264/master/4080.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=87d51083932ff3110abeceeb596daf77",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "df405ddcfb717541"
+    },
+    {
+      "title": "අමුත්තෙක් වගේ? ට්‍රම්ප්ගේ කියුබානු ප්‍රහාරය හමුවේ වැන්ස් නිහඬ පිළිවෙතක",
+      "link": "https://www.theguardian.com/us-news/2026/dec/29/jd-vance-trump-cuba-attack",
+      "summary": "ජනාධිපතිවරයා අසල හෙග්සෙත් සහ රුබියෝ පෙනී සිටින අතරතුර උප ජනාධිපතිවරයා අසාමාන්‍ය ලෙස නිහඬව සිටීම නිසා කුතුහලය වැඩි වෙයි. ඩොනල්ඩ් ට්‍රම්ප් රූපවාහිනිය බොහෝ දෙනෙකුට වඩා හොඳින් වටහාගෙන සිටින අතර, සෑම රූපයකටම කතාවක් කිව හැකි බව දනී...",
+      "date": "Tue, 29 Dec 2026 10:00:48 GMT",
+      "image": "https://i.guim.co.uk/img/media/28e31ae73aec7b77b8ef16823383d3ab7c669092/414_0_4143_3314/master/4143.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66bbbb9a9b4a6be651174ff8f87dfc27",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "4902e89af3b87a92"
+    },
+    {
+      "title": "එංගලන්තයේ විශේෂ අධ්‍යාපන අවශ්‍යතා ප්‍රතිසංස්කරණය යනු තැපැල් අංක ලොතරැයියක් වැනියි: අමාත්‍යවරයා පවසයි",
+      "link": "https://www.theguardian.com/education/2026/dec/29/special-educational-needs-send-postcode-lottery-england-minister",
+      "summary": "ප්‍රධාන වෘත්තිකයන්ගේ හිඟයක් පවතින බවට සභා අනතුරු අඟවන බැවින්, කළ යුතු බොහෝ දේ ඇතැයි ජෝර්ජියා ගෝල්ඩ් පවසයි. එංගලන්තයේ විශේෂ අවශ්‍යතා අධ්‍යාපනය ප්‍රතිසංස්කරණය කිරීම අක්‍රමවත් වන අතර එය “තැපැල් අංක ලොතරැයියක්” වැනි...",
+      "date": "Tue, 29 Dec 2026 09:57:43 GMT",
+      "image": "https://i.guim.co.uk/img/media/a31771797040e21a3a2464dff3a3d9798a9d825a/191_0_2536_2029/master/2536.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c09a2387326a0e968c1907841af8a1a3",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "fe2cce4e63c94ce5"
+    },
+    {
+      "title": "ට්‍රම්ප් තවදුරටත් වැඩ වර්ජන වලට තර්ජනය කරන බැවින් කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාරයට එක්සත් රාජධානියට 'සහාය දැක්විය නොහැක' - සජීවීව",
+      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
+      "summary": "බ්‍රිතාන්‍ය විදේශ ලේකම් පවසන්නේ 'ජාත්‍යන්තර නීතියට අනුව මෙම මිලිටරි ක්‍රියාව සාධාරණීකරණය කිරීමට' කිසිදු සාක්ෂියක් තමා නොදුටු බවයි සම්පූර්ණ වාර්තාව: රට යටත් නොවන බව කියුබාවේ නායකයා පවසයි Explainer: What next for Cuba...",
+      "date": "Tue, 29 Dec 2026 09:55:55 GMT",
+      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0386e7d70daf8bbf151c0676c6e6abf5",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "e74bb5ed18695523"
+    },
+    {
+      "title": "කියුබාවට එල්ල වූ එක්සත් ජනපද ප්‍රහාරය ඉරාන බලධාරීන් තරයේ හෙළා දකියි; සාමයට 'හදිසි තර්ජනයක්' ඇති බවට අනතුරු අඟවයි",
+      "link": "https://www.aljazeera.com/news/2026/12/29/iran-officials-denounce-us-attack-on-cuba-warn-of-urgent-threat-to-peace?traffic_source=rss",
+      "summary": "හවානා නුවරට එල්ල වූ ප්‍රහාරයෙන් පසු, වොෂින්ටන් බලධාරීන් ජාත්‍යන්තර නීතිය උල්ලංඝනය කරන බවට ඉහළ පෙළේ නිලධාරීහු චෝදනා කළහ; කියුබාව සමඟ සිය සහයෝගීතාව ප්‍රකාශ කරති.",
+      "date": "Tue, 29 Dec 2026 09:43:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "778c409791d436ab"
+    },
+    {
+      "title": "කළු සූර්යයා සහ කුරුස යුද්ධ සලකුණු: අන්ත දක්ෂිනාංශික සංකේත දේශසීමා හරහා පැතිර යන ආකාරය",
+      "link": "https://www.aljazeera.com/features/longform/2026/12/29/black-sun-crusader-cross-how-far-right-symbols-spread-across-borders?traffic_source=rss",
+      "summary": "අන්ත දක්ෂිනාංශිකයින්ට ඉතාලි ෆැසිස්ට්වාදීဆောင်පාඨ, නාසි ප්‍රතිරූප සහ නෝර්ස් පුරාවෘත්ත වලින් ලබාගත් පොදු සංකේත සමූහයක් ඇත.",
+      "date": "Tue, 29 Dec 2026 09:38:12 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "31d447670c39aad6"
+    },
+    {
+      "title": "ඉන්දියාවේ මනිපූර්හි වාර්ගික ප්‍රචණ්ඩත්වය ඇවිළීමෙන් හත් දෙනෙක් මිය ගියහ",
+      "link": "https://www.aljazeera.com/news/2026/12/29/seven-killed-as-ethnic-violence-flares-in-indias-manipur?traffic_source=rss",
+      "summary": "ප්‍රාන්තයේ පවතින වාර්ගික ආරවුල් මධ්‍යයේ හිටපු මනිපූර් මහ ඇමති මාරාන්තික සැඟවී සිටීමෙන් පසු පියවරක් ඉල්ලා සිටී.",
+      "date": "Tue, 29 Dec 2026 09:17:09 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "78b96fe0482cf4d6"
+    },
+    {
       "title": "නයිජීරියානු ගුවන් තොටුපළක් අසල ගුවන් අනතුරකින් යුක්‍රේන ගුවන් නියමුවෙකු ඇතුළු හතර දෙනෙක් මිය යති",
       "link": "https://www.bbc.co.uk/news/articles/cw200dg3jmzyo?at_medium=RSS&at_campaign=rss",
       "summary": "සඳුදා දින ගුවන් යානයක් කඩා වැටීමෙන් පසු එක් අයෙකු ජීවත්ව සිටියදී සොයාගත් බව බලධාරීහු පවසති.",
@@ -418,94 +506,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "ab95cdcd3c409393"
-    },
-    {
-      "title": "මෙල්බර්න් වෙරළ තීරයේදී ජෙට්ස්කි එකක් පිහිනුම් ක්‍රීඩකයින් මතට කඩා වැටී දෙදෙනෙකු මිය යයි: ‘යුධ පිටියක් වැනි’ මොහොතක් වූ බව සාක්ෂිකරුවෝ පවසති",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/altona-beach-melbourne-jetski-deaths-dallas-man-melton-west-teenage-girl-ntwnfb",
-      "summary": "සඳුදා දින අල්ටෝනා වෙරළ තීරයේදී ජෙට්ස්කි එකක් ගැටීමෙන් වලිද් අකූමි (66) සහ මෙල්ටන් වෙස්ට් ප්‍රදේශයේ 16 හැవిරිදි දැරියක් මිය ගියහ. අපගේ උණුසුම් පුවත් විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි යෙදුම (app) හෝ දෛනික පුවත් පොඩ්කාස්ට් එක ලබා ගන්න. සාක්ෂිකරුවන් එම මොහොත විස්තර කළේ...",
-      "date": "Tue, 29 Dec 2026 08:56:50 GMT",
-      "image": "https://i.guim.co.uk/img/media/925a2c71e8196ea0d21a1b39072060c0eb07a120/881_0_4823_3858/master/4823.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=1bbe7069118e4f4b67033c4f979b3998",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "9eace0f161025b6d"
-    },
-    {
-      "title": "ට්‍රම්ප් තවදුරටත් ප්‍රහාර එල්ල කරන බවට තර්ජනය කරන බැවින් කියුබාව පවසන්නේ ‘මෙහි කිසිවෙක් යටත් නොවන’ බවයි",
-      "link": "https://www.theguardian.com/world/live/2026/dec/29/us-cuba-strikes-live-updates-protests-un-security-council-meeting",
-      "summary": "එක්සත් රාජධානියේ විදේශ ලේකම් පවසන්නේ 'ජාත්‍යන්තර නීතියට අනුව මෙම හමුදා ක්‍රියාව සාධාරණීකරණය කිරීමට' කිසිදු සාක්ෂියක් තමා දැක නැති බවයි සම්පූර්ණ වාර්තාව: රට යටත් නොවන බව කියුබාවේ නායකයා පවසයි Explainer: What next for Cuba's go...",
-      "date": "Tue, 29 Dec 2026 08:51:46 GMT",
-      "image": "https://i.guim.co.uk/img/media/bad6f28589244a189b660982e08d85a3ec905d1b/0_0_2876_2301/master/2876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0386e7d70daf8bbf151c0676c6e6abf5",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "1f6431ceff728911"
-    },
-    {
-      "title": "කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාරයන්ට 'සහයෝගය දැක්විය නොහැකියි': එඩ් මිලිබෑන්ඩ් පවසයි",
-      "link": "https://www.theguardian.com/politics/2026/dec/29/uk-us-cuba-strike-ed-miliband",
-      "summary": "ජාත්‍යන්තර නීතිය යටතේ 'මෙම යුධ ක්‍රියාමාර්ගය සාධාරණීකරණය කිරීමට' තරම් සාක්ෂි තමා දැක නැති බව විදේශ ලේකම්වරයා පවසයි. කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාර – සජීවී යාවත්කාලීන කිරීම්: ඩොනල්ඩ් ට්‍රම්ප්ගේ කියුබානු යුධ ක්‍රියාමාර්ගයට එක්සත් රාජධානියට සහයෝගය දැක්විය නොහැකි අතර...",
-      "date": "Tue, 29 Dec 2026 08:31:59 GMT",
-      "image": "https://i.guim.co.uk/img/media/7e3f4286894c0d7bc1033696c12da3820a9ae07f/1131_0_6465_5172/master/6465.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=738eff7fbe68a0cfa9003c5b7d27697f",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "2a0f0140be5bf492"
-    },
-    {
-      "title": "එක්සත් ජනපද හමුදා ප්‍රහාර හෙළා දැකීමට ඕස්ට්‍රේලියාව පුරා කියුබා ගැති රැලි පැවැත්විණි",
-      "link": "https://www.theguardian.com/australia-news/2026/dec/29/pro-cuba-rallies-held-across-australia-to-denounce-us-military-strikes",
-      "summary": "ඇන්තනි ඇල්බනීස් එක්සත් ජනපද ක්‍රියාව විවේචනය කරන බැවින්, අඟහරුවාදා රාත්‍රියේ සිය ගණනක් සිඩ්නි නුවරට රැස්ව, 'කියුබාවට එරෙහිව යුද්ධයක් නැත' යනුවෙන් ගායනා කරති, අපගේ ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ යෙදුම හෝ දිනපතා පුවත් පොඩ්කාස්ට් ලබා ගන්න ලොව පුරා නගරවල මෙන්, ඔස්ට්‍රේලියාවේ...",
-      "date": "Tue, 29 Dec 2026 08:19:45 GMT",
-      "image": "https://i.guim.co.uk/img/media/3465267da8e4a265c490c9a2c9c095329b10bdb4/126_0_3779_3024/master/3779.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a2c6a987453ebb3a9d7dcdd8a32351c5",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "bbf3a2147396c63d"
-    },
-    {
-      "title": "මැලේසියාවේ අන්වර්, සහීඩ් උප අගමැති ලෙස යළි පත් කිරීම ප්‍රතික්ෂේප කරයි; නව තනතුරක් පිරිනමයි",
-      "link": "https://www.aljazeera.com/news/2026/12/29/malaysias-anwar-rules-out-zahid-return-as-deputy-pm-offers-new-role?traffic_source=rss",
-      "summary": "බරිසන් නාෂනල් සභාගයේ නායකයාට අග්‍රාමාත්‍ය දෙපාර්තමේන්තුවේ අමාත්‍යවරයකු ලෙස ධුරයක් පිරිනමන ලද බව අන්වර් පවසයි.",
-      "date": "Tue, 29 Dec 2026 07:52:57 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "6fbbdbae3d21eab5"
-    },
-    {
-      "title": "යේමනයේ සනා හි දරුවෝ පාසල් යාමට බියෙන් ජීවත් වෙති",
-      "link": "https://www.aljazeera.com/features/2026/12/29/children-in-yemens-sanaa-live-in-fear-of-going-to-school?traffic_source=rss",
-      "summary": "तीව්‍ර වන ගුවන් ප්‍රහාර හේතුවෙන් දරුවන්ගේ ජීවිත පිළිබඳ බිය ඉහළ යාමත් සමඟ, සනා හි මව්පියන් අධ්‍යාපනයට වඩා ආරක්ෂාවට මුල්තැන දෙති.",
-      "date": "Tue, 29 Dec 2026 07:42:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "cfc52ae31993a795"
-    },
-    {
-      "title": "පලස්තීන සතිපතා: නීතිවිරෝධී ඊශ්‍රායල මුරපොලවල් නව රජය යටතේ විනාශ කර නැවත ගොඩනගා ඇත",
-      "link": "https://www.aljazeera.com/news/2026/12/29/palestine-weekly-illegal-israeli-outposts-razed-rebuilt-under-new-govt?traffic_source=rss",
-      "summary": "බටහිර ඉවුරේ සහ ගාසා තීරයේ, යථාර්ථය දැනටමත් නව ඊශ්‍රායල ආන්ඩුවේ වාචාල කතාවලින් අපසරනය වෙමින් පවතී.",
-      "date": "Tue, 29 Dec 2026 07:39:20 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "d462acf4840c2a0a"
-    },
-    {
-      "title": "උණුසුම්ම බොක්සිං දින ටෙස්ට් තරගයෙන් මෙල්බර්න් පුළුස්සන විට වික්ටෝරියා සහ එස්ඒ හි පාලනයෙන් තොර ලැව්ගිනි අවුලුවයි",
-      "link": "https://www.theguardian.com/environment/2026/dec/29/fire-victoria-south-australia-catastrophic-danger-hot-windy-conditions",
-      "summary": "අඟහරුවාදා පසුකාලීනව දැඩි උණුසුම පහව යනු ඇතැයි මෙල්බර්න් බලා සිටින බැවින් BoM විසින් ප්‍රාන්ත දෙකෙහිම දැඩි කාලගුණ අනතුරු ඇඟවීම් නිකුත් කරයි නවතම යාවත්කාලීන කිරීම් සඳහා අපගේ ඕස්ට්‍රේලියානු දේශපාලන සජීවී බ්ලොග් අඩවිය අනුගමනය කරන්න පාලනයෙන් බැහැර ලැව්ගිනි ඇවිලෙමින් පවතී ...",
-      "date": "Tue, 29 Dec 2026 07:27:41 GMT",
-      "image": "https://i.guim.co.uk/img/media/6ebe161151ddcc2df69e5b47e66677e0958817e6/0_0_1850_1480/master/1850.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=98c06cf2935045f023f6c756ee52a25d",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "f1528fa97d34addb"
     },
     {
       "title": "ඇමරිකාව කියුබාවට ප්‍රහාර එල්ල කළේ ඇයි සහ අප මේ වන විට දන්නා කරුණු මොනවාද?",
