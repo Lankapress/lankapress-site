@@ -1,6 +1,26 @@
 {
-  "updatedAt": "2026-12-30T20:37:23.145Z",
+  "updatedAt": "2026-12-30T21:33:08.721Z",
   "articles": [
+    {
+      "title": "Sri Lanka Deploys ‘Elephant Army’ to Protect Rare Tuskers, but Experts Urge Caution - The Good Men Project",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaFhObncxNmtackRDZ2hySEpTdG1CMDRMV3c5VHZyMmJWQnF5ZEhNYjdGcGg1TWVObmxpZFhVcWRodjBJVVpFTDJrQlFOd3BSLXg2OW5KVGtZVFNWcHN5d0pralYwb2U2TUxJZXJUeFRMOEF3VGx0TTlyclcxb3lHal9mc1U1WDB5OXhmQUdmYWxGeEZucTB4OVdoYTIyc3lmemQ1elRDR2hycFFKYmV0OEktWnZ6T1ljS2c0NzlUT2RVdkU?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Wed, 30 Dec 2026 21:01:12 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Sri Lanka targets 3.5 million tourists, USD 5 billion in 2027 - The Bangladesh Monitor",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQOGpPRFVkWk8yZ21hYXYwbUlSeEpFY2N5UkRZTFRhd1JINVRvWmdCVUd4YlQ5ZXpwUFgtS2R0UUU4dzd1M0JVd0txTllTc0pQWjRSdUlSa19ndk9LTTNfVWQwZTA4Q0V0Z3NKZHhRbC1MY245dUpNOWRJZlVIWVVYTVRiVlRIdXM3STVoOHBSazI1QWdXUjdDRF9jQ3QyWFN2TkE?oc=5",
+      "summary": "Latest report from Sri Lanka Wire.",
+      "date": "Wed, 30 Dec 2026 20:48:45 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka"
+    },
     {
       "title": "Sri Lanka Experts Prioritize Emergency Preparedness Actions - Bioengineer.org",
       "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeHBlRUJITXVMbXY4cDY0a3BJaHpmWUZKdnpRR0xmVnQ1U01yWWNsZElHTVNFRHdaVkxRcU1BbTBNVVVCaVJpZkRGUENwTXkyazNmWHBNYm9ndl9vTmh0WGoySzJrQWtkTEFBNHNwdFNiNHRLV0JlbUJyX0phVTBydEUwN2VJWHVta2FzNA?oc=5",
@@ -32,16 +52,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Sea turtle tagged off India swims over 4,300 miles on a journey toward Sri Lanka and back - The Cool Down",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTkVVNENqUVBmc0kweXZ3ZHpCWUdfbTdUeG9RUll1SkhzYTdBVGdTVlQ0N29KRS1DR2wwSEowZlIwUzVnU0dsZDEtYXpHcVZQeGp1b3J2cjc5b0p3dkhZNTZDdnhwWVphYURDNVQ3ZlBtTmJVN05mU2FYMzBkcEZia1p0ODNLMGVvdGc?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Wed, 30 Dec 2026 19:32:00 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Sri Lanka’s state and bank systems face mounting cyber risks: researcher",
       "link": "https://economynext.com/sri-lankas-state-and-bank-systems-face-mounting-cyber-risks-researcher-294181/",
       "summary": "Warns that a single well-aimed attack could disrupt essential services, set back economic recovery and erode public trus",
@@ -49,16 +59,6 @@
       "image": "",
       "source": "economynext.com",
       "sourceLabel": "EconomyNext",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Flights to Sri Lanka From India: The Long Weekend That Starts With a Short Hop - ANI News",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0VEcXhBNTdlREdoSUV3RDFLc3BaZ25fSFc1Y29EX3MxVWRieUs1RFpUSl90SlNER0FFbmJQWjR3bkt0VUpzZDNMTjkwYlVkTkc3TEU2NmxNTVM4RFg0VlNnNnBoOFdmM04xZG13cTdhaHZZeElYUjNuU2VSTkdCQ3plYTh2NkhKSHJsaXc1ZGh0RzRLOVlJQ0s4NF9DOG9EaHVBSnJpaFI1aTcxdTdGa016Zi1aYTd2Zlc3WFFMS2VpMXNFcFRxRg?oc=5",
-      "summary": "Latest report from Sri Lanka Wire.",
-      "date": "Wed, 30 Dec 2026 17:45:01 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka"
     },
     {
@@ -352,41 +352,81 @@
       "category": "sri-lanka"
     },
     {
-      "title": "New Ukraine peace talks possible in January, Kremlin says",
-      "link": "https://www.aljazeera.com/news/2026/12/30/new-ukraine-peace-talks-possible-in-january-kremlin-says?traffic_source=rss",
-      "summary": "President Vladimir Putin called President Trump to tell him he wants a 'comprehensive' settlement, not just a pause.",
-      "date": "Wed, 30 Dec 2026 20:26:15 +0000",
+      "title": "Second 48-hour ceasefire between Ukraine and Russia takes effect",
+      "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+      "summary": "The New Year truce, which is due to remain in place until the evening of 1 January, follows deadly strikes from both sides.",
+      "date": "Wed, 30 Dec 2026 21:03:27 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "‘A sad, sick joke’: Schumer picks pro-Israel Fetterman for top Senate panel",
+      "link": "https://www.aljazeera.com/news/2026/12/30/a-sad-sick-joke-schumer-picks-pro-israel-fetterman-for-top-senate-panel?traffic_source=rss",
+      "summary": "The Democrat's appointment to the Foreign Relations Committee highlights party divisions over Israel and Gaza.",
+      "date": "Wed, 30 Dec 2026 21:02:50 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "In Lebanon’s capital, one crisis bleeds into the next",
-      "link": "https://www.aljazeera.com/news/2026/12/30/in-lebanons-capital-one-crisis-bleeds-into-the-next?traffic_source=rss",
-      "summary": "Ali Hashem was hoping for a quiet evening. The chaos that unfolded highlighted the country Lebanon has turned into.",
-      "date": "Wed, 30 Dec 2026 19:59:29 +0000",
+      "title": "Will the US strike on Cuba bolster China’s claim on Taiwan?",
+      "link": "https://www.aljazeera.com/video/inside-story/2026/12/30/will-the-us-strike-on-cuba-bolster-chinas-claim-on-taiwan?traffic_source=rss",
+      "summary": "Trump seems to have thrown his weight behind Beijing on the issue.",
+      "date": "Wed, 30 Dec 2026 21:00:10 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
-      "title": "‘The focus on the family is intentional’: The Castros who could be key to how Cuba crisis plays out",
-      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
-      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a C...",
-      "date": "Wed, 30 Dec 2026 19:58:33 GMT",
-      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c590e5eb664b3a0de22336f949abdcb",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
+      "title": "Lawmakers call on Israel to release Palestinian US citizen Hatem Mohtaseb",
+      "link": "https://www.aljazeera.com/news/2026/12/30/lawmakers-call-on-israel-to-release-palestinian-us-citizen-hatem-mohtaseb?traffic_source=rss",
+      "summary": "Democratic representatives say that Israel must release US citizen detained without charge while visiting family.",
+      "date": "Wed, 30 Dec 2026 20:55:39 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
       "title": "Cuba’s foreign minister criticizes Trump’s ‘Shield of Americas’ meeting as ‘buying complicity’",
       "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
       "summary": "Bruno Rodriguez says US government ‘convened meeting at Mar-a-Lago with sole aim of imposing or buying complicity of certain governments’ Images of alleged Cuban drones leave experts skeptical over threat to...",
-      "date": "Wed, 30 Dec 2026 19:55:55 GMT",
+      "date": "Wed, 30 Dec 2026 20:52:23 GMT",
       "image": "https://i.guim.co.uk/img/media/e10b4fb3f333a8b7f0fe711e6f1740ce154de381/230_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=a20e8b6c8d522b82daf84adf895b1b29",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Three Colombian soldiers killed in drone attacks blamed on rebel group",
+      "link": "https://www.aljazeera.com/news/2026/12/30/three-colombian-soldiers-killed-in-drone-attacks-blamed-on-rebel-group?traffic_source=rss",
+      "summary": "President Abelardo de la Espriella has blamed Cuba for supporting groups allegedly behind a series of attacks.",
+      "date": "Wed, 30 Dec 2026 20:41:40 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Israeli strike in Tripoli marks first attack in northern Lebanon since June",
+      "link": "https://www.aljazeera.com/news/2026/12/30/israeli-strike-in-tripoli-marks-first-attack-in-northern-lebanon-since-june?traffic_source=rss",
+      "summary": "The Israeli military said it targeted an arms shipment for Hezbollah, but the Lebanese army said no weapons were found.",
+      "date": "Wed, 30 Dec 2026 20:40:36 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "‘The focus on the family is intentional’: the Castros who could be key to how Cuba crisis plays out",
+      "link": "https://www.theguardian.com/world/2026/dec/30/the-focus-on-the-family-is-intentional-the-castros-who-could-be-key-to-how-cuba-crisis-plays-out",
+      "summary": "Former president Raúl is still a powerful figure, while his grandson was phoned by Marco Rubio hours after the attack US attack on Cuba – latest updates In the hours after US fighter jets sent bombs into a C...",
+      "date": "Wed, 30 Dec 2026 19:58:33 GMT",
+      "image": "https://i.guim.co.uk/img/media/142025f436ec741a4e09edb4450a777416f31a29/263_0_2714_2172/master/2714.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=3c590e5eb664b3a0de22336f949abdcb",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
@@ -412,16 +452,6 @@
       "category": "international"
     },
     {
-      "title": "Jerusalem Daily: Israel joins UNICEF after killing children in Gaza",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/aje-onl-nf_music-dnrbltn-261230-takieddiner-jerusalem_daily-301226?traffic_source=rss",
-      "summary": "Israel is set to join UNICEF’s Executive Board despite its military killing more than 20,000 Palestinian children in Gaz",
-      "date": "Wed, 30 Dec 2026 19:32:35 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Cuban president vows never to surrender as world leaders condemn Trump’s airstrikes",
       "link": "https://www.theguardian.com/world/2026/dec/30/cuban-president-vows-never-to-surrender-as-world-leaders-condemn-trumps-airstrike",
       "summary": "Miguel Díaz-Canel says attack on Havana was ‘ridiculous’ because his country poses no threat to the US Cuba crisis – latest updates Cuba’s leaders have vowed never to “kneel before the empire” and poured sco...",
@@ -432,41 +462,11 @@
       "category": "international"
     },
     {
-      "title": "Trump’s proposed Somalia remittance ban threatens a vital lifeline",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss",
-      "summary": "Somalia received $3.13 billion in remittances in 2025, supporting families through decades of conflict.",
-      "date": "Wed, 30 Dec 2026 19:21:54 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Snap agrees to pay up to $500m over teen safety and usage limits",
-      "link": "https://www.aljazeera.com/economy/2026/12/30/snap-agrees-to-pay-up-to-500m-over-teen-safety-and-usage-limits?traffic_source=rss",
-      "summary": "Snapchat's parent company agrees to multi-million dollar settlement and introduces new safeguards.",
-      "date": "Wed, 30 Dec 2026 19:21:53 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Bonding at Bite Club: The shark attack survivor group you hope to never join",
       "link": "https://www.bbc.co.uk/news/articles/cmwy07x8xn96o?at_medium=RSS&at_campaign=rss",
       "summary": "Dave Pearson founded the unusual club 15 years ago after finding it difficult to cope with his experience.",
       "date": "Wed, 30 Dec 2026 19:17:46 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/402b/live/1b4eae00-fcd9-11f1-b462-6bbda1ac84cb.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
-      "link": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
-      "summary": "The two potential presidential contenders have to balance Trump’s legacy-defining ambitions with a frustrated Republican base.",
-      "date": "Wed, 30 Dec 2026 18:49:24 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/06b49130-046d-11f2-bf77-69cfcc2b6d8b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international"
