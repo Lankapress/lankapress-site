@@ -1,27 +1,57 @@
 {
-  "updatedAt": "2026-12-30T03:46:39.748Z",
+  "updatedAt": "2026-12-30T04:49:36.057Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20642.84,
-      "change": 0,
-      "percentage": 0
+      "value": 20679.13,
+      "change": 36.29,
+      "percentage": 0.17579945395110363
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 5978.77,
+      "change": 32.16,
+      "percentage": 0.5408123283685999
+    },
+    "turnover": 234792446.5,
+    "shareVolume": 26862920,
+    "topGainers": [
+      {
+        "symbol": "ASPH",
+        "price": 0.6,
+        "changePercentage": 20
+      },
+      {
+        "symbol": "TESS",
+        "price": 2.5,
+        "changePercentage": 13.636363636363637
+      },
+      {
+        "symbol": "TESS.X0000",
+        "price": 1.9,
+        "changePercentage": 11.764705882352942
+      },
+      {
+        "symbol": "CWM",
+        "price": 34.6,
+        "changePercentage": 8.125
+      },
+      {
+        "symbol": "CALU.U0000",
+        "price": 10.7,
+        "changePercentage": 8.080808080808081
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-29",
+    "date": "2026-12-30",
     "rates": {
-      "USD": 333.95,
-      "EUR": 356.46,
-      "GBP": 426.86,
-      "AUD": 217.5,
-      "CAD": 232.6,
-      "SGD": 256.71,
+      "USD": 334.01,
+      "EUR": 354.95,
+      "GBP": 425.23,
+      "AUD": 217.18,
+      "CAD": 231.72,
+      "SGD": 256.78,
       "INR": 3.57
     }
   }
