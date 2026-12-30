@@ -1,25 +1,20 @@
 {
-  "updatedAt": "2026-12-30T04:49:36.057Z",
+  "updatedAt": "2026-12-30T05:46:36.836Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20679.13,
-      "change": 36.29,
-      "percentage": 0.17579945395110363
+      "value": 20687.43,
+      "change": 44.59,
+      "percentage": 0.21600709979828356
     },
     "snp": {
-      "value": 5978.77,
-      "change": 32.16,
-      "percentage": 0.5408123283685999
+      "value": 5979.78,
+      "change": 33.17,
+      "percentage": 0.5577967951488327
     },
-    "turnover": 234792446.5,
-    "shareVolume": 26862920,
+    "turnover": 352642515.75,
+    "shareVolume": 34291871,
     "topGainers": [
-      {
-        "symbol": "ASPH",
-        "price": 0.6,
-        "changePercentage": 20
-      },
       {
         "symbol": "TESS",
         "price": 2.5,
@@ -31,14 +26,19 @@
         "changePercentage": 11.764705882352942
       },
       {
-        "symbol": "CWM",
-        "price": 34.6,
-        "changePercentage": 8.125
+        "symbol": "GEST",
+        "price": 305,
+        "changePercentage": 8.540925266903914
       },
       {
         "symbol": "CALU.U0000",
         "price": 10.7,
         "changePercentage": 8.080808080808081
+      },
+      {
+        "symbol": "CITW",
+        "price": 1.5,
+        "changePercentage": 7.142857142857143
       }
     ]
   },
