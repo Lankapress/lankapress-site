@@ -1,29 +1,24 @@
 {
-  "updatedAt": "2026-12-30T06:54:18.255Z",
+  "updatedAt": "2026-12-30T07:59:37.120Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20695.2,
-      "change": 52.36,
-      "percentage": 0.25364726946486044
+      "value": 20705.09,
+      "change": 62.25,
+      "percentage": 0.3015573438538496
     },
     "snp": {
-      "value": 5976.7,
-      "change": 30.09,
-      "percentage": 0.5060025796209942
+      "value": 5972,
+      "change": 25.39,
+      "percentage": 0.42696595202981197
     },
-    "turnover": 534201574.35,
-    "shareVolume": 42393859,
+    "turnover": 733304108.05,
+    "shareVolume": 52676892,
     "topGainers": [
       {
         "symbol": "ASPH",
         "price": 0.6,
         "changePercentage": 20
-      },
-      {
-        "symbol": "TESS.X0000",
-        "price": 2,
-        "changePercentage": 17.647058823529413
       },
       {
         "symbol": "CITW",
@@ -32,13 +27,18 @@
       },
       {
         "symbol": "LDEV",
-        "price": 11.8,
-        "changePercentage": 12.380952380952381
+        "price": 11.6,
+        "changePercentage": 10.476190476190476
+      },
+      {
+        "symbol": "TESS",
+        "price": 2.4,
+        "changePercentage": 9.090909090909092
       },
       {
         "symbol": "CALF",
-        "price": 130,
-        "changePercentage": 10.169491525423728
+        "price": 128.5,
+        "changePercentage": 8.898305084745763
       }
     ]
   },
