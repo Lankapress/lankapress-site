@@ -1,49 +1,115 @@
 {
-  "updatedAt": "2026-12-30T11:37:06.216Z",
+  "updatedAt": "2026-12-30T12:44:32.068Z",
   "articles": [
     {
-      "title": "නිව්සීලන්ත සංචාරය සඳහා නම් කළ ශ්‍රී ලංකා එක්දින සංචිතයෙන් ප්‍රධාන දඟපන්දු යවන්නන් දෙදෙනෙකු ඉවත් කරයි - ඩේලි ඔබ්සර්වර්",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE52N0RnbmNET0s1LXBSZWlxTXlHanZPNS1mSDYwS0UxQXRwTHNRWGExWXdZMXNDVURzaFdvWUduQ1NxZ0h2OTE3b1BR?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද මෑතම වාර්තාවක්.",
-      "date": "Wed, 30 Dec 2026 11:18:26 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "f5f947dfa65316d3"
-    },
-    {
-      "title": "ඉන්දියාවේ WTC අවසන් අවස්ථා: ෂුබ්මන් ගිල් සහ කෝගේ ඉරණම හැඩගැස්වීමේදී ශ්‍රී ලංකාවට දැවැන්ත කාර්යභාරයක් ඉටු කළ හැක්කේ කෙසේද - NDTV ක්‍රීඩා",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVTg2MDN6S080Wm1FdlI1NlVLaEZSTW5zcXNKTjE4Z0RHMTNJOElUc3plOHhYek85WVQwakJ5cnlDLXR3V25VN2xtTVpNZnlMdTdEeDN5MWZxOXZoeTE3Sjd3T19oVzNMdG1MTktaX2hPYmQxdUFEems5cXpSZnFxQXFfVkNPTDJjVWZfX2pxUko4bzhaM1NTWDdDMjZOc1JyMEE1QUF3X3hrS2dMR3N5dkZLLXVUUHNNNTlRMUxseVNCbGZnaTk5T24tTnYtcTNiRTR5anVLeS1Jdw?oc=5",
-      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 30 Dec 2026 10:59:52 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "cd6311247cc42113"
-    },
-    {
-      "title": "ඌව පළාතේ පළාත් පාලන ආයතනවලට රුපියල් මිලියන 100ක නව යන්ත්‍රෝපකරණ. මිලියන 389 කි",
-      "link": "https://www.newswire.lk/2026/12/30/uva-province-local-authorities-to-receive-new-machinery-worth-rs-389-million/",
-      "summary": "නිව්ස්වයර් කතුවැකිය මගින් නව යන්ත්‍රෝපකරණ සහ උපකරණ ඒකක 139 ක් රු. මිලියන 389.43 ක් Continue Reading The post ඌව පළාත් පළාත් පාලන ආයතනවලට රුපියල් මිලියන 389.43 ක නව යන්ත්‍රෝපකරණ...",
-      "date": "Wed, 30 Dec 2026 10:58:54 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Govt-vehicles-1.jpg",
+      "title": "ඔමාන සමාගමකට ශ්‍රී ලංකාවේ 2027 ගෑස් සැපයුම් חוזיය: ඇමති",
+      "link": "https://www.newswire.lk/2026/12/30/oman-company-awarded-sri-lankas-2027-gas-supply-contract-minister/",
+      "summary": "व्याપାର, වාණිජ, ආහාර සුරක්ෂිතතා සහ සමුපකාර සංවර්ධන අමාත්‍ය වසන්ත සමරසිංහ මහතා ප්‍රකාශ කළේ, ගෑස් සැපයුම් කොන්ත්‍රාත්තුව සඳහා Continue Reading The post Oman company awarded Sri Lanka’s 2027 gas ... မိස්සවිය",
+      "date": "Wed, 30 Dec 2026 12:41:48 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot-2026-12-30-174620.png",
       "source": "newswire.lk",
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
-      "_hash": "e09449f297104b42"
+      "_hash": "27ac0eb53bf0198f"
     },
     {
-      "title": "ශ්‍රී ලංකාව මොහොමඩ් ශිරාස් ආපසු කැඳවයි, හසරංග සහ තීක්ෂණ ඉවත් කරයි - ද නිව්ස් මිල්",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQREhKa2NrN2hOS2N0OGxiU1doZDhBS0VpT1Exa1Fja2tIX2ZEWFg2aGJmUU9XR2hNUFlGUDZrWHAtUjFVTXVjYjdXSnRyaExoa2hxTzVySjZfNnJyRGVsWXJIb1RDdHNEaE44TnhDYjZhc3RhdW9fMXp1OFl5bHJKbzJERTNFWHhDblBwa0RyQTBhQmRZU3J2UWp3?oc=5",
+      "title": "ඉන්දියාවේ සිට ශ්‍රී ලංකාවට ගුවන් ගමන්: කෙටි ගමනකින් ඇරඹෙන දිගු සති අන්තය - ANI පුවත්",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPR0VEcXhBNTdlREdoSUV3RDFLc3BaZ25fSFc1Y29EX3MxVWRieUs1RFpUSl90SlNER0FFbmJQWjR3bkt0VUpzZDNMTjkwYlVkTkc3TEU2NmxNTVM4RFg0VlNnNnBoOFdmM04xZG13cTdhaHZZeElYUjNuU2VSTkdCQ3plYTh2NkhKSHJsaXc1ZGh0RzRLOVlJQ0s4NF9DOG9EaHVBSnJpaFI1aTcxdTdGa016Zi1aYTd2Zlc3WFFMS2VpMXNFcFRxRg?oc=5",
       "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
-      "date": "Wed, 30 Dec 2026 10:47:37 GMT",
+      "date": "Wed, 30 Dec 2026 12:32:17 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "17b26aa91a01a62b"
+      "_hash": "226571a617b1c991"
+    },
+    {
+      "title": "2027 සඳහා ශ්‍රී ලංකාව පුරා ආදර්ශ මුල් ළමාවිය මධ්‍යස්ථාන 25ක් සැලසුම් කර ඇත",
+      "link": "https://www.newswire.lk/2026/12/30/25-model-early-childhood-centres-planned-across-sri-lanka-for-2027/",
+      "summary": "ඒකාබද්ධයක් යටතේ 2027 දී සෑම දිස්ත්‍රික්කයකම ආදර්ශ මුල් ළමාවිය සංවර්ධන මධ්‍යස්ථාන 25ක් සම්පූර්ණ කිරීමට ශ්‍රී ලංකාව සැලසුම් කරයි Continue Reading The post ශ්‍රී ලංකාව පුරා සැලසුම් කර ඇති ආදර්ශ මුල් ළමාවිය මධ්‍යස්ථාන 20ක්...",
+      "date": "Wed, 30 Dec 2026 12:28:24 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/987116720_1867404617880895_8148833868535786403_n.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "1192ece62a5f9ffc"
+    },
+    {
+      "title": "පසුගිය වසර 10 තුළ පාකිස්තානය, ශ්‍රී ලංකාව, මියන්මාරය සහ බංග්ලාදේශය තුළ හමුදා කඳවුරු පිහිටුවීමට චීනයේ අවධානය: පෙන්ටගනය - News18",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPXzJYbEx0WlRYVGtUOEtJZGRzdWNyeWxyQWxJM2FUcWRrZXJ4T1FZakh0aXk4dWtCWTk1ZEVLMU50bHV3LUNQRzJoVHhOWUotR3FMLThIbHhIRHM0QTRoVXVWdS03ZVExeGtqbkU0bkJtNkhwVkJWOTFvUWJMZXFSWFBvb0E2RnZoNmlMc1REdmxRUmdURTJOcUFVQ3BMel9tbDhHd2JFTjZVb2taVWlHSWtHZGVXRHZOZWVxemZabDNLdTl1MTZwSjZUY9IB0AFBVV95cUxPTlNUdmFmOXdXZnlzYnFnZ2lJRHBwcmFMTjdQSElfSjJoZXNJMXpWaXFqYUtoVlVmNU5Vclhpd0oxZnJ1NXNJRklCemNJejY2RVRSNTJBWTNVdlYxQnpRaUh5WWtoWnBWYTJlRXREeWRZRjN0X2FzemNCMnNwTDYwUnpMU2cyQUZyd1YtTDZIb1BOVk5HRDVweUs4ZXNVVEdHMGU3Y0E0VDd2UEdacEZSaFFUaHJVOUJpa3BISHdzbmo1cEtaamNvVEtwQVB1MUd6?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
+      "date": "Wed, 30 Dec 2026 12:22:07 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "ae92dd0c7ae1990e"
+    },
+    {
+      "title": "එයාර් වයිස් මාර්ෂල් එල්.එච්. සුමනවීර ශ්‍රී ලංකාවේ 21 වන ගුවන් හමුදාපතිවරයා ලෙස පත් කෙේ - Newsfirst",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxObjZhZ0RXZEVlaHZrc3ZDc2ZGcEJuWFdZcHFsYmZpTDVaUVdzOGxlYnZYS1dHcGkxVXNLMUxfbnh5VGRaaFdUVzZWdWkzaWEtMGJ6S3B2OHlieGREeGhzREpwbTFoRWt1d3BtLTBIVjBVWUJXT3V3dXlhVTZhYzVlTFNaLTc5cGtZMzJjb3d2eFlVMWdVeklaZ204enFfXzZZXzhHMi15a2QxekNXaFktbmhHLWN0SHNQUVZDX0hqcGw?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
+      "date": "Wed, 30 Dec 2026 12:09:40 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "59fc386769a04656"
+    },
+    {
+      "title": "පතිරණ නවසීලන්තයේදී ශ්‍රී ලංකාව නැවත පැමිණීමට සූදානම් - Island.lk",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5DeUxYeGM5b2xWa21tZjJPcDV0dm9OTGQwZmVTMkJTdG84MVo4c1hLLVdXc1pNOENzLVU0MjJHUlEwZ29OU3ozVWVadjdmcU12Uklrb1d0MFNmSThVWmlOWDN3dThXTHZXZjhTN2tZM2JXX2g1dFdFRHo0cHRwR1E?oc=5",
+      "summary": "Sri Lanka Wire වෙතින් නවතම වාර්තාව.",
+      "date": "Wed, 30 Dec 2026 12:02:51 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "89dc0b0ce015201d"
+    },
+    {
+      "title": "ආර්ථික අර්බුදය විසඳීම සඳහා ජේ.ආර්. යුගයේ ‘ක්‍රමවේදයේ වෙනසක්’ අවශ්‍යයි - හර්ෂ",
+      "link": "https://www.newswire.lk/2026/12/30/harsha-calls-for-jr-style-system-change-to-address-economic-crisis/",
+      "summary": "නිව්වයර් ඒඩිටෝරියල් විසින් - සමගි ජන බලවේගයේ (සජබ) පාර්ලිමේන්තු මන්ත්‍රී හර්ෂ ද සිල්වා මහතා ආර්ථික අර්බුදය විසඳීම සඳහා පුළුල් ආර්ථික “ක්‍රමවේදයේ වෙනසක්” ඉල්ී සිටියි...",
+      "date": "Wed, 30 Dec 2026 11:54:29 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Harsha-de-Silva.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "b3ec584286bbe4bb"
+    },
+    {
+      "title": "2027 නවසීලන්ත එක්දින තරගාවලිය සඳහා ශ්‍රී ලංකා සංචිතය: සාමූහික 15 දෙනෙකුගෙන් යුත් කණ්ඩායමට දසුන් ශානකත් ඇතුළත් - රාජස්ථාන් රෝයල්ස්",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPVUt2NUVlWXpKR0FsenRhZHpzR0tTcTJMRGNtWk92TUkwWmd3dEVxQlF2aFVrVHh4MUVNN1JUejNvT0xUUHUxd01Ybl9kU2VyMlVtREdPa01MVUM0WkdENEh0QUVuTzJnemd3NlBYc0JhZGs0N2s5WC1VQlBhVVUxaGR5dnB5bExiR0xpSkNaVmQ3bkszTEZiVU5CN3FMdHc?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Wed, 30 Dec 2026 11:52:35 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "77cc0bdef86f00e1"
+    },
+    {
+      "title": "ගුවන් මාهی අද්මිරාල් සුමනදීර නව ගුවන් හමුදාපති ලෙස පත් කෙරේ",
+      "link": "https://www.newswire.lk/2026/12/30/air-vice-marshal-sumanaweera-appointed-new-air-force-commander/",
+      "summary": "Newswire කර්තෘ මණ්ඩලය විසින් | ජනාධිපති අනුර කුමාර දිසානායක මහතා විසින් 21 වැනි ගුවන් හමුදාපතිවරයා ලෙස ගුවන් මාهی අද්මිරාල් එල්. එච්. සුමනදීර මහතා පත් කර ඇත. දිගටම කියවන්න මෙම ලිපිය...",
+      "date": "Wed, 30 Dec 2026 11:45:40 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Sumanaweera-Air-Force.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "75a1d574c38a2d59"
+    },
+    {
+      "title": "ඉන්දියාවේ මෝටර් රථ මිල ගණන් 2027 ජනවාරි සිට 5% දක්වා ඉහළ යනු ඇත",
+      "link": "https://www.newswire.lk/2026/12/30/car-prices-in-india-to-increase-by-up-to-5-from-january-2027/",
+      "summary": "නිව්ස්වයර් කතුවැකිය මගින් ඉන්දියාවේ ප්‍රමුඛ පෙළේ මෝටර් රථ නිෂ්පාදකයින් කිහිපයක් 2027 ජනවාරි 1 වනදා සිට වාහන මිල වැඩි කිරීමට නියමිත අතර, දිගටම කියවන්න The post ඉන්දියාවේ මෝටර් රථ මිල ගණන් 5% දක්වා ඉහළ නැංවීමට...",
+      "date": "Wed, 30 Dec 2026 11:44:46 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Indian-cars.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "95d14d287394e8d3"
     },
     {
       "title": "ශ්‍රී ලංකාවේ පික්බෝල් ක්‍රීඩාවේ ජනප්‍රියත්වය ඉහළ යද්දී සම්පත් බැංකුවෙන් ද අනුග්‍රහය",
@@ -55,72 +121,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "6da186c955003d88"
-    },
-    {
-      "title": "න نیوزලන්ත එක්දින තරගාවලිය සඳහා ශ්‍රී ලංකා සංචිතයෙන් වනිඳු සහ තීක්ෂණ ඉවත් කරයි - Cricbuzz",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNeHR3Q1NhV2xLYTg4MS1IOE9IVmhCOGZhRVg4UVQ1Q0VZT0lNdWNJT1ZneG1kLXJaeFVSMWxzbzRRNC1WRWhtWlhuSFZraFNadkcwNWVieFJoemxBNHg2aDRRLVptUjlhUExNZGtJbDlUYmNtOW5GWkFsR1N5dXUxamFKZ0xVdVVWSjBEdTJERl9iLTM2aEt4YTgyaUhjdnZIajBlaTg2d1poemVoMzZv?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවකි.",
-      "date": "Wed, 30 Dec 2026 10:41:29 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "a472373886a09667"
-    },
-    {
-      "title": "ඇමරිකානු ඩොලර් මිලියන 79 ක මූල්‍ය වංචාවක්: 25 හැවිරිදි සැකකරු රක්ෂිත බන්ධනාගාරගත කෙරේ",
-      "link": "https://www.newswire.lk/2026/12/30/usd-79-million-financial-fraud-25-year-old-suspect-remanded/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් විසිනි. ඇමරිකානු ඩොලර් මිලියන 79.2 ක මුදල් ප්‍රමාණයක් නීතිවිරෝධී ලෙස බැහැර කිරීමේ මහා පරිමාණ මූල්‍ය වංචාවක් සම්බන්ධයෙන් අත්අඩංගුවට ගත් 25 හැවිරිදි සැකකරු Continue Reading The post USD 79 million financial fraud: 25-year-ol...",
-      "date": "Wed, 30 Dec 2026 10:26:29 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/import-fraud.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "5786d1b0bb633a9e"
-    },
-    {
-      "title": "ශ්‍රී ලංකා මහ කොමසාරිස්වරයා බෝධිගයාවේදී පැවති 21 වන ජාත්‍යන්තර ත්‍රිපිටක සජ්ࣝායනා උත්සවය අමතයි - කොළඹ ගැසට්",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNdW5QR193US1QZVQ3eHRyY3hDaHlOUDZmb2ZtUHEwWFRqdnl5RFdNaGlWMWx1Q1R3ZDhPdks4SU0xelpjTFptaEVGWnc4UTFDZGNRRDdpMWRPcnhmbnZOYlZnSGNMLW1kRlVodnlKVjRrUWpfRzBTZFZOQnZ5MmRDNG9WeHg1VXA5YlpFZjJKOTZwbU5oYWh4MFZUREhVQXVaUHlxanJ5elpDUmpVeWtxUDZrazJCRXRZUkQwcDF6NDg4b25jNGdIVnh6Z3lVdzlPcTBQenJ3?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Wed, 30 Dec 2026 10:26:03 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "dfc116f41bf7ed36"
-    },
-    {
-      "title": "බෙදාහැරීමේ බාධා මැද ලිට්‍රෝ සමාගමට හම්බන්තොට එල්.පී. ගෑස් ගබඩා පහසුකම් ලබා දීමට ලාෆ්ස් ඉදිරිපත් වෙයි",
-      "link": "https://www.newswire.lk/2026/12/30/laugfs-offers-hambantota-lpg-storage-facilities-to-litro-amid-supply-disruptions/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසින් - LAUGFS Gas PLC සමාගම විසින් Litro Gas Lanka Limited වෙත එහි එල්.පී. ගෑස් ගබඩා සහ හැසිරවීමේ පහසුකම් ලබා දීමට නිල වශයෙන් ඉදිරිපත් වී ඇත...",
-      "date": "Wed, 30 Dec 2026 10:09:33 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Laugfs.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "149d6fa4b2855fe8"
-    },
-    {
-      "title": "විදේශ භාෂා කුසලතා සහ ජාතික මූලයන් ගෝලීය දොරටු විවර කරන බව අගමැති පවසයි",
-      "link": "https://www.newswire.lk/2026/12/30/foreign-language-skills-and-national-roots-open-global-doors-says-pm/",
-      "summary": "Newswire කතුවැකිය මගින් ශ්‍රී ලංකාවේ ජාතික භාෂා අගය කරන අතරම විදේශ භාෂා ප්‍රගුණ කිරීමෙන් සිසුන් සඳහා පුළුල් පරාසයක ගෝලීය අවස්ථා විවෘත කළ හැකිය, දිගටම කියවන්න The post විදේශ භාෂා කුසලතා සහ...",
-      "date": "Wed, 30 Dec 2026 10:04:56 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Harini-Amarasuriya-1.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "6c080789726f3e7e"
-    },
-    {
-      "title": "හිස් ගැස් සිලින්ඩර රැගත් ලොරියක් දක්ෂිණ අධිවේගී මාර්ගයේදී අනතුරට ලක් වෙයි",
-      "link": "https://www.newswire.lk/2026/12/30/lorry-carrying-empty-gas-cylinders-overturns-on-southern-expressway/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි හිස් ගැස් සිලින්ඩර ප්‍රවාහනය කරමින් තිබූ ලොරියක් අද (30) උදෑසන දක්ෂිණ අධිවේගී මාර්ගයේදී උඩුයටිකුරුවී අනතුරට ලක්වීමෙන්, රියැදුරුට තුවාල සිදු Continue Reading The post Lorry carrying empty gas cylinders overtur...",
-      "date": "Wed, 30 Dec 2026 09:55:54 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/gas-lorry.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "44d0df7b8694d9f2"
     },
     {
       "title": "ශ්‍රී ලංකාවේ 2026 ප්‍රාග්ධන ආයෝජනවලින් අඩකට වඩා පළමු මාස 11 තුළ වියදම් කර නැත",
@@ -200,6 +200,28 @@
       "_hash": "5a0e56a6accbf270"
     },
     {
+      "title": "ශ්‍රී ලංකා ජනාධිපති සහ ඇඟලුම් අපනයනකරුවන් අතර හමුවක් - විවිධ අභියෝග මැද - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOeGljeFdTcUw3cVMxaktfNjdlWFVkekVjT3RobmZXanNVM0xvU1l3SUsyM1NOSmotNkRCVEVYT2RYNEo2MlpfN2E0bmgzWGJEbm5DYTlvS3dUTXJmX3hKYWh4ZWFMMS1TcXFjWXk0OVBpenoyZWVueV9DbUl2SDBmby1CbWFJTm96eEJZT1NnNGZncWh3aG94QQ?oc=5",
+      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
+      "date": "Wed, 30 Dec 2026 01:06:52 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "3f5f9ee942d1d07a"
+    },
+    {
+      "title": "ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට 334.00/10 ට දුර්වල විය - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2xsV1NqalZMV2FKR1FBTnRkQVA4U21OaW9CbGxWVnktcHJyWnpBejA2UU9oc3VtQXBaU0ltVl9UREoxSmlmLVFBVjJpdjMyd05yakJhWTdydS1xTEt6NUdFdHFZRzJPUm5VLUFpbHd0Mi1LSGFYUno5Z3l4anVDNHVKUmRqVDgxNHdxWmJnTWgxMW8?oc=5",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 29 Dec 2026 23:45:19 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "f261e2449b4d9071"
+    },
+    {
       "title": "ගෑස් හිඟය: සපයන්නාගෙන් වන්දි අය කර ගැනීමට අපොහොසත් වීම ගැන සජිත්ගෙන් ආණ්ඩුවට ප්‍රශ්න",
       "link": "http://island.lk/gas-shortage-sajith-questions-govt-s-failure-to-seek-compensation-from-supplier/",
       "summary": "එල්.පී. ගෑස් සැපයීමේ ගිවිසුම්ගත බැඳීම් ඉටු කිරීමට අපොහොසත් වීම සම්බන්ධයෙන් 'ජියෝ ගෑස් ට්‍රේඩින් එස්.ඒ.' (Geo Gas Trading S.A.) ආයතනයෙන් වන්දි ලබා ගැනීමට රජය අපොහොසත් වීම පිළිබඳව විපක්ෂයේ සහ සමගි ජන බලවේගයේ (සජබ) නායක සජිත් ප්‍රේමදාස මහතා ප්‍රශ්න කර තිබේ. එම...",
@@ -233,15 +255,15 @@
       "_hash": "6f2467c92f62a7be"
     },
     {
-      "title": "ශ්‍රී ලංකාව විසින් ඇතැම් බැටරි සහ ප්‍රවෘත්ති මුද්‍රණ කඩදාසි (newsprint) මත පනවා තිබූ PAL දේශසීමා බද්ද ඉවත් කරයි - monetabrief.com",
+      "title": "ශ්‍රී ලංකාව සමහර බැටරි වලින් PAL දේශසීමා බද්ද ඉවත් කරයි, Newsprint - monetabrief.com",
       "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNdFR4YThoS05qNVVwYmhjREdTTDVJa2pEYURXQVV3V1hRVHhraFZ1eGpWdjhkaGh4eUVZOEw4ZW9ZOGpxT0FKT3IzTm5JZnQ2a0VXc1Z6YlFmQ2xZdzZkdEpwaFVKX09VQWU5MXNQZkxobTNyTTBxaktVcFRMZVhydndDN2l6RHBkaFBlTm1MRE5FRktzTnhpR21od3hlUQ?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාවක්.",
+      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
       "date": "Tue, 29 Dec 2026 02:09:36 GMT",
       "image": "",
       "source": "monetabrief.com",
       "sourceLabel": "MonetaBrief",
       "category": "sri-lanka",
-      "_hash": "22bac292309c434d"
+      "_hash": "6ff5ac31a22e7ad7"
     },
     {
       "title": "ගුවන් සේවක වැඩ වර්ජනයක් මැද වුවත් ශ්‍රී ලංකන් ගුවන් ගමන් අවලංගු කර නැත: ඇමති - monetabrief.com",
@@ -264,28 +286,6 @@
       "sourceLabel": "MonetaBrief",
       "category": "sri-lanka",
       "_hash": "eb03b002450d9ac1"
-    },
-    {
-      "title": "ඇමරිකාව කියුබානු නාවික හමුදා කඳවුරට ප්‍රහාර එල්ල කරයි; ඩ්‍රෝන සහ මිසයිල විනාශ කළ බව ට්‍රම්ප් පවසයි - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWE1rRHZYaDBySkZKQ2pMR1ZxU0ZZOU1Sc2phQnp0cTdOTWpQLTZXZTYtbTNvWEU3ZzZGZC1oc05PbkxQYXVkNjgybFVLNnd2d0QtLTFhZ3ZhNWlvaWcwMFU1aXVRTENYUGRLUmtlQmtDb2x0TUd3eWFzZlRvc183bGpTbDE2aFBNV3N5NTJtQUc5amdicm5SVWJOMmhteWdKbTJXWW5n?oc=5",
-      "summary": "මොනිටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාව.",
-      "date": "Mon, 28 Dec 2026 12:22:04 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "95b87dd4d1641686"
-    },
-    {
-      "title": "පෙට්‍රලියම්, කුළුබඩු සහ ඇඟලුම් සමඟ ශ්‍රී ලංකාවේ අපනයන නොවැම්බර් මාසයේදී සියයට 20 කින් වර්ධනය වේ - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcWRlVGYxbGVlaVlaTHI0YkF6LW1HZ1RKTzNILTVkSTFjUTBrNS1WbFhvSnIzWHBTRXBZSzNRMjJ3ZWxmY3llV0JUZVBKZkd5LWpITVA2RVkxNUdVUUtheVBwMlVqTm1zSmJEcHZfQjJlaUxza1FDam56WHozS1dHTU40NnV5WDJuN3hJb1hXbG9ubXN6Zi13d2ZUVF8yNDJHZ3ZMbXRkeTA?oc=5",
-      "summary": "මොනෙටාබ්‍රීෆ් (MonetaBrief) වෙතින් නවතම වාර්තාවක්.",
-      "date": "Mon, 28 Dec 2026 09:52:31 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "81ba1fd272855966"
     },
     {
       "title": "රමේෂ්වරම් - තලෙයිමන්නාර් පාලම් ව්‍යාපෘතිය සඳහා ශ්‍රී ලංකාව මනු තබනු ඇතැයි මනෝ ගනේෂන් පවසයි - අද දෙරණ",
@@ -387,15 +387,15 @@
       "_hash": "730eb635fe4b34d8"
     },
     {
-      "title": "කියුබාවට එරෙහි නව ප්‍රහාරවලට ලෝකයෙන් අවවාද: කියුබාව සමග රුබියෝ 'හොඳ සාකච්ඡා' පැවැත්වූ බවට ට්‍රම්ප්ගෙන් ප්‍රකාශයක් – සජීවී යාවත්කාලීන කිරීම්",
-      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
-      "summary": "ලතින් ඇමරිකානු නායකයන් පිළිගනිමින් අමෙරිකානු ජනාධිපතිවරයා පැවැත්වූ සාකච්ඡා පිළිබඳ වැඩිදුර විස්තර ලබානොදුන් අතර, කියුබාවේ ආයුධ ඉරානයෙන් පැමිණෙන්නට ඇති බවට ඉඟි කළේය. කියුබාවට එරෙහි ප්‍රහාරය එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේ සාමාජිකයන් විසින් හෙළිදරව් කිරීමත් සමඟ අමෙරිකාව හුදකලා වේ...",
-      "date": "Wed, 30 Dec 2026 09:04:28 GMT",
-      "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=149ce55087f8c3f9bed087e4a3480108",
+      "title": "පළමු කරුණ: කියුබාවට එල්ල වූ ඇමරිකානු ප්‍රහාරය එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේ සාමාජිකයින්ගේ දැඩි දෝෂදර්ශනයට",
+      "link": "https://www.theguardian.com/us-news/2026/dec/30/first-thing-un-security-council-members-denounce-us-attack-on-cuba",
+      "summary": "කියුබාවට එල්ල කළ ප්‍රහාරය ජාත්‍යන්තර නීතිය උල්ලංඝනය කිරීමක් ලෙස ලෝක බලවතුන් ඒකමතිකව හෙළා දැකීමත් සමඟ ඇමරිකාව රාජ්‍යතාන්ත්‍රිකව හුදකලා විය. තවද, රුසියානු හමුදාවට බැඳීමට රැවටුණු බව පවසන බඳවාගත් පිරිස පිළිබඳව ද මෙහි සඳහන් වේ...",
+      "date": "Wed, 30 Dec 2026 12:31:01 GMT",
+      "image": "https://i.guim.co.uk/img/media/27a8326ebf2a702d4900629b3072926e65098606/474_0_4723_3781/master/4723.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=854eeff4b06e495d3a0b0d80c3058ff6",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "8d7e0e7a28a98b62"
+      "_hash": "cffeba8358df06ae"
     },
     {
       "title": "ප්‍රධාන පාරිභෝගිකයින් ගැන ප්‍රධාන විධායක නිලධාරියා කළ ප්‍රකාශයත් සමඟ සුඛෝපභෝගී සමූහ ව්‍යාපාරයක් වන 'කෙරින්ග්' හි කොටස් මිල පහත වැටේ - බිස්නස් ලයිව්",
@@ -409,114 +409,114 @@
       "_hash": "e99fb3a4a92cba62"
     },
     {
-      "title": "ඔස්කාර් සම්මානයට නිර්දේශ වූ තම පුත්‍රයා සොයා ගිය ෆිලෝමිනා ලී වයස අවුරුදු 93 දී මිය යයි",
-      "link": "https://www.theguardian.com/society/2026/dec/30/philomena-lee-whose-search-for-her-son-inspired-oscar-nominated-film-dies-aged-93",
-      "summary": "Taoiseach තම තුන් හැවිරිදි දරුවා ඔහුව එක්සත් ජනපද යුවලකට විකුණු අයර්ලන්ත කන්‍යා සොහොයුරියන්ට ලබා දීමට බලකෙරුණු කාන්තාවකට උපහාර පුද කරයි, ප්‍රචාරකයින්, දේශපාලනඥයින් සහ කලාකරුවන් ෆිලෝමිනා ලීට උපහාර පුද කර ඇති අතර, ඇයව සොයමින්...",
-      "date": "Wed, 30 Dec 2026 11:08:50 GMT",
-      "image": "https://i.guim.co.uk/img/media/2abe7b7a5a258576b521b020b08d66197473205f/358_0_3540_2832/master/3540.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=be9e6b34dd5db0c4af90e9610404423a",
+      "title": "දරුවන් 21,000ක් ඝාතනය කර තිබියදීත් ඊශ්‍රායලය යුනිසෙෆ් මණ්ඩලයට එක්වන්නේ ඇයි?",
+      "link": "https://www.aljazeera.com/news/2026/12/30/why-is-israel-joining-unicefs-board-despite-killing-21000-children?traffic_source=rss",
+      "summary": "ඊශ්‍රායලය එක්සත් ජාතීන්ගේ ළමා අංශයේ විධායක මණ්ඩලයට එක්වූ අතර ගාසා තීරයේ ළමයින්ට එරෙහි බරපතල උල්ලංඝනයන් සම්බන්ධයෙන් කෝපයක් ඇති විය.",
+      "date": "Wed, 30 Dec 2026 12:23:20 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "150f43bdccb0c5ef"
+    },
+    {
+      "title": "හිස්බුල්ලා ආධාරකරුවන් ප්‍රධාන මාර්ග අවහිර කිරීමත් සමඟ බේරූට්හි ආතතීන් ඇවිලේ",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/tensions-flare-in-beirut-as-hezbollah-supporters-block-major-roads?traffic_source=rss",
+      "summary": "හිස්බුල්ලා ආධාරකරුවන්ගේ නව විරෝධතා හේතුවෙන් බේරූට් හි ප්‍රධාන මාර්ග නැවත විවෘත කර ඇත.",
+      "date": "Wed, 30 Dec 2026 12:18:53 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "2fad5dbef2041ea7"
+    },
+    {
+      "title": "Bet365 ප්‍රධානියාට පවුම් මිලියන 276ක් වැටුප් සහ ලාභාංශ ලැබේ, ජීවිත කාලය පුරාවටම ඉපැයීම් පවුම් බිලියන 3 ඉක්මවා යයි",
+      "link": "https://www.theguardian.com/business/2026/dec/30/bet365-boss-pay-dividends-earnings-denise-coates-gambling",
+      "summary": "Denise Coates's සූදු සමාගම 2026 මාර්තු අවසානය දක්වා වසර තුළ £bn 4bn ට වඩා ඉහළ වාර්තාගත ආදායමක් වාර්තා කරයි බ්‍රිතාන්‍යයේ ධනවත්ම ව්‍යාපාරික කාන්තාව, Bet365 ව්‍යාපාරික Denise Coates, තමාට පවුම් මිලියන 276 ක වැටුපක් සහ බෙදීමක් ලබා දී ඇත.",
+      "date": "Wed, 30 Dec 2026 12:18:25 GMT",
+      "image": "https://i.guim.co.uk/img/media/0f22f8d4a9fe1bf2427889753ad338156f3b557f/460_1076_1876_1499/master/1876.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=92bbe816f5442a55782ee768c0edface",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "2a7d82ef84663165"
+      "_hash": "4e3a745147b2745f"
     },
     {
-      "title": "‘ඔවුන් අපට සලකන්නේ සතුන් මෙන් ය’: ICE රඳවාගැනුම්කරුවන්ගෙන් ‘Speedway Slammer’ බන්ධනාගාරයේ හිංසා පීඩා පිළිබඳ චෝදනා",
-      "link": "https://www.theguardian.com/us-news/2026/dec/30/speedway-slammer-ice-detainees",
-      "summary": "පුද්ගලයින් දෙදෙනෙකු මියගිය මෙම පහසුකමේ වෛද්‍ය ප්‍රතිකාර නොසැලකිල්ල සහ කාර්ය මණ්ඩල හිඟය පිළිබඳ චෝදනා මධ්‍යයේ මැදිහත් වන ලෙස ඉල්ලීම්; ට්‍රම්ප් පාලන සමයේ “Speedway Slammer” ලෙස නම් කරන ලද ඉන්ඩියානා ප්‍රාන්ත බන්ධනාගාරයක් සහ ...",
-      "date": "Wed, 30 Dec 2026 11:00:19 GMT",
-      "image": "https://i.guim.co.uk/img/media/10ad82ec3409c7ec846afc420481b0e6075acd9c/21_0_1460_1168/master/1460.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f5daa38420f713c1e4e490b3f41c292",
+      "title": "බිටාර් ජෙරුසලම් තරගයේදී සිදු වූ ජාතිවාදී කෑගැසීම් සම්බන්ධයෙන් ඊශ්‍රායල අරාබි මන්ත්‍රීවරුන්ගෙන් ෆීෆා සංවිධානයට පැමිණිල්ලක්",
+      "link": "https://www.theguardian.com/world/2026/dec/30/israel-beitar-jerusalem-chants-fifa-complaint",
+      "summary": "බෙනී සාක්නින් කණ්ඩායම සමඟ පැවති තරගයේදී සිදුවූ අනුමත කළ නොහැකි ක්‍රියා සහ අරාබි විරෝධී කුමන්ත්‍රණවලට එරෙහිව ක්‍රියා කිරීමට ඊශ්‍රායල පාපන්දු සංගමය අපොහොසත් වීම සම්බන්ධයෙන් පරීක්ෂණයක් පවත්වන ලෙස 'ඒකාබද්ධ ලැයිස්තුව' ඉල්ලා සිටී...",
+      "date": "Wed, 30 Dec 2026 12:13:37 GMT",
+      "image": "https://i.guim.co.uk/img/media/76a87486eb4ee4f8574b3f24dc11716a10f465f5/768_0_5663_4529/master/5663.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=10d25f83e22b52eafa5780f4b7978d52",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "86a8c57f5bbf837d"
+      "_hash": "0d2386b6fc1d8dc5"
     },
     {
-      "title": "නීති විරෝධී ලෙස සංක්‍රමණිකයන් රැගෙන යන 'ටැක්සි බෝට්ටු' වැළැක්වීම සඳහා නෝමන්ඩිහි නව පොලිස් ඒකකයක් පිහිටුවයි",
-      "link": "https://www.theguardian.com/uk-news/2026/dec/30/french-police-unit-normandy-intercept-people-smuggling-taxi-boats-channel-uk",
-      "summary": "එක්සත් රාජධානියට මිනිසුන් λα_කර ගෙන යාම සඳහා භාවිත කරන එංගලන්ත සමුද්‍ර සන්ධියේ පුළුල් ප්‍රදේශ නිරීක්ෂණය කිරීම පිණිස ප්‍රංශ ඒකකයක් පිහිටුවන බව ස්වදේශ කාර්යාලය පවසයි. කුඩා බෝට්ටු මඟින් මිනිසුන් λα_කර ගෙන යාම වැළැක්වීමේ උත්සාහයක් ලෙස නෝමන්ඩිහි නව ප්‍රංශ පොලිස් ඒකකයක් පිහිටුවමින් පවතී...",
-      "date": "Wed, 30 Dec 2026 10:58:37 GMT",
-      "image": "https://i.guim.co.uk/img/media/50d4376ff1b4301c72fe1706e6d884132cde0ff3/373_0_6713_5370/master/6713.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=25d7c12c0ce052541aac86c7c2c6e7ae",
+      "title": "කියුබාවට එරෙහි නව ප්‍රහාරවලට ලෝකයෙන් අවවාද: කියුබාව සමග රුබියෝ 'හොඳ සාකච්ඡා' පැවැත්වූ බවට ට්‍රම්ප්ගෙන් ප්‍රකාශයක් – සජීවී යාවත්කාලීන කිරීම්",
+      "link": "https://www.theguardian.com/world/live/2026/dec/30/cuba-strikes-us-donald-trump-marco-rubio-latest-news-updates",
+      "summary": "ලතින් ඇමරිකානු නායකයන් පිළිගනිමින් අමෙරිකානු ජනාධිපතිවරයා පැවැත්වූ සාකච්ඡා පිළිබඳ වැඩිදුර විස්තර ලබානොදුන් අතර, කියුබාවේ ආයුධ ඉරානයෙන් පැමිණෙන්නට ඇති බවට ඉඟි කළේය. කියුබාවට එරෙහි ප්‍රහාරය එක්සත් ජාතීන්ගේ ආරක්ෂක මණ්ඩලයේ සාමාජිකයන් විසින් හෙළිදරව් කිරීමත් සමඟ අමෙරිකාව හුදකලා වේ...",
+      "date": "Wed, 30 Dec 2026 09:04:28 GMT",
+      "image": "https://i.guim.co.uk/img/media/aa348308bf2f8cbbed9230d34d3b5d5d6256edf5/1820_777_5190_4152/master/5190.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=149ce55087f8c3f9bed087e4a3480108",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "778c43379c3999fc"
+      "_hash": "8d7e0e7a28a98b62"
     },
     {
-      "title": "ෂෙයික් හසීනාගේ අසාර්ථක නැවත පැමිණීමෙන් පසු බංග්ලාදේශය ආරක්ෂක මර්දනය දියත් කරයි",
-      "link": "https://www.aljazeera.com/news/2026/12/30/bangladesh-launches-security-crackdown-after-sheikh-hasinas-failed-return?traffic_source=rss",
-      "summary": "බලධාරීහු පවසන්නේ හිටපු අගමැති ආපසු පැමිණීමේ උත්සාහය ප්‍රචණ්ඩත්වය අවුලුවාලීමෙන් පසු 'ත්‍රස්තවාදය' තුරන් කිරීම මෙම මෙහෙයුමේ අරමුණ බවයි.",
-      "date": "Wed, 30 Dec 2026 10:53:25 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "16f184ac796e0987"
-    },
-    {
-      "title": "හෝමුස් සමුද්‍ර සන්ධිය අසල නාවික මෙහෙයුම් පුළුල් කිරීම ගැන ඉරානය දකුණු කොරියාවට අනතුරු අඟවන්නේ ඇයි?",
-      "link": "https://www.aljazeera.com/news/2026/12/30/why-iran-has-warned-south-korea-over-naval-operations-near-hormuz?traffic_source=rss",
-      "summary": "දකුණු කොරියාව සිය වෙරළ තීරයට ආසන්න ප්‍රදේශ කරා නාවික මෙහෙයුම් පුළුල් කළහොත් එහි 'ප්‍රතිවිපාකවලට' මුහුණ දීමට සිදු වන බවට ඉරානය අනතුරු අඟවයි.",
-      "date": "Wed, 30 Dec 2026 10:49:17 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "5a884fd29c513eef"
-    },
-    {
-      "title": "නත්තල් හැක් කිරීමේදී අති නවීන AI කේතය සොරකම් කළ බව ගූගල් පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss",
-      "summary": "මෙම කඩ කිරීම උසස් නව AI පද්ධතිවල නැගීම හා සම්බන්ධ වී ඇති සයිබර් ප්‍රහාර රැල්ලකට එක් කරයි.",
-      "date": "Wed, 30 Dec 2026 10:47:35 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4778/live/9740ef40-03f6-11f2-b436-6f12950215c0.jpg",
+      "title": "එක්සත් ජනපදයේ නැගෙනහිර වෙරළේ කුණාටුවෙන් බටහිර වෙරළ තීරයට තමන්ගේම බාධා කිරීම් හේතුවෙන් හය දෙනෙක් මිය ගියහ",
+      "link": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+      "summary": "නැඟෙනහිර එක්සත් ජනපදයේ සමහර ප්‍රදේශවලට විදුලිය විසන්ධිවීම්, ගස් කඩා වැටීම් සහ මාර්ග ගැටලුවලට මුහුණ පෑමට සිදු වී ඇත්තේ නැවුම් කාලගුණික තත්ත්වයකින් පසුවය.",
+      "date": "Wed, 30 Dec 2026 12:01:59 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a057/live/1c059e30-03b9-11f2-b462-6bbda1ac84cb.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "465ca2071dc91f74"
+      "_hash": "6444c8a5c189b499"
     },
     {
-      "title": "නයිජීරියා ගුවන් අනතුරින් බේරුණු නියමුවා රෝහලේදී මිය යයි",
-      "link": "https://www.bbc.co.uk/news/articles/cmgee132pp40o?at_medium=RSS&at_campaign=rss",
-      "summary": "කාර්ය මණ්ඩලයේ පස් දෙනාම දැන් මිය ගොස් ඇත - විමර්ශකයන් අනතුරට හේතුව කුමක්දැයි සෙවීමට උත්සාහ කරමින් සිටී.",
-      "date": "Wed, 30 Dec 2026 10:28:38 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/927c/live/5a0121d0-0438-11f2-867a-3f6d23f2a099.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "1a1fa6b09bf698ca"
-    },
-    {
-      "title": "ඇම්ස්ටර්ඩෑම් විරෝධතාකරුවන් කියුබාවට එක්සත් ජනපද හමුදා ප්‍රහාර හෙළා දකී",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/amsterdam-protesters-condemn-us-military-strikes-on-cuba?traffic_source=rss",
-      "summary": "ඇම්ස්ටර්ඩෑම් කියුබාවේ එක්සත් ජනපද මිලිටරි මැදිහත්වීමට එරෙහිව විරෝධතා දුටු නවතම නගරය බවට පත් විය",
-      "date": "Wed, 30 Dec 2026 10:15:46 +0000",
+      "title": "ප්‍රබල කුණාටුවක් සමඟ ආර්ජන්ටිනාවට දැවැන්ත අලිගැටපේර ප්‍රමාණයේ හිම කැට වැසි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/30/giant-hailstones-pelt-argentina-during-severe-storm?traffic_source=rss",
+      "summary": "මිනිත්තු 35ක් තුළ මිලිමීටර් 43ක තද වැසි පතිත කරමින් ඇති වූ ප්‍රබල කුණාටුවකදී කෝඩෝබා නගරයට දැවැන්ත හිම කැට වැසි පතිත විය.",
+      "date": "Wed, 30 Dec 2026 11:59:18 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "79bcf77bcd04ab80"
+      "_hash": "daac55d8fe558806"
     },
     {
-      "title": "දරුකමට හදා ගැනීමේ අයිතිවාසිකම් වෙනුවෙන් පෙනී සිටි ෆිලෝමිනා ලී මිය යයි",
-      "link": "https://www.bbc.co.uk/news/articles/cme33450xl04o?at_medium=RSS&at_campaign=rss",
-      "summary": "ඇයට දරුකමට හදා ගැනීම සඳහා අත්හැරීමට බල කෙරුණු පුතා සෙවීම ඔස්කාර් සම්මානයට නිර්දේශ වූ ෆිලෝමිනා චිත්‍රපටයට ආභාෂය ලබා දුන් අතර සැබෑ ලෝකයේ වෙනසකට මඟ පෑදුණි.",
-      "date": "Wed, 30 Dec 2026 09:54:11 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1592/live/30b478e0-03e3-11f2-980a-3786c72e5a8a.jpg",
+      "title": "සංගීත ප්‍රසංගයකට නොපැමිණීම නිසා මාරාන්තික කෝලාහලයක් ඇතිවීමෙන් පසු නයිජීරියානු ගායක සෙයි වයිබෙස් පොලිසිය විසින් අවශ්‍ය කර සිටී",
+      "link": "https://www.bbc.co.uk/news/articles/cm0rrzk28w1ko?at_medium=RSS&at_campaign=rss",
+      "summary": "උත්සව සමයේ නයිජීරියාවේ ජනකාය සම්බන්ධ මාරාන්තික සිදුවීම් කිහිපයක්ම වාර්තා වී ඇත.",
+      "date": "Wed, 30 Dec 2026 11:56:25 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/da79/live/aab24870-0442-11f2-b2f2-99ab563de293.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "6839dc6bc8198929"
+      "_hash": "ea2bc78fda627021"
     },
     {
-      "title": "දෙවන දිනටත් කූඩාරම් ගංවතුරින් ගාසා අර්බුදය තවත් නරක අතට හැරෙමින් පවතින අධික වර්ෂාව හේතුවෙන් එක්සත් ජාතීන් අනතුරු අඟවයි",
-      "link": "https://www.aljazeera.com/news/2026/12/30/un-warns-heavy-rain-worsening-gaza-crisis-as-tents-flood-for-second-day?traffic_source=rss",
-      "summary": "කාර්ය මණ්ඩලය පොම්ප සහ ඉන්ධන හිඟය සමඟ අරගල කරන විට අවතැන් ස්ථාන 16 ක ගංවතුර 3,100 කට වැඩි පිරිසකට බලපායි.",
-      "date": "Wed, 30 Dec 2026 09:16:55 +0000",
+      "title": "එක්සත් අරාබි එමීර් රාජ්‍යයේ ෆ්ලයිඩුබායි සහායක නියමුවා මිනීමැරීමට තැත් කිරීම සහ පැහැරගැනීම් සම්බන්ධයෙන් නඩු විභාගයක් පැවැත්වීමට නියෝග කරයි",
+      "link": "https://www.aljazeera.com/news/2026/12/30/uae-orders-trial-of-flydubai-co-pilot-for-attempted-murder-and-hijacking?traffic_source=rss",
+      "summary": "නඩු පවරන්නන් පවසන්නේ අල්කයිඩාව ප්‍රවර්ධනය කිරීමට අදහස් කරන පුද්ගලයා විසින් නිෂ්පාදනය කරන ලද වීඩියෝ ද්‍රව්‍ය සොයා ගත් බවයි.",
+      "date": "Wed, 30 Dec 2026 11:51:06 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "c8953dedd818a3ac"
+      "_hash": "de5cb508b2ff253b"
+    },
+    {
+      "title": "ප්‍රංශ රිවීරා ප්‍රදේශයේදී කෝර්සිකානු අපරාධකරුවෙකු වෙඩි තබා ඝාතනය කෙරේ",
+      "link": "https://www.bbc.co.uk/news/articles/c64ggenxepklo?at_medium=RSS&at_campaign=rss",
+      "summary": "කාන් නගරයේ ප්‍රසිද්ධ 'ප්‍රොමෙනාඩ් ද ලා ක්‍රොයිසෙට්' (Promenade de la Croisette) වීදිය අසලදී ජෝසෆ් මෙන්කොනි සිය මෝටර් රථය තුළදී ප්‍රහාරයකට ලක්ව ඇත.",
+      "date": "Wed, 30 Dec 2026 11:50:23 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc3/live/6c608ae0-0439-11f2-867a-3f6d23f2a099.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "dbe11c9ff831ea6d"
     }
   ]
 }
