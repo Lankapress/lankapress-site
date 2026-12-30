@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-30T05:46:34.962Z</lastmod>
+    <lastmod>2026-12-30T06:09:05.284Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-11-month-budget-deficit-shrinks-95-as-primary-surplus-tops-rs-2-1-tr.html</loc>
+    <lastmod>2026-12-30T06:08:50.865Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-bangladesh-discuss-faster-signing-of-proposed-trade-pact.html</loc>
