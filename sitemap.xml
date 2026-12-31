@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-31T03:09:31.398Z</lastmod>
+    <lastmod>2026-12-31T03:21:03.459Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/magnitude-6-8-earthquake-strikes-indian-ocean-off-indonesia-s-java-coast.html</loc>
+    <lastmod>2026-12-31T03:20:45.581Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/stalled-development-spending-underpins-sri-lanka-s-sharp-budget-deficit-drop.html</loc>
