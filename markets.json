@@ -1,44 +1,44 @@
 {
-  "updatedAt": "2026-12-31T05:47:01.844Z",
+  "updatedAt": "2026-12-31T06:56:22.488Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20729.62,
-      "change": 49.95,
-      "percentage": 0.24154157198833442
+      "value": 20755.11,
+      "change": 75.44,
+      "percentage": 0.36480272654254153
     },
     "snp": {
-      "value": 5975.54,
-      "change": 17.15,
-      "percentage": 0.2878294304333889
+      "value": 6004.18,
+      "change": 45.79,
+      "percentage": 0.7684961877285642
     },
-    "turnover": 335518734.5,
-    "shareVolume": 9614335,
+    "turnover": 578866088.35,
+    "shareVolume": 20196504,
     "topGainers": [
       {
-        "symbol": "SEMB",
-        "price": 1,
-        "changePercentage": 11.11111111111111
+        "symbol": "SEMB.X0000",
+        "price": 0.3,
+        "changePercentage": 50
       },
       {
-        "symbol": "BERU",
-        "price": 2.1,
-        "changePercentage": 10.526315789473685
+        "symbol": "CTEA",
+        "price": 1519,
+        "changePercentage": 9.06479985639921
+      },
+      {
+        "symbol": "MRH",
+        "price": 17,
+        "changePercentage": 8.974358974358974
       },
       {
         "symbol": "SFCL",
-        "price": 287,
-        "changePercentage": 8.30188679245283
+        "price": 286,
+        "changePercentage": 7.9245283018867925
       },
       {
         "symbol": "SDF",
         "price": 36.8,
         "changePercentage": 7.9178885630498534
-      },
-      {
-        "symbol": "UCAR",
-        "price": 2290,
-        "changePercentage": 7.549606669014912
       }
     ]
   },
