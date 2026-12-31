@@ -1,46 +1,16 @@
 {
-  "updatedAt": "2026-12-31T02:44:39.321Z",
+  "updatedAt": "2026-12-31T03:44:42.111Z",
   "cse": {
-    "status": "Market Closed",
+    "status": "Opening Auction Call",
     "aspi": {
       "value": 20679.67,
-      "change": 36.83,
-      "percentage": 0.17841537307851052
+      "change": 0,
+      "percentage": 0
     },
-    "snp": {
-      "value": 5958.39,
-      "change": 11.78,
-      "percentage": 0.2
-    },
-    "turnover": 949787913.55,
-    "shareVolume": 63592593,
-    "topGainers": [
-      {
-        "symbol": "ASPH",
-        "price": 0.6,
-        "changePercentage": 20
-      },
-      {
-        "symbol": "UDPL",
-        "price": 150.5,
-        "changePercentage": 14.885496183206106
-      },
-      {
-        "symbol": "LDEV",
-        "price": 11.9,
-        "changePercentage": 13.333333333333334
-      },
-      {
-        "symbol": "TESS.X0000",
-        "price": 1.9,
-        "changePercentage": 11.764705882352942
-      },
-      {
-        "symbol": "GEST",
-        "price": 304.5,
-        "changePercentage": 8.362989323843417
-      }
-    ]
+    "snp": null,
+    "turnover": null,
+    "shareVolume": null,
+    "topGainers": []
   },
   "fx": {
     "source": "CBSL Indicative",
