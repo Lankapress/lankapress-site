@@ -1,27 +1,57 @@
 {
-  "updatedAt": "2026-12-31T03:44:42.111Z",
+  "updatedAt": "2026-12-31T04:49:02.365Z",
   "cse": {
-    "status": "Opening Auction Call",
+    "status": "Regular Trading",
     "aspi": {
-      "value": 20679.67,
-      "change": 0,
-      "percentage": 0
+      "value": 20724.5,
+      "change": 44.83,
+      "percentage": 0.21678295640114179
     },
-    "snp": null,
-    "turnover": null,
-    "shareVolume": null,
-    "topGainers": []
+    "snp": {
+      "value": 5981.75,
+      "change": 23.36,
+      "percentage": 0.3920522154474615
+    },
+    "turnover": 66828485.45,
+    "shareVolume": 5535154,
+    "topGainers": [
+      {
+        "symbol": "SEMB.X0000",
+        "price": 0.3,
+        "changePercentage": 50
+      },
+      {
+        "symbol": "SEMB",
+        "price": 1,
+        "changePercentage": 11.11111111111111
+      },
+      {
+        "symbol": "BERU",
+        "price": 2.1,
+        "changePercentage": 10.526315789473685
+      },
+      {
+        "symbol": "UCAR",
+        "price": 2290,
+        "changePercentage": 7.549606669014912
+      },
+      {
+        "symbol": "CALU.U0000",
+        "price": 10.6,
+        "changePercentage": 7.070707070707071
+      }
+    ]
   },
   "fx": {
     "source": "CBSL Indicative",
-    "date": "2026-12-30",
+    "date": "2026-12-31",
     "rates": {
-      "USD": 334.01,
-      "EUR": 354.95,
-      "GBP": 425.23,
-      "AUD": 217.18,
-      "CAD": 231.72,
-      "SGD": 256.78,
+      "USD": 334.08,
+      "EUR": 353.79,
+      "GBP": 423.88,
+      "AUD": 216.39,
+      "CAD": 231.59,
+      "SGD": 256.61,
       "INR": 3.57
     }
   }
