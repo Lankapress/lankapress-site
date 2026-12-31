@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T20:07:53.846Z",
+  "updatedAt": "2026-12-31T21:07:44.673Z",
   "articles": [
     {
       "title": "Sri Lanka: Agenda for AKD in 2027 - Security Risks Asia",
@@ -105,7 +105,7 @@
       "title": "CEYPETCO keeps fuel prices unchanged for January 2027 - Ada Derana",
       "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XbUxvTWNCN2E0U2ZLa1YwaTB1MnFqZEZydDQ3bEtMclpPdVpYYzRsTTFMLVpBQ3d5RDlScmtobXp3Z196dVow?oc=5",
       "summary": "Latest report from Ada Derana.",
-      "date": "Thu, 31 Dec 2026 16:30:10 GMT",
+      "date": "Thu, 31 Dec 2026 15:04:41 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
@@ -212,6 +212,16 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Times online - Latest news and headlines from Sri Lanka and the world - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RblhQZVoyOXhmLWFiNFNEUTUwMU83aTgwOVBydlktcTJIRXdjeW5JemhOVjJ0b1BxQktDbEZVUGluYXJvRW94a0FaR2ViMTFqc0pKeW9B?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Thu, 31 Dec 2026 05:54:45 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka"
+    },
+    {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "link": "http://island.lk/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
       "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations its platform was deliberately designed to be addictive to young users. The agreement follows an investigation in...",
@@ -249,16 +259,6 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
-      "category": "sri-lanka"
-    },
-    {
-      "title": "Times online - Latest news and headlines from Sri Lanka and the world - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxOHNJbjBEUlpLUDIxQlUyODhlSTBjVDRjZ1FraDVsX1l2OE1XMThvWXFhSFZHSEpsVXlDeXhzaVFyN2NZTlh3Smh0eXRUYW45Z1R0ci14UVk?oc=5",
-      "summary": "Latest report from Sunday Times.",
-      "date": "Wed, 30 Dec 2026 17:24:06 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
     },
     {
@@ -352,13 +352,73 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
+      "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
+      "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
+      "date": "Thu, 31 Dec 2026 20:34:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Gurez avalanche in Kashmir region reported days after it struck",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-quotable-zafar-kashmir-gurez-avalanche-rescue-challenges?traffic_source=rss",
+      "summary": "Rescue efforts continue in India-administered Kashmir’s Gurez valley after avalanches reportedly hit on December 27.",
+      "date": "Thu, 31 Dec 2026 20:28:53 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Trump says US working to get stranded Americans out of Cuba",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+      "summary": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of ...",
+      "date": "Thu, 31 Dec 2026 20:27:00 GMT",
+      "image": "https://i.guim.co.uk/img/media/9a06316a7fd1bd59aa65824463ca8cbda7302eae/315_0_3136_2510/master/3136.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b2cf4b4dc37e0d00386c4ebda6038fdc",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
       "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "A teenager was killed by a Russian drone in the Ukrainian city of Kharkiv on the first day of the 48-hour truce, the mayor said.",
-      "date": "Thu, 31 Dec 2026 20:05:30 GMT",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attac...",
+      "date": "Thu, 31 Dec 2026 20:15:31 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Cities across the world are welcoming 2027",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
+      "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
+      "date": "Thu, 31 Dec 2026 20:14:31 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Potentially catastrophic New Year’s storm threatens southern California",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/southern-california-storm-new-year",
+      "summary": "Evacuation orders issued as forecasters expect ‘extreme and rare’ weather event to bring heavy rain and floods Forecasters are warning of a potentially catastrophic storm across southern California over the ...",
+      "date": "Thu, 31 Dec 2026 19:56:16 GMT",
+      "image": "https://i.guim.co.uk/img/media/96ebfc93135187c09831d41447470593efac5840/598_0_2403_1923/master/2403.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=13cc21a964bc23f766903f7a71ec9101",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
+      "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
+      "date": "Thu, 31 Dec 2026 19:53:38 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -366,46 +426,6 @@
       "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
       "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
       "date": "Thu, 31 Dec 2026 19:42:42 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "‘Nothing changed’ in Israeli violations of Palestinian rights in 2026: UN",
-      "link": "https://www.aljazeera.com/news/2026/12/31/nothing-changed-in-israeli-violations-of-palestinian-rights-in-2026-un?traffic_source=rss",
-      "summary": "Rights office says killings, displacement and annexation of Palestinian land persisted through December with impunity.",
-      "date": "Thu, 31 Dec 2026 19:25:01 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Could the war in Sudan spread beyond its borders?",
-      "link": "https://www.aljazeera.com/video/inside-story/2026/12/31/could-the-war-in-sudan-spread-beyond-its-borders?traffic_source=rss",
-      "summary": "Tensions between Khartoum and Addis Ababa are surging.",
-      "date": "Thu, 31 Dec 2026 19:24:50 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "In rare move, Trump administration continues TPS legal status for Ukraine",
-      "link": "https://www.aljazeera.com/news/2026/12/31/in-rare-move-trump-administration-continues-tps-legal-status-for-ukraine?traffic_source=rss",
-      "summary": "The US has ended Temporary Protected Status for 15 countries in a controversial immigration enforcement initiative.",
-      "date": "Thu, 31 Dec 2026 19:18:22 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "FCC approves second US data centre project in space",
-      "link": "https://www.aljazeera.com/economy/2026/12/31/fcc-approves-second-us-data-centre-project-in-space?traffic_source=rss",
-      "summary": "US regulator approves Starcloud's plan for 88,000 orbital satellites serving as data centres in low-Earth orbit.",
-      "date": "Thu, 31 Dec 2026 19:05:20 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
@@ -449,26 +469,6 @@
       "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f641e247f46868162dff62752d578e6",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-      "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-      "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-      "date": "Thu, 31 Dec 2026 17:53:40 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c169/live/6f723c30-0540-11f2-857b-116d6e26972c.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-      "link": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-      "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-      "date": "Thu, 31 Dec 2026 17:09:13 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8687/live/e8f144a0-0538-11f2-8e14-a1e28a27d465.png",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
       "category": "international"
     }
   ]
