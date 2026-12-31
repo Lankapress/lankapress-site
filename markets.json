@@ -1,25 +1,20 @@
 {
-  "updatedAt": "2026-12-31T04:49:02.365Z",
+  "updatedAt": "2026-12-31T05:47:01.844Z",
   "cse": {
     "status": "Regular Trading",
     "aspi": {
-      "value": 20724.5,
-      "change": 44.83,
-      "percentage": 0.21678295640114179
+      "value": 20729.62,
+      "change": 49.95,
+      "percentage": 0.24154157198833442
     },
     "snp": {
-      "value": 5981.75,
-      "change": 23.36,
-      "percentage": 0.3920522154474615
+      "value": 5975.54,
+      "change": 17.15,
+      "percentage": 0.2878294304333889
     },
-    "turnover": 66828485.45,
-    "shareVolume": 5535154,
+    "turnover": 335518734.5,
+    "shareVolume": 9614335,
     "topGainers": [
-      {
-        "symbol": "SEMB.X0000",
-        "price": 0.3,
-        "changePercentage": 50
-      },
       {
         "symbol": "SEMB",
         "price": 1,
@@ -31,14 +26,19 @@
         "changePercentage": 10.526315789473685
       },
       {
+        "symbol": "SFCL",
+        "price": 287,
+        "changePercentage": 8.30188679245283
+      },
+      {
+        "symbol": "SDF",
+        "price": 36.8,
+        "changePercentage": 7.9178885630498534
+      },
+      {
         "symbol": "UCAR",
         "price": 2290,
         "changePercentage": 7.549606669014912
-      },
-      {
-        "symbol": "CALU.U0000",
-        "price": 10.6,
-        "changePercentage": 7.070707070707071
       }
     ]
   },
