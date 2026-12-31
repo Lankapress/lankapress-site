@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T21:07:44.673Z",
+  "updatedAt": "2026-12-31T22:04:24.704Z",
   "articles": [
     {
       "title": "Sri Lanka: Agenda for AKD in 2027 - Security Risks Asia",
@@ -212,16 +212,6 @@
       "category": "sri-lanka"
     },
     {
-      "title": "Times online - Latest news and headlines from Sri Lanka and the world - The Sunday Times, Sri Lanka",
-      "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1RblhQZVoyOXhmLWFiNFNEUTUwMU83aTgwOVBydlktcTJIRXdjeW5JemhOVjJ0b1BxQktDbEZVUGluYXJvRW94a0FaR2ViMTFqc0pKeW9B?oc=5",
-      "summary": "Latest report from Sunday Times.",
-      "date": "Thu, 31 Dec 2026 05:54:45 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka"
-    },
-    {
       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
       "link": "http://island.lk/snapchat-owner-agrees-to-pay-up-to-500m-in-us-child-safety-settlement/",
       "summary": "Snap Inc., the parent company of Snapchat, has agreed to pay up to $500m to settle allegations its platform was deliberately designed to be addictive to young users. The agreement follows an investigation in...",
@@ -259,6 +249,16 @@
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
+      "category": "sri-lanka"
+    },
+    {
+      "title": "Times online - Latest news and headlines from Sri Lanka and the world - The Sunday Times, Sri Lanka",
+      "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxOHNJbjBEUlpLUDIxQlUyODhlSTBjVDRjZ1FraDVsX1l2OE1XMThvWXFhSFZHSEpsVXlDeXhzaVFyN2NZTlh3Smh0eXRUYW45Z1R0ci14UVk?oc=5",
+      "summary": "Latest report from Sunday Times.",
+      "date": "Wed, 30 Dec 2026 17:24:06 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
       "category": "sri-lanka"
     },
     {
@@ -352,6 +352,66 @@
       "category": "sri-lanka"
     },
     {
+      "title": "Mary Bell, who killed two boys in 1968 when she was 11, dies",
+      "link": "https://www.theguardian.com/uk-news/2026/dec/31/mary-bell-manslaughter-martin-brown-brian-howe-dies",
+      "summary": "Killer found guilty of manslaughter of Martin Brown, four, and Brian Howe, three, in Newcastle, was given new identity Mary Bell, who was convicted of killing two small children in the 1960s, has died. Bell ...",
+      "date": "Thu, 31 Dec 2026 21:27:09 GMT",
+      "image": "https://i.guim.co.uk/img/media/2b654ad872620eb284bd68c699ce84f0e076bb36/0_22_2921_2336/master/2921.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=5d23e67f504ec7d85395a53ab3caf9e9",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international"
+    },
+    {
+      "title": "UN Condemns drone strike that killed Al Jazeera cameraman in Sudan",
+      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/un-condemns-drone-strike-that-killed-al-jazeera-cameraman-in-sudan?traffic_source=rss",
+      "summary": "UN spokesperson Stephane Dujarric condemned a drone strike on a hotel in Sudan that killed Al Jazeera cameraman",
+      "date": "Thu, 31 Dec 2026 21:17:56 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+      "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+      "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+      "date": "Thu, 31 Dec 2026 21:12:28 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0da/live/427797e0-0516-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "'The toughest year for Cubans' - BBC reports from Havana",
+      "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
+      "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
+      "date": "Thu, 31 Dec 2026 21:09:02 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a102/live/a490ff10-055d-11f2-83aa-1be806eb3ef7.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international"
+    },
+    {
+      "title": "Lula excludes former environment minister from new cabinet",
+      "link": "https://www.aljazeera.com/news/2026/12/31/lula-excludes-former-environment-minister-from-new-cabinet?traffic_source=rss",
+      "summary": "The Brazilian president said environmentalist Marina Silva was 'tired', an assessment she disputes.",
+      "date": "Thu, 31 Dec 2026 20:56:00 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
+      "title": "Pakistan says 23 soldiers, 45 fighters killed in two provinces",
+      "link": "https://www.aljazeera.com/news/2026/12/31/pakistan-says-23-soldiers-45-fighters-killed-in-two-provinces?traffic_source=rss",
+      "summary": "Eighteen soldiers died in a drone attack on a security post in Balochistan near the Afghan border, military says.",
+      "date": "Thu, 31 Dec 2026 20:46:16 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international"
+    },
+    {
       "title": "Colombian president warns of ‘intensified offensive’ after new drone attack",
       "link": "https://www.aljazeera.com/news/2026/12/31/colombian-president-warns-of-intensified-offensive-after-new-drone-attack?traffic_source=rss",
       "summary": "President Abelardo de la Espriella said two soldiers were killed by an armed faction linked to FARC splinter group.",
@@ -382,23 +442,13 @@
       "category": "international"
     },
     {
-      "title": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+      "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
       "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day. The mayor of Ukraine's Kharkiv city said a drone attac...",
+      "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
       "date": "Thu, 31 Dec 2026 20:15:31 GMT",
       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d66c/live/0050c140-046f-11f2-bf77-69cfcc2b6d8b.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Cities across the world are welcoming 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/cities-across-the-world-are-welcoming-2027?traffic_source=rss",
-      "summary": "From fireworks over Sydney Harbour to ringing bells in Japan, people are celebrating the arrival of 2027.",
-      "date": "Thu, 31 Dec 2026 20:14:31 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
       "category": "international"
     },
     {
@@ -412,61 +462,11 @@
       "category": "international"
     },
     {
-      "title": "Thai devotees embrace symbolic rebirth inside coffins for 2027",
-      "link": "https://www.aljazeera.com/video/newsfeed/2026/12/31/thai-devotees-embrace-symbolic-rebirth-inside-coffins-for-2027?traffic_source=rss",
-      "summary": "Devotees in Thailand gathered at Wat Takien temple to take part in a Buddhist New Year ritual, lying in coffins",
-      "date": "Thu, 31 Dec 2026 19:53:38 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
-      "title": "Cuba opposition leader released after 57-hour detention, NGO says",
-      "link": "https://www.aljazeera.com/news/2026/12/31/cuba-opposition-leader-released-after-57-hour-detention-ngo-says?traffic_source=rss",
-      "summary": "Cuban authorities have moved dissident Cuesta Morua from detention to indefinite house arrest, according to NGO.",
-      "date": "Thu, 31 Dec 2026 19:42:42 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international"
-    },
-    {
       "title": "Huge crowds brave rain for Sydney’s new year celebrations as police officer hit by illegal firework",
       "link": "https://www.theguardian.com/australia-news/2026/dec/31/one-million-set-to-descend-on-sydney-harbour-for-new-years-eve-fireworks",
       "summary": "Crowds welcome the start of 2027 despite grim weather, while 500,000 packed into Melbourne and pyrotechnics also entertained crowds in other capitals Get our breaking news email , free app or daily news podc...",
       "date": "Thu, 31 Dec 2026 19:04:51 GMT",
       "image": "https://i.guim.co.uk/img/media/905c3020abab44c9725a7de1542b59fa62b33805/62_0_3667_2935/master/3667.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=096b3c3bd05e5ded74bcc1192ba85874",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "California's Rose Parade postponed for first time ever over relentless storm",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "More than 35,000 customers statewide were without electricity and dozens of flights were delayed Thursday morning.",
-      "date": "Thu, 31 Dec 2026 18:59:27 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international"
-    },
-    {
-      "title": "Cuba releases dissident arrested shortly after US attack on Havana base",
-      "link": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-      "summary": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week spa...",
-      "date": "Thu, 31 Dec 2026 18:24:38 GMT",
-      "image": "https://i.guim.co.uk/img/media/f3b0428e30da9e3687658aba6202dddeee046d6c/1260_530_1908_1527/master/1908.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15f96fd38aac38fb2cd73a5dbb8c484e",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international"
-    },
-    {
-      "title": "End of the payphone? BT to scrap charges at all 10,000 UK phone boxes",
-      "link": "https://www.theguardian.com/business/2026/dec/31/bt-to-scrap-charges-at-all-its-uk-phone-boxes",
-      "summary": "Telecoms group pledges to upgrade and preserve its remaining kiosks as part of efforts to keep communities connected BT has announced that it will make UK mobile and landline calls free from all of its phone...",
-      "date": "Thu, 31 Dec 2026 18:09:38 GMT",
-      "image": "https://i.guim.co.uk/img/media/cdb043105dca7a58d2798dd2d6c24afd49278d39/417_0_4168_3334/master/4168.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9f641e247f46868162dff62752d578e6",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international"
