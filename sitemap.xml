@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2026-12-31T03:44:37.225Z</lastmod>
+    <lastmod>2026-12-31T04:06:46.648Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/china-backed-hambantota-port-pitches-one-sri-lanka-tariff-alignment-as-container.html</loc>
+    <lastmod>2026-12-31T04:06:25.407Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-arrests-over-100-chinese-nationals-in-latest-online-fraud-crackdown.html</loc>
