@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T02:03:34.248Z",
+  "updatedAt": "2027-01-01T03:17:54.246Z",
   "articles": [
+    {
+      "title": "ශ්‍රී ලංකාවට පවතින වැසි සහිත කාලගුණ තත්ත්වය අද සිට අඩුවීමට අපේක්ෂා කෙරේ",
+      "link": "https://www.newswire.lk/2027/01/01/showery-conditions-over-sri-lanka-expected-to-ease-from-today/",
+      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි - ශ්‍රී ලංකාව පුරා දැනට පවතින වැසි සහිත කාලගුණ තත්ත්වය ක්‍රමයෙන් අඩුවනු ඇතැයි කාලගුණ විද්‍යා දෙපාර්තමේන්තුව පවසයි...",
+      "date": "Fri, 01 Jan 2027 03:04:22 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/weather-rain.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "7a5d8a9ae542b830"
+    },
     {
       "title": "ශ්‍රී ලංකාව: 2027 දී අනුර කුමාර දිසානායක මහතාගේ න්‍යාය පත්‍රය - සිකුරිටි රිස්ක්ස් ඒෂියා",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrSV83NnJfenJ4QXpNajY1eEZ2VHYxNWZXcm9BVHZYM2E4Y2UxRXZEY0hMUzI3N0JSRG5lelpzaHptaTJEOFR2OHFlclBTVFNDSTFFTUpvek1zSm54eW5DM19hMlNyN05hVEFzcGxtWmtSOTdoaS04?oc=5",
@@ -11,6 +22,39 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "58fafc275bd8e98d"
+    },
+    {
+      "title": "අග්‍රාමාත්‍යතුමියගෙන් නව වසරේ සුබ පැතුම්",
+      "link": "http://island.lk/new-year-message-from-the-prime-minister/",
+      "summary": "අග්‍රාමාත්‍ය ආචාර්ය හරිනි අමරසූරිය නව වසර වෙනුවෙන් පණිවිඩයක් නිකුත් කරමින් සඳහන් කරන්නේ, \"නව වසරක් යනු අලුත් බලාපොරොත්තු සහ අපේක්ෂාවන් සමඟ ඉදිරියට යාමට අපට ලැබෙන අවස්ථාවකි. අපි 2026 වසර ආරම්භ කළේ මතුවූ බොහෝ අභියෝගවලට මුහුණ දෙමිනි...\" යනුවෙනි.",
+      "date": "Fri, 01 Jan 2027 01:16:25 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "2cba3f2d65688412"
+    },
+    {
+      "title": "සාමය, සතුට, සමෘද්ධිය සහ නව බලාපොරොත්තුවලින් පිරුණු සුබ නව වසරක් ප්‍රාර්ථනා කරමි – ජනාධිපති",
+      "link": "http://island.lk/i-extend-my-heartfelt-wishes-to-everyone-for-a-happy-new-year-filled-with-peace-happiness-prosperity-and-renewed-hope-president/",
+      "summary": "ජනාධිපති අනුර කුමාර දිසානායක මහතාගේ නව වරුණ පණිවිඩයේ සම්පූර්ණ සටහන: “අපි 2027 වසර පිළිගන්නා මේ මොහොතේ, ජනතා වරම රැක ගැනීමට සහ ඔවුන්ගේ අපේක්ෂා ඉටු කිරීමට...",
+      "date": "Fri, 01 Jan 2027 01:10:38 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "cc917e171557d622"
+    },
+    {
+      "title": "දිවයිනට බලපා ඇති වැසි සහිත කාලගුණ තත්ත්වය අද (01) සහ හෙට දිනවලදී යම් දුරකට අඩු වනු ඇතැයි අපේක්ෂා කෙරේ",
+      "link": "http://island.lk/the-prevailing-showery-conditions-over-the-island-are-expected-to-reduce-to-some-extent-today-01st-and-tomorrow/",
+      "summary": "2027 ජනවාරි 01 දින සඳහා කාලගුණ අනාවැකිය - 2027 ජනවාරි 01 දින පෙ.ව. 05.30ට කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් නිකුත් කරන ලදී. සබරගමුව, මධ්‍යම සහ ඌව පළාත්වල ඇතැම් ස්ථානවල අලුයම කාලයේදී මීදුම් සහිත තත්ත්වයක් පැවතිය හැක...",
+      "date": "Fri, 01 Jan 2027 00:53:45 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "c3a8e0ad582c713e"
     },
     {
       "title": "සුනාමි ව්‍යසනයෙන් වසරකට පසු ශ්‍රී ලංකාවේ වාස්තු විද්‍යාඥයෝ - ආකිටෙරා",
@@ -24,6 +68,17 @@
       "_hash": "7a19c222e4dc4d43"
     },
     {
+      "title": "සයිබර් තර්ජන හමුවේ මූල්‍ය අංශයේ ආරක්ෂාව තර කිරීමට පියවර",
+      "link": "http://island.lk/cyber-threats-spur-financial-sector-security-drive/",
+      "summary": "මූල්‍ය ආයතන සහ ඩිජිටල් යටිතල පහසුකම් ඉලක්ක කරගනිමින් වැඩිه‌වර්ධනය වන සයිබර් ප්‍රහාර හමුවේ, බැంකු සහ මූල්‍ය අංශයේ සයිබර් ආරක්ෂාව තහවුරු කිරීම සඳහා ශ්‍රී ලංකාව හදිසි පියවරයන් සොයා බනිමින් සිටී. ...",
+      "date": "Fri, 01 Jan 2027 00:06:44 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "4d567f71373fd64d"
+    },
+    {
       "title": "චීනයේ අසමසම නැගී සිටීම සහ ශ්‍රී ලංකාවට දිගුකාලීන රාජ්‍ය තාන්ත්‍රිකභාවය අවශ්‍ය වන්නේ මන්ද? - Island.lk",
       "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVnAxaXp2dU5LenRJQnlWMmgyektkZUc2REJmNC1ub29LQmdWdldqTEZRWDU3NEVkcm9WcUl5bkI2cW1RUThZLXVvODRkWXZUbWFJN0dGQV9rNTNkRXN5STN1M0ljZXdJOFFyUGxZcllhdnJ1UzhpUnN1eHRUa1VuRXpuQlJ5enpncllGRkZwN0Y0S1dk?oc=5",
       "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාවක්.",
@@ -35,6 +90,17 @@
       "_hash": "aa475c46fd162c23"
     },
     {
+      "title": "පොලිස් නිලධාරීන්ගේ තෑගි සංස්කෘතියට පොලිස්පතිගෙන් තහනම",
+      "link": "http://island.lk/igp-cracks-down-on-cops-gift-culture/",
+      "summary": "නෝමන් පලිහවඩන විසිනි - ජ්‍යෙෂ්ඨ නිලධාරීන්ගේ සතුටු පිණිස පාර්සල්, තෑගි වෝචර් හෝ වෙනත් තෑගි ලබාදීමෙන් වළකින ලෙස පොලිස්පති ප්‍රියන්ත වීරසූරිය පොලිස් නිලධාරීන්ට උපදෙස් දී ඇති අතර, එවැනි තෑගි භාරගැනීම...",
+      "date": "Fri, 01 Jan 2027 00:05:42 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "c49b03a41ff12df8"
+    },
+    {
       "title": "2026: ශ්‍රී ලංකාවේ බලශක්ති පරිවර්තනයේ තීරණාත්මක වසරක් - Island.lk",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOTFrdWdiaE90XzgzbnRUZTRwc2dSeXgzQkRaNEJRdGxvcG91ZVRMMG53WXFIVzh4MTA5eHZVTzl3Y1NyaFlEVFZzS1JrSFNSeWVmeWctRGlLc2FuaDBFSGlGVEIzbUFDdGxldmxodkcxaWdsUEVYTlFXS3pRV2ltYg?oc=5",
       "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාව.",
@@ -44,61 +110,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "e37dc7318d77d653"
-    },
-    {
-      "title": "2026: ශ්‍රී ලංකාවේ බලශක්ති පරිවර්තනයේ තීරණාත්මක වසරක්",
-      "link": "http://island.lk/2026-a-defining-year-in-sri-lankas-energy-transformation/",
-      "summary": "ව්‍යුහාත්මක ප්‍රතිසංස්කරණ, බැටරි මත පදනම් වූ විදුලිබල ගබඩා කිරීම සහ පුනර්ජනනීය බලශක්ති ප්‍රසාරණය 2030 ඉලක්කය සඳහා මග පාදයි - ඉෆ්හම් නිසාම් විසිනි. ශ්‍රී ලංකාවේ බලශක්ති අංශය 2026 වසරේදී තීරණාත්මක පරිවර්තනීය අදියරකට පිවිසි අතර...",
-      "date": "Thu, 31 Dec 2026 23:58:31 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "8764e75ab6f214e8"
-    },
-    {
-      "title": "बाल्यकालයේ මතකයට නැවත නැඟුණු ප්‍රියතම කෘතියක්",
-      "link": "http://island.lk/a-childhood-favourite-revisited/",
-      "summary": "මහාචාර්ය රාජීව විජේසිංහ විසින් රචිත Tales of Mystery and Suspense 35 ග්‍රන්ථය හරහා, මෑතකදී කියවූ පොතක සිට අතීතයේ කියවා ඉතා ආසාවෙන් රස විඳි කෘතියක් වෙත මම යළිත් හැරෙමි. ඒ, ජෙෆ්රි ට්‍රීස් (Geoffrey Trease) ගේ 'Cue for Treason' කෘතියයි. එය මම ඉතා සතුටින් යළි කියෙව්වෙමි...",
-      "date": "Thu, 31 Dec 2026 23:55:51 +0000",
-      "image": "http://island.lk/wp-content/uploads/2027/01/a.jpg",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "0c332a051805b842"
-    },
-    {
-      "title": "ጋas නිසා ජනතා කෝපය ඇවිළෙන විට",
-      "link": "http://island.lk/when-gas-fuels-public-anger/",
-      "summary": "शुक्रವಾರ, 2027 ජනවාරි 01 නව තොග ලැබී ඇති බවට රජය අවධාරણ කළද, තවමත් ගැස් හිඟයක් පවතින බවට παράගැනීම් ලැබෙමින් පවතී. ක්ෂණික සැපයුම් තත්ත්වය යම් මට්ටමකින් දියුණු විය හැකි වුවද, එය...",
-      "date": "Thu, 31 Dec 2026 23:55:26 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "6cf194a20685b6d8"
-    },
-    {
-      "title": "මාර්ගගත මූල්‍ය වංචාවන්ට හසු වූ පිරිස 10,000 ඉක්මවයි",
-      "link": "http://island.lk/over-10000-fall-victim-to-online-financial-scams/",
-      "summary": "ශ්‍රී ලංකාව තුළ මාර්ගගත මූල්‍ය වංචාවන්ට හසු වී ඇති පිරිස 10,000 ඉක්මවා ඇති බවත්, ඇතැමෙක් තම මුළු ජීවිත කාලයම ඉතිරි කළ ධනය මෙන්ම දේපළ පවා අහිමි කරගෙන ඇති බවත් පොලිස්පති ප්‍රියන්ත වීරසූරිය මහතා ඊයේ ප්‍රකාශ කළේය. විශේෂ...",
-      "date": "Thu, 31 Dec 2026 23:45:58 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "bd78f389b8499ab9"
-    },
-    {
-      "title": "කොළඹ කොටස් වෙළඳපොළේ පසුබෑමකින් පසු ධනාත්මක වර්ධනයක්",
-      "link": "http://island.lk/negative-trends-precede-positive-pick-up-at-bourse/",
-      "summary": "හිරන් එච්. සෙනෙවිරත්න - ගෝලීය බ්‍රෙන්ට් ωරුතල් තෙල් මිල පහළ යාම හේතුවෙන් වෙළඳපොළ ක්‍රියාකාරකම් මන්දගාමී වීමෙන් අනතුරුව, කොළඹ කොටස් වෙළඳපොළ (CSE) ඊයේ දින ධනාත්මක ක්‍රියාකාරීත්වයක් වාර්තා කළ බව වෙළඳපොළ විශ්্লেෂකයෝ පවසති. මෙම වර්ධනයන් මධ්‍යයේ...",
-      "date": "Thu, 31 Dec 2026 23:45:54 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "d6e3adf5281d7e5a"
     },
     {
       "title": "නව වره පණිවුඩයෙන් ජනතා කේන්ද්‍රීය සංවර්ධනයක් සහ වගවීමකින් යුත් පාලනයක් ඉල්ලා සිටින විපක්ෂ නායක",
@@ -154,17 +165,6 @@
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
       "_hash": "2d4b4d34857ed525"
-    },
-    {
-      "title": "වැඩවර්ජනයේ නියැලී සිටින ගුවන් සේවකයන්ගේ නිවෙස්වලට පොලිසිය යවයි, වෘත්තීය සමිතියෙන් මානව හිමිකම් කොමිසමට පැමිණිල්ලක්",
-      "link": "https://www.newswire.lk/2026/12/31/police-sent-to-homes-of-striking-airline-staff-union-complains-to-hrcsl/",
-      "summary": "ශ්‍රී ලංකන් ගුවන් සේවයේ කැබින් කාර්ය මණ්ඩල සාමාජික සංසදය විසින් ශ්‍රී ලංකා මානව හිමිකම් කොමිෂන් සභාව වෙත පැමිණිල්ලක් ගොනු කර ඇත, Continue Reading The post Police sent to homes of striking airline staff, union ...\"",
-      "date": "Thu, 31 Dec 2026 17:04:41 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2026/12/Screenshot_20261231_222842_Facebook.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "8e61bead03d7e1e4"
     },
     {
       "title": "2027 ජනවාරි මාසය සඳහා ඉන්ධන මිල වෙනස් නොකිරීමට ලංකා ඛනිජ තෙල් නීතිගත සංස්ථාව (CEYPETCO) තීරණය කරයි - අද දෙරණ",
@@ -343,17 +343,6 @@
       "_hash": "6ff5ac31a22e7ad7"
     },
     {
-      "title": "මුද්‍රිත සංස්කරණය - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
-      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
-      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
-      "date": "Sun, 27 Dec 2026 08:00:00 GMT",
-      "image": "",
-      "source": "sundaytimes.lk",
-      "sourceLabel": "Sunday Times",
-      "category": "sri-lanka",
-      "_hash": "8c63ef663a679261"
-    },
-    {
       "title": "2027 අයවැය ඉස්මතු කිරීම් බැලූ බැල්මට - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNY0Y3a2xfc2ZSdGxFRkhBeS1kWWlpLV84U3F1Tkk5TUhyMEZYajlMajhNcFI1ZldxUlFlUDBiLXlzUldHVklOMmtHOC1YVTBTNjh5SERvY2VPcWpvMkpmbUdsSENjcGcxV2hFbk8xSm9XMEtvU216RU4tTmxjcmFqbXVzNFZPVThveW1hc0l0NA?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් හි නවතම වාර්තාව.",
@@ -387,6 +376,94 @@
       "_hash": "12d1c33217b26b2b"
     },
     {
+      "title": "ඡායාරූපවලින්: පොසොන් පුර පසළොස්වක පොහොය දිනය සැමරීම - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcmQ5a1hmQXVpUHNjWExZa0RIclA4dkpNejJFUlVvZTI1dTRwTHF3cDNUYmNUakNDaHp5eW5HX1J3alJkTU5QUmU5Zl9EaGNETUIxd3hUYUcteFJpNmN5VV9OVUVJaU5HaS10Q2V1UWZRMEtKY0h6dF9RaFA3T2hnRFJYTDZaTmRwOG9sS2p1Uk52UQ?oc=5",
+      "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
+      "date": "Tue, 20 Aug 2024 13:57:54 GMT",
+      "image": "",
+      "source": "sundaytimes.lk",
+      "sourceLabel": "Sunday Times",
+      "category": "sri-lanka",
+      "_hash": "9fe067b98ef71f31"
+    },
+    {
+      "title": "ප්‍රබල καταιγίδαක් නිසා නව අවුරුදු උත්සව අඩාල වෙද්දී ලොස් ඇන්ජලීස් නගරයට සුළි කුණාටුවක් πλής",
+      "link": "https://www.bbc.co.uk/news/articles/cw622g1xkmn2o?at_medium=RSS&at_campaign=rss",
+      "summary": "දකුණු කැලිෆෝනියා ප්‍රාන්තය අඛණ්ඩ අධික වර්ෂාපතනයකට, තද සුළුවලට සහ ඇති විය හැකි ගංවතුර තත්ත්වයන්ට මුහුණ දීම සඳහා සූදානම් වේ.",
+      "date": "Fri, 01 Jan 2027 02:52:11 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/303b/live/2bbd8e30-058c-11f2-a436-3fab1bbd7ef8.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "a64ce07da80eada0"
+    },
+    {
+      "title": "එක්සත් ජනපද ප්‍රහාර හමුවේ 'ස්වයංමරක්ෂිතභාවය තහවුරු කරගන්නා ලෙස' කිම් ජොන් උන් කියුබාවෙන් ඉල් සිටියි",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kim-jong-un-urges-cuba-to-safeguard-its-sovereignty-following-us-strikes?traffic_source=rss",
+      "summary": "ඇමරිකානු ප්‍රහාරයෙන් පසු කියුබාවට උතුරු කොරියානු නායකයාගේ සහය; පিয়ොංයැං හි මිසයිල ආරක්ෂක පද්ධතිවල දියුණුව ද අගය කරයි.",
+      "date": "Fri, 01 Jan 2027 02:47:11 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "57ef147bda41080e"
+    },
+    {
+      "title": "ලෝකය අලුත් අවුරුද්ද පිළිගනිද්දී ගාසා වැසියෝ දැඩි අසීරුතා මැද දිවි ගෙවති",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/gaza-families-live-in-dire-conditions-as-world-ushers-in-new-year?traffic_source=rss",
+      "summary": "ගාසා තීරයේ අවතැන් වූ පලස්තීන පවුල් දහස් ගණනක් තවදුරටත් අතිශය අසරණ තත්ත්වයක් යටතේ දිවි ගෙවමින් සිටිති.",
+      "date": "Fri, 01 Jan 2027 02:45:44 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "f58f619577c6100d"
+    },
+    {
+      "title": "නිමක් නැති කුණාටුවක් නිසා කැලිෆෝනියාවේ රෝස් පෙළපාලිය ඉතිහාසයේ පළමු වතාවට කල් දමයි",
+      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
+      "summary": "ප්‍රාන්තය පුරා විදුලි පාරිභෝගිකයන් 35,000කට වැඩි පිරිසකට විදුලිය විසන්ධි වී ඇති අතර, බ්‍රහස්පතින්දා උදෑසන ගුවන් ගමන් දුසිම් ගණනක් ප්‍රමාද විය.",
+      "date": "Fri, 01 Jan 2027 02:43:08 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "ebd300c5114f02c8"
+    },
+    {
+      "title": "ජර්මන් ඉම්පීගේ (Jarman Impey) බෝට්ටු අනතුරින් මියයෑම ගැන වික්ටෝරියා පොලිසියේ සමුද්‍රීය විමර්ශන ඒකකයෙන් පරීක්ෂණයක්",
+      "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
+      "summary": "මරේ නදිය මතදී වේග බෝට්ටුවක් උඩුයටිකුරු වීමෙන් මේ සතියේ ජීවිතක්ෂයට පත්වූ වයස අවුරුදු 31 ක් වන හෝතෝන් (Hawthorn) කණ්ඩායමේ ප්‍රසිද්ධ ක්‍රීඩකයා සම්බන්ධයෙන් වික්ටෝරියා පොලිසියේ සමුද්‍රීය විමර්ශන ඒකකය පරීක්ෂණ පවත්වයි. (අවවාදයයි: මෙම ලිපියේ මියගිය ආදිවාසී ඔස්ට්‍රේලියානුවෙකු පිළිබඳ සඳහන් වේ)",
+      "date": "Fri, 01 Jan 2027 02:26:31 GMT",
+      "image": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=707052d74e109b61b504d501c486940b",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "ac0526e915496fdd"
+    },
+    {
+      "title": "කියුබාව සමඟ සබඳතා ඉලක්ක කර ගනිමින් ට්‍රම්ප් සීතල යුද සමයේ කොමියුනිස්ට් විරෝධී පනතක් සක්‍රීය කරයි",
+      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
+      "summary": "1954 කොමියුනිස්ට් පාලන පනත ක්‍රියාත්මක කරන්නේ කෙසේදැයි එක්සත් ජනපද නීතිපතිවරයා විසින් තීරණය කරනු ඇති බව ජනාධිපති වර්තා සටහනේ දැක්වේ.",
+      "date": "Fri, 01 Jan 2027 02:18:25 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "9bdba3b8802e8c0a"
+    },
+    {
+      "title": "‘সম্পූර්ණ සහ සම්පූර්ණයෙන්ම නුසුදුසුයි’: විනිසුරුවරයාට අසභ්‍ය වචනවලින් බැන වැදුණු Taipans NBL ප්‍රධාන පුහුණුකරුට තහනමක්",
+      "link": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
+      "summary": "නිව් සီලන්ඩ් Breakers කණ්ඩායම හමුවේ ලකුණු 104-83ක් ලෙස Taipans කණ්ඩායම පරාජයට පත්වීමත් සමඟ, එහි ප්‍රධාන පුහුණුකරු ඇඩම් ෆෝර්ඩ් (Adam Forde) විනිසුරු රූබන් වූල්කොක් (Ruben Woolcock) වෙත නැවත නැවතත් අසභ්‍ය වචනවලින් බැන වැදී තිබේ. මේ හේතුවෙන් ක්లබ් සංගමය විසින් ඔහුව තාවකාලිකව ඉවත් කර ඇති අතර, දීර්ඝ NBL තහනමකටද මුහුණ දී සිටියි...",
+      "date": "Fri, 01 Jan 2027 02:11:14 GMT",
+      "image": "https://i.guim.co.uk/img/media/9bcb24b49ace2ea1c952a2267cf604a418f7a571/536_561_4763_3812/master/4763.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=20e3ae75ababbef16b5cde13f5624e89",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "515885928c648183"
+    },
+    {
       "title": "කාමර ප්‍රදේශයේ ගම්මානයක් මත හිම කුණාටුවක් කඩා වැටීමෙන් පුද්ගලයින් 60 කට වැඩි පිරිසක් මිය යති",
       "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
       "summary": "අන්ත දේශගුණික තත්ත්වයන් හේතුවෙන් මළ සිරුරු ගොඩගැනීම \"අපහසු වී ඇති\" බව අමාත්‍යවරයෙකු ප්‍රකාශ කර තිබේ.",
@@ -396,6 +473,17 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "c1f062ea64a72689"
+    },
+    {
+      "title": "ට්‍රම්ප්ගෙන් තඹ ආනයන සඳහා සියයට 15 ක තීරුබදු පනවන බවට නිවේදනයක්",
+      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
+      "summary": "මෙම තීරුබදු ක්‍රියාත්මක කිරීම සිකුරාදා සිට ඇරඹෙන අතර 2028 ජනවාරි වන විට එය සියයට 30 දක්වා දෙගුණ කරන බව මන්දපාලනය පවසයි.",
+      "date": "Fri, 01 Jan 2027 01:41:26 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "992ce1b2407683de"
     },
     {
       "title": "කියුබාවේ ප්‍රකාශය සම්බන්ධයෙන් නයිජීරියාව එක්සත් ජාතීන්ගේ තානාපතිවරයා යළි කැඳවයි",
@@ -429,94 +517,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "97fa62583b713048"
-    },
-    {
-      "title": "යුරෝපා නායකයෝ අලුත් අවුරුදු පණිවුඩවලින් යුද්ධය සහ ආර්ථික අභියෝග ගැන කතා කරති",
-      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
-      "summary": "යුක්රේනයේ සිට ඉතාලිය දක්වා නායකයෝ වැඩි ආරක්ෂාවක් ඉල්ලා සිටින අතර, පවුල් මුහුණ දෙන මූල්‍ය පීඩනයන් ගැන ද අවධානය යොමු කරති.",
-      "date": "Fri, 01 Jan 2027 01:05:39 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "f3ecacdf43d29e02"
-    },
-    {
-      "title": "කියුබානු රජයේ හිතවාදීන් ඉලක්ක කර ගැනීම සඳහා 1950 ගණන්වල කොමියුනිස්ට් විරෝධී පනතක් භාවිතා කිරීමට ට්‍රම්ප්ගෙන් උත්සාහයක්",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
-      "summary": "කියුබානු ගැති කණ්ඩායම් හෝ පුද්ගලයින් ලුහුබැඳීම සඳහා කොමියුනිස්ට් පාලන පනත ක්‍රියාත්මක කිරීම \"ප්‍රතිපත්තිමය වශයෙන් ආණ්ඩුක්‍රම ව්‍යවස්ථාවට පටහැනි\" බව විචාරකයෝ පවසති. ඩොනල්ඩ් ට්‍රම්ප් සිය පරිපාලනයට නියෝග කර ඇත්තේ...",
-      "date": "Fri, 01 Jan 2027 01:02:27 GMT",
-      "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d6876caab5e2706d9f702af9f2296f7",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "a2f387af434ef5f3"
-    },
-    {
-      "title": "කියුබානු ප්‍රහාරය මත ඔට්ටු තැබීම: අප දන්නා දේ",
-      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
-      "summary": "කියුබානු ප්‍රහාරයෙන් විනාඩි කිහිපයකට පසු Polymarket වෙළඳුන් යළිත් ලාභ ලැබූ බැවින්, යුද්ධ මත ඔට්ටු තැබීම තහනම් කරමින් ඇමරිකාව නව නීතියක් පනවයි.",
-      "date": "Fri, 01 Jan 2027 00:58:06 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "8f62b19965b7c066"
-    },
-    {
-      "title": "අහස උසට නැගුණු අපරාධ රැල්ල පාලනය කිරීමට දකුණු අප්‍රිකානුවන් ඩ්‍රෝන තාක්ෂණයට යොමු වෙයි",
-      "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-      "summary": "දකුණු අප්‍රිකාව ලෝකයේ ඉහළම අපරාධ අනුපාතිකයක් ඇති රටකි - දැන් ආරක්ෂක සමාගම් එය පාලනය කර ගැනීමට අහසට ඩ්‍රෝන යානා යොමු කරමින් සිටී.",
-      "date": "Fri, 01 Jan 2027 00:38:44 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "cf3b7f3d1389c3d9"
-    },
-    {
-      "title": "කෙන්යාවේ ආධාර කප්පාදුව නිසා සරණාගතයින්ගේ කුසගින්න උග්‍ර අතට",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "summary": "මූලික අරමුදල් හිඟවීම හේතුවෙන් සරණාගතයින් 625,000කට අධික පිරිසකට ආහාර ආධාර අහිමිවීමේ අවදානමක් මතුව තිබේ.",
-      "date": "Fri, 01 Jan 2027 00:32:37 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "83920678dc9474c8"
-    },
-    {
-      "title": "කැනේඩියානු මෝටර් රථ මත පනවන ලද තීරුබදු සියයට 25 සිට 35 දක්වා ඇමරිකාව ඉහළ නංවයි",
-      "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
-      "summary": "ඇමරිකාවේ අසල්වැසියා සමඟ උණුසුම්කාරී තත්ත්වය තවදුරටත් උග්‍ර කරමින් කැනඩාව වසර ගණනාවක් පුරා 'අපව රැවටීමට ලක් කර ඇති' බව ට්‍රම්ප් පවසයි.",
-      "date": "Fri, 01 Jan 2027 00:17:15 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "74413d9aef2f8fc5"
-    },
-    {
-      "title": "නව 'The Traitors' තරඟකරුවන්ට වෘත්තීය පෝකර් ක්‍රීඩකයෙකු සහ මල්ලවපොර ක්‍රීඩකයෙකු ද ඇතුළත් වේ",
-      "link": "https://www.theguardian.com/tv-and-radio/2027/jan/01/new-traitors-contestants-include-professional-poker-player-and-wrestler",
-      "summary": "අලුත් අවුරුදු දිනයේ ආරම්භ වන බීබීසී (BBC) නාලිකාවේ පස්වන කතා මාලාවේ නළු නිළි පිරිසට ගොවියෙකු සහ බිහිරි ලෝහ තනන්නෙකු ද ඇතුළත් වේ. වෘත්තීය පෝකර් ක්‍රීඩකයෙකු, ගොවියෙකු සහ මල්ලවපොර ක්‍රීඩකයෙකු ඇතුළුව තරඟකරුවන් 23 දෙනෙකු...",
-      "date": "Fri, 01 Jan 2027 00:01:04 GMT",
-      "image": "https://i.guim.co.uk/img/media/205439783c293852da92c0e1654c1c214be40756/637_0_3010_2410/master/3010.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=da34d777c109910ccab5b151161cef0c",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "3056aa1e6e07be51"
-    },
-    {
-      "title": "व्यापार යුද්ධය උග්‍ර කරමින් කැනඩාවට එරෙහිව ඇමරිකානු වාහන තීරුබදු ට්‍රම්ප් ඉහළ නංවයි",
-      "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
-      "summary": "චීනයට පසු ලොව දෙවන විශාලම මෝටර් රථ අංශය වන උතුරු ඇමරිකාවේ මෝටර් රථ අංශය මෙම බදු නිසා අඩාල විය හැකි බව විශේෂඥයෝ පවසති.",
-      "date": "Thu, 31 Dec 2026 23:49:15 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f9a0/live/ce48cbe0-0570-11f2-ae76-e99a99eb498d.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "28919a22f561c594"
     }
   ]
 }
