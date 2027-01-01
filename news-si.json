@@ -1,21 +1,54 @@
 {
-  "updatedAt": "2027-01-01T04:26:40.824Z",
+  "updatedAt": "2027-01-01T05:25:15.850Z",
   "articles": [
     {
-      "title": "2027 වන විට ශ්‍රී ලංකාව: ඩිජිටල් ප්‍රවේශ්‍යතාව වැදගත් වන්නේ ඇයි? - Daily FT",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObDE1azNaRWxBNloybDdtLXVSOUo1RTJEZU1UUzViNEtBeFpsMW95RlJJTEs1U2prck9TUlpwOUxvYVQ4and0RVNsRjc0Q0hLLTFqVERHT2l3dG8tbmhzZlNCbTJaRXdHT0xmT1VERjFra0NHUGVJS3QxQnRzallObExxN1ZncWNwcHdPNXRFMA?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
-      "date": "Fri, 01 Jan 2027 04:12:50 GMT",
+      "title": "බිටුමන් ලබාගැනීමේ පහසුවත් සමඟ 2026 නොවැම්බර් මානයේදී ශ්‍රී ලංකාවේ ඉදිකිරීම් කර්මාන්ත PMI දර්ශකය වර්ධනය වේ",
+      "link": "https://economynext.com/sri-lanka-construction-activity-pmi-expands-in-nov-2026-with-bitumen-availability-294332/",
+      "summary": "“නව ඇණවුම්වල ප්‍රබල වර්ධනයක් සහ බිටුමන් ලබාගැනීමේ පහසුව වැඩි දියුණු වී ඇති බව සමීක්ෂණයට ලක් වූ බහුතරයක් ප්‍රතිචාර දැක්වූවෝ වාර්තා කළහ.”",
+      "date": "Fri, 01 Jan 2027 05:00:09 +0000",
       "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
-      "_hash": "25a9227a16e0ae57"
+      "_hash": "ff1613cc8222c488"
     },
     {
-      "title": "නოවැම්බර් මාීයේදී ශ්‍රී ලංකාවේ ජංගම ගිණුමේ හිඟය ඩොලර් මිලියන 138ක් දක්වා ඉහළට",
+      "title": "ශ්‍රී ලංකා ක්‍රිකට් පනතට නව සංශෝධන ගැසට් කෙරේ: වෙනස් වන්නේ කුමක්ද?",
+      "link": "https://www.newswire.lk/2027/01/01/new-amendments-to-sri-lanka-cricket-act-gazetted-whats-changing/",
+      "summary": "newswire කර්තෘ මණ්ඩලය විසින් - ශ්‍රී ලංකා ක්‍රිකට් පනතේ 2026 අංක 30 සංශෝධනය කිරීම සඳහා පනත් කෙටුම්පතක් රජය විසින් ගැසට් කර ඇත. වැඩිදුර කියවන්න - ශ්‍රී ලංකා ක්‍රිකට් පනතට නව සංශෝධන ගැසට් කෙරේ: වෙනස් වන්නේ කුමක්ද?...",
+      "date": "Fri, 01 Jan 2027 04:55:49 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Sri-Lanka-Cricket-Act-1.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "f1fc15fa2b41c1ab"
+    },
+    {
+      "title": "චීන - ශ්‍රී ලංකා රාජ්‍යතාන්ත්‍රික සබඳතාවල 70 වැනි සංවත්සරය: ලාංඡන නිර්මාණ ඉදිරිපත් කිරීමේ අවස්ථාව තවදුරටත් විවෘතයි",
+      "link": "https://www.newswire.lk/2027/01/01/china-sri-lanka-70th-diplomatic-anniversary-call-for-logo-designs-remains-open/",
+      "summary": "නිව්වයර් කතුවැකි මණ්ඩලය විසිනි - නිල ලාංඡනය සඳහා නිර්මාණ සිය ගණනක් ලැබී ඇති බව ශ්‍රී ලංකාවේ චීන තානාපති කාර්යාලය පවසයි. තවදුරටත් කියවන්න...",
+      "date": "Fri, 01 Jan 2027 04:41:52 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/china-anniversary-logo.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "61aca169e05e6d7c"
+    },
+    {
+      "title": "හම්බන්තොට ගස් ගබඩා මධ්‍යස්ථානයේ කොටසක් මිලදී ගැනීමට ශ්‍රී ලංකාව සාකච්ඡා පවත්වයි",
+      "link": "https://economynext.com/sri-lanka-in-talks-to-acquire-part-of-hambantota-gas-storage-hub-294334/",
+      "summary": "ලබන වසර සඳහා ද්‍රව පෙට්‍රෝලියම් ගස් (LP Gas) සැපයීම ඕමාන සමාගමක් වෙත මාරු කිරීමට පියවර",
+      "date": "Fri, 01 Jan 2027 04:36:45 +0000",
+      "image": "",
+      "source": "economynext.com",
+      "sourceLabel": "EconomyNext",
+      "category": "sri-lanka",
+      "_hash": "5230f8a79ef5f52e"
+    },
+    {
+      "title": "නොවැම්බර් මාසයේදී ශ්‍රී ලංකාවේ වත්මන් ගිණුමේ හිඟය ඩොලර් මිලියන 138ක් දක්වා ඉහළ යයි",
       "link": "https://economynext.com/sri-lanka-current-account-deficit-at-138mn-in-november-294321/",
-      "summary": "සේවා සහ ද්විතීයික අංශවල වර්ධනය අභිබවා භාණ්ඩ වෙළඳ අන්තරය පුළුල් වීම මෙම හිඟයට හේතු විය.",
+      "summary": "සේවා සහ ද්විතීයික අංශවල වර්ධනයන් අභිබවා භාණ්ඩ වෙළඳාමේ පරතරය පුළුල් වීම මෙම හිඟයට හේතු විය.",
       "date": "Fri, 01 Jan 2027 04:09:19 +0000",
       "image": "",
       "source": "economynext.com",
@@ -46,17 +79,6 @@
       "_hash": "fe1123187388a362"
     },
     {
-      "title": "යුක්‍රේනය විසින් ශ්‍රී ලංකාවට මිලිටරි උපකරණ රැසක් අලෙවි කර ඇතත්, එයින් කිසිදු උපායමාර්ගික වාසියක් ලබාගෙන නැත - 'ඩිෆෙන්ස් එක්ස්ප්‍රස්' (Defense Express - Ukrainian National News)",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNQlFkc0tGVDdGdnVERHIwajBRcUdnVDZmM2FSOS1FRFVyY3ZTZ19ud0x2U21NcWxrQU5iMWpZdmdISTlDVHFXRUh4V1F5UnVibWxFbTNWNjgyTXo5QUVNWnNHMF9GWmo4ZmtCRGlnVWdZUDJkeFgwSUpDLWxDU2RxUHVfRENUTmlwVTI4QlVuMEZVa3BkN3l1Q2U3ZGVRMm0xSWlJdEE3WkZEWG5sMFp0QWdMZFdDbktSSDhWNFNyZ0RFa1lVMlFINmRsUjljaHRn0gHPAUFVX3lxTE9oYjN0Y3RSdTdpWTZwdy1vOXI1NG1LRkRhS3NqTFAxSWd6NDR0ZVk3VWNUWEJfSTgzSXZrNDZmZ1NFMVl4UTc2SDFSZ3JDQ3NRd0FmdEdhWGk0OS0tbmF2QXM1SzZRWU5pNElxd3FXd2RzOXpHVlE1UUV5SGQ3SjljSU04YjU0clFrNHNnQnFlYUtub05yUUotcy1oV2FiX2dTVEUtVk5Qc19PQWxJU2hNZUw1NmZxUXZNYTd6MzRIdjJiN1VmNWxnYXZqbjVKcw?oc=5",
-      "summary": "'ශ්‍රී ලංකා වයර්' (Sri Lanka Wire) වෙතින් ලැබුණු නවතම වාර්තාව.",
-      "date": "Fri, 01 Jan 2027 03:55:03 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "71ef7e78be5a12c4"
-    },
-    {
       "title": "වාහන මිල ඉදිරි සති කිහිපය තුළ ඉහළට? ආනයනකරුවන්ගේ සංගමයෙන් හෙළිදරව්වක්",
       "link": "https://www.newswire.lk/2027/01/01/vehicle-prices-to-rise-within-weeks-importers-association-speaks-out/",
       "summary": "ශ්‍රී ලංකාවේ රේගු ආනයන බද්ද මත පනවා තිබූ 50% ක අධිභාරය ඉවත් කළද, වාහන මිල පහත වැටීමට ඇති ඉඩකඩ ඉතා අවම බව වාහන ආනයනකරුවෝ පවසති. වැඩිදුර කියවීමට පිවිසෙන්න...",
@@ -66,39 +88,6 @@
       "sourceLabel": "Newswire",
       "category": "sri-lanka",
       "_hash": "6a57164df7a98afe"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවට ඔබ්බෙන් වූ මුහුදු ප්‍රදේශවල රළු ස්වභාවයක් සහ තද සුළං බලාපොරොත්තු විය හැක",
-      "link": "https://www.newswire.lk/2027/01/01/rough-seas-and-strong-winds-expected-off-sri-lanka-today/",
-      "summary": "නිව්ස්වයර් කර්තෘ මණ්ඩලය විසිනි - පැයට කිලෝමීටර 55 දක්වා වන තද සුළං සහ රළු මුහුදු ප්‍රදේශ පිළිබඳව කාලගුණ විද්‍යා දෙපාර්තමේන්තුව අනතුරු අඟවා තිබේ. Continue Reading The post Rough seas and strong winds expected off Sri Lanka today appeared firs...",
-      "date": "Fri, 01 Jan 2027 03:28:52 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/weather-sea.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "2cf3d5d0f33c3d5a"
-    },
-    {
-      "title": "මීගමුව වෙරළ තීරයේදී දියවැඩී යාමෙන් බේරාගත් සිව්දෙනෙක්",
-      "link": "https://www.newswire.lk/2027/01/01/four-rescued-from-drowning-at-negombo-beach/",
-      "summary": "ന്യൂස්වයර් කර්තෘ මණ්ඩලය විසින් මීගමුව එට්ටුකාල වෙරළ තීරයේදී දියවැඩී යාමේ අවදානමකට ලක්වූ පුද්ගලයින් සිව්දෙනෙක් බේරාගෙන ඇත Continue Reading The post Four rescued from drowning at Negombo beach appeared first on ...",
-      "date": "Fri, 01 Jan 2027 03:24:26 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/drowning.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "716190c0e1822f54"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව: 2027 දී අනුර කුමාර දිසානායක මහතාගේ න්‍යාය පත්‍රය - සිකුරිටි රිස්ක්ස් ඒෂියා",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrSV83NnJfenJ4QXpNajY1eEZ2VHYxNWZXcm9BVHZYM2E4Y2UxRXZEY0hMUzI3N0JSRG5lelpzaHptaTJEOFR2OHFlclBTVFNDSTFFTUpvek1zSm54eW5DM19hMlNyN05hVEFzcGxtWmtSOTdoaS04?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Thu, 31 Dec 2026 19:54:43 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "58fafc275bd8e98d"
     },
     {
       "title": "අග්‍රාමාත්‍යතුමියගෙන් නව වසරේ සුබ පැතුම්",
@@ -134,37 +123,15 @@
       "_hash": "c3a8e0ad582c713e"
     },
     {
-      "title": "සුනාමි ව්‍යසනයෙන් වසරකට පසු ශ්‍රී ලංකාවේ වාස්තු විද්‍යාඥයෝ - ආකිටෙරා",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2dCNVJHTlppbE5SUXFXS3dfRUFidUpadk43MEhqalJCc3RDc3RYWndkNnJxZnhrYzM2TGlyQUIwd0VyQlRSZnVoZHhEQTBCMUZqS2JVdTgydzNhMUdFNS1OQlVEdHFfMVhGaE9UMzhnTXVuVlcwbHZ5SWhsTVFFYkpRRVFXQmh4cTQ2WkRlalg2al9Xampv?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Fri, 01 Jan 2027 00:44:58 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "7a19c222e4dc4d43"
-    },
-    {
-      "title": "සයිබර් තර්ජන හමුවේ මූල්‍ය අංශයේ ආරක්ෂාව තර කිරීමට පියවර",
+      "title": "સાયબર තර්ජන හමුවේ මූල්‍ය අංශයේ ආරක්ෂාව තර කිරීමට පියවර",
       "link": "http://island.lk/cyber-threats-spur-financial-sector-security-drive/",
-      "summary": "මූල්‍ය ආයතන සහ ඩිජිටල් යටිතල පහසුකම් ඉලක්ක කරගනිමින් වැඩිه‌වර්ධනය වන සයිබර් ප්‍රහාර හමුවේ, බැంකු සහ මූල්‍ය අංශයේ සයිබර් ආරක්ෂාව තහවුරු කිරීම සඳහා ශ්‍රී ලංකාව හදිසි පියවරයන් සොයා බනිමින් සිටී. ...",
+      "summary": "මූල්‍ය ආයතන සහ ඩිජිටල් යටිතල පහසුකම් ඉලක්ක කර ගනිමින් වැඩි වන සයිබර් ප්‍රහාර හමුවේ, බැංකු හා මූල්‍ය අංශයේ සයිබර් ආරක්ෂාව තහවුරු කිරීම සඳහා හදිසි ක්‍රියාමාර්ග ගැනීමට ශ්‍රී ලංකාව කටයුතු කරමින් සිටී.",
       "date": "Fri, 01 Jan 2027 00:06:44 +0000",
       "image": "",
       "source": "island.lk",
       "sourceLabel": "The Island",
       "category": "sri-lanka",
       "_hash": "4d567f71373fd64d"
-    },
-    {
-      "title": "චීනයේ අසමසම නැගී සිටීම සහ ශ්‍රී ලංකාවට දිගුකාලීන රාජ්‍ය තාන්ත්‍රිකභාවය අවශ්‍ය වන්නේ මන්ද? - Island.lk",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQVnAxaXp2dU5LenRJQnlWMmgyektkZUc2REJmNC1ub29LQmdWdldqTEZRWDU3NEVkcm9WcUl5bkI2cW1RUThZLXVvODRkWXZUbWFJN0dGQV9rNTNkRXN5STN1M0ljZXdJOFFyUGxZcllhdnJ1UzhpUnN1eHRUa1VuRXpuQlJ5enpncllGRkZwN0Y0S1dk?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් නවතම වාර්තාවක්.",
-      "date": "Fri, 01 Jan 2027 00:05:59 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "aa475c46fd162c23"
     },
     {
       "title": "පොලිස් නිලධාරීන්ගේ තෑගි සංස්කෘතියට පොලිස්පතිගෙන් තහනම",
@@ -189,9 +156,9 @@
       "_hash": "5b07f6854fc96974"
     },
     {
-      "title": "‘ඉතුරුම් ඉක්මනින් වැඩි කර ගැනීමට යන්න එපා’ - ශ්‍රී ලංකා නියාමකයාගෙන් අනතුරු ඇඟවීමක්",
+      "title": "‘ඉක්මන් මුදල් පසුපස හඹා නොයන්න’ ශ්‍රී ලංකා නියාමකයා අනතුරු අඟවයි",
       "link": "https://economynext.com/dont-chase-quick-money-sri-lanka-regulator-warns-294304/",
-      "summary": "ECONOMYNEXT – 2027 වසරේදී මුදල් ආයෝජනය කිරීමේදී බුද්ධිමත්ව කටයුතු කරන ලෙස ශ්‍රී ලංකා සුරැකුම්පත් හා විനിമয় කොමිෂන් සභාව (SEC) බ්‍රහස්පතින්දා (31) ජනතාවට අනතුරු ඇඟවීය. “ඉතුරුම් ඉක්මනින් වැඩි කර ගැනීමට යාමෙන් වළකින්න. ඔබ...",
+      "summary": "ECONOMYNEXT - Sri Lanka's regulator Securities and Exchange Commission (SEC) බ්‍රහස්පතින්දා (31) මහජනතාවට අනතුරු ඇඟවූයේ 2027 දී තම මුදල් ආයෝජනය කිරීමේදී බුද්ධිමත්ව තෝරා ගන්නා ලෙසයි. \"ඉක්මන් මුදල් පසුපස හඹා නොයන්න. මුදල් ආරක්ෂා කර ගන්න...",
       "date": "Thu, 31 Dec 2026 14:37:31 +0000",
       "image": "",
       "source": "economynext.com",
@@ -209,28 +176,6 @@
       "sourceLabel": "EconomyNext",
       "category": "sri-lanka",
       "_hash": "b4060709f67937e6"
-    },
-    {
-      "title": "ශ්‍රී ලංකා රුපියලය එක්සත් ජනපද ඩොලරයට සාපේක්ෂව 334.15/35 දක්වා පහළ යයි, බැඳුම්කර ප්‍රතිශත ස්ථාවරව",
-      "link": "https://economynext.com/sri-lanka-rupee-closes-weaker-at-334-15-35-to-us-dollar-spot-bond-yields-steady-294286/",
-      "summary": "බැඳුම්කර ප්‍රතිශත ස්ථාවර මට්ටමක හෝ පහළ මට්ටමක පැවති බව වෙළඳපොළ ආරංචි මාර්ග පවසයි.",
-      "date": "Thu, 31 Dec 2026 11:42:02 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "04da3abdf05a5d05"
-    },
-    {
-      "title": "දෙසැම්බර් මාසයේ දී ශ්‍රී ලංකාවේ උද්ධමනය මාස 41 ක ඉහළම අගයක සිට මන්දගාමී වේ; දර්ශක අගය වාර්තාගත ඉහළ මට්ටමක",
-      "link": "https://economynext.com/sri-lanka-inflation-slows-from-41-month-high-in-december-index-at-record-high-294283/",
-      "summary": "දෙසැම්බර් මාසයේ දී සියලුම භාණ්ඩ සඳහා වන කොළඹ පාරිභෝගික මිල දර්ශකය (CCPI) වාර්තාගත ලෙස 213.4 දක්වා ඉහළ ගොස් ඇති අතර, එය දර්ශක ලකුණු 1.8 කින් හෝ 0.9% කින් ඉහළ යාමකි",
-      "date": "Thu, 31 Dec 2026 10:46:43 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "21ec3956fa398fb1"
     },
     {
       "title": "2027 නව වසර මුලින්ම පිළිගත් රට බවට කිරිබාටි පත්වෙයි - අද දෙරණ",
@@ -387,6 +332,94 @@
       "_hash": "12d1c33217b26b2b"
     },
     {
+      "title": "AI ආශ්‍රිත රැකියා අහිමිවීම් පිළිබඳ බිය ඉහළ යද්දී ටෙස්ලා සමාගමෙන් මානව රොබෝවරුන් ප්‍රදර්ශනය කරයි",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/tesla-showcases-humanoids-amid-growing-fears-over-ai-related-job-losseds?traffic_source=rss",
+      "summary": "කෘත්‍රිම බුද්ධිය (AI) හේතුවෙන් රැකියා අහිමිවනු ඇතැයි යන බිය ඉහළ යමින් පවතින පසුබිමක් තුළ, ටෙස්ලා සමාගම විසින් මානව රොබෝවරුන් ප්‍රදර්ශනය කර තිබේ.",
+      "date": "Fri, 01 Jan 2027 05:17:12 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "889408846b161652"
+    },
+    {
+      "title": "2027 වසරේ විශාලතම ක්‍රීඩා උළෙලවල්: අප්‍රිකානු කුසලානය, ක්‍රිකට් ලෝක කුසලානය සහ තවත් බොහෝ දේ",
+      "link": "https://www.aljazeera.com/sports/2027/1/1/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more?traffic_source=rss",
+      "summary": "කාන්තා පාපන්දු ලෝක කුසලානයේ සිට ලෝක මලල ක්‍රීඩා ශූරතාවලිය දක්වා, නැරඹිය යුතු ප්‍රධාන තරගාවලි අල් ජසීරා විසින් මෙසේ තෝරා ගනු ලැබේ.",
+      "date": "Fri, 01 Jan 2027 05:00:35 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "58f3a0a16d6fc016"
+    },
+    {
+      "title": "2008න් පසු උපන් කිසිවකුට සිගරට් සහ දුම්කොළ නිෂ්පාදන විකිණීම බریتාන්‍යය තහනම් කරයි",
+      "link": "https://www.theguardian.com/society/2027/jan/01/uk-new-smoking-tobacco-ban-sales-anyone-born-after-2008",
+      "summary": "රටේ ප්‍රථම දුම්කොළවලින් තොර පරම්පරාවක් බිහි කිරීම අරමුණු කරගත් ඓතිහාසික නීතියක් සෞඛ්‍ය ප්‍රධානීහු සහ දේශපාලනඥයෝ අනුමත කරති. 2008න් පසු උපන් ඕනෑම අයෙකුට සිගරට් හෝ වෙනත් දුම්කොළ නිෂ්පාදන විකිණීම හෝ සැපයීම බ්‍රිතාන්‍යය විසින් ස්ථිර වශයෙන්ම තහනම් කර ඇත...",
+      "date": "Fri, 01 Jan 2027 05:00:10 GMT",
+      "image": "https://i.guim.co.uk/img/media/c03d132e8ab9b1ec9f0165ccbcbc49fb9858ccf8/695_0_3542_2832/master/3542.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=f46fab0e61f1d18b29667c8578675fbb",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "1a389ae9e9600a54"
+    },
+    {
+      "title": "ස්ථාවර වර්ධනයක්ද නැතහොත් අවදානම් සහගත පසුබැසීමක්ද? 2027 සඳහා සිටි සහ වෝල් වීදිය අනාවשය පළ කරන්නේ කෙසේද",
+      "link": "https://www.theguardian.com/business/2027/jan/01/city-of-london-wall-street-analysts-predictions-2027-markets-global-economy",
+      "summary": "මහජන මතය ශුභවාදී වුවද, ධවල මන්දිරයේ ආක්‍රමණශීලී ප්‍රතිපත්ති සහ කෘත්‍රිම බුද්ධිය (AI) සම්බන්ධ අවිනිශ්චිතතාවය හේතුවෙන් ගෝලීය ආර්ථිකයට දැඩි πλήවක් එල්ල විය හැකි බව ඇතැමුන් විශ්වාස කරති. ඉදිරි වසර තුළ ස්ථාවර ගෝලීය වර්ධනයක් සහ උද්ධමන වේගය අඩුවීමක් අපේක්ෂා කෙරේ...",
+      "date": "Fri, 01 Jan 2027 05:00:10 GMT",
+      "image": "https://i.guim.co.uk/img/media/28732781f6416fa360bf4dacf929d2aedc06ce50/436_0_6134_4908/master/6134.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e761fe937f13686e827a5437b11d5314",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "d5762a84ad9c3e19"
+    },
+    {
+      "title": "වයසක මිතුරියකගේ බැංකු ගිණුම්වලින් ඩොලර් මිලියන 1.1ක් අවභාවිත කළ බවට නිව් සවුත් වේල්ස් කාන්තාවකට චෝදනා",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/01/nsw-woman-accused-of-siphoning-11m-from-elderly-friends-bank-accounts",
+      "summary": "වයසක මිතුරියකගේ බිල්පත් ගෙවීම සඳහා විශ්වාසය තබා භාර දී තිබූ කැරන් මාරි රිචඩ්සන් (56) නැමැත්තිය, වංචා කිරීමේ චෝදනා 18ක් යටතේ අත්අඩංගුවට ගෙන ඇති අතර ඇගේ ඇයැදුම්පත ප්‍රතික්ෂේප කර ඇත...",
+      "date": "Fri, 01 Jan 2027 04:55:18 GMT",
+      "image": "https://i.guim.co.uk/img/media/e191199772cbebbae6991c4024aa2ed3987e0020/242_0_2480_1984/master/2480.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=15ef5948faf91cecc50ac895b554fa3a",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "89d67092014fdf87"
+    },
+    {
+      "title": "සයිබර් ප්‍රහාරයකින් පාරිභෝගික දත්ත සොරකම් කර ඇති බවත්, වෙබ් අඩවිය තාවකාලිකව අත්හිටුවන බවත් 'කෙමිස් වේයර්හවුස්' (Chemist Warehouse) පවසයි",
+      "link": "https://www.theguardian.com/technology/2027/jan/01/chemist-warehouse-says-customer-data-stolen-in-cyber-attack-as-it-shuts-down-website",
+      "summary": "හැකර්වරුන් විසින් ඕස්ට්‍රේලියානු සහ නවසීලන්ත පාරිභෝගිකයන් 4,300 දෙනෙකුගේ තොරතුරු වෙත අනවසරයෙන් ඇතුළු වී ඇති අතර, නිදි ඇඳුම් වෙළඳ නාමයක් වන 'පීටර් ඇලෙක්සැන්ඩර්' (Peter Alexander) ද තම වෙබ් අඩවියේ දත්ත උල්ලංඝනය වීමක් පිළිබඳව පාරිභෝගිකයන් දැනුවත් කරයි. අපගේ ක්ෂණික ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි ජංගම යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් සමඟ සම්බන්ධ වන්න...",
+      "date": "Fri, 01 Jan 2027 04:54:27 GMT",
+      "image": "https://i.guim.co.uk/img/media/402a281b9a37a20ffc623b9dc95ed4b71858ee93/489_0_4893_3914/master/4893.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=05b9bcbbee83ad6ed3c71929f1012efc",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "eceb73923a9746fe"
+    },
+    {
+      "title": "එකම ජාතියේ NSW නායකයා දත්ත මධ්‍යස්ථාන වලට විරුද්ධ වෙයි. එය ජිනා රයින්හාර්ට් සමඟ මත ගැටුමකට තුඩු දිය හැකිය",
+      "link": "https://www.theguardian.com/australia-news/2027/jan/01/one-nation-leader-nsw-opposing-datacentres-at-odds-gina-rinehart-ntwnfb",
+      "summary": "මාර්තු මාසයේ පැවැත්වෙන ප්‍රාන්ත මැතිවරණයෙන් තම පක්ෂය රජයක් පිහිටුවුවහොත් නිවාස අසල හෝ සරුසාර කෘෂිකාර්මික බිම්වල දත්ත මධ්‍යස්ථාන ඉදිකිරීම වැළැක්වීමට කටයුතු කරන බව මයික් නිව්මන් ප්‍රකාශ කරයි. අපගේ ප්‍රවෘත්ති විද්‍යුත් තැපෑල, නොමිලේ ලබා ගත හැකි යෙදුම හෝ දෛනික ප්‍රවෘත්ති පොඩ්කාස්ට් ලබා ගන්න...",
+      "date": "Fri, 01 Jan 2027 04:49:47 GMT",
+      "image": "https://i.guim.co.uk/img/media/1948b761e60b765ed1518f17dd168ebe964fbb55/688_0_6880_5504/master/6880.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=b925674c5a69929dbb3e10d70bf40d88",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "65bf8d936f39bbe5"
+    },
+    {
+      "title": "කැලිෆෝනියා ශ්‍රේෂ්ඨාධිකරණයෙන් නිව්සම්ගේ මරණ දණ්ඩන commutation ප්‍රයත්නයට බාධා",
+      "link": "https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss",
+      "summary": "ඉවත් වන ආණ්ඩුකාරවරයා රැඳවියන් 548 දෙනාගේම දඬුවම් ලිහිල් කිරීමට උත්සාහ කළේය.",
+      "date": "Fri, 01 Jan 2027 04:47:57 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "b60fd13f5b0248ec"
+    },
+    {
       "title": "වෙළඳ යුද්ධය උග්‍ර කරමින් කැනඩාවේ ඇමරිකානු මෝටර් රථ ආනයනික බදු ට්‍රම්ප් විසින් ඉහළ නංවයි",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": "චීනයට පසු ලොව දෙවන විශාලම මෝටර් රථ අංශය වන උතුරු ඇමරිකාවේ මෝටර් රථ කර්මාන්තයට මෙම බදු හේතුවෙන් දැඩි බලපෑම් එල්ල විය හැකි බව විශේෂඥයෝ පවසති.",
@@ -396,17 +429,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "28919a22f561c594"
-    },
-    {
-      "title": "ஊබර් (Uber) රියදු أنا රියදුරෙකුට පහර දුන් බවට වන චෝදනාව මත කීෆර් සදර්ලන්ඩ්ට (Kiefer Sutherland) එරෙහිව වරදකාරී චෝදනා තුනක් ගොනු කෙරේ",
-      "link": "https://www.theguardian.com/culture/2027/jan/01/kiefer-sutherland-charged-alleged-assault-uber-driver",
-      "summary": "'24' ටෙලිවිෂන් මාලාව හරහා ප්‍රසිද්ධියට පත් නළුවා, රෆායෙල් මන්වෙල්ට (Rafael Manvelyan) එරෙහිව පහර දීම, ශාරීරික හිංසනය සහ අපරාධමය තර්කන සිදු කළ බවට චෝදනා ලබා ඇත. මීට පෙර ඔහු ප්‍රකාශ කර තිබුණේ තමන් ස්වයං ආරක්ෂාව වෙනුවෙන් ක්‍රියා කළ බවයි. කීෆර් සදර්ලන්ඩ්ට එරෙහිව මේ වන විට...",
-      "date": "Fri, 01 Jan 2027 03:16:35 GMT",
-      "image": "https://i.guim.co.uk/img/media/fa25ebb10986dbe45c0061ad716e9f8b45c6ad89/0_122_3194_2556/master/3194.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=0a41bd7b2ea3ecbdb46dd34287ccd53b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "590260c7d6f698e0"
     },
     {
       "title": "ප්‍රබල καταιγίδαක් නිසා නව අවුරුදු උත්සව අඩාල වෙද්දී ලොස් ඇන්ජලීස් නගරයට සුළි කුණාටුවක් πλής",
@@ -440,83 +462,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "f58f619577c6100d"
-    },
-    {
-      "title": "නිමක් නැති කුණාටුවක් නිසා කැලිෆෝනියාවේ රෝස් පෙළපාලිය ඉතිහාසයේ පළමු වතාවට කල් දමයි",
-      "link": "https://www.bbc.co.uk/news/articles/cm2kkvd35dldo?at_medium=RSS&at_campaign=rss",
-      "summary": "ප්‍රාන්තය පුරා විදුලි පාරිභෝගිකයන් 35,000කට වැඩි පිරිසකට විදුලිය විසන්ධි වී ඇති අතර, බ්‍රහස්පතින්දා උදෑසන ගුවන් ගමන් දුසිම් ගණනක් ප්‍රමාද විය.",
-      "date": "Fri, 01 Jan 2027 02:43:08 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1434/live/41ffaa00-046c-11f2-bf77-69cfcc2b6d8b.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "ebd300c5114f02c8"
-    },
-    {
-      "title": "ජර්මන් ඉම්පීගේ (Jarman Impey) බෝට්ටු අනතුරින් මියයෑම ගැන වික්ටෝරියා පොලිසියේ සමුද්‍රීය විමර්ශන ඒකකයෙන් පරීක්ෂණයක්",
-      "link": "https://www.theguardian.com/sport/2027/jan/01/jarman-impey-speedboat-death-examined-victoria-police-marine-investigation-unit-ntwnfb",
-      "summary": "මරේ නදිය මතදී වේග බෝට්ටුවක් උඩුයටිකුරු වීමෙන් මේ සතියේ ජීවිතක්ෂයට පත්වූ වයස අවුරුදු 31 ක් වන හෝතෝන් (Hawthorn) කණ්ඩායමේ ප්‍රසිද්ධ ක්‍රීඩකයා සම්බන්ධයෙන් වික්ටෝරියා පොලිසියේ සමුද්‍රීය විමර්ශන ඒකකය පරීක්ෂණ පවත්වයි. (අවවාදයයි: මෙම ලිපියේ මියගිය ආදිවාසී ඔස්ට්‍රේලියානුවෙකු පිළිබඳ සඳහන් වේ)",
-      "date": "Fri, 01 Jan 2027 02:26:31 GMT",
-      "image": "https://i.guim.co.uk/img/media/0321b3f44d951e27eb37d1247ae96eab4fe52e3f/731_0_4192_3353/master/4192.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=707052d74e109b61b504d501c486940b",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "ac0526e915496fdd"
-    },
-    {
-      "title": "කියුබාව සමඟ සබඳතා ඉලක්ක කර ගනිමින් ට්‍රම්ප් සීතල යුද සමයේ කොමියුනිස්ට් විරෝධී පනතක් සක්‍රීය කරයි",
-      "link": "https://www.aljazeera.com/news/2027/1/1/trump-triggers-cold-war-era-anti-communist-law-to-target-ties-to-cuba?traffic_source=rss",
-      "summary": "1954 කොමියුනිස්ට් පාලන පනත ක්‍රියාත්මක කරන්නේ කෙසේදැයි එක්සත් ජනපද නීතිපතිවරයා විසින් තීරණය කරනු ඇති බව ජනාධිපති වර්තා සටහනේ දැක්වේ.",
-      "date": "Fri, 01 Jan 2027 02:18:25 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "9bdba3b8802e8c0a"
-    },
-    {
-      "title": "‘সম্পූර්ණ සහ සම්පූර්ණයෙන්ම නුසුදුසුයි’: විනිසුරුවරයාට අසභ්‍ය වචනවලින් බැන වැදුණු Taipans NBL ප්‍රධාන පුහුණුකරුට තහනමක්",
-      "link": "https://www.theguardian.com/sport/2027/jan/01/completely-and-totally-inappropriate-taipans-nbl-coach-facing-ban-after-foul-mouthed-rant-at-official",
-      "summary": "නිව් සီලන්ඩ් Breakers කණ්ඩායම හමුවේ ලකුණු 104-83ක් ලෙස Taipans කණ්ඩායම පරාජයට පත්වීමත් සමඟ, එහි ප්‍රධාන පුහුණුකරු ඇඩම් ෆෝර්ඩ් (Adam Forde) විනිසුරු රූබන් වූල්කොක් (Ruben Woolcock) වෙත නැවත නැවතත් අසභ්‍ය වචනවලින් බැන වැදී තිබේ. මේ හේතුවෙන් ක්లබ් සංගමය විසින් ඔහුව තාවකාලිකව ඉවත් කර ඇති අතර, දීර්ඝ NBL තහනමකටද මුහුණ දී සිටියි...",
-      "date": "Fri, 01 Jan 2027 02:11:14 GMT",
-      "image": "https://i.guim.co.uk/img/media/9bcb24b49ace2ea1c952a2267cf604a418f7a571/536_561_4763_3812/master/4763.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=20e3ae75ababbef16b5cde13f5624e89",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "515885928c648183"
-    },
-    {
-      "title": "කාමර ප්‍රදේශයේ ගම්මානයක් මත හිම කුණාටුවක් කඩා වැටීමෙන් පුද්ගලයින් 60 කට වැඩි පිරිසක් මිය යති",
-      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
-      "summary": "අන්ත දේශගුණික තත්ත්වයන් හේතුවෙන් මළ සිරුරු ගොඩගැනීම \"අපහසු වී ඇති\" බව අමාත්‍යවරයෙකු ප්‍රකාශ කර තිබේ.",
-      "date": "Fri, 01 Jan 2027 01:43:18 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "c1f062ea64a72689"
-    },
-    {
-      "title": "ට්‍රම්ප්ගෙන් තඹ ආනයන සඳහා සියයට 15 ක තීරුබදු පනවන බවට නිවේදනයක්",
-      "link": "https://www.aljazeera.com/economy/2027/1/1/trump-announces-15-percent-tariff-on-copper-imports-to-us?traffic_source=rss",
-      "summary": "මෙම තීරුබදු ක්‍රියාත්මක කිරීම සිකුරාදා සිට ඇරඹෙන අතර 2028 ජනවාරි වන විට එය සියයට 30 දක්වා දෙගුණ කරන බව මන්දපාලනය පවසයි.",
-      "date": "Fri, 01 Jan 2027 01:41:26 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "992ce1b2407683de"
-    },
-    {
-      "title": "කියුබාවේ ප්‍රකාශය සම්බන්ධයෙන් නයිජීරියාව එක්සත් ජාතීන්ගේ තානාපතිවරයා යළි කැඳවයි",
-      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
-      "summary": "කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාර හෙළා දකිමින් ජිමෝ ඊබ්‍රාහිම්ට ආරෝපණය කරන ලද අදහස් වලින් අබුජා ඈත් වේ.",
-      "date": "Fri, 01 Jan 2027 01:34:18 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ea4dc5d7aaa70ed3"
     }
   ]
 }
