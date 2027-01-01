@@ -3,7 +3,8 @@ import { createHash } from 'node:crypto';
 
 const SITE_URL = 'https://www.lankapress.com';
 const GEMINI_API_KEY = process.env.GEMINI_API_KEY || '';
-const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-flash-latest';
+const GEMINI_MODEL = process.env.GEMINI_MODEL || 'gemini-3.5-flash-lite';
+const GEMINI_ORIGINAL_MODEL = process.env.GEMINI_ORIGINAL_MODEL || 'gemini-flash-latest';
 const ORIGINAL_ONLY = process.argv.includes('--original-only');
 
 function escapeHtml(str) {
@@ -19,6 +20,21 @@ function cleanText(str) {
 }
 
 function hasSinhala(str) { return /[\u0D80-\u0DFF]/.test(String(str || '')); }
+
+function hasCorruptedTranslation(str) {
+  const s = String(str || '');
+  if (!s) return false;
+  // Detect foreign script bleed (Tamil, Devanagari, Telugu/Kannada/Malayalam, Georgian, Korean Hangul/Jamo)
+  if (/[\u0B80-\u0BFF\u0900-\u097F\u0C00-\u0D7F\u10A0-\u10FF\u1100-\u11FF\u3130-\u318F\uAC00-\uD7AF]/.test(s)) {
+    return true;
+  }
+  // Detect token repetition loops (same 2+ char word repeated 4+ times consecutively)
+  if (/(\S{2,})(?:\s+\1){3,}/u.test(s)) {
+    return true;
+  }
+  return false;
+}
+
 function hashText(str) { return createHash('sha256').update(String(str || '')).digest('hex').slice(0, 16); }
 function sleep(ms) { return new Promise((resolve) => setTimeout(resolve, ms)); }
 
@@ -176,7 +192,7 @@ async function translateChunk(chunk) {
   for (const fn of [translateViaClients5, translateViaGtx, translateViaMyMemory]) {
     try {
       const out = await fn(chunk);
-      if (out && hasSinhala(out)) return out;
+      if (out && hasSinhala(out) && !hasCorruptedTranslation(out)) return out;
     } catch (err) { lastErr = err; }
   }
   throw lastErr || new Error('All free translation providers failed');
@@ -185,7 +201,7 @@ async function translateChunk(chunk) {
 async function translateText(text) {
   const input = String(text || '').trim();
   if (!input) return '';
-  if (hasSinhala(input)) return input;
+  if (hasSinhala(input) && !hasCorruptedTranslation(input)) return input;
 
   const paragraphs = input.split(/\n{2,}/);
   const chunks = [];
@@ -209,7 +225,7 @@ async function translateTableRow(rowLine) {
   const cells = splitTableRow(rowLine);
   const outCells = [];
   for (const cell of cells) {
-    if (!cell || /^[\d.,%$£€+\-\/\s:()]+$/.test(cell) || hasSinhala(cell)) {
+    if (!cell || /^[\d.,%$£€+\-\/\s:()]+$/.test(cell) || (hasSinhala(cell) && !hasCorruptedTranslation(cell))) {
       outCells.push(cell);
     } else {
       try {
@@ -277,11 +293,12 @@ async function translateBodyPreservingEmbeds(bodyText) {
   return result.join('\n\n');
 }
 
-async function translateArticleWithGemini(payload) {
-  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`;
+async function translateArticleWithGemini(payload, modelName = GEMINI_MODEL) {
+  const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(modelName)}:generateContent`;
   const prompt = [
-    'Translate the following English news JSON fields into natural, clear Sri Lankan Sinhala news style.',
-    'Keep proper nouns accurate, keep any [image: ...] or [embed: ...] shortcodes and URLs unchanged, preserve **bold** and "- " bullet formatting, and preserve Markdown tables (| col | and | --- | syntax).',
+    'Translate the following English news JSON fields into natural, clear, accurate Sri Lankan Sinhala news style.',
+    'Use ONLY standard Sinhala Unicode script (plus English acronyms/numbers like IMF, cc, kW, TEU, 2027 where appropriate). NEVER output Tamil, Georgian, Korean, Hindi, or repeated words.',
+    'Keep any [image: ...] or [embed: ...] shortcodes and URLs unchanged, preserve **bold** and "- " bullet formatting, and preserve Markdown tables (| col | and | --- | syntax).',
     'Return ONLY valid JSON with the exact same keys:',
     JSON.stringify(payload)
   ].join('\n\n');
@@ -289,8 +306,11 @@ async function translateArticleWithGemini(payload) {
   const res = await fetch(url, {
     method: 'POST',
     headers: { 'Content-Type': 'application/json', 'x-goog-api-key': GEMINI_API_KEY },
-    body: JSON.stringify({ contents: [{ parts: [{ text: prompt }] }], generationConfig: { responseMimeType: 'application/json' } }),
-    signal: AbortSignal.timeout(25000)
+    body: JSON.stringify({
+      contents: [{ parts: [{ text: prompt }] }],
+      generationConfig: { responseMimeType: 'application/json', temperature: 0.1 }
+    }),
+    signal: AbortSignal.timeout(30000)
   });
   if (!res.ok) throw new Error(`Gemini HTTP ${res.status}`);
   const data = await res.json();
@@ -317,9 +337,14 @@ async function translateOriginalItem(item) {
       const translated = await translateArticleWithGemini({
         title: cleanTitle, summary: cleanSummary, fullText: fullBody,
         seoTitle: cleanText(item.seoTitle || cleanTitle), seoDescription: cleanText(item.seoDescription || cleanSummary)
-      });
+      }, GEMINI_ORIGINAL_MODEL);
       await sleep(250);
-      if (hasSinhala(translated.title)) {
+      const valid =
+        hasSinhala(translated?.title) &&
+        !hasCorruptedTranslation(translated?.title) &&
+        !hasCorruptedTranslation(translated?.summary) &&
+        !hasCorruptedTranslation(translated?.fullText);
+      if (valid) {
         return {
           title: cleanText(translated.title),
           summary: cleanText(translated.summary || cleanSummary),
@@ -328,6 +353,7 @@ async function translateOriginalItem(item) {
           seoDescription: cleanText(translated.seoDescription || translated.summary || cleanSummary)
         };
       }
+      console.warn(`Gemini produced invalid/corrupted Sinhala for "${cleanTitle}", using fallback.`);
     } catch (err) { console.warn(`Gemini fallback for "${cleanTitle}":`, err.message); }
   }
 
@@ -348,9 +374,11 @@ async function translateWireItem(item) {
 
   if (GEMINI_API_KEY) {
     try {
-      const translated = await translateArticleWithGemini({ title: cleanTitle, summary: cleanSummary });
+      const translated = await translateArticleWithGemini({ title: cleanTitle, summary: cleanSummary }, GEMINI_MODEL);
       await sleep(200);
-      if (hasSinhala(translated.title)) return { title: cleanText(translated.title), summary: cleanText(translated.summary || cleanSummary) };
+      if (hasSinhala(translated?.title) && !hasCorruptedTranslation(translated?.title) && !hasCorruptedTranslation(translated?.summary)) {
+        return { title: cleanText(translated.title), summary: cleanText(translated.summary || cleanSummary) };
+      }
     } catch (err) { console.warn(`Gemini wire fallback for "${cleanTitle}":`, err.message); }
   }
 
@@ -744,7 +772,13 @@ async function run() {
   const prevOriginalSi = readJsonSafe('my-news-si.json', []);
   const prevOriginalMap = new Map(
     (Array.isArray(prevOriginalSi) ? prevOriginalSi : [])
-      .filter((item) => item && item._hash && (item.withdrawn ? hasSinhala(item.withdrawalNote) : hasSinhala(item.title)))
+      .filter((item) =>
+        item &&
+        item._hash &&
+        (item.withdrawn
+          ? hasSinhala(item.withdrawalNote) && !hasCorruptedTranslation(item.withdrawalNote)
+          : hasSinhala(item.title) && !hasCorruptedTranslation(item.title) && !hasCorruptedTranslation(item.fullText))
+      )
       .map((item) => [item._hash, item])
   );
 
@@ -765,7 +799,13 @@ async function run() {
           if (item.withdrawalNote) {
             try { noteSi = await translateText(cleanText(item.withdrawalNote)); } catch {}
           }
-          wSi = { ...item, slug, withdrawn: true, withdrawalNote: noteSi, _hash: hasSinhala(noteSi) ? wHash : '' };
+          wSi = {
+            ...item,
+            slug,
+            withdrawn: true,
+            withdrawalNote: noteSi,
+            _hash: hasSinhala(noteSi) && !hasCorruptedTranslation(noteSi) ? wHash : ''
+          };
         }
         translatedOriginals.push(wSi);
         continue;
@@ -777,10 +817,11 @@ async function run() {
         try {
           console.log(`Translating original report: ${slug}`);
           const translated = await translateOriginalItem(item);
+          const cleanOut = hasSinhala(translated.title) && !hasCorruptedTranslation(translated.title) && !hasCorruptedTranslation(translated.fullText);
           siFields = {
             ...item, slug, title: translated.title, summary: translated.summary, fullText: translated.fullText,
             seoTitle: translated.seoTitle, seoDescription: translated.seoDescription, sourceLabel: 'ලංකාප්‍රෙස්',
-            _hash: hasSinhala(translated.title) ? sourceHash : ''
+            _hash: cleanOut ? sourceHash : ''
           };
         } catch (err) {
           console.warn(`Skipped translation for ${slug}: ${err.message}`);
@@ -815,7 +856,8 @@ async function run() {
   const prevWireSi = readJsonSafe('news-si.json', { articles: [] });
   const prevWireMap = new Map(
     (Array.isArray(prevWireSi.articles) ? prevWireSi.articles : [])
-      .filter((a) => a && a._hash && hasSinhala(a.title)).map((a) => [a._hash, a])
+      .filter((a) => a && a._hash && hasSinhala(a.title) && !hasCorruptedTranslation(a.title) && !hasCorruptedTranslation(a.summary))
+      .map((a) => [a._hash, a])
   );
 
   const translatedWire = [];
@@ -827,7 +869,8 @@ async function run() {
 
     try {
       const tr = await translateWireItem(item);
-      translatedWire.push({ ...item, title: tr.title, summary: tr.summary, _hash: hasSinhala(tr.title) ? wireHash : '' });
+      const cleanWire = hasSinhala(tr.title) && !hasCorruptedTranslation(tr.title) && !hasCorruptedTranslation(tr.summary);
+      translatedWire.push({ ...item, title: tr.title, summary: tr.summary, _hash: cleanWire ? wireHash : '' });
     } catch (err) {
       console.warn(`Wire translation fallback for "${item.title}": ${err.message}`);
       translatedWire.push({ ...item, _hash: '' });
