@@ -1,6 +1,17 @@
 {
-  "updatedAt": "2027-01-01T00:59:11.226Z",
+  "updatedAt": "2027-01-01T02:03:34.248Z",
   "articles": [
+    {
+      "title": "ශ්‍රී ලංකාව: 2027 දී අනුර කුමාර දිසානායක මහතාගේ න්‍යාය පත්‍රය - සිකුරිටි රිස්ක්ස් ඒෂියා",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrSV83NnJfenJ4QXpNajY1eEZ2VHYxNWZXcm9BVHZYM2E4Y2UxRXZEY0hMUzI3N0JSRG5lelpzaHptaTJEOFR2OHFlclBTVFNDSTFFTUpvek1zSm54eW5DM19hMlNyN05hVEFzcGxtWmtSOTdoaS04?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Thu, 31 Dec 2026 19:54:43 GMT",
+      "image": "",
+      "source": "news.google.com",
+      "sourceLabel": "Sri Lanka Wire",
+      "category": "sri-lanka",
+      "_hash": "58fafc275bd8e98d"
+    },
     {
       "title": "සුනාමි ව්‍යසනයෙන් වසරකට පසු ශ්‍රී ලංකාවේ වාස්තු විද්‍යාඥයෝ - ආකිටෙරා",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc2dCNVJHTlppbE5SUXFXS3dfRUFidUpadk43MEhqalJCc3RDc3RYWndkNnJxZnhrYzM2TGlyQUIwd0VyQlRSZnVoZHhEQTBCMUZqS2JVdTgydzNhMUdFNS1OQlVEdHFfMVhGaE9UMzhnTXVuVlcwbHZ5SWhsTVFFYkpRRVFXQmh4cTQ2WkRlalg2al9Xampv?oc=5",
@@ -88,17 +99,6 @@
       "sourceLabel": "The Island",
       "category": "sri-lanka",
       "_hash": "d6e3adf5281d7e5a"
-    },
-    {
-      "title": "ශ්‍රී ලංකාව: 2027 දී අනුර කුමාර දිසානායක මහතාගේ න්‍යාය පත්‍රය - සිකුරිටි රිස්ක්ස් ඒෂියා",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBrSV83NnJfenJ4QXpNajY1eEZ2VHYxNWZXcm9BVHZYM2E4Y2UxRXZEY0hMUzI3N0JSRG5lelpzaHptaTJEOFR2OHFlclBTVFNDSTFFTUpvek1zSm54eW5DM19hMlNyN05hVEFzcGxtWmtSOTdoaS04?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Thu, 31 Dec 2026 19:54:43 GMT",
-      "image": "",
-      "source": "news.google.com",
-      "sourceLabel": "Sri Lanka Wire",
-      "category": "sri-lanka",
-      "_hash": "58fafc275bd8e98d"
     },
     {
       "title": "නව වره පණිවුඩයෙන් ජනතා කේන්ද්‍රීය සංවර්ධනයක් සහ වගවීමකින් යුත් පාලනයක් ඉල්ලා සිටින විපක්ෂ නායක",
@@ -387,15 +387,26 @@
       "_hash": "12d1c33217b26b2b"
     },
     {
-      "title": "කෙන්යාවේ ආධාර කප්පාදුව නිසා සරණාගතයින්ගේ කුසගින්න උග්‍ර අතට",
-      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
-      "summary": "මූලික අරමුදල් හිඟවීම හේතුවෙන් සරණාගතයින් 625,000කට අධික පිරිසකට ආහාර ආධාර අහිමිවීමේ අවදානමක් මතුව තිබේ.",
-      "date": "Fri, 01 Jan 2027 00:32:37 +0000",
+      "title": "කාමර ප්‍රදේශයේ ගම්මානයක් මත හිම කුණාටුවක් කඩා වැටීමෙන් පුද්ගලයින් 60 කට වැඩි පිරිසක් මිය යති",
+      "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+      "summary": "අන්ත දේශගුණික තත්ත්වයන් හේතුවෙන් මළ සිරුරු ගොඩගැනීම \"අපහසු වී ඇති\" බව අමාත්‍යවරයෙකු ප්‍රකාශ කර තිබේ.",
+      "date": "Fri, 01 Jan 2027 01:43:18 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3035/live/1e112a10-0584-11f2-aa76-ddabb8e2293b.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "c1f062ea64a72689"
+    },
+    {
+      "title": "කියුබාවේ ප්‍රකාශය සම්බන්ධයෙන් නයිජීරියාව එක්සත් ජාතීන්ගේ තානාපතිවරයා යළි කැඳවයි",
+      "link": "https://www.aljazeera.com/news/2027/1/1/nigeria-recalls-un-ambassador-over-cuba-remarks?traffic_source=rss",
+      "summary": "කියුබාවට එරෙහි එක්සත් ජනපද ප්‍රහාර හෙළා දකිමින් ජිමෝ ඊබ්‍රාහිම්ට ආරෝපණය කරන ලද අදහස් වලින් අබුජා ඈත් වේ.",
+      "date": "Fri, 01 Jan 2027 01:34:18 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "83920678dc9474c8"
+      "_hash": "ea4dc5d7aaa70ed3"
     },
     {
       "title": "කැලිෆෝනියාවට විනාශකාරී නව අවුරුදු කුණාටුවක තර්ජනයක්",
@@ -409,6 +420,72 @@
       "_hash": "c422760bff96eb54"
     },
     {
+      "title": "නළු කීෆර් සදර්ලන්ඩ්ට යූබර් (Uber) රියැදුරෙකුට පහර දුන් බවට චෝදනා",
+      "link": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
+      "summary": "හොලිවුඩයේදී සිදු වූ මෙම සිද්ධියේදී තමා ස්වයං ආරක්ෂාව වෙනුවෙන් ක්‍රියා කළ බව පවසමින් සදර්ලන්ඩ් මීට පෙර මෙම චෝදනා ප්‍රතික්ෂේප කර තිබුණි.",
+      "date": "Fri, 01 Jan 2027 01:08:55 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2568/live/69dc1ab0-057d-11f2-bd70-b5ca13a48d89.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "97fa62583b713048"
+    },
+    {
+      "title": "යුරෝපා නායකයෝ අලුත් අවුරුදු පණිවුඩවලින් යුද්ධය සහ ආර්ථික අභියෝග ගැන කතා කරති",
+      "link": "https://www.aljazeera.com/news/2027/1/1/european-leaders-address-war-economic-challenges-in-new-year-messages?traffic_source=rss",
+      "summary": "යුක්රේනයේ සිට ඉතාලිය දක්වා නායකයෝ වැඩි ආරක්ෂාවක් ඉල්ලා සිටින අතර, පවුල් මුහුණ දෙන මූල්‍ය පීඩනයන් ගැන ද අවධානය යොමු කරති.",
+      "date": "Fri, 01 Jan 2027 01:05:39 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "f3ecacdf43d29e02"
+    },
+    {
+      "title": "කියුබානු රජයේ හිතවාදීන් ඉලක්ක කර ගැනීම සඳහා 1950 ගණන්වල කොමියුනිස්ට් විරෝධී පනතක් භාවිතා කිරීමට ට්‍රම්ප්ගෙන් උත්සාහයක්",
+      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+      "summary": "කියුබානු ගැති කණ්ඩායම් හෝ පුද්ගලයින් ලුහුබැඳීම සඳහා කොමියුනිස්ට් පාලන පනත ක්‍රියාත්මක කිරීම \"ප්‍රතිපත්තිමය වශයෙන් ආණ්ඩුක්‍රම ව්‍යවස්ථාවට පටහැනි\" බව විචාරකයෝ පවසති. ඩොනල්ඩ් ට්‍රම්ප් සිය පරිපාලනයට නියෝග කර ඇත්තේ...",
+      "date": "Fri, 01 Jan 2027 01:02:27 GMT",
+      "image": "https://i.guim.co.uk/img/media/526d305e364475ded650fe42cce689e502eee896/337_0_4424_3539/master/4424.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=7d6876caab5e2706d9f702af9f2296f7",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "a2f387af434ef5f3"
+    },
+    {
+      "title": "කියුබානු ප්‍රහාරය මත ඔට්ටු තැබීම: අප දන්නා දේ",
+      "link": "https://www.aljazeera.com/news/2027/1/1/betting-on-the-cuba-strike-what-we-know?traffic_source=rss",
+      "summary": "කියුබානු ප්‍රහාරයෙන් විනාඩි කිහිපයකට පසු Polymarket වෙළඳුන් යළිත් ලාභ ලැබූ බැවින්, යුද්ධ මත ඔට්ටු තැබීම තහනම් කරමින් ඇමරිකාව නව නීතියක් පනවයි.",
+      "date": "Fri, 01 Jan 2027 00:58:06 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "8f62b19965b7c066"
+    },
+    {
+      "title": "අහස උසට නැගුණු අපරාධ රැල්ල පාලනය කිරීමට දකුණු අප්‍රිකානුවන් ඩ්‍රෝන තාක්ෂණයට යොමු වෙයි",
+      "link": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
+      "summary": "දකුණු අප්‍රිකාව ලෝකයේ ඉහළම අපරාධ අනුපාතිකයක් ඇති රටකි - දැන් ආරක්ෂක සමාගම් එය පාලනය කර ගැනීමට අහසට ඩ්‍රෝන යානා යොමු කරමින් සිටී.",
+      "date": "Fri, 01 Jan 2027 00:38:44 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f29c/live/c94afea0-0440-11f2-b462-6bbda1ac84cb.jpg",
+      "source": "bbc.com",
+      "sourceLabel": "BBC World",
+      "category": "international",
+      "_hash": "cf3b7f3d1389c3d9"
+    },
+    {
+      "title": "කෙන්යාවේ ආධාර කප්පාදුව නිසා සරණාගතයින්ගේ කුසගින්න උග්‍ර අතට",
+      "link": "https://www.aljazeera.com/news/2027/1/1/kenya-aid-cuts-deepen-refugee-hunger?traffic_source=rss",
+      "summary": "මූලික අරමුදල් හිඟවීම හේතුවෙන් සරණාගතයින් 625,000කට අධික පිරිසකට ආහාර ආධාර අහිමිවීමේ අවදානමක් මතුව තිබේ.",
+      "date": "Fri, 01 Jan 2027 00:32:37 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "83920678dc9474c8"
+    },
+    {
       "title": "කැනේඩියානු මෝටර් රථ මත පනවන ලද තීරුබදු සියයට 25 සිට 35 දක්වා ඇමරිකාව ඉහළ නංවයි",
       "link": "https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss",
       "summary": "ඇමරිකාවේ අසල්වැසියා සමඟ උණුසුම්කාරී තත්ත්වය තවදුරටත් උග්‍ර කරමින් කැනඩාව වසර ගණනාවක් පුරා 'අපව රැවටීමට ලක් කර ඇති' බව ට්‍රම්ප් පවසයි.",
@@ -418,28 +495,6 @@
       "sourceLabel": "Al Jazeera",
       "category": "international",
       "_hash": "74413d9aef2f8fc5"
-    },
-    {
-      "title": "අමෙරිකාව මීළඟ පියවර ගැන සලකා බලන මොහොතක ටෙහෙරානය 'යුද්ධයට සූදානම්' බව ඉරාන විදේශ අමාත්‍යවරයා පවසයි",
-      "link": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps?traffic_source=rss",
-      "summary": "අමෙරිකාව සහ ඉරානය අතර යළි ගැටුම් ඇති වේ යැයි බියක් මතුවී ඇති පසුබිමක, කලාපීය රාජ්‍යතාන්ත්‍රික උත්සාහයන් තීව්‍ර වෙමින් පවතී.",
-      "date": "Fri, 01 Jan 2027 00:16:17 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "ffef53a2d38d1748"
-    },
-    {
-      "title": "නව වසර පිළිගැනීමට ඩෙන්මාර්ක වැසියෝ දැඩි සීතල උතුරු මුහුදට පැනීමෙන් අලුත් අවුරුදු චාරිත්‍රයේ නිරත වෙති",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/1/danes-brave-icy-north-sea-for-new-years-eve-swim?traffic_source=rss",
-      "summary": "අධික සීතල උතුරු මුහුදේ වාර්ෂික අලුත් අවුරුදු දින කිමිදුම් උත්සවය සඳහා ඩෙන්මාර්කයේ බටහිර වෙරළ තීරයේ සොන්ඩර්විග් හිදී දහස් සංඛ්‍යාත ජනතාවක් එක්රැස් වූහ.",
-      "date": "Fri, 01 Jan 2027 00:06:57 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "934070f999311873"
     },
     {
       "title": "නව 'The Traitors' තරඟකරුවන්ට වෘත්තීය පෝකර් ක්‍රීඩකයෙකු සහ මල්ලවපොර ක්‍රීඩකයෙකු ද ඇතුළත් වේ",
@@ -453,17 +508,6 @@
       "_hash": "3056aa1e6e07be51"
     },
     {
-      "title": "ඉරාන යුද්ධය සජීවීව: ට්‍රම්ප් ප්‍රහාර එල්ල කරන විට 'ක්ෂණික' ප්‍රතිචාරයක් ගැන ටෙහෙරානය අනතුරු අඟවයි",
-      "link": "https://www.aljazeera.com/news/liveblog/2027/1/1/iran-war-live-tehran-warns-of-immediate-response-as-trump-mulls-strikes?traffic_source=rss",
-      "summary": "සීමිත යුද්ධයක් පිලිබඳ අදහස ප්‍රතික්ෂේප කරමින් ඕනෑම ආක්‍රමණයකට \"ක්ෂණික සහ අසීමිත ප්‍රතිචාරයක්\" ගැන ඉරානය අනතුරු අඟවයි.",
-      "date": "Fri, 01 Jan 2027 00:00:00 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "6475dc5246ce437e"
-    },
-    {
       "title": "व्यापार යුද්ධය උග්‍ර කරමින් කැනඩාවට එරෙහිව ඇමරිකානු වාහන තීරුබදු ට්‍රම්ප් ඉහළ නංවයි",
       "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
       "summary": "චීනයට පසු ලොව දෙවන විශාලම මෝටර් රථ අංශය වන උතුරු ඇමරිකාවේ මෝටර් රථ අංශය මෙම බදු නිසා අඩාල විය හැකි බව විශේෂඥයෝ පවසති.",
@@ -473,50 +517,6 @@
       "sourceLabel": "BBC World",
       "category": "international",
       "_hash": "28919a22f561c594"
-    },
-    {
-      "title": "2027 වන විට ජීවන වියදම් අර්බුඩයට විසඳුම් සෙවීම රජයේ ප්‍රධාන අරමුණක් - බර්හැම් පවසයි",
-      "link": "https://www.theguardian.com/politics/2026/dec/31/cost-of-living-plans-2027-andy-burnham-new-year-message",
-      "summary": "බ්‍රිතාන්‍යය 'නැවත නිවැරදි මාවතට' ගෙන යාමට දැන් කාලය පැමිණ ඇති බව අගමැතිවරයා අලුත් අවුරුදු පණිවිඩයක් නිකුත් කරමින් කියා සිටී - එහෙත් බලශක්ති මිල සීමාව ඉහළ නංවාමීම පිළිබඳව ඔහු කිසිදු සඳහනක් කර නැත. තම රජය මේ වන විටත් “වචනයෙන් පමණක් නොව ක්‍රියාවෙන්” කටයුතු කර ඇති බව ඇන්ඩි බර්හැම් පවසා ඇත...",
-      "date": "Thu, 31 Dec 2026 23:30:03 GMT",
-      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d252852bfae1bd6848ce73a4e8fd56c5",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "e331fe3bdbe17aa2"
-    },
-    {
-      "title": "ට්‍රම්ප් කැනේඩියානු මෝටර් රථ සහ අමතර කොටස් මත තීරුබදු 35% දක්වා ඉහළ නංවයි, වෙළඳ යුද්ධය යළිත් ඇළවෙයි",
-      "link": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
-      "summary": "කෙසේ වෙතත්, කැනේඩියානු වාහන ආනයන මත පනවා ඇති තීරුබදු දෙගුණ කිරීමේ පෙර තර්කයෙන් ඩොනල්ඩ් ට්‍රම්ප් පසුබැස ඇත ⁠ ඩොනල්ඩ් ට්‍රම්ප් කැනේඩියානු මගී වාහන සහ මෝටර් රථ අමතර කොටස් මත තීරුබදු 35% දක්වා ඉහළ නංවා තිබේ...",
-      "date": "Thu, 31 Dec 2026 23:20:27 GMT",
-      "image": "https://i.guim.co.uk/img/media/a6ecba203572ebce6e2030f69514f14ce96a012a/333_0_3333_2667/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=9c42dd8760cb314f28d8371ab1c78977",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "bc43e51d3fcae66c"
-    },
-    {
-      "title": "ට්‍රම්ප් EPA ප්‍රධානී Lee Zeldin එක්සත් ජාතීන්ගේ වැඩබලන එක්සත් ජනපද තානාපති ලෙස නම් කරයි",
-      "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-      "summary": "ධවල මන්දිරයේ මාධ්‍ය ලේකම් ඩොනල්ඩ් ට්‍රම්ප් එක්සත් ජාතීන්ගේ නියෝජිත භූමිකාවෙන් ඉවත් වන මයික් වෝල්ට්ස් වෙනුවට රිපබ්ලිකන් සගයා පරිසර ආරක්ෂණ ඒජන්සියේ පරිපාලක ලී සෙල්ඩින් නිවේදනය කර තිබේ.",
-      "date": "Thu, 31 Dec 2026 22:48:10 GMT",
-      "image": "https://i.guim.co.uk/img/media/d4710e4953cf6e52e0279ba7f67cc04961243182/378_0_3333_2668/master/3333.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=050f18d09936fd34e5d7c7d4848c5076",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "6c9a6ec5b20b17a6"
-    },
-    {
-      "title": "ලොව පුරා නව වසර පිළිගැනීමේ සැමරුම්වලදී ගිනිකෙළි, ඩ්‍රෝන යාත්‍රා සහ සීනු නාද",
-      "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-      "summary": "ආසියාව, මැදපෙරදිග, අප්‍රිකාව සහ යුරෝපයේ විශාල ප්‍රදේශයක් 2027 නව වසර සාර්ථකව පිළිගෙන තිබේ.",
-      "date": "Thu, 31 Dec 2026 22:01:34 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc52/live/d055a950-0564-11f2-83aa-1be806eb3ef7.jpg",
-      "source": "bbc.com",
-      "sourceLabel": "BBC World",
-      "category": "international",
-      "_hash": "6e0854b32f4a6374"
     }
   ]
 }

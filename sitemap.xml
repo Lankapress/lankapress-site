@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-01T01:50:24.843Z</lastmod>
+    <lastmod>2027-01-01T02:03:33.564Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-inflation-eases-to-9-0-in-december-2026-as-food-price-pressures-cool.html</loc>
+    <lastmod>2027-01-01T01:58:00.000Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/widening-trade-gap-and-7-2-rupee-slide-cloud-sri-lanka-s-november-external-secto.html</loc>
