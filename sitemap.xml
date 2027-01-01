@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-01T03:48:48.670Z</lastmod>
+    <lastmod>2027-01-01T04:04:55.081Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-port-of-colombo-surpasses-record-9-million-teus-in-2026.html</loc>
+    <lastmod>2027-01-01T04:04:40.434Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lankan-stocks-and-rupee-end-2026-lower-eyes-on-rates-and-tourism-in-2027.html</loc>
