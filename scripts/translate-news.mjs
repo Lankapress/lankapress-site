@@ -110,6 +110,17 @@ function getLocalImageDimensions(relPath) {
   return null;
 }
 
+function isTableSeparatorLine(line) {
+  return /^\|?\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)+\|?$/.test(line.trim());
+}
+
+function splitTableRow(line) {
+  let t = line.trim();
+  if (t.startsWith('|')) t = t.slice(1);
+  if (t.endsWith('|')) t = t.slice(0, -1);
+  return t.split('|').map((c) => c.trim());
+}
+
 async function translateViaClients5(text) {
   const res = await fetch('https://clients5.google.com/translate_a/t?client=dict-chrome-ex&sl=en&tl=si', {
     method: 'POST',
@@ -194,6 +205,24 @@ async function translateText(text) {
   return out.join('\n\n');
 }
 
+async function translateTableRow(rowLine) {
+  const cells = splitTableRow(rowLine);
+  const outCells = [];
+  for (const cell of cells) {
+    if (!cell || /^[\d.,%$£€+\-\/\s:()]+$/.test(cell) || hasSinhala(cell)) {
+      outCells.push(cell);
+    } else {
+      try {
+        outCells.push((await translateChunk(cell)).replace(/\*\*\s*(.+?)\s*\*\*/g, '**$1**').replace(/\|/g, '/'));
+        await sleep(120);
+      } catch {
+        outCells.push(cell);
+      }
+    }
+  }
+  return `| ${outCells.join(' | ')} |`;
+}
+
 async function translateBodyPreservingEmbeds(bodyText) {
   const lines = String(bodyText || '').replace(/\r\n/g, '\n').split('\n');
   const segments = [];
@@ -203,18 +232,47 @@ async function translateBodyPreservingEmbeds(bodyText) {
     return /^\[(?:image|embed):[^\]]+\]$/i.test(t) || /^!\[[^\]]*\]\(https?:\/\/[^)\s]+\)$/.test(t) || /^https?:\/\/\S+$/i.test(t);
   };
 
-  for (const line of lines) {
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i];
+    const t = line.trim();
+
+    if (t.includes('|') && i + 1 < lines.length && isTableSeparatorLine(lines[i + 1])) {
+      if (textBuffer.length) { segments.push({ type: 'text', value: textBuffer.join('\n') }); textBuffer = []; }
+      const tableRows = [t, lines[i + 1].trim()];
+      i += 2;
+      while (i < lines.length) {
+        const rt = lines[i].trim();
+        if (!rt || !rt.includes('|') || isSpecial(rt)) { i--; break; }
+        tableRows.push(rt);
+        i++;
+      }
+      segments.push({ type: 'table', value: tableRows });
+      continue;
+    }
+
     if (isSpecial(line)) {
       if (textBuffer.length) { segments.push({ type: 'text', value: textBuffer.join('\n') }); textBuffer = []; }
-      segments.push({ type: 'raw', value: line.trim() });
-    } else textBuffer.push(line);
+      segments.push({ type: 'raw', value: t });
+    } else {
+      textBuffer.push(line);
+    }
   }
   if (textBuffer.length) segments.push({ type: 'text', value: textBuffer.join('\n') });
 
   const result = [];
   for (const seg of segments) {
-    if (seg.type === 'raw') result.push(seg.value);
-    else if (seg.value.trim()) result.push(await translateText(seg.value));
+    if (seg.type === 'raw') {
+      result.push(seg.value);
+    } else if (seg.type === 'table') {
+      const translatedRows = [];
+      for (const row of seg.value) {
+        if (isTableSeparatorLine(row)) translatedRows.push(row);
+        else translatedRows.push(await translateTableRow(row));
+      }
+      result.push(translatedRows.join('\n'));
+    } else if (seg.value.trim()) {
+      result.push(await translateText(seg.value));
+    }
   }
   return result.join('\n\n');
 }
@@ -223,7 +281,7 @@ async function translateArticleWithGemini(payload) {
   const url = `https://generativelanguage.googleapis.com/v1beta/models/${encodeURIComponent(GEMINI_MODEL)}:generateContent`;
   const prompt = [
     'Translate the following English news JSON fields into natural, clear Sri Lankan Sinhala news style.',
-    'Keep proper nouns accurate, keep any [image: ...] or [embed: ...] shortcodes and URLs unchanged, and preserve **bold** and "- " bullet formatting.',
+    'Keep proper nouns accurate, keep any [image: ...] or [embed: ...] shortcodes and URLs unchanged, preserve **bold** and "- " bullet formatting, and preserve Markdown tables (| col | and | --- | syntax).',
     'Return ONLY valid JSON with the exact same keys:',
     JSON.stringify(payload)
   ].join('\n\n');
@@ -339,9 +397,26 @@ function formatBodyHtml(text) {
   const flags = { hasTwitter: false, hasInstagram: false, hasTikTok: false };
   const flushList = () => { if (listItems.length) { blocks.push(`<ul>\n        ${listItems.join('\n        ')}\n      </ul>`); listItems = []; } };
 
-  for (const rawLine of lines) {
-    const line = cleanText(rawLine);
+  for (let i = 0; i < lines.length; i++) {
+    const line = cleanText(lines[i]);
     if (!line) { flushList(); continue; }
+
+    if (line.includes('|') && i + 1 < lines.length && isTableSeparatorLine(cleanText(lines[i + 1]))) {
+      flushList();
+      const headers = splitTableRow(line);
+      i += 2;
+      const bodyRows = [];
+      while (i < lines.length) {
+        const rowLine = cleanText(lines[i]);
+        if (!rowLine || !rowLine.includes('|') || /^\[(?:image|embed):/i.test(rowLine)) { i--; break; }
+        bodyRows.push(splitTableRow(rowLine));
+        i++;
+      }
+      const ths = headers.map((h) => `<th>${formatInline(h)}</th>`).join('');
+      const trs = bodyRows.map((row) => `<tr>${headers.map((_, colIdx) => `<td>${formatInline(row[colIdx] || '')}</td>`).join('')}</tr>`).join('');
+      blocks.push(`<div class="table-wrap"><table class="article-table"><thead><tr>${ths}</tr></thead><tbody>${trs}</tbody></table></div>`);
+      continue;
+    }
 
     const imgShortcode = line.match(/^\[image:\s*(https?:\/\/[^\]|\s]+)(?:\s*\|\s*([^\]]+))?\]$/i);
     const mdImg = line.match(/^!\[([^\]]*)\]\((https?:\/\/[^)\s]+)\)$/);
@@ -431,7 +506,13 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
   const pageUrl = `${baseSite}/articles-si/${slug}.html`;
   const enUrl = `${baseSite}/articles/${slug}.html`;
   const title = cleanText(item.title || 'ලංකාප්‍රෙස් වාර්තාව');
-  const rawSummary = cleanText(item.summary || '').replace(/\[(?:image|embed):[^\]]+\]/gi, '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\s+/g, ' ').trim();
+  const rawSummary = cleanText(item.summary || '')
+    .replace(/\[(?:image|embed):[^\]]+\]/gi, '')
+    .replace(/^\|?\s*:?-{2,}:?\s*(?:\|\s*:?-{2,}:?\s*)+\|?\s*$/gm, '')
+    .replace(/\|/g, ' ')
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
 
   const seoTitle = cleanText(item.seoTitle || title);
   const seoDescription = cleanText(item.seoDescription || rawSummary);
@@ -576,6 +657,11 @@ function renderSinhalaArticleHtml(item, slug, allItems) {
     .article-figure { margin:18px 0; }
     .article-figure img { width:100%; max-height:440px; object-fit:cover; object-position:center top; border-radius:6px; display:block; background:#e5ecf6; }
     .article-figure figcaption { font-size:13px; color:var(--text-muted); margin-top:6px; }
+    .table-wrap { overflow-x:auto; margin:18px 0; border:1px solid var(--border-color); border-radius:6px; }
+    .article-table { width:100%; border-collapse:collapse; font-size:14.5px; background:#fff; }
+    .article-table th { background:var(--brand-dark); color:#fff; text-align:left; padding:9px 12px; font-weight:700; border-bottom:2px solid var(--brand-primary); }
+    .article-table td { padding:9px 12px; border-bottom:1px solid #e5ebf5; }
+    .article-table tr:nth-child(even) td { background:#f8fafd; }
     .embed-responsive { position:relative; padding-bottom:56.25%; height:0; overflow:hidden; margin:18px 0; border-radius:6px; background:#000; }
     .embed-responsive iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
     .social-embed { margin:18px 0; display:flex; justify-content:center; }
