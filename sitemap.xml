@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-01T05:51:48.290Z</lastmod>
+    <lastmod>2027-01-01T06:08:36.021Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-targets-36-billion-exports-by-2030-in-pivot-to-high-value-manufacturin.html</loc>
+    <lastmod>2027-01-01T06:08:22.023Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-banks-fortify-cyber-defences-yet-legacy-gaps-persist-as-global-peers.html</loc>
