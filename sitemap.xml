@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-01T05:33:19.401Z</lastmod>
+    <lastmod>2027-01-01T05:51:48.290Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-banks-fortify-cyber-defences-yet-legacy-gaps-persist-as-global-peers.html</loc>
+    <lastmod>2027-01-01T05:51:36.123Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-rolls-out-new-vehicle-excise-charges-and-commodity-levies-for-2027.html</loc>
