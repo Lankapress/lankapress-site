@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-02T00:04:47.576Z</lastmod>
+    <lastmod>2027-01-02T00:45:58.255Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/former-deputy-auditor-general-indrani-samarage-appointed-to-sri-lanka-s-audit-se.html</loc>
+    <lastmod>2027-01-02T00:45:46.529Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-central-bank-launches-spot-forex-benchmark-amid-moral-suasion-quote-co.html</loc>
