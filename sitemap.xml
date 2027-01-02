@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-02T02:01:03.094Z</lastmod>
+    <lastmod>2027-01-02T02:19:35.809Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-s-11-month-state-revenue-surges-13-7-to-rs-5-621-bn-on-strong-tax-and.html</loc>
+    <lastmod>2027-01-02T02:19:24.485Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/explainer-new-10-ad-valorem-excise-duty-will-not-cut-sri-lanka-vehicle-prices-as.html</loc>
