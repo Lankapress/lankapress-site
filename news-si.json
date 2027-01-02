@@ -1,71 +1,214 @@
 {
-  "updatedAt": "2027-01-02T02:49:26.699Z",
+  "updatedAt": "2027-01-02T09:57:56.124Z",
   "articles": [
     {
-      "title": "ශ්‍රී ලංකා ක්‍රිකට් ආයතනයේ වැඩබලන ප්‍රධාන විධායක නිලධාරියා ලෙස එදිරිමාන්න පත් කෙරේ",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT2hYLVgtZU04cVBpMUg3WXVreHVXaGVfRmM1U1Z1N0J1VVpUeXNxWjZqbDRiVk1vempPUTkxNzdCT2dxQ2YwUW83eTRrQnlGbUVrZVZhTWJoZ1NDTi1IRnRzWUlja1FWYnIxWTJOSjBLOFFuY3VsRUI4UmVWRmZJMk9tUHpvUnZoMWliVGxENTQta05mUUpmOHc1aWJhTVBNTElUMVZwbDV6YTZ0OFVRQ090Mk9yeE1MaFE?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවකි.",
-      "date": "Sat, 02 Jan 2027 02:39:01 GMT",
+      "title": "ජාතික ජන බලවේගයේ කේ. චන්ද්‍රසේන කඩුවෙල නව නගරාධිපති ලෙස පත් කෙරේ",
+      "link": "https://www.newswire.lk/2027/01/02/npps-k-chandrasena-appointed-as-new-mayor-of-kaduwela/",
+      "summary": "හිටපු නගරාධිවරයාගේ ඉල්ලා අස්වීම හේතුවෙන් ඇති වූ පුරප්පාඩුව පිරවීම සඳහා කරලහিংගේ චන්ද්‍රසේන මහතා කඩුවෙල මහ නගර සභාවේ නගරාධිපතිවරයා ලෙස පත් කර ඇත. Continue Reading The post NPP’s K. Chandrasena appointed as new Mayor...",
+      "date": "Sat, 02 Jan 2027 09:54:20 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/images-2027-01-02T152310.523.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "dd72fce670fdd3fd"
+    },
+    {
+      "title": "ඉන්දියාවේ ප්‍රබල ඉල්ලුම නිසා ශ්‍රී ලංකාවේ කුළුබඩු අපනයන ආදායම 67%කින් ඉහළට",
+      "link": "https://www.newswire.lk/2027/01/02/india-drives-sri-lankas-spice-export-boom-as-earnings-surge-67/",
+      "summary": "ප්‍රබල ඉල්ලුම හේතුවෙන් 2026 නොවැම්බර් මාසයේදී ශ්‍රී ලංකාවේ කුළුබඩු, අත්‍යවශ්‍ය තෙල් සහ ඔලියෝරෙසින් අපනයන ආදායම සියයට 66.88කින් ඉහළ ගොස් තිබේ. Continue Reading The post India drives Sri Lanka’s spice export boom as earni...",
+      "date": "Sat, 02 Jan 2027 09:46:46 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270102_151505_Facebook.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "a12e8d352611dc70"
+    },
+    {
+      "title": "විදේශගතව නිතර සාප්පු සවාරි යන ශ්‍රී ලංකාවේ ගැනුම්කරුවන්ට අද සිට නව රේගු පරීක්ෂාවකට මුහුණ දීමට සිදු වේ",
+      "link": "https://www.newswire.lk/2027/01/02/frequent-sri-lankan-overseas-shoppers-face-new-customs-checks-from-today/",
+      "summary": "විදේශ රටවල සංචාරය කරමින් නිතර භණ්ඩ රැගෙන එන මගීන් ලුහුබැඳීම සඳහා ශ්‍රී ලංකා රේගුව විසින් ගුවන් තොටුපළ තුළ නවීකරණය කරන ලද තොරතුරු තාක්ෂණ පද්ධතියක් හඳුන්වා දී ඇත...",
+      "date": "Sat, 02 Jan 2027 09:42:48 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270102_151041_ChatGPT.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "2fac76b816e28143"
+    },
+    {
+      "title": "2027 ජනරජ දිනයේ ප්‍රධාන අමුත්තා ලෙස ශ්‍රී ලංකා ජනාධිපතිවරයා සහභාගී වීමට අපේක්ෂිතයි - CNBC TV18 - LinkedIn",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRVl0Z2FRaDJDNnlyd3hhVzRjWDVucVB6NWVSelB3eTZHX1hEQVFJUVRiaXo5N2N6M2k4NkM5eklxaEtnSVdCUk8xOFk3Q0ZWRjhBbUQydEFydkh2QVd0b0JYMkdXVEpldG5VN2hHcnVPMHZROWhkdVZEMUl3R1lNTVozd1Y2TGlNTFAtNmV2Um9sbE9sc3ZITmFyRGxod29Ud01oZ2k1RGItTnJZVnFMc2FPNXhrUV9oOUE?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
+      "date": "Sat, 02 Jan 2027 09:33:28 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "2622b31e2ce4661c"
+      "_hash": "e71242c05bc28fd0"
     },
     {
-      "title": "කුවේටය පූර්ණ කලාපීය තීව්‍රතාවය මධ්‍යයේ මිසයිල ප්‍රහාරවලට සිය ගුවන් ආරක්ෂණයෙන් ප්‍රතිචාර දක්වයි - Ada Derana",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9DczF1ZVRKclBsTGRybVo3QnFJRjh3eXhxeGd6aUNmSDU4bjVyWG9ISG5SRGdNQlI5eU1ia29tTEk1YmhKeXBj?oc=5",
-      "summary": "නවතම වාර්තාව අද දෙරණ.",
-      "date": "Sat, 02 Jan 2027 02:23:49 GMT",
+      "title": "හම්බන්තොට මුහුදේ ගසාගෙන ගිය 28 හැවිරිදි තරුණයෙකුගේ මළ සිරුරක් සොයා ගැනේ",
+      "link": "https://www.newswire.lk/2027/01/02/body-of-28-year-old-man-swept-away-by-sea-in-hambantota-recovered/",
+      "summary": "ඒ අසල දිය නාමින් සිටියදී දැඩි මුහුදු ප්‍රවාහයකට ගසාගෙන ගොස් අතුරුදන් වූ 28 හැවිරිදි තරුණයාගේ සිරුර Continue Reading The post හම්බන්තොටදී මුහුදෙන් ගසාගෙන ගිය 28 හැවිරිදි තරුණයෙකුගේ සිරුරක් recovered app...",
+      "date": "Sat, 02 Jan 2027 09:32:53 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Images-2027-01-02T150227.077.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "d2ace0c7b029eab3"
+    },
+    {
+      "title": "'ස්මාර්ට් ආණ්ඩුවක්' බවට පොරොන්දු වුවද ප්‍රමාණවත් ගැස් සැපයුමක්වත් ලබා දීමට රජය අසමත් වී ඇතැයි සජිත් පවසයි",
+      "link": "https://www.newswire.lk/2027/01/02/sajith-says-govt-unable-to-provide-even-adequate-gas-supplies-despite-promising-smart-government/",
+      "summary": "'ස්මාර්ට් ආණ්ඩුවක්' බිහි කරන බවට පොරොන්දු වී බලයට පැමිණියද, අවම වශයෙන් ප්‍රමාණවත් ගැස් සැපයුමක්වත් තවමත් තහවුරු කිරීමට රජය අසමත් වී ඇතැයි විපක්ෂ නායක සජිත් ප්‍රේමදාස මහතා විවේචනය කරයි. Continue Reading The post Sajith says Govt says Govt unable to provide even adequat...",
+      "date": "Sat, 02 Jan 2027 09:14:56 +0000",
+      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/1000029463.jpg",
+      "source": "newswire.lk",
+      "sourceLabel": "Newswire",
+      "category": "sri-lanka",
+      "_hash": "591f91fd9a5408bb"
+    },
+    {
+      "title": "රන්ජන් ජයලාල් ඉල්ලා අස්වීමෙන් පසු කඩුවෙළ නව නගරාධිපති ලෙස කේ. චන්ද්‍රසේන පත් කෙරේ - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1kQ1FuM2ZkWXhyRkVCLXVBN0RpcXN0YmRWT0dwOTNBSXlxTGt3SG1XelRjZWx5dTlkT3c1MTNjNmhBTmJ3T0Ew?oc=5",
+      "summary": "අද දෙරණ වෙත ලැබුණු නවතම වාර්තාවයි.",
+      "date": "Sat, 02 Jan 2027 08:57:46 GMT",
       "image": "",
       "source": "adaderana.lk",
       "sourceLabel": "Ada Derana",
       "category": "sri-lanka",
-      "_hash": "6e87f8764dfab260"
+      "_hash": "e9ac4dc371ce7289"
     },
     {
-      "title": "ශ්‍රී ලංකාව සමඟ ඓතිහාසික සබඳතා ඇති දශක ගණනක වයානාඩ් දේවාලය වෙත සංචාරකයින්ගේ අවධානය - ද නිව් ඉන්දියන් එක්ස්ප්‍රස්",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQmdvYXFsZUhnWW8yUE5iMGNnVFN2ekE2UUhYTUZmVWdLcFl4dmRwZzkzS1lUektyTnI3SFFyTzdmVnpiY1pzQWJRMGxoQzVabWhjOU5feGQyMXMzV1dLcy04Y0RSRkVKUk9iazVUZXQ5aWZYZ09QUjYyUGNEamZOc1FOM1V4QWxuVW8zbG9PT0pNWFl2eXdiS2I1R0Q5cS1OaHJPYXh6Q1lHYlFlYTNTVXhxeU1CZTNlZUxldmZSd2o1Z9IBzwFBVV95cUxQT0YxMHdnbGc4V2plM1VBc0x3aXEtYW02QUsxMEUwNVJDb3hUeEQxMURlUVJsd2JkbC0xeU5US1VXZFpRanJwOFJUc1lIbm9GakpaSEZxaTFxSll1VnRuMDVISEo3dW9qZjZ1SmxnTWNlWEo3UV84ZUZVUVFBeE5Xbm9ISFFHcmFfQ2RYelhsYkIwOEFUaEtZZWNuVEx3NlJIOVRYZ2MyNXdyOV9BWkdVX2tmNEJRUTFnMjdTQVI3d3EwcjhOZ1NXSXJfQVhMQ0U?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Sat, 02 Jan 2027 01:33:56 GMT",
+      "title": "2027 ජනරජ දින ප්‍රධාන අමුත්තා ලෙස ශ්‍රී ලංකා ජනාධිපතිවරයා අපේක්ෂිතයි - CNBC TV18",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPQWQzaHRoNXFnREJNcWJKYWdvdUdPbG44X2ZmS0swaFd6NkYwSzJzVUVfUEV3bngwVlZVR19lUjI2VFJ3dDlwblRwSzFSQzNPU3J3ZWZhU1NsV0pjZ19vcld4NVd6Ni1nOHY1a2pPaWlzb3R0M0puSmtSOW5UeUVyS24zajRtbk9nZWVOMjhqeVplQWZrTmRPRmdCY2tCSlNaVjZkR09McnQ0dWJlc0HSAbMBQVVfeXFMT21od1RrM3c0LXF5aTZpVS0zVlpYTjJRNVZBbEc0NEgtbkp5cHlNSHR1bEJneW9tTWt5cVAya0pYWUZwSjZuMkdGOHN2ajNsenliY1ZxLV9NM3NOaU1pMFVsMU9fdmk1UFRqOHFCZi1EMkFYTFh4SEVMTzNtSmFUVlQ5TTlsLTJJWE9sV3VTMlZhbkpkSXl6bEVCRWZHNFhvbW9BdlFzd08tMWFNeS1RcjVEVjA?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Sat, 02 Jan 2027 08:53:08 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "1acb5a1b8ab70aae"
+      "_hash": "8cff580f6fb43d35"
     },
     {
-      "title": "ශ්‍රී ලංකා - නවසීලන්ත විස්සයි20 තරගාවලිය සඳහා නව නායකයෙක් නම් කෙරේ; මුම්බායි ඉන්දියන්ස් කණ්ඩායම රුපියල් කෝටි 28කට ගත් ක්‍රීඩකයාත් සංචිතයට - News18",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPQ24wMzYzUWRjTFdaMVphcGZYdEpwQzhObG5fQkRodThKRGY3UVd2Rk1pUzQxazRfbWVUa3d1ZWx6YjNrS29GeTR6bkNLS2R5Y0g1WDduZG1yVDV3aFpfbzB4QkN5TnNkaWsxMnV4aE5WUW04RGp5T1pWd2pSNEJDcXctUjFuN25qM2lfNFc0ZVBEbEo2c2pBdzU0RUMtRzQyREVuWUZVcFRCNEVaR1VNdGEwQmZDOTNURXBwQW1vOTctQU90eW9VU2VISdIB0AFBVV95cUxNRW9BaWU1bUlFNjVnT3lJRjhqMmJNWlJSaE10Z2RwbEJIOGpUUkJQZXhnUXJicTh0S1YzZ2tfcWtRd2U1Zl9adm5EdVctT2ZXbnFGTmVqeGtRQmxJUTlZV1dBLUFUUUR4OGQ0V0V4Yy1UZHI4c3l3STc4OVJRWGl3c1U5TTYxbUFWa256OVdocDctZndUWDJ5WkVFUWkwRThkQjNvRzI3Z1F4NTliVDFMSE1EZ2lBUjlhN2xHd1RvajQyZDBaZTNqNGQ3elpXZW5q?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් (Sri Lanka Wire) වෙබ් අඩවිය වාර්තා කළ නවතම පුවත.",
-      "date": "Sat, 02 Jan 2027 00:38:39 GMT",
+      "title": "ශ්‍රී ලංකාවේ වෙළඳ ලකුණු සහජීවනය: සාර්ථක ගිවිසුම් සඳහා නිර්මාතෘවරුන්ගේ මාර්ගෝපදේශය - ගෝලීය උපදේශක විශේෂඥයෝ",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR1pJM0pZakFHcVUxbDFCb3dFZ2MwcVluRV9iRW5McS1XMGc5WGlXaG5fUWdYRmlyUWI1c09DdDVjWm9hWldjamV2WUNGTEllbXlKZjR4d2R3dW5kX01POG9FN3cxdWlzYmJXeVE0U1FlRk9naFIwQUtzc0VTbHZFZWZySFhGLVlwbEZURE9QNUhuQQ?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාවක්.",
+      "date": "Sat, 02 Jan 2027 08:17:40 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "341d065a6f2483e4"
+      "_hash": "e2085c2ad55294f3"
     },
     {
-      "title": "බීට්ල්මේනියාව යළිත්: ශ්‍රී ලංකාවේ 'ෆැබ් ෆෝ' (Fab Four) කොළඹට අපූරු මැජික් එකක් ගෙන එයි | Daily FT - newspaper - Magzter",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3JxQ3V3aGk1VlNyWjRLLV9EcnBPMHdlcTNsWDVvcDVkRllOcW8wN2FoYjhCVmx4T3VZYjQ3VUx5SlB2YUdoN3kxYkh0RWtoWkQ0ZXJQLWZzWTBESDdvYl9wNnpPU21qeUZ1WnljOGZyOFRaMU16aEEzNVdBN2ZoSVA2Y0E2RndGRFFSelg5UUdwQVp2NlREUnlWRDFSU2tJbjJUTlEweG1mNVd3alVMVXVOTHNaWTdj?oc=5",
+      "title": "ශ්‍රී ලංකාව දින දෙකක මෙහෙයුමකදී ඉන්දීය ධීවරයින් 26 දෙනෙකු අත්අඩංගුවට ගනියි - යාහු",
+      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOanlGTDZ5OWx3X3lnWEZWQXk0b010UTVwbEhmNVloLW1tSk1YNlJQMWo0LUhOdDBRUWZNU1pXcmllNVhhYkxxUFVIbDNoOFFyVHY3d1pvWGhWOWMyNFg0WXJYYWQ4QVZUOTJqTGZNVlBtM25ucXA5WFNNZTJwd3pLRTZMSm5fY3lL?oc=5",
       "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාව.",
-      "date": "Sat, 02 Jan 2027 00:14:56 GMT",
+      "date": "Sat, 02 Jan 2027 07:51:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "c07d9afe6d90a80d"
+      "_hash": "04f21bb128314e3c"
     },
     {
-      "title": "“කාන්තාවන්ට උදව් ඉල්ලීමට වසර පහක් ගතවේ”: ස්ත්‍රී පුරුෂ සමාජභාවය මත පදනම් වූ හිංසනයට එරෙහිව එක්වන ලෙස ශ්‍රී ලංකාවේ כמוතුන්ගෙන් ඉල්ලීමක් - Magzter",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOajd5bUEwbXpuQzVCMHBVWGYwWXBKQ1hzbFNnbHZtREdEMzZxZ29XS0tmWGlGck92aExRcnZBamxrYjlDQXdQRWtMbmd2LVhMa0p1a0s1LWREM05SWkdjYldBcG9acTNhVnNQenRrTjNydG5EdmxQT1Uza1loWFlJR1B2VUhsUnNUdjVyd2RSQ2ZiandzUTREODczSGVDSTl5U0RjTUdYMUtTb01TSzdqQURiQmdSWko3OFBUVDVqQkpZbnh2T3hCanRXWG9XRURlaWJodEYtRXkwWkpjNVg0SFRiNzNEbVNUR2xTdDJ4QmVZSmNqaUpV?oc=5",
-      "summary": "ශ්‍රී ලංකා වයර් වෙතින් නවතම වාර්තාව.",
-      "date": "Sat, 02 Jan 2027 00:14:56 GMT",
+      "title": "ප්‍රාදේශීය තත්ත්වය හමුවේ විමසිලිමත්ව සිටින ලෙස බහරේනයේ ශ්‍රී ලංකා තානාපති කාර්යාලයෙන් ඉල්ලීමක් - දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9GUnZKY21sOXpUdUV3SjRCVmo5LW5aemxkYlVjVktvcm51VWNTOFFwMzdEaHY3QU9jT1JDMVlaWF9RX3ZIVUpJ?oc=5",
+      "summary": "අද දෙරණ වෙත ලැබුණු නවතම වාර්තාවක්.",
+      "date": "Sat, 02 Jan 2027 07:37:14 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "2efadd62db5e1f1e"
+    },
+    {
+      "title": "ඉරාන යුද්ධය සම්බන්ධයෙන් ජනවාරි 3 වන දින ඩොනල්ඩ් ට්‍රම්ප්ට එරෙහි දෝෂාභියෝග යෝජනාවක් ගෙන ඒමට ඩිමොක්‍රටික් පක්ෂය සූදානම් - රොහානා ඛන්නා පවසයි - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE12YXlLbmhSN1VHN1psTEV2UHRQRVFXcjNVSVNKQkROZXJXS1VMd1hvOHFXS3lzOHh6QjNTa0huTkxfR0ZUbFBr?oc=5",
+      "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාවක්.",
+      "date": "Sat, 02 Jan 2027 07:14:51 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "953bd19ff4d29c9d"
+    },
+    {
+      "title": "නවසීලන්ත විස්සයි20 සංචිතයෙන් ප්‍රධාන ක්‍රීඩකයින්ට ඉවත්කිරීම් - ජියෝ සුපර්",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNlRnRk9RM2tlUDFFbmpRQl9kNW5aWjgtN1lLQm5tdkktRkFlRDNncXQ3Y2xqVUJ0Mm5XdkVYaVhzRW1yR1BXbHRUZHJjbXpBSkJDWEo4NkpfVWwzdmtkRnF3VjNhNDcwZTdjYy0yb25tR3FxamR2UTRLZHU5Qkp6YUN5ZGFJc25KU0VaU2pmVzBwd2dwUEwzMFhXY1JMZTdma1EyMHl3ekZPLUtfX3dF0gGrAUFVX3lxTFAybDRQUlVaRzhkbV9aYkRCWWFHRS1uZTFtbjA2bTNpVHZjT2F6dUV5SEZjRzM1a2hGME9GcVlUVTlZODlBdS1FbEVQc2FCdTdvbHlFaXBIVXdmRmloWklMNkpvOUZqREprdnQ0QThGbGFRTkZDbU1Lem1BZGZWQ1ZlNHlPdHZFR1hkVGExeFVhTTh0N3dWaV83Y01yOWFJUzl6TDFmYnI0cUtrYw?oc=5",
+      "summary": "ශ්‍රී ලංකා වයර් වෙතින් ලද නවතම වාර්තාවක්.",
+      "date": "Sat, 02 Jan 2027 07:10:00 GMT",
       "image": "",
       "source": "news.google.com",
       "sourceLabel": "Sri Lanka Wire",
       "category": "sri-lanka",
-      "_hash": "6171b637b82fc199"
+      "_hash": "9a6d7a0f1fe5c74f"
+    },
+    {
+      "title": "කලාපීය උණුසුම් තත්ත්වය හමුවේ ශ්‍රී ලංකන් ගුවන් සේවය මැදපෙරදිග වෙත යෙදී තිබූ සියලු ගුවන් ගමන් අවලංගු කරයි - අද දෙරණ",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBXUlV2WlUwUXp6TWhZSmE5YVBueHZsUjVVYV9PcHFHaEd3NDRiRk9ucTJ5RE41NTh3WEpKc2h5WUdWZnhRYTFF?oc=5",
+      "summary": "අද දෙරණ වෙත ලැබුණු නවතම වාර්තාවක් මෙහි දැක්වේ.",
+      "date": "Sat, 02 Jan 2027 05:08:27 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "1be67ef4b2ae0f8a"
+    },
+    {
+      "title": "අදත් පළාත් කිහිපයකට වැසි අපේක්ෂා කෙරේ - Ada Derana",
+      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAyUHc4ekdFNUJqY1RSb0lhZ215YjQ1X0FmaVNwY21vTEt5dnRuWUR1MDExc1pfVTFqZW1QTXRWbWhUem00aWR3?oc=5",
+      "summary": "නවතම වාර්තාව අද දෙරණ.",
+      "date": "Sat, 02 Jan 2027 03:58:19 GMT",
+      "image": "",
+      "source": "adaderana.lk",
+      "sourceLabel": "Ada Derana",
+      "category": "sri-lanka",
+      "_hash": "3e70e47a212b66de"
+    },
+    {
+      "title": "2027 වසරේ විශාලතම ක්‍රීඩා ඉසව්: AFCON, ක්‍රිකට් ලෝක කුසලානය සහ තවත් බොහෝ දේ",
+      "link": "http://island.lk/biggest-sporting-events-of-2027-afcon-cricket-world-cup-and-more/",
+      "summary": "පාපන්දු, ක්‍රිකට්, රග්බි සහ තවත් බොහෝ ක්‍රීඩාංගණවල ප්‍රධාන තරගාවලි රැසක් පැවැත්වීමට නියමිතව ඇති බැවින්, නව වසර ලොව පුරා ඉහළ පෙළේ ක්‍රීඩා උද්දීපනයක් ගෙන දෙනු ඇත. අපි 2027 වසරට පිවිසෙන විට, අල් ජසීරා ආයතනය මේ වසර සඳහා වන ඔබේ මාර්ගෝපදේශය ඉදිරිපත් කරයි...",
+      "date": "Sat, 02 Jan 2027 02:19:35 +0000",
+      "image": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b06fc5b19681-1795619931.jpg?w=770&resize=770%2C513&quality=80",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "ca8e41e68e359967"
+    },
+    {
+      "title": "ගාසා තීරයේ නව වසර ආරම්භයේදී ඊශ්‍රායල ප්‍රහාරවලින් පලස්තීනුවන් 20 දෙනෙකු ජීවිතක්ෂයට පත්වුණා",
+      "link": "http://island.lk/israeli-attacks-kill-20-palestinians-in-deadly-start-to-new-year-in-gaza/",
+      "summary": "ඊශ්‍රායල ප්‍රහාර 2027 දක්වා විශේෂයෙන් මාරාන්තික ආරම්භයේදී අවම වශයෙන් පලස්තීනුවන් 20 දෙනෙකුවත් මරා දමා ඇති අතර ඔවුන් ගාසා තීරයට පහර දීම වේගවත් කරයි. සිකුරාදා වැඩිම එක් දින මරණ සංඛ්‍යාවේ වාර්තාව පිහිටුවයි...",
+      "date": "Sat, 02 Jan 2027 01:58:34 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "e6f913385c244368"
+    },
+    {
+      "title": "එක්සත් ජනපදය සහ ඊශ්‍රායලය ඉරානයට ඒකාබද්ධ ප්‍රහාරයක් දියත් කරයි, ටෙහෙරානය මිසයිල වලින් ප්‍රතිප්‍රහාර එල්ල කරයි",
+      "link": "http://island.lk/us-and-israel-launch-joint-attack-on-iran-tehran-retaliates-with-missiles/",
+      "summary": "එක්සත් ජනපද ජනාධිපති ඩොනල්ඩ් ට්‍රම්ප් සහ ඊශ්‍රායල හමුදාව ඉරානයට ප්‍රහාරයක් එල්ල කරන බව ප්‍රකාශ කිරීමත් සමඟ රටේ සන්නද්ධ හමුදා ඊශ්‍රායලය දෙසට මිසයිල දියත් කිරීමට පටන් ගත් බව ඉරාන රාජ්‍ය රූපවාහිනිය පවසයි. පිපිරුම් සද්දයක් ඇහුණා ජේ...",
+      "date": "Sat, 02 Jan 2027 01:53:33 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "0d8cf9c56a19e09d"
+    },
+    {
+      "title": "නැගෙනහිර සහ ඌව පළාත්වලත් මාතලේ, නුවරඑළිය සහ පොළොන්නරුව දිස්ත්‍රික්කවලත් වැසි වාර කිහිපයක්",
+      "link": "http://island.lk/showers-will-occur-in-the-eastern-and-uva-provinces-and-in-matale-nuwara-eliya-and-polonnaruwa-districts/",
+      "summary": "2027 ජනවාරි 02 වන දින සඳහා කාලගුණ අනාවැකිය - 2027 ජනවාරි 02 වන දින පෙරවරු 05.30 ට කාලගුණ විද්‍යා දෙපාර්තමේන්තුව විසින් නිකුත් කරන ලදී. සබරගමුව, මධ්‍යම සහ ඌව පළාත්වල ඇතැම් ස්ථානවල අලුයම් කාලයේදී මීදුම් සහිත තත්ත්වයක් පැවතිය හැක...",
+      "date": "Sat, 02 Jan 2027 01:47:39 +0000",
+      "image": "",
+      "source": "island.lk",
+      "sourceLabel": "The Island",
+      "category": "sri-lanka",
+      "_hash": "be40537cedbf0439"
     },
     {
       "title": "වෘත්තීය සමිතිය: චීන පරිත්‍යාගයක් ලෙස ලැබුණු පාසල් නිල ඇඳුම් ද්‍රව්‍ය බෙදා හැරීම ප්‍රමාද වී තිබේ",
@@ -79,138 +222,6 @@
       "_hash": "897d760610d47597"
     },
     {
-      "title": "මහ බැංකුව විසින් අනවසර මුල්‍ය ක්‍රියාකාරකම් සම්බන්ධයෙන් 37ක් නම් කරයි",
-      "link": "http://island.lk/cbsl-names-37-over-unauthorised-finance-activities/",
-      "summary": "ශ්‍රී ලංකා මහ බැංකුව (CBSL) විසින් 2020 අතර සිදු කරන ලදැයි කියනු ලබන අනවසර තැන්පතු ගැනීම් සහ මූල්‍ය ව්‍යාපාර ක්‍රියාකාරකම් පිළිබඳ විමර්ශනවලට අදාළව ආයතන සහ පුද්ගලයන් 37 දෙනෙකු නම් කර ඇත.",
-      "date": "Sat, 02 Jan 2027 00:05:49 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "71ba55ab49025813"
-    },
-    {
-      "title": "වැලිකඩ බන්ධනාගාරයේ ඇති වූ ගැටුමකින් සිරකරුවෙකුට තුවාල",
-      "link": "http://island.lk/prison-gang-clash-leaves-inmate-injured/",
-      "summary": "නෝමන් පලිහවඩන - වැලිකඩ බන්ධනාගාරය තුළ සංවිධානාත්මක අපරාධ කණ්ඩායම් දෙකක් අතර ඇති වූ ගැටුමකදී, සිරකරුවන් දෙදෙනෙකු විසින් තියුණු ආයුධවලින් පහර දීම හේතුවෙන් සිරකරුවෙකු තුවාල ලබා ඇති බව පොලිසිය පවසයි...",
-      "date": "Sat, 02 Jan 2027 00:04:47 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "92285b41a9ed2896"
-    },
-    {
-      "title": "මෙගාවොට් 3,350 ක උපරිම විදුලි ඉල්ලුමක් මධ්‍යයේ වුවද පළමු කාර්තුවේදී විදුලි කප්පාදුවක් සිදු නොකෙරේ: ජාතික පද්ධති ක්‍රියාකරු පවසයි",
-      "link": "http://island.lk/no-power-cuts-in-first-quarter-despite-3350-mw-peak-demand-nso/",
-      "summary": "ඉෆ්හාම් නිසාම් විසිනි - 2027 වසරේ පළමු කාර්තුව තුළ රාත්‍රී කාලයේ විදුලි ඉල්ලුම මෙගාවොට් 3,350 ක උපරිමයකට ළඟ වනු ඇතැයි අපේක්ෂා කෙරුණද, එම කාලය තුළ ශ්‍රී ලංකාවේ විදුලි කප්පාදුවක් සිදු වීමට ඉඩ ඇතැයි අපේක්ෂා නොකරන බව ජාතික පද්ධති ක්‍රියාකරු (NSO) ප්‍රකාශ කරයි...",
-      "date": "Sat, 02 Jan 2027 00:01:45 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "096c5601e26f7f37"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ සංවර්ධන මාවතට චීනයේ පූර්ණ සහය",
-      "link": "http://island.lk/china-backs-sri-lankas-development-path/",
-      "summary": "ශ්‍රී ලංකාවේ ජාතික ස්වාධීනත්වය, ස්වෛරීභාවය සහ භෞමික අඛණ්ඩතාව ආරක්ෂා කර ගැනීම සඳහා චීනය ස්ථිර ලෙසම සහයෝගය ලබා දෙනු ඇත. එසේම, රටට ගැළපෙන සංවර්ධන මාවතක් ස්වාධීනව තෝරා ගැනීමට ඇති අයිතිය ද චීනය අනුමත කරයි...",
-      "date": "Sat, 02 Jan 2027 00:00:40 +0000",
-      "image": "",
-      "source": "island.lk",
-      "sourceLabel": "The Island",
-      "category": "sri-lanka",
-      "_hash": "4a26535772047a88"
-    },
-    {
-      "title": "ශ්‍රී ලංකා මහ බැංකුවෙන් නව ඩොලර් විනිමය අනුපාතික මිණුම් ලකුණක් හඳුන්වා දෙයි",
-      "link": "https://economynext.com/sri-lanka-central-bank-introduces-new-dollar-exchange-rate-benchmark-294435/",
-      "summary": "ඇමරිකානු ඩොලර් සහ ශ්‍රී ලංකා රුපියලේ (USD/LKR) ස්ථානීය විමර්ශන විනිමය අනුපාතිකය (Spot Reference Exchange Rate) සෑම ව්‍යාපාරික දිනයකම පස්වරු 3.00 පමණ වන විට මහ බැංකු වෙබ් අඩවියේ පළ කරනු ලැබේ.",
-      "date": "Fri, 01 Jan 2027 19:17:10 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "85ebebbab0ac66c3"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ නව පෞද්ගලික දත්ත ආරක්ෂණ නීති ජනවාරි 1 වැනි දින සිට ක්‍රියාත්මක වේ",
-      "link": "https://www.newswire.lk/2027/01/01/sri-lankas-new-personal-data-protection-rules-come-into-effect-from-january-1/",
-      "summary": "ශ්‍රී ලංකාවේ පෞද්ගලික දත්ත ආරක්ෂණ පනත (PDPA) හේතුවෙන් ව්‍යාපාරික ආයතන වෙත සිය රහස්‍යතා ප්‍රතිපත්ති සහ දත්ත හැසිරවීමේ ක්‍රමවේද යාවත්කාලීන කිරීමට සිදුව තිබේ. වැඩිදුර කියවන්න - ශ්‍රී ලංකාවේ නව පෞද්ගලික දත්ත ආරක්ෂණ නීතිය...",
-      "date": "Fri, 01 Jan 2027 16:59:59 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_222832_ChatGPT.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "3e7f432aabd5b8f7"
-    },
-    {
-      "title": "පරම්පරාගත දුම්කොළ අලෙවි තහනමක් ක්‍රියාත්මක කළ යුරෝපයේ පළමු රට බවට බ්‍රිතාන්‍ය පත්වෙයි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE45TDM3a1RkeHpkTW9ZWXNlWGZyc0QyZG04V3lWT2ZwUWJwaVJhcFNWM19XX3NjWkRYUGtKbHo2X0xXS1dOSEtj?oc=5",
-      "summary": "අද දෙරණ වෙබ් අඩවියේ නවතම වාර්තාව.",
-      "date": "Fri, 01 Jan 2027 16:53:08 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "7d659cab751b5987"
-    },
-    {
-      "title": "ස්මාර්ට් පන්ති කාමර පිහිටුවීම සඳහා දෙමාපියන්ගෙන් මුදල් එකතු කිරීමට කිසිදු පාසලකට නොහැකියි – අග්‍රාමාත්‍ය හරිනි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE0wT0RLa2dRNDRKTHoxc0VCV0dFMEx3U0dhbVJGa2JjU25ObjNIXzVjenhlMkhUNmxpT1JsU2hDRjR4dGVISm40?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලැබුණු නවතම වාර්තාවක්.",
-      "date": "Fri, 01 Jan 2027 16:48:13 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "c270204ef4ed9621"
-    },
-    {
-      "title": "විගණන සේවා කොමිෂන් සභා සාමාජිකාව ලෙස ඉන්ද්‍රානි සමරගේ දිවුරුම් දෙයි",
-      "link": "https://www.newswire.lk/2027/01/01/indrani-samarage-takes-oath-as-audit-service-commission-member/",
-      "summary": "ජාතික විගණන කාර්යාලයේ හිටපු නියෝජ්‍ය ඔඩිටර් ජෙනරාල්වරියක වන ඉන්ද්‍රානි සමරගේ මහත්මිය නව... Continue Reading The post Indrani Samarage takes oath as Audit Service Commission member ap...",
-      "date": "Fri, 01 Jan 2027 15:55:14 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Image-Audit-Commission-Member-7.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "cb60c7a6e62fe1d2"
-    },
-    {
-      "title": "ජනවාරි 2 වන දින පැවැත්වෙන පාපැදි සවාරියක් හේතුවෙන් A4 මාර්ගයේ රථවාහන ප්‍රමාදයන් සිදු විය හැකි බවට පොලිසියෙන් අනතුරු ඇඟවීමක්",
-      "link": "https://www.newswire.lk/2027/01/01/police-warn-of-a4-road-delays-for-jan-2-cycling-event/",
-      "summary": "විවෘත පාපැදි සවාරියක් හේතුවෙන් කොළඹ - මඩකලපුව (A4) මාර්ගයේ ඇතැම් කොටස්වල හෙට (ජනවාරි 2) දිනයේදී රථවාහන තදබදයක් ඇති විය හැකි බවට රියදුරන්ට අනතුරු ඇඟවේ. Continue Reading The post Police warn of A4 road delays for Jan. 2 cycling ... અન્ય...",
-      "date": "Fri, 01 Jan 2027 15:54:00 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Images-2027-01-01T212249.759.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "769e5eda3736f3ec"
-    },
-    {
-      "title": "ජ්‍යෙෂ්ඨ මාධ්‍යවේදිනී ගගනි වීරකෝන් 'නියුස්වයර්' (Newswire) ප්‍රධාන කර්තෘ ලෙස වැඩ භාරගනී",
-      "link": "https://www.newswire.lk/2027/01/01/senior-journalist-gagani-weerakoon-assumes-duties-as-editor-of-newswire/",
-      "summary": "ජ්‍යෙෂ්ඨ මාධ්‍යවේදිනී ගගනි වීරකෝන් මහත්මිය වසර 23කට අධික මාධ්‍ය අත්දැකීම් සම්භාරයක් සමඟින් 2027 ජනවාරි 01 වැනි දින සිට ක්‍රියාත්මක වන පරිදි 'නියුස්වයර්' (Newswire) හි ප්‍රධාන කර්තෘවරිය ලෙස වැඩ භාරගත්තාය. Continue Reading The post Senior Journalist Gagani Weerakoon assumes duties...",
-      "date": "Fri, 01 Jan 2027 15:53:24 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_212121_WhatsApp.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "d3c0cf4a97af3df0"
-    },
-    {
-      "title": "OTP නැතුව ගනුදෙනු 24ක්: ඉන්දීය බැංකු ගිණුම්වලින් රුපියල් මිලියන 300ක් කොල්ලකයි",
-      "link": "https://www.newswire.lk/2027/01/01/no-otp-24-transactions-rs-300-million-stolen-from-indian-bank-accounts/",
-      "summary": "සයිබර් අපරාධකරුවන් විසින් කිසිදු එක් වරක් භාවිතා කරන මුරපදයක් (OTP) නොමැතිව, අනවසර ගනුදෙනු 24ක් හරහා ඉන්දියාවේ බැංකු ගිණුම් වලින් ඉන්දීය රුපියල් මිලියන 81.3ක් (ආසන්න වශයෙන් ශ්‍රී ලංකා රුපියල් මිලියන 300ක්) සොරකම් කර ඇත...",
-      "date": "Fri, 01 Jan 2027 15:49:37 +0000",
-      "image": "https://www.newswire.lk/wp-content/uploads/2027/01/Screenshot_20270101_211808_ChatGPT.jpg",
-      "source": "newswire.lk",
-      "sourceLabel": "Newswire",
-      "category": "sri-lanka",
-      "_hash": "cbb97de9e627f777"
-    },
-    {
       "title": "කෘත්‍රිම බුද්ධිය (AI) කෙරෙහි අවධානය යොමු කරමින් ප්ලැට්නඩ් ආයතනය අනාගතය වෙනුවෙන් නවෝත්පාදන සිදු කරයි - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකා",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT3JhTVQzYWI3UUNBRGswelN2dWtVLV9DQmpjOEJONGQ5Y2lqWlhDLTBfVnJOUXJ4N3FaZkVUemItb0p2WE9reDVFSmxWUXlSUXhGMmpYVzk2Q1ZuT0M4NHpZLURmZk1HY3hoNnhBTWJYR243d3V2MXA5d0VnUm9lR2N2Yl9TUkh5R003RzVXOXF0dnRGNG1rZXNQZmxGYUUzaW9uaDhR?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් වෙතින් නිකුත් වූ නවතම වාර්තාව.",
@@ -220,72 +231,6 @@
       "sourceLabel": "Sunday Times",
       "category": "sri-lanka",
       "_hash": "251d1c2683f41119"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවෙන් පරිසර ආරක්ෂණ බලපත්‍ර සඳහා මාර්ගගත ක්‍රමවේදයක් හඳුන්වා දෙයි",
-      "link": "https://economynext.com/sri-lanka-launches-online-system-for-environmental-protection-licenses-294413/",
-      "summary": "අද දින සිට කාර්මිකයන්ට මධ්‍යම පරිසර අධිකාරියේ (CEA) වෙබ් අඩවිය හරහා නව පහසුකම ලබාගත හැක.",
-      "date": "Fri, 01 Jan 2027 13:02:20 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "91d845ccecceddc0"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවේ වාර්ෂික සංචාරක පැමිණීම 2026 වසරේදී ඉහළම අගය වාර්තා කරයි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9XbWRiSWt3RW8wZERkQ1F2MUxDZmhPMVRyc0hZdTZNTENlRTJlY3NybVFNcmc1UDRlTWI0T25vVnRTT01TcmRR?oc=5",
-      "summary": "අද දෙරණ වෙතින් නිකුත් වූ නවතම වාර්තාවක්.",
-      "date": "Fri, 01 Jan 2027 12:52:38 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "88eac9faf94d40e6"
-    },
-    {
-      "title": "ශ්‍රී ලංකාවට 2026 වසරේ සංචාරකයන් මිලියන 2.4ක්: සංශෝධිත ඉලක්කය මඟහැරෙයි",
-      "link": "https://economynext.com/sri-lanka-hits-2-4mn-tourist-arrivals-in-2026-missing-revised-target-294411/",
-      "summary": "බලධාරීන් විසින් පහත හෙළන ලද මිලියන 2.7ක සංශෝධිත ඉලක්කයට වඩා සංචාරකයන් 299,245ක ප්‍රමාණයක් අඩු වී ඇත",
-      "date": "Fri, 01 Jan 2027 12:04:15 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "d4d9d78a8ecac8f5"
-    },
-    {
-      "title": "ශ්‍රී ලංකා රුපියලය එක්සත් ජනපද ඩොලරයට සාපේක්ෂව 334.05/20 කින් අවසන් වෙයි, බැඳුම්කර අස්වැන්න පහළට",
-      "link": "https://economynext.com/sri-lanka-rupee-closes-at-334-05-20-to-us-dollar-spot-bond-yields-lower-294416/",
-      "summary": "තෝරාගත් කල්පිරීම් යටතේ බැඳුම්කර අස්වැන්න පහළ ගොස් අවසන් වූ බව වෙළඳපොළ නියෝජිතයෝ පවසති.",
-      "date": "Fri, 01 Jan 2027 11:58:58 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "7155e0836f7c0452"
-    },
-    {
-      "title": "LA හී පැවැත්වෙන නිජබිම් ඔලිම්පික් උළෙලට එක්වීමේ අවස්ථාව ඇමරිකානු කාන්තා කණ්ඩායමට අහිමි වෙයි - අද දෙරණ",
-      "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE9qallnUm4yYUxLT0x4d0dxUktlNWNfTF9mckFoZDlsVmlHVTZMNjJ1R0JHdGI0VzNjMW1aLXZOZ2lvZGwtM3Yw?oc=5",
-      "summary": "අද දෙරණ වෙතින් ලද නවතම වාර්තාවක්.",
-      "date": "Fri, 01 Jan 2027 09:23:58 GMT",
-      "image": "",
-      "source": "adaderana.lk",
-      "sourceLabel": "Ada Derana",
-      "category": "sri-lanka",
-      "_hash": "8b8f6b6c555880d7"
-    },
-    {
-      "title": "නිලධාරීන්ට ත්‍යාග ලබා නොදෙන ලෙස ශ්‍රී ලංකා ණය කළමනාකරණ කාර්යාලයෙන් ප්‍රාථමික අලෙවිකරුවන්ට දැනුම්දීමක්",
-      "link": "https://economynext.com/sri-lanka-debt-office-tells-dealers-not-to-give-gifts-to-officials-294393/",
-      "summary": "දින දර්ශන සහ දිනපොත් වැනි ත්‍යාග මෙන්ම වෙනත් ආගන්තුක සත්කාරද නිලධාරීන් වෙත ලබා නොදෙන ලෙස ඉල්ලා තිබේ",
-      "date": "Fri, 01 Jan 2027 08:13:05 +0000",
-      "image": "",
-      "source": "economynext.com",
-      "sourceLabel": "EconomyNext",
-      "category": "sri-lanka",
-      "_hash": "9954df08b46434fb"
     },
     {
       "title": "ශ්‍රී ලංකා කොටස් වෙළඳපොළට 2026 ස්ථායීකරණ අර්බුදය හමුවේ රුපියල් බිලියන 557ක පාඩුවක් - monetabrief.com",
@@ -308,6 +253,17 @@
       "sourceLabel": "MonetaBrief",
       "category": "sri-lanka",
       "_hash": "fd0ecbb5ceace8ba"
+    },
+    {
+      "title": "2026 අවසාන වන විට ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයකට රු. 334.25/35 ක් දක්වා අවප්‍රමාණය වී ඇත - monetabrief.com",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbDVWaHQtMy1rcnU3azFWaEZMRGpDcjMxaXdBd1FDYU1YOWFSRHQ1eHdWdHEwR1RuRXZjYUg2cmJqdWhGSEc3UlhSZEl0bnFvek5Kb1UycG1VRVQtZGFNLVVkZ2Nmb0x0YlRnNUNTNkUxWG43NzZ0bHdmZmZzclAxOTJoWndJMU5KRGo2Nk9NcmtScV9ET0lOVVVlaG5XVkd6N2RF?oc=5",
+      "summary": "මොනෙටාබ්‍රීෆ් (MonetaBrief) හි නවතම වාර්තාව.",
+      "date": "Thu, 31 Dec 2026 16:42:15 GMT",
+      "image": "",
+      "source": "monetabrief.com",
+      "sourceLabel": "MonetaBrief",
+      "category": "sri-lanka",
+      "_hash": "5998a12666de41ac"
     },
     {
       "title": "ටයිම්ස් ඔන්ලයින් - ශ්‍රී ලංකාවෙන් සහ ලෝකයෙන් නවතම පුවත් සහ සිරස්තල - ද සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
@@ -343,17 +299,6 @@
       "_hash": "3f5f9ee942d1d07a"
     },
     {
-      "title": "ශ්‍රී ලංකා රුපියල එක්සත් ජනපද ඩොලරයට 334.00/10 කින් දුර්වල විය - monetabrief.com",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPV2xsV1NqalZMV2FKR1FBTnRkQVA4U21OaW9CbGxWVnktcHJyWnpBejA2UU9oc3VtQXBaU0ltVl9UREoxSmlmLVFBVjJpdjMyd05yakJhWTdydS1xTEt6NUdFdHFZRzJPUm5VLUFpbHd0Mi1LSGFYUno5Z3l4anVDNHVKUmRqVDgxNHdxWmJnTWgxMW8?oc=5",
-      "summary": "MonetaBrief වෙතින් නවතම වාර්තාව.",
-      "date": "Tue, 29 Dec 2026 23:45:19 GMT",
-      "image": "",
-      "source": "monetabrief.com",
-      "sourceLabel": "MonetaBrief",
-      "category": "sri-lanka",
-      "_hash": "f261e2449b4d9071"
-    },
-    {
       "title": "මුද්‍රිත සංස්කරණය - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව - සන්ඩේ ටයිම්ස්, ශ්‍රී ලංකාව",
       "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE94WWFFMW9GMk9jWENsbDhaam8tVVRyRzNkYmFUaC1Ud2Z4dDZkOU9IRG1CdU9ORGRGZnpRTjNJZHA?oc=5",
       "summary": "සන්ඩේ ටයිම්ස් වෙතින් නවතම වාර්තාව.",
@@ -387,136 +332,136 @@
       "_hash": "2ac78c17ae415a28"
     },
     {
-      "title": "මැදපෙරදිග අර්බුදය සජීවීව: ඉරානයේ උත්තරීතර නායක මොජ්ටාබා කමේනි ඉලක්ක කළ බව වාර්තා වේ; ට්‍රම්ප් පවසන්නේ ඇමරිකාව ප්‍රධාන ප්‍රහාර එල්ල කරන බවයි",
+      "title": "එක්සත් ජනපදය සහ ඊශ්‍රායලය ප්‍රහාර රැල්ලක් දියත් කිරීමත් සමඟ ඉරානයේ උත්තරීතර නායකයා මිය ගිය '50-50' අවස්ථාවක් - සජීවීව ට්‍රම්ප් පවසයි",
       "link": "https://www.theguardian.com/world/live/2027/jan/01/explosions-iran-tehran-cities-us-israel-military-operations",
-      "summary": "'මෑත මාස කිහිපය තුළ ඉරානයේ වැඩි වැඩියෙන් නිර්ලජ්ජිත හැසිරීම' ට්‍රම්ප් විසින් නව තර්ජනයක් නිකුත් කිරීමත් සමඟ එක්සත් ජනපදය සහ ඊශ්‍රායලය ඉරානයට එරෙහිව ගුවන් ප්‍රහාර දියත් කරන ලද නවතම ප්‍රහාරයට හේතු වූ බව එක්සත් ජනපද ජනාධිපතිවරයා ප්‍රකාශ කළේය.",
-      "date": "Sat, 02 Jan 2027 02:34:26 GMT",
-      "image": "https://i.guim.co.uk/img/media/a246a5c27deb475a595d1c3261ce52c010051ca3/285_0_2915_2333/master/2915.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c6c999f39be03278394e5cf2def48bd2",
+      "summary": "Hormuz සමුද්‍ර සන්ධියේ පිහිටි දූපතකට 'සියලු බෝම්බවල මව' අතහැර දැමූ බව එක්සත් ජනපදය ද ප්‍රකාශ කළේය සම්පූර්ණ වාර්තාව: එක්සත් ජනපදය සහ ඊශ්‍රායලය ඉරානයට එරෙහිව ගුවන් ප්‍රහාර දියත් කරයි විශ්ලේෂණය: ට්‍රම්ප් පිස්සුවෙන් හා ගින්නෙන් පහර දෙයි ...",
+      "date": "Sat, 02 Jan 2027 09:45:52 GMT",
+      "image": "https://i.guim.co.uk/img/media/b677732b4d6b93f15b281201fa5d374950d0d836/0_0_2118_1696/master/2118.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=23220ef399aae713c8e81b2883d5c830",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "f99fabc1e31e4eb1"
+      "_hash": "0dd910f7d2faa816"
     },
     {
-      "title": "ට්‍රම්ප් ඉරානයේ උමතුවෙන් හා ගින්නෙන් පහර දෙන්නේ ඔහුගේ බලය නිවසේදී දුර්වල වන විට ය",
-      "link": "https://www.theguardian.com/us-news/2027/jan/01/trump-israel-iran-strikes-analysis",
-      "summary": "කියුබාවට මිසයිල ප්‍රහාරයෙන් දින කිහිපයකට පසු - සහ ඩිමොක්‍රටික් පාලිත කොංග්‍රසය ආරම්භ වීමට දින කිහිපයකට පෙර - ජනාධිපතිවරයා ඉරානයට එරෙහි යුද්ධය අලුත් කළේ නොගැලපෙන මැදපෙරදිග අර්බුදයකින් - ඔවුන් භාවිතා කළ නවතම යාවත්කාලීන කිරීම්...",
-      "date": "Sat, 02 Jan 2027 02:24:40 GMT",
-      "image": "https://i.guim.co.uk/img/media/44c5414c59f6461d93b7f62747ff8a2580811ce9/633_0_6325_5060/master/6325.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=66e899c8b9bd8fd2c5b68c7182e26d06",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "f7aa9157f27d467b"
-    },
-    {
-      "title": "ඩොනල්ඩ් ට්‍රම්ප් යළි ගැටුම් උණුසුම් කරමින් ඇමරිකාව සහ ඊශ්‍රායලය ඉරානයට ගුවන් ප්‍රහාර එල්ල කරයි",
-      "link": "https://www.theguardian.com/world/2027/jan/01/iran-explosions-trump",
-      "summary": "ටෙහෙරාන් සහ මෂාද් නගරවල පිපිරීම් වාර්තා වීමත් සමඟ, ඉරානයට එරෙහිව 'ක්ෂිපණ, ගුවන් සහ ඩ්‍රෝන ප්‍රහාර' මාලාවක් දියත් කරන බව ඇමරිකානු ජනාධිපතිවරයා නිවේදනය කරයි. මැදපෙරදිග අර්බුදය සජීවීව: ඇමරිකාව සහ ඊශ්‍රායලය ඉරානයට එරෙහිව නව ගුවන් ප්‍රහාර මාලාවක් ආරම්භ කළහ...",
-      "date": "Sat, 02 Jan 2027 02:14:50 GMT",
-      "image": "https://i.guim.co.uk/img/media/39709c03daa0a36e153bdcc5bae73dbba9f5f15d/292_0_2917_2334/master/2917.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=4193f78973679773446102f4e3f25319",
-      "source": "theguardian.com",
-      "sourceLabel": "The Guardian",
-      "category": "international",
-      "_hash": "9d303b2fd132c40a"
-    },
-    {
-      "title": "පූර්වාදර්ශී 'එරික්' සුළි කුණාටුවෙන් ප්‍රංශයේ ලක්ෂ 5.5කට විදුලිය විසන්ධි වෙයි",
-      "link": "https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss",
-      "summary": "ප්‍රබල සුළං, අධික වර්ෂාව සහ හිම පතනය හේතුවෙන් තිදෙනෙකු තුවාල ලබා ඇති අතර, ඔවුන්ගෙන් දෙදෙනෙකුගේ තත්ත්වය බරපතළය.",
-      "date": "Sat, 02 Jan 2027 02:06:00 +0000",
+      "title": "බ්‍රයිටන් එදිරිව මැන්චෙස්ටර් යුනයිටඩ් සජීවීව: ප්‍රිමියර් ලීගය",
+      "link": "https://www.aljazeera.com/sports/liveblog/2027/1/2/brighton-vs-manchester-united-live-premier-league?traffic_source=rss",
+      "summary": "Bruno Fernandes සිරස්තල ලෙස අපගේ සජීවී පෙළ විවරණ ප්‍රවාහයෙන් ගොඩ නැගීම සහ කණ්ඩායම් පුවත් ආවරණය සමඟ යාවත්කාලීන අනුගමනය කරන්න.",
+      "date": "Sat, 02 Jan 2027 09:32:50 +0000",
       "image": "",
       "source": "aljazeera.com",
       "sourceLabel": "Al Jazeera",
       "category": "international",
-      "_hash": "968dd44542ad32e7"
+      "_hash": "c200ec9fa4bf1235"
     },
     {
-      "title": "WA සහ උතුරු ඕස්ට්‍රේලියාවේ අධික තාප තරංග ග්‍රහණය කර ගන්නා බැවින් ගිම්හානයේ උණුසුම්ම දිනය සඳහා පර්ත් පෙළගැසී ඇත",
-      "link": "https://www.theguardian.com/australia-news/2027/jan/02/perth-in-line-for-hottest-day-of-summer-as-extreme-heatwave-grips-wa-and-northern-australia",
-      "summary": "ක්වීන්ස්ලන්ඩ් වෙරළට ඔබ්බෙන් නිවර්තන පහත් මට්ටම් වර්ධනය වන බැවින් හදිසි ගංවතුර ඇතිවිය හැකි බවට කාලගුණ කාර්යාංශය අනතුරු අඟවයි අපගේ උණුසුම් පුවත් විද්‍යුත් තැපෑල, නොමිලේ යෙදුම හෝ දිනපතා පුවත් පොඩ්කාස්ට් ලබා ගන්න පර්ත් ගිම්හානයේ උණුසුම්ම දිනය අපේක්ෂා කරයි ...",
-      "date": "Sat, 02 Jan 2027 01:52:09 GMT",
-      "image": "https://i.guim.co.uk/img/media/2825869abbda329a5d4a17e4c2b32bbbfea7fcb8/78_66_514_411/master/514.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=c2b8890fca68b6f21af437683a4ae07c",
+      "title": "ප්‍රධාන නිලධාරීන් ඉලක්ක කර ගනිමින් එල්ල වූ නව අමෙරිකානු-ඊශ්‍රායල ප්‍රහාරවලින් පසු ඉරානයෙන් දැඩි මිලිටරි ප්‍රතිචාරයක් දැක්වීමට පොරොන්දුවක්",
+      "link": "https://www.aljazeera.com/news/2027/1/2/iran-pledges-military-response-after-new-us-israel-attacks-on-key-officials?traffic_source=rss",
+      "summary": "ඉරානයේ අන්තර්ජාලය විසන්ධි කර ඇති පසුබිමක, ජ්‍යෙෂ්ඨ නිලධාරීන්, පහසුකම් සහ සිවිල් යටිතල පහසුකම් වෙත යළිත් වරක් ප්‍රහාර එල්ල වෙමින් පවතී.",
+      "date": "Sat, 02 Jan 2027 09:03:12 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "f963c6d92e68b01e"
+    },
+    {
+      "title": "කියුබාවට සහ ඉරානයට එල්ල වූ ප්‍රහාර මගින් ට්‍රම්ප්ගේ ධුර කාලය අවසන් වෙමින් පවතින අවස්ථාවේ ඔහුගේ ක්‍රියාකලාපයේ ඇති අනතුරුදායක බව තහවුරු වේ",
+      "link": "https://www.theguardian.com/us-news/2027/jan/02/bombings-cuba-iran-signal-dangerous-final-two-years-donald-trump-presidency",
+      "summary": "ඇමරිකානු විරුද්ධවාදීන්ට බෝම්බ හෙලීමේ උද්යෝගය මැඩපැවැත්වීම සඳහා ඡන්දදායකයන්ගේ ප්‍රතික්ෂේප කිරීම් පමණක් ප්‍රමාණවත් නොවන බව ජනාධිපතිවරයා පැහැදිලි කර තිබේ. ඉරානයට එල්ල වූ ඇමරිකානු-ඊශ්‍රායල ප්‍රහාරවල නවතම තත්ත්වයන් - ඩොනල්ඩ් ට්‍රම්ප් පිළිබඳව කිසියම් සැකයක් පැවතුණේ නම්...",
+      "date": "Sat, 02 Jan 2027 09:01:35 GMT",
+      "image": "https://i.guim.co.uk/img/media/9d8baac94c4cf3508c0f80fb2b97eb35188f5fcf/553_0_4855_3884/master/4855.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=41107313ad03ecd3a14b8d6ceeebb241",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "4b9617d9a1b3de48"
+      "_hash": "ce9d5bfc4c11cfd0"
     },
     {
-      "title": "ඊශ්‍රායලය ඉරානයේ උත්තරීතර නායකයා ඝාතනය කිරීමට උත්සාහ කළ බව ඇමෙරිකානු මාධ්‍ය වාර්තා කරයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/us-media-reports-israel-tried-to-assassinate-irans-supreme-leader?traffic_source=rss",
-      "summary": "Fox News සහ Axios වාර්තා කරන්නේ ඉරානයේ උත්තරීතර නායකයා ඝාතනය කිරීමට ඉරානයට ඊශ්‍රායලය විසින් එල්ල කරන ලද නවතම ප්‍රහාරයන්ය.",
-      "date": "Sat, 02 Jan 2027 01:30:16 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "73a35288e2911695"
-    },
-    {
-      "title": "එක්සත් ජනපද-ඊශ්‍රායල් ප්‍රහාරවලට ප්‍රතිචාර වශයෙන් ඉරානය ඊශ්‍රායලයට මිසයිල ප්‍රහාර එල්ල කරයි",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/iran-fires-missiles-at-israel-in-retaliation-to-us-israeli-strikes?traffic_source=rss",
-      "summary": "එක්සත් ජනපද-ඊශ්‍රායල් ප්‍රහාර ඉරානයට නැවත ආරම්භ කිරීමත් සමඟ ඉරානය ඊශ්‍රායලය දෙසට මිසයිල ප්‍රහාර එල්ල කර තිබේ.",
-      "date": "Sat, 02 Jan 2027 01:29:08 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "7534a6fd0d0313fd"
-    },
-    {
-      "title": "අලුත් අවුරුදු දිනයේදී කැලිෆෝනියාව හදිසි ගංවතුරකට ගොදුරු විය",
-      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/california-hit-by-flash-floods-on-new-years-day?traffic_source=rss",
-      "summary": "ප්‍රබල ශීත කුණාටුවක් කැලිෆෝනියාව හරහා විනාශයක් ඇති කරයි, ලොස් ඇන්ජලීස් හි වීදි ගංවතුර සහ මඩ කඳු කඩා දමයි.",
-      "date": "Sat, 02 Jan 2027 01:07:09 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "d31dfe592800165f"
-    },
-    {
-      "title": "උගන්ඩාවේ එල්ගොන් කන්දේ පවුල් තම ඉඩම් ආරක්ෂා කර ගැනීමට සටන් වتී",
-      "link": "https://www.aljazeera.com/news/2027/1/2/ugandas-mount-elgon-families-fight-to-keep-their-land?traffic_source=rss",
-      "summary": "නාය යෑමේ අවදානම නිසා ඉවත් කිරීමට ලක්ව සිටින ප්‍රදේශවාසීන් පවසන්නේ රජයෙන් ලබාදෙන වන්දි මුදල නව ජීවිතයක් ආරම්භ කිරීමට ප්‍රමාණවත් නොවන බවයි.",
-      "date": "Sat, 02 Jan 2027 00:55:24 +0000",
-      "image": "",
-      "source": "aljazeera.com",
-      "sourceLabel": "Al Jazeera",
-      "category": "international",
-      "_hash": "115604cda679804d"
-    },
-    {
-      "title": "ඩිමොක්‍රටික් පාක්ෂිකයන් ඉරානයට එරෙහි එක්සත් ජනපද ප්‍රහාරය හෙළා දකියි: 'දේශපාලන අවධානය වෙනතකට යොමු කිරීමේ කණගාටුදායක අභ්‍යාසයක්'",
-      "link": "https://www.theguardian.com/world/2027/jan/01/iran-attack-democrats-reaction",
-      "summary": "හිටපු ට්‍රම්ප් සගයා වන මාජෝරි ටේලර් ග්‍රීන් විවේචනයට සම්බන්ධ වේ: 'ඇමරිකානුවන් යුද්ධය අවසන් කිරීමට ඡන්දය දුන්හ' මැද පෙරදිග අර්බුදය - නවතම යාවත්කාලීන කිරීම් ඉරානයට එරෙහි එක්සත් ජනපද-ඊශ්‍රායල් ඒකාබද්ධ ප්‍රහාරවල නව වටයකට ප්‍රතිචාරය එක්සත් ජනපද නීති සම්පාදකයෙන් ගලා එයි ...",
-      "date": "Sat, 02 Jan 2027 00:30:16 GMT",
-      "image": "https://i.guim.co.uk/img/media/a4b36cc3e421e30c09f71d6aa0fa5ca3097a3717/326_0_3233_2587/master/3233.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=477d2d603d573281c5d2d9cf4011d13d",
+      "title": "ව්‍යාපාරවලට අවදානම් සහිත නිෂ්පාදන විකිණීමට ගොඩනැගීමේ සමිතිවලට ඉඩ දෙන ලෙස රටපුරා එක්සත් රාජධානියට බලපෑම් කරයි",
+      "link": "https://www.theguardian.com/business/2027/jan/02/nationwide-lobbies-uk-building-societies-businesses-commodity-hedging",
+      "summary": "සුවිශේෂී: විධායකයින් පැවසුවේ වෙළඳ භාණ්ඩ හෙජින් නිෂ්පාදන පිරිනැමීමට හැකිවීම බැංකු සමඟ සම මට්ටමේ ක්‍රීඩා පිටියකට උපකාරී වනු ඇති බවයි, රට පුරා ගොඩනැගීමට ඉඩ සලසන එක්සත් රාජධානියේ නීතිවල වෙනස්කම් සඳහා රජයට බලපෑම් කරමින්...",
+      "date": "Sat, 02 Jan 2027 09:00:43 GMT",
+      "image": "https://i.guim.co.uk/img/media/d278334e79ea58da68fccd5e19fb119638f8354e/681_0_4266_3415/master/4266.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=e337f47ffe1367fd2b53c0da6270d152",
       "source": "theguardian.com",
       "sourceLabel": "The Guardian",
       "category": "international",
-      "_hash": "d482f6d756c5d2f6"
+      "_hash": "e4f8a3e87877217a"
     },
     {
-      "title": "ට්‍රම්ප් ඇමතුමේදී බර්න්හැම් ඉරාන ප්‍රහාර සඳහා විකල්පයක් ඉල්ලා සිටි බව අංක 10 පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o?at_medium=RSS&at_campaign=rss",
-      "summary": "සිකුරාදා සවස එක්සත් ජනපද ප්‍රහාර සඳහා බ්‍රිතාන්‍ය කඳවුරු භාවිතා නොකළ බව බීබීසී පුවත් සේවයට පවසා ඇත.",
-      "date": "Fri, 01 Jan 2027 23:42:46 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e1ce/live/b1c52810-0638-11f2-b462-6bbda1ac84cb.jpg",
+      "title": "ඡායාරූප: එක්සත් ජනපද සහ ඊශ්‍රායල ප්‍රහාරවල නව රැල්ලට එරෙහිව ඉරාන ජාතිකයන් පෙළ ගැසෙති",
+      "link": "https://www.aljazeera.com/gallery/2027/1/2/photos-tehran-protests-erupt-against-us-and-israeli-strikes-on-iran?traffic_source=rss",
+      "summary": "මෑත කාලීන ප්‍රහාරවලින් ඉරානයේ ස්වෛරීභාවය උල්ලංඝනය කරන බවට පුරවැසියන් එක්සත් ජනපදය හා ඊශ්‍රායලය චෝදනා කරන විට ටෙහෙරානය පුරා පෙළපාලි ඇවිලී ගියේය.",
+      "date": "Sat, 02 Jan 2027 08:57:50 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "dfca4aa5cca4d6da"
+    },
+    {
+      "title": "එක්සත් ජනපදය ඉරානයට 'සියලු බෝම්බවල මව' භාවිතා කිරීමට හේතු තුනක්",
+      "link": "https://www.aljazeera.com/video/newsfeed/2027/1/2/three-reasons-the-us-used-the-mother-of-all-bombs-on-iran?traffic_source=rss",
+      "summary": "හෝමූස් සමුද්‍ර සන්ධියේ ඉරාන දූපතකට එරෙහිව එක්සත් ජනපදය සිය විශාලතම න්‍යෂ්ටික නොවන බෝම්බය භාවිතා කළේය.",
+      "date": "Sat, 02 Jan 2027 08:48:47 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "521ba9e21d441d99"
+    },
+    {
+      "title": "නව එක්සත් ජනපද කොන්ග්‍රසයට දුම් පැනීම සහ වෙනත් අසාමාන්‍ය වෘත්තීය මාර්ග",
+      "link": "https://www.bbc.co.uk/news/articles/c6g77g90g8r5o?at_medium=RSS&at_campaign=rss",
+      "summary": "ඉරිදා දිවුරුම් දීමට නියමිත නව සාමාජිකයින් අතර ගිනි නිවන භටයෙකු, සංගීත ian යෙකු සහ ස්ටිකර් ලොක්කා ඇතුළත් වේ.",
+      "date": "Sat, 02 Jan 2027 08:45:58 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a0dc/live/bacf13f0-fef2-11f1-83aa-1be806eb3ef7.png",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "e9d56fe6618dbfd6"
+      "_hash": "aea76371ac4e24be"
     },
     {
-      "title": "ඊශ්‍රායල ප්‍රහාරවලින් ගැටුම්කාරී ගාසා තීරයේ පලස්තීනුවන් 20 දෙනෙකු මරුට: වෛද්‍යවරුන් සහ සාක්ෂිකරුවන් පවසයි",
-      "link": "https://www.bbc.co.uk/news/articles/cmzxx0gyj8k0o?at_medium=RSS&at_campaign=rss",
-      "summary": "හමාස් පාලනය අවසන් කරන බවට ප්‍රතිඥා දෙමින් ඊශ්‍රායල අග්‍රාමාත්‍ය ගාඩි අයිසන්කොට් බලයට පත්වීමෙන් පසු එරටින් දිනපතාම প্রায় ප්‍රහාර එල්ල වෙමින් පවතී.",
-      "date": "Fri, 01 Jan 2027 22:20:53 GMT",
-      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/509c/live/02a7fec0-05cf-11f2-8bbd-7fc3ccdec2af.jpg",
+      "title": "එක්සත් ජනපද-ඊශ්‍රායල් ප්‍රහාරවලට ප්‍රතිචාර වශයෙන් ඉරානය ගල්ෆ් රටවලට ප්‍රහාර එල්ල කරන විට නිකුත් කරන ලද අනතුරු ඇඟවීම්",
+      "link": "https://www.aljazeera.com/news/2027/1/2/alerts-issued-as-iran-attacks-gulf-nations-in-response-to-us-israel-strikes?traffic_source=rss",
+      "summary": "ඉරානයේ IRGC පවසන්නේ තමන් ගල්ෆ් රටවල් හතරක එක්සත් ජනපද කඳවුරු සහ රේඩාර් අඩවියක් ඉලක්ක කර ඇති බවයි.",
+      "date": "Sat, 02 Jan 2027 08:42:48 +0000",
+      "image": "",
+      "source": "aljazeera.com",
+      "sourceLabel": "Al Jazeera",
+      "category": "international",
+      "_hash": "9f3a7ded1012b1ed"
+    },
+    {
+      "title": "ධනවත් රටවල් තෙල් සහ ගෑස් ලාභ මත බදු පැනවීමේ ගෝලීය ගිවිසුම රඳවාගෙන සිටින බව ග්‍රීන්පීස් පවසයි",
+      "link": "https://www.theguardian.com/global-development/2027/jan/02/rich-countries-holding-up-global-treaty-to-tax-oil-and-gas-profits-greenpeace-says",
+      "summary": "දේශගුණික අර්බුදයෙන් පීඩාවට පත් දිළිඳු සහ අවදානමට ලක්විය හැකි ප්‍රජාවන් සඳහා වසරකට ඩොලර් බිලියන ගණනක් උත්පාදනය කිරීම එක්සත් ජාතීන්ගේ රාමුවේ අරමුණයි ෆොසිල ඉන්ධන සමාගම්වලට ඔවුන්ගේ හානිය සඳහා ගෙවීමට බල කළ හැකි ගෝලීය බදු ගිවිසුමක්...",
+      "date": "Sat, 02 Jan 2027 08:00:45 GMT",
+      "image": "https://i.guim.co.uk/img/media/68b67e88d73d35b33c68746c6364d578f73bfd17/53_0_5509_4408/master/5509.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=786b67566b7beb6f97e3b06276a72bbf",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "ee0d892b6b80f12b"
+    },
+    {
+      "title": "නරඹන්න: දුම් වලාකුළු අහසට යවමින් ඉරානයට මොහොතක ප්‍රහාර එල්ල විය",
+      "link": "https://www.bbc.co.uk/news/videos/cw622nvrj0r2o?at_medium=RSS&at_campaign=rss",
+      "summary": "එක්සත් ජනපදය සහ ඊශ්‍රායලය සිකුරාදා රාත්‍රියේ ඉරානයට එරෙහිව මිසයිල සහ ඩ්‍රෝන් ප්‍රහාර දියත් කළහ.",
+      "date": "Sat, 02 Jan 2027 06:53:12 GMT",
+      "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/360a/live/de52d7c0-0678-11f2-ae2e-3b4238893bcf.jpg",
       "source": "bbc.com",
       "sourceLabel": "BBC World",
       "category": "international",
-      "_hash": "d47f703a4f2b8072"
+      "_hash": "237d64243ebcb3df"
+    },
+    {
+      "title": "බර්න්හැම් ට්‍රම්ප්ගෙන් ඉල්ලා සිටියේ ඇමතුමේදී ඉරාන ප්‍රහාර සඳහා 'විකල්ප' සලකා බලන ලෙසයි",
+      "link": "https://www.theguardian.com/politics/2027/jan/02/burnham-urged-trump-to-consider-alternatives-to-iran-attacks-in-call",
+      "summary": "එක්සත් ජනපද ජනාධිපතිවරයා සමඟ කරන ලද ඇමතුමක දී අග්‍රාමාත්‍යවරයා 'අර්ථවත් රාජ්‍ය තාන්ත්‍රිකභාවයක්' අවශ්‍ය බව නැවත අවධාරණය කළ අතර, ඩව්නිං වීදියේ ප්‍රකාශකයෙකු පැවසුවේ එක්සත් ජනපදය සහ ඊශ්‍රායලය ඉරානයට පහර දුන් බවයි - නවතම යාවත්කාලීන සම්පූර්ණ වාර්තාව Andy Burnham atte...",
+      "date": "Sat, 02 Jan 2027 06:48:47 GMT",
+      "image": "https://i.guim.co.uk/img/media/94c2c64f8450bdd4d19bd704f1864a165b279cc4/401_0_4007_3205/master/4007.jpg?width=140&amp;quality=85&amp;auto=format&amp;fit=max&amp;s=d252852bfae1bd6848ce73a4e8fd56c5",
+      "source": "theguardian.com",
+      "sourceLabel": "The Guardian",
+      "category": "international",
+      "_hash": "9dbd3933ba462764"
     }
   ]
 }
