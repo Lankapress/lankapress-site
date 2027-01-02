@@ -535,6 +535,18 @@ function run() {
   const sitemapEntries = [];
   const publishedItems = [];
 
+  const prevPublishedMap = new Map();
+  if (existsSync('my-news-published.json')) {
+    try {
+      const prev = JSON.parse(readFileSync('my-news-published.json', 'utf8'));
+      if (Array.isArray(prev)) {
+        for (const p of prev) {
+          if (p && p.title) prevPublishedMap.set(makeSlug(p), p);
+        }
+      }
+    } catch {}
+  }
+
   if (existsSync('my-news.json')) {
     const list = JSON.parse(readFileSync('my-news.json', 'utf8'));
     if (!Array.isArray(list)) throw new Error('my-news.json must be a JSON array');
@@ -544,11 +556,21 @@ function run() {
       if (!item || !item.title) continue;
       if (!item.withdrawn && !isPublished(item)) continue;
       const slug = makeSlug(item);
+      let effectiveItem = item;
+      if (!item.withdrawn && item.scheduled) {
+        const prevEntry = prevPublishedMap.get(slug);
+        const liveDate = (prevEntry && prevEntry.date) ? prevEntry.date : new Date().toISOString();
+        effectiveItem = {
+          ...item,
+          publishedAt: item.publishedAt || item.date,
+          date: liveDate
+        };
+      }
       const outPath = `articles/${slug}.html`;
-      writeFileSync(outPath, renderArticleHtml(item, slug, list), 'utf8');
-      if (!item.withdrawn) {
-        publishedItems.push(item);
-        sitemapEntries.push({ url: `${baseSite}/articles/${slug}.html`, lastmod: toIsoDate(item.updatedAt || item.date) });
+      writeFileSync(outPath, renderArticleHtml(effectiveItem, slug, list), 'utf8');
+      if (!effectiveItem.withdrawn) {
+        publishedItems.push(effectiveItem);
+        sitemapEntries.push({ url: `${baseSite}/articles/${slug}.html`, lastmod: toIsoDate(effectiveItem.updatedAt || effectiveItem.date) });
       }
       console.log(`Built ${outPath}`);
     }
