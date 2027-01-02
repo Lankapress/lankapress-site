@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-02T01:07:31.759Z</lastmod>
+    <lastmod>2027-01-02T02:01:03.094Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/explainer-new-10-ad-valorem-excise-duty-will-not-cut-sri-lanka-vehicle-prices-as.html</loc>
+    <lastmod>2027-01-02T02:00:41.588Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/former-deputy-auditor-general-indrani-samarage-appointed-to-sri-lanka-s-audit-se.html</loc>
