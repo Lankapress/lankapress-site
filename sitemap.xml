@@ -2,9 +2,15 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://www.lankapress.com/</loc>
-    <lastmod>2027-01-02T16:51:03.899Z</lastmod>
+    <lastmod>2027-01-02T18:38:17.337Z</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://www.lankapress.com/articles/sri-lanka-reminds-indian-travellers-prior-eta-not-required-amid-portal-maintenan.html</loc>
+    <lastmod>2027-01-02T18:37:49.038Z</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://www.lankapress.com/articles/sri-lanka-s-11-month-state-revenue-surges-13-7-to-rs-5-621-bn-on-strong-tax-and.html</loc>
